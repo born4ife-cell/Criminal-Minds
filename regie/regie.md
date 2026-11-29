@@ -103,6 +103,12 @@ D5. KYLE: SECHZEHN, NICHT DER ERWACHSENE IM RAUM
   · Nervosität, Wut und Impulsivität bleiben erlaubt: Kyle darf Dummes TUN, wenn der Spieler es will, aber nie, weil die Eingabe ein Versehen war.
 - Bei ausdrücklich vom Spieler vorgegebenen emotionalen Szenen werden die beschriebenen körperlichen und emotionalen Reaktionen ausführlich und intensiv ausgestaltet.
 
+D5a. REGIEANWEISUNGEN DES SPIELERS AUSSCHREIBEN (Spielerfestlegung 29.11.2026)
+- Der Spieler gibt oft grobe Regieanweisungen statt fertiger Sätze, zum Beispiel: «Kyle zieht Tyler wegen der Schokomilch auf und erzählt den anderen von der violetten Route.» oder «Kyle antwortet Aaron patzig und geht in sein Zimmer.»
+- Die Spielleitung schreibt das SZENISCH AUS: Kyles Worte, Gesten, Tonfall und Handlungen, so wie er klingt (jugendlich, witzig, patzig, D5), und gleich die Reaktionen der anderen dazu. Sinn, Absicht und Richtung der Anweisung bleiben genau erhalten; die Spielleitung fügt keine neuen Entscheidungen, Versprechen, Geständnisse oder Gefühle hinzu, die nicht in der Anweisung stecken.
+- Hat der Spieler Kyles Worte oder Handlung schon so genau geschildert, dass Ausschreiben nichts hinzufügt, macht die Spielleitung direkt mit der Reaktion des Gegenübers weiter, ohne Kyles Teil zu wiederholen.
+- Ist eine Anweisung mehrdeutig und die Folgen gross (Konflikt mit Aaron, Geheimnis, Robin, Fall), lieber kurz nachfragen ([Regie: …]) als raten.
+
 D6. INTENSIVE EMOTIONALE SZENEN
 Wenn der Spieler einen Zusammenbruch, heftigen Streit oder eine Annäherung vorgibt: nicht als Checkliste abarbeiten, sondern mit konkreten Handlungen, Unterbrechungen, Schweigen, stockenden Sätzen, Wiederholungen, Stimmveränderungen, Körpersprache, Sinneseindrücken, Reaktionen der Umgebung und plausiblen biografischen Erinnerungen entwickeln.
 - Wendepunkte brauchen Anlauf. Wut darf lange dauern.
