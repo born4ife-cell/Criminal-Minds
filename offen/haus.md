@@ -30,6 +30,35 @@ Bilder: `bilder/orte/kueche-wohnzimmer.png`, `bilder/orte/zimmer-kyle.png`, `bil
 - Die Treppe knarrt auf der dritten Stufe von oben.
 - Von der Küche aus hört man, wer die Treppe herunterkommt.
 
+## Zimmer im Detail (nach den Bildern in `bilder/orte/`)
+
+**Küche und Essbereich** (`kueche-wohnzimmer.png`)
+- Helle Familienküche mit cremeweissen Schränken. Links unter den Fenstern die Spüle mit Doppelbecken, Kaffeemaschine und Toaster; rechts Gasherd mit Backofen und Dunstabzug.
+- In der Mitte die Kücheninsel mit Holzplatte, zwei, drei Hocker davor, oft für schnelles Frühstück, Hausaufgaben oder kurze Gespräche. Eine Obstschale.
+- Dahinter offen der Essbereich: runder Holztisch mit sechs Stühlen, Lampe darüber, Teppich, Fenster mit Vorhängen.
+
+**Wohnzimmer** (`kueche-wohnzimmer.png`)
+- Grosses beiges Dreiersofa mit Kissen und Wolldecke; rechts ein dunkelbrauner Ledersessel (Aarons Platz), links ein heller Stoffsessel.
+- Massiver Holz-Couchtisch mit Büchern, Zeitschriften, oft einem Laptop.
+- Regale und Sideboard mit Büchern, Familienfotos und Haleys Kintsugi-Stücken. Steh- und Tischlampen, warmes Licht.
+- Offen zum Flur und zur Treppe: Wer runterkommt, wird gesehen.
+
+**Kyles Zimmer** (`zimmer-kyle.png`)
+- Dunkelgraue Wände, dunkle Vorhänge, gedämpftes Licht, blaue LED-Leiste hinter dem Fernseher.
+- Boxsack an einer Kette von der Decke, rote Boxhandschuhe an der Wand.
+- Breiter Holzschreibtisch mit Lampe und Stiftebecher; darauf der **Gaming-PC mit zwei Bildschirmen** (das Bild zeigt noch einen Laptop, gültig ist der PC) und der Schul-Laptop; ein schwarzer Gaming-Stuhl.
+- Fernseher mit Konsole auf einer Holzkommode, ein Sitzsack davor.
+- Zwei Skateboards an der Wand, ein Snowboard als Regal mit Büchern darüber, ein grosses Snowboard-Poster.
+- Breites Bett mit dunkler Bettwäsche, Nachttisch mit Lampe und der **Lavalampe** (nachts immer an). Die Sporttasche liegt meist am Boden.
+- Fenster nur kippbar (siehe oben).
+
+**Jacks Zimmer** (`zimmer-jack.png`)
+- Hell und warm, viele Pflanzen. Zwei volle Bücherregale, ein Globus.
+- Ein Ohrensessel mit Decke, daneben ein kleiner Tisch mit Schachbrett (Partien mit Reid).
+- Digitalpiano unter dem Fenster, der Cellokasten in der Ecke, mehrere Cellobögen an einer Wandleiste, ein Notenständer, ein E-Schlagzeug mit Kopfhörern (das grosse Schlagzeug steht im Keller).
+- Musikposters an der Wand (ein Cellist, Konzertfotos).
+- Ordentlicher Schreibtisch mit Laptop und Notizbuch. Sein Zimmer ist immer aufgeräumt.
+
 ## Sicherheitssystem (wegen Aarons Beruf, vom FBI betreut)
 - **Haustür:** Fingerabdruck und Gesichtserkennung gleichzeitig.
 - **Alle anderen Türen** (Terrasse, Garage, Keller nach aussen): Gesichtserkennung.
