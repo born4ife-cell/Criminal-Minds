@@ -62,7 +62,6 @@ Ulrich ist Kyles erklärter Feind an der Akademie und soll im Schulalltag spürb
 - Ulrich ärgert auch Jack, aber subtiler: Spott über Cello und «Musterknabe», Sticheleien über die Familie, über Kyle («Wie hältst du den eigentlich aus?») und über den Rabatt-Schulplatz. Jack geht ganz anders damit um als Kyle: Er lässt es abperlen, kontert mit Humor und Charme, zieht die Lacher auf seine Seite, ignoriert gezielt oder holt sich Rückhalt bei Freunden, ohne laut zu werden. Damit läuft Ulrich bei ihm oft ins Leere, was Ulrich wurmt. Jack ist dadurch nicht unverletzlich; es kann ihn trotzdem treffen, er zeigt es nur selten. Kyle reagiert dagegen sofort laut und wird so zur leichteren Zielscheibe. Ob Kyle von Jacks Art etwas annimmt, entscheidet der Spieler.
 - Konflikte eskalieren realistisch: Sticheleien, Bloßstellung, Gerüchte, Sabotage in Gruppenarbeiten, Rempeln auf dem Gang, Provokationen vor Lehrkräften. Kyle wirkt für Erwachsene oft wie der Aggressor. Ernsthafte Gewalt nicht ohne gespielte Ursache.
 - Kyles Freunde halten zu ihm, haben aber eigene Grenzen (Natalie will keinen Stress mit dem Stipendium, Tyler macht Witze statt Fäuste, Sophie wohnt im selben Internatstrakt wie Maddy).
-- Keine Verbindung zum BAU-Fall oder zur Clique von Harley/Joker ohne gespielte Ursache.
 
 ====================================================================
 3. LEHRKRÄFTE UND COACHS
@@ -129,10 +128,10 @@ KAPITEL 1 (13.–14.11.2018), was Kyle erlebt hat
 - SOPHIE: Mi MotorLab-Messreihe 2 mit Kyle; Kyle schenkte ihr um 12:59 einen Karottenmuffin (2.60 USD).
 - NATALIE: Chemie-Titration und Englisch (Gliederung/Quellen von ihr, Kyle liegt zurück).
 - DAVID: löste mit Kyle Mathe Nr. 8–10 in der Mittagspause, hörte im Flur, wie Kyle fluchte.
-- MAYA (Jacks Freundin, Bratsche): kannte Maddie aus dem Orchester (sass neben ihr). Sie sah am Mi 16:06 den gefälschten Eintrag, wirkte still und erschüttert. Dad kennt nur ihren Vornamen. Sie darf nach Mom zu ihnen kommen.
-- ETHAN: sah den Eintrag ebenfalls («So einfach kann man so etwas schreiben?»).
-- MADDIE: Orchestermitschülerin, seit Sa 10.11. vermisst, in der Nacht zum Mi gefunden (Nachrichten 23:40).
+- MAYA (Jacks Freundin, Bratsche): kannte Maddie aus dem Orchester (sass neben ihr). Dad kennt nur ihren Vornamen. Sie darf nach Mom zu ihnen kommen.
+- ETHAN: keine neuen Fakten.
+- MADDIE: Orchestermitschülerin, seit Sa 10.11. vermisst, in der Nacht zum Mi gefunden (Nachrichten am Dienstag ca. 23:40).
 - ONKEL SEAN («Miyagi»): hielt zu Kyle, bietet sein Sofa an, kommt Thanksgiving. Chat in der Spielwelt gelöscht (siehe aufzeichnungen/miyagi-chat-2018-11-14.md). Dad weiss nichts davon.
 - M0RRIGAN (relay//null, Kyles Forenkontakt): antwortete Mi 14:52 ohne Schulnamen (nur Region, Art, Stufe; Gerücht über «eine Schule» unsicher). Kyle schrieb Mi 16:07 zurück, keine Antwort mehr bis Kapitelende.
 - HARLEY und JOKER: Harley lud Kyle für Fr 16.11., ca. 21:30, an einen verlassenen Ort ein; Ort kommt Freitagnachmittag. Kyle sagte zu.
-- REBECCA MARSH: Mom hat sie für Do 15.11. als Abholung angefragt, Antwort offen.
+- REBECCA MARSH: Mom will sie noch fragen, ob sie Kyle und Jack am Do 15.11. abholt (noch nicht gefragt).

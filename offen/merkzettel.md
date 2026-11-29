@@ -12,7 +12,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
   - Problem: Kyle kann es Dad nicht einfach sagen. Er müsste erklären, wie er davon erfahren hat (sein normales Handy war bei Mom) und dass er im Darknet unterwegs war.
   - Offen: Wann und wie kann er es Dad stecken? (Jack weiss seit Mi 16:14 von den Datenverkäufen, aber nicht, woher.)
 - **Mi 14.11., 15:58:** Ein gefälschter Lernjournal-Eintrag («Mme Laurent») ist aufgetaucht (Wortlaut in `offen/kalender.md`, Abschnitt 7). Dad, Mom und Jack halten ihn für gefälscht. Kyle vermutet einen Zusammenhang mit den Datenverkäufen im Forum.
-- **Mi 14.11., 17:09:** Dad hat Kyles Handy und die Powerbank. Kyle hat den Chat mit «Miyagi» gelöscht. Dad weiss davon nichts, hat aber gesehen, dass Kyle sich über die Sitze nach vorn gelehnt hat.
+- **Mi 14.11., 16:49:** Dad hat Kyles Handy und die Powerbank an sich genommen (im Auto, 16:48–16:49). 17:09: Kyle hat den Chat mit «Miyagi» gelöscht. Kyle hat den Chat mit «Miyagi» gelöscht. Dad weiss davon nichts, hat aber gesehen, dass Kyle sich über die Sitze nach vorn gelehnt hat.
 - **DC-Handy:** liegt im Geheimfach im Rucksack, Dad hat es nicht entdeckt.
 
 ## Was Kyle verheimlicht (und vor wem)
@@ -32,9 +32,9 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Mit Jack (Mi 14.11., 16:11):** Jack sagt Dad nicht sofort, was Kyle ihm anvertraut. Bedingungen: Ist jemand in Gefahr, schweigt er nicht, sagt es Kyle aber vorher ins Gesicht. Fragt Dad ihn direkt, lügt er nicht.
 - **Mit Jack (Mi 14.11., 16:15):** Kyle hat Jack von den Datenverkäufen erzählt (ohne Quelle). Kyle verspricht: Wenn Dad die Infos nicht hat und sie dringend braucht, legt er alles offen. Jack: heute Abend reden sie noch mal. Bedingungen: Kyle trifft den Forumskontakt nirgends in echt. Wird es konkret (zeigt jemand auf sie), sagt Jack es Dad, mit Vorwarnung.
 - **Mit Jack (Mi 14.11., morgens):** Maya bleibt draussen. Kyle lügt Dad nicht mehr an. Den Namen gibt Jack selbst, wenn nötig. (erledigt Mi 07:00: Jack hat Maya, nur den Vornamen, genannt; Dad will sich vor einem Kontakt melden und braucht den Nachnamen.)
-- **Dads Regeln seit Di 13.11.:** Keiner geht allein irgendwohin, Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00. Kyle hält sich komplett aus dem Fall raus. Gelten weiter. Dazu seit Mi 17:00: Dad behält Kyles Handy und Powerbank, Dad fährt Do früh.
+- **Dads Regeln seit Di 13.11.:** Keiner geht allein irgendwohin, Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00. Kyle hält sich komplett aus dem Fall raus. Gelten weiter. Dazu seit Mi 16:49: Dad behält Kyles Handy und Powerbank, Dad fährt Do früh.
 - **Mom:** Im Auto (Mi 07:25) will sie «ganz» hören, worum es ging. (erledigt Mi 07:45)
 - **Mom:** Kyle soll Dad ein Dankeschön schreiben (wegen des Handys am Morgen). Offen, Kyle hat jetzt kein Handy.
 - **Mom:** Bennett-Formular unterschreibt sie Mi Abend (Abgabe Fr 16:00). Do 15:30 Probesitzung.
-- **Do 15.11.:** Heimweg mit Rebecca (angefragt) oder Bus, beide zusammen, zu Hause melden. Bio-Test 08:20.
+- **Do 15.11.:** Heimweg mit Rebecca (Mom will sie noch fragen) oder Bus, beide zusammen, zu Hause melden. Bio-Test 08:20.
 - **Harley und Joker:** Kyle hat für Freitag, 16.11., ca. 21:30, zugesagt («bin dabei, was immer ihr geplant habt»). Den Ort schickt Harley am Freitagnachmittag (auf das DC-Handy).

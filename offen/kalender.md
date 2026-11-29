@@ -83,17 +83,17 @@ SAMSTAG
 MI 14.11. (erledigt)
 - 07:25 Abfahrt zur Schule mit Mom (violett) · erledigt
 - 16:44 Dad holte Kyle und Jack an der Akademie ab (statt Bus, Mom hatte 16:15–18:00 Konferenz)
-- 18:00 Abendessen: Kyle ass oben in seinem Zimmer, Jack, Mom und Dad unten (Lasagne)
+- ca. 18:30 Abendessen (Lasagne); Kyle bleibt oben, Mom will ihm einen Teller bringen
 
 DO 15.11.
 - Morgens: Dad fährt Kyle und Jack zur Schule (Dad trägt das; Kyles Handy und Powerbank bleiben bei Dad)
-- Heimweg: Mom hat Rebecca Marsh angefragt (Antwort offen). Sonst Bus, beide zusammen, nach Ankunft zu Hause bei Mom/Dad melden. Kyle und Jack dürfen nicht allein irgendwohin.
+- Heimweg: Mom will Rebecca Marsh noch fragen. Sonst Bus, beide zusammen, nach Ankunft zu Hause bei Mom/Dad melden. Kyle und Jack dürfen nicht allein irgendwohin.
 - 08:20 Kyle: Biologie-Begriffstest Zellatmung (Lernkarten Kap. 6)
 - 13:00–16:00 Mom: frei (Eintrag «Zeit für mich»)
 - 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner, Musiksaal (grün)
 - 15:30 Kyle: Probesitzung Informatik-Förderprogramm, Bennett, Informatiklabor (blau, «Einladung», nur wenn Kyle zusagt)
 - 20:00–21:15 Mom: Yoga (grau)
-- Mom wollte die Rebecca-Anfrage am Mittwoch klären; Stand Mi 18:45: Antwort offen.
+- Mom will Rebecca noch fragen (Stand Mi 18:45 noch nicht gefragt).
 
 FR 16.11.
 - bis 16:00 Kyle: Anmeldeformular Förderprogramm mit Elternunterschrift bei Bennett abgeben (blau, rot markiert)
@@ -121,7 +121,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6) · Test Do 15.11., 08:20
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
-[x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 · erledigt Mi 14.11. (Nr. 11 um 16:39)
+[x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 erledigt (4–7 im Unterricht, 8–10 mittags, 11 um 16:39) · Mi 14.11.
 [ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · begonnen Mi 14.11. (Titel, Ziel, Material) · fällig Fr 16.11., 10:30
 [ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil (noch weitgehend offen, Natalie hat Gliederung und Quellen) · fällig Fr 16.11., 08:20
 [ ] Förderprogramm: Anmeldeformular mit Elternunterschrift (Mom unterschreibt Mi Abend) · fällig Fr 16.11., 16:00 · Probesitzung Do 15.11., 15:30
@@ -135,7 +135,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 ====================================================================
 [ ] Biologie: Begriffstest Zellatmung · Do 15.11.
 [ ] Französisch Fortgeschrittene: Dissertation courte «Faut-il interdire les portables à l'école?» · Do 15.11.
-[ ] Mathematik: S. 112, Nr. 4–11 · Do 15.11.
+[ ] Mathematik: S. 112, Nr. 4–11 · Do 15.11. (Jack)
 [ ] Quartett-Vorspiel vorbereiten (Schubert, 1. Cellostimme) · Do 15.11.
 [ ] Literaturwerkstatt: Kurzgeschichte, Entwurf · Mo 19.11.
 [ ] Musikprojekt «Through the Ages»: Zeitleiste 1600–1750 · Mi 21.11.
