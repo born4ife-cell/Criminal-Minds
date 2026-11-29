@@ -201,6 +201,15 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 - **Kontaktnamen** sind Kyles Namen im Handy. Onkel Sean heisst dort «Miyagi» (Tarnung vor Aaron).
 - **Nichts Geheimes** aufs Handy. Es zeigt nur, was Kyle sieht.
 
+## 6b2. Kyles Schul-Laptop
+
+- **Teil der Handy-Seite**, gleiche Daten und gleicher Live-Speicher. Link: **[Kyles Schul-Laptop](https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV#laptop)**. Oben auf der Seite schaltet Raffael zwischen «Handy» und «Schul-Laptop» um.
+- Inhalt: Schulportal mit Übersicht (heute, morgen, nächste Abgaben, neueste Lernjournal-Einträge), Stundenplan, Kalender (nur Kyles und gemeinsame Termine), Aufgaben, Projekte, Lernjournal, Dokumente und Schul-Mail.
+- Stundenplan, Kalender, Aufgaben, Projekte und Lernjournal kommen aus denselben Daten wie im Handy; nichts doppelt führen. Nur **Dokumente** (`laptop.dokumente`: `{name, fach, stand, geaendert, geteilt}`) und **Schul-Mail** (`laptop.mails`: `{von, betreff, text, datum, uhrzeit, ungelesen}`) stehen eigens in `daten.json`. Nachführen, wenn Kyle an einem Dokument arbeitet oder eine Schul-Mail kommt (Agent `handy`, dann neu veröffentlichen).
+- Live-Speicher, optional: `status/besitz.laptop` (`{kyle, bei, zugriff, ort}`, z. B. «liegt im Spind»), `status/netz.laptop` (`{wlan, wlan_name}`), `status/akku.laptop` (`{prozent, laedt}`). Fehlt ein Eintrag, ist der Laptop griffbereit.
+- Der Laptop ist ein **Schulgerät**: Die Schul-IT verwaltet ihn, die Aktivität im Schulnetz wird protokolliert. Kyle macht darauf nichts Heimliches (siehe D11c); was er tut, kann Spuren hinterlassen.
+- Wie beim Handy gilt: Benutzt Kyle den Laptop im Spiel, erzählst du das kurz und setzt den Link.
+
 ## 6c. Kyles Merkzettel
 
 - Datei `offen/merkzettel.md`: was Kyle auf keinen Fall vergessen will. Für Raffael, damit er auch nach Tagen Pause weiss, was wichtig war.

@@ -103,9 +103,57 @@ td.r{text-align:right}
 .cb{flex:1;padding:14px;border-radius:30px;font-weight:600;border:0;color:#fff;font:inherit;font-weight:600;cursor:pointer}
 .dc{--accent:#c94a7a;--out:#5a1f37}
 .dc .screen-tint{color:#e9a6c1}
+/* ---- Schul-Laptop ---- */
+body{flex-direction:column;align-items:center}
+.devsw{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:3px;margin-bottom:12px}
+.devsw button{background:none;border:0;color:var(--muted);font:inherit;font-size:13px;padding:6px 14px;border-radius:16px;cursor:pointer}
+.devsw button[aria-pressed="true"]{background:var(--accent);color:#04261f}
+.laptop{display:none;width:100%;max-width:1040px}
+.lap-on .phone{display:none}.lap-on .laptop{display:block}
+.lid{background:#1b1f23;border:1px solid #2e353b;border-radius:16px 16px 6px 6px;padding:10px}
+.base{height:14px;margin:0 -2%;background:linear-gradient(#3a4046,#24292e);border-radius:0 0 14px 14px}
+.lscreen{--p-bg:#f4f6f8;--p-card:#fff;--p-line:#dfe4e8;--p-fg:#1d2a33;--p-muted:#5f707b;--p-acc:#7a1f2b;--p-acc2:#f3e6e8;--p-warn:#a15c00;
+  color-scheme:light;background:var(--p-bg);color:var(--p-fg);border-radius:6px;overflow:hidden;min-height:min(640px,calc(100vh - 120px));display:flex;flex-direction:column;font-size:14px}
+.ltop{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#20262b;color:#cfd8de;font-size:12px;padding:5px 12px;font-variant-numeric:tabular-nums}
+.ltop .r{display:flex;gap:12px}
+.lhead{display:flex;align-items:center;gap:12px;background:var(--p-acc);color:#fff;padding:10px 16px}
+.lhead .crest{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--p-acc);display:grid;place-items:center;font-weight:700;font-size:13px;flex:none}
+.lhead b{font-size:15px}.lhead small{display:block;opacity:.8;font-size:12px}
+.lbody{flex:1;display:flex;min-height:0}
+.lnav{width:190px;flex:none;background:var(--p-card);border-right:1px solid var(--p-line);padding:10px 8px;display:flex;flex-direction:column;gap:2px}
+.lnav button{text-align:left;background:none;border:0;font:inherit;color:var(--p-fg);padding:8px 10px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between}
+.lnav button[aria-current="page"]{background:var(--p-acc2);color:var(--p-acc);font-weight:600}
+.lnav .cnt{background:var(--p-acc);color:#fff;border-radius:9px;font-size:11px;padding:0 6px}
+.lmain{flex:1;overflow:auto;padding:18px 20px 30px;min-width:0}
+.lmain h2{font-size:19px;margin:0 0 12px}
+.lmain h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--p-muted);margin:18px 0 8px}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.pc{background:var(--p-card);border:1px solid var(--p-line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.pc .meta{font-size:12px;color:var(--p-muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pc .ttl{font-weight:600;margin:2px 0 4px}
+.lrow{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--p-line)}.lrow:last-child{border:0}
+.lrow .tm{min-width:92px;color:var(--p-muted);font-variant-numeric:tabular-nums}
+.lrow.now{color:var(--p-acc);font-weight:600}
+.lt{width:100%;border-collapse:collapse;background:var(--p-card);border:1px solid var(--p-line);border-radius:8px;overflow:hidden;font-variant-numeric:tabular-nums}
+.lt th{text-align:left;font-size:12px;color:var(--p-muted);font-weight:600;background:#eef1f4;padding:8px}
+.lt td{padding:8px;border-bottom:1px solid var(--p-line);vertical-align:top}
+.tag{display:inline-block;font-size:11px;border-radius:9px;padding:1px 8px;background:#e8edf1;color:var(--p-muted)}
+.tag.warn{background:#fbecd6;color:var(--p-warn)}.tag.bad{background:#f7dcdc;color:#a12a2a}.tag.ok{background:#dcefe3;color:#23704a}
+.lnote{font-size:12px;color:var(--p-muted);border-top:1px solid var(--p-line);padding:6px 16px;background:var(--p-card)}
+.lday{font-weight:600;margin:16px 0 6px}.lday.today{color:var(--p-acc)}
+.lmain .empty{color:var(--p-muted)}
+.lscreen .lock{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:40px;text-align:center;color:var(--p-muted)}
+.spw{display:grid;grid-template-columns:repeat(5,minmax(150px,1fr));gap:8px;overflow-x:auto}
+.spw .col{background:var(--p-card);border:1px solid var(--p-line);border-radius:8px;padding:8px}
+.spw .col.today{border-color:var(--p-acc)}
+.spw .l{font-size:12.5px;padding:5px 0;border-bottom:1px solid var(--p-line)}.spw .l:last-child{border:0}
+.spw .l span{display:block;color:var(--p-muted);font-size:11px;font-variant-numeric:tabular-nums}
+@media (max-width:700px){.lbody{flex-direction:column}.lnav{width:auto;flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--p-line)}.lnav button{white-space:nowrap}.lnav .cnt{margin-left:6px}.lmain{padding:14px}.base{display:none}}
 @media (prefers-reduced-motion:no-preference){.view{animation:fade .18s ease-out}@keyframes fade{from{opacity:.6}to{opacity:1}}}
 </style>
 
+<div class="devsw" role="group" aria-label="Gerät"><button id="sw-handy" aria-pressed="true" onclick="setLap(false)">Handy</button><button id="sw-lap" aria-pressed="false" onclick="setLap(true)">Schul-Laptop</button></div>
+<div class="laptop" id="laptop"><div class="lid"><div class="lscreen" id="lscreen"><div class="lock">Laptop startet …</div></div></div><div class="base"></div></div>
 <div class="phone" id="phone">
   <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><button class="batt" id="st-ton" onclick="tonWechsel()" aria-label="Ton umschalten" style="border:0">🔔</button><span id="st-netz">▂▄▆</span><button class="batt" id="st-batt" onclick="laden()" aria-label="Akku: zum Laden antippen">--</button></span></div>
   <div class="view" id="view"><div class="empty">Handy startet …</div></div>
@@ -372,6 +420,47 @@ function cloud(){
   return bar("Cloud")+`<div class="scroll"><div class="card"><div class="ttl">${esc(c.anbieter||"")}</div><div>${esc(c.speicher||"")}</div><div class="due">Bezahlt bis ${c.bezahlt_bis?esc(dlabel(c.bezahlt_bis)):"?"} · ${esc(c.zahlung||"")}</div></div><div class="card"><div class="ttl">VPN ${v.aktiv?"aktiv":"aus"}</div><div class="due">Server: ${esc(v.server||"")}</div></div></div>`;
 }
 
+/* ---- Schul-Laptop ---- */
+let LAP=false, lroute="";
+function setLap(on,r){LAP=on;lroute=r||"";document.body.classList.toggle("lap-on",on);$("#sw-handy").setAttribute("aria-pressed",String(!on));$("#sw-lap").setAttribute("aria-pressed",String(on));
+  try{history.replaceState(null,"",on?"#laptop"+(lroute?"-"+lroute:""):(route?"#"+route:location.pathname+location.search))}catch(e){} render();}
+function lgo(r){setLap(true,r);const m=document.querySelector(".lmain");if(m)m.scrollTop=0;}
+const L=()=>D.laptop||{};
+const offeneAufg=()=>{const j=jetzt(),now=`${j.datum} ${j.uhrzeit}`;return (D.hausaufgaben||[]).filter(h=>!h.erledigt).map(h=>({...h,late:h.faellig<now})).sort((a,b)=>a.faellig.localeCompare(b.faellig));};
+const kurzD=d=>{const x=dt(d);return `${WTL[x.getDay()].slice(0,2)} ${x.getDate()}.${x.getMonth()+1}.`};
+function faelligTag(h){const j=jetzt();const [d,t]=h.faellig.split(" ");const tage=Math.round((dt(d)-dt(j.datum))/864e5);
+  const cls=h.late?"bad":tage<=1?"warn":"";const txt=h.late?"überfällig":tage===0?"heute":tage===1?"morgen":`in ${tage} Tagen`;return `<span class="tag ${cls}">${txt}</span> <span style="color:var(--p-muted)">${esc(kurzD(d))}${t&&t!=="23:59"?", "+esc(t):""}</span>`;}
+function heuteSP(){const SP=D.stundenplan||{};const j=jetzt();const tag=WTL[dt(j.datum).getDay()];const rows=SP[tag]||[];const n=minNow();
+  return rows.length?rows.map(r=>`<div class="lrow ${n>=hm(r[0])&&n<hm(r[1])?"now":""}"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join(""):`<div class="empty">Heute kein Unterricht.</div>`;}
+function morgenTag(){const d=dt(jetzt().datum);d.setDate(d.getDate()+1);return WTL[d.getDay()];}
+function ljZeile(e){return `<div class="pc"><div class="meta"><span>${esc(kurzD(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""} · ${esc(e.fach)} · ${esc(e.lehrkraft)}</span><span>Eltern: Mom ${e.gelesen?.mom?"✓":"–"} · Dad ${e.gelesen?.dad?"✓":"–"}</span></div><div>${esc(e.text)}</div></div>`;}
+const LV={
+  uebersicht(){const A=offeneAufg();const j=jetzt();const mt=morgenTag();const SP=D.stundenplan||{};
+    const hh=Math.floor(minNow()/60);return `<h2>${hh<11?"Guten Morgen":hh<18?"Hallo":"Guten Abend"}, Kyle</h2><div class="lgrid"><div><h3>Heute · ${esc(dlabel(j.datum))}</h3><div class="pc">${heuteSP()}</div>${SP[mt]?`<h3>Morgen · ${esc(mt)}</h3><div class="pc">${SP[mt].map(r=>`<div class="lrow"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")}</div>`:""}</div>
+    <div><h3>Nächste Abgaben</h3><div class="pc">${A.slice(0,6).map(h=>`<div class="lrow" style="flex-direction:column;gap:2px"><span><b>${esc(h.fach)}</b> · ${esc(h.aufgabe)}</span><span>${faelligTag(h)}</span></div>`).join("")||'<div class="empty">Nichts offen.</div>'}</div>
+    <h3>Lernjournal · neueste Einträge</h3>${ljAlle().slice(-3).reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}</div></div>`;},
+  stundenplan(){const SP=D.stundenplan||{};const heute=WTL[dt(jetzt().datum).getDay()];
+    return `<h2>Stundenplan</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Herbstsemester 2018/19 · Kyle Hotchner</div><div class="spw">${Object.entries(SP).map(([t,rows])=>`<div class="col ${t===heute?"today":""}"><div class="lday ${t===heute?"today":""}" style="margin-top:0">${esc(t)}</div>${rows.map(r=>`<div class="l"><span>${esc(r[0])}–${esc(r[1])}</span>${esc(r[2])}</div>`).join("")}</div>`).join("")}</div>`;},
+  kalender(){const ev=(D.kalender||[]).filter(e=>e.wer==="kyle"||e.wer==="gemeinsam");const days=[...new Set(ev.map(e=>e.datum))].sort();const today=jetzt().datum;
+    return `<h2>Kalender</h2>${days.map(d=>`<div class="lday ${d===today?"today":""}">${esc(dlabel(d))}${d===today?" · heute":""}</div><div class="pc">${ev.filter(e=>e.datum===d).sort((a,b)=>(a.von||"").localeCompare(b.von||"")).map(e=>`<div class="lrow"><span class="tm">${esc(e.von||"")}${e.bis?"–"+esc(e.bis):""}</span><span>${esc(e.titel)}${e.wichtig?' <span class="tag bad">wichtig</span>':""}</span></div>`).join("")}</div>`).join("")||'<div class="empty">Keine Termine.</div>'}`;},
+  aufgaben(){const j=jetzt(),now=`${j.datum} ${j.uhrzeit}`;const H=(D.hausaufgaben||[]).map(h=>({...h,late:!h.erledigt&&h.faellig<now})).sort((a,b)=>(a.erledigt-b.erledigt)||a.faellig.localeCompare(b.faellig));
+    return `<h2>Aufgaben</h2><table class="lt"><tr><th>Fach</th><th>Aufgabe</th><th>Fällig</th><th>Status</th></tr>${H.map(h=>`<tr><td><b>${esc(h.fach)}</b></td><td>${esc(h.aufgabe)}</td><td style="white-space:nowrap">${h.erledigt?esc(kurzD(h.faellig.split(" ")[0])):faelligTag(h)}</td><td>${h.erledigt?'<span class="tag ok">abgegeben</span>':'<span class="tag">offen</span>'}</td></tr>`).join("")}</table>`;},
+  projekte(){return `<h2>Projekte</h2>${(D.projekte||[]).map(p=>`<div class="pc"><div class="meta"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div style="margin-top:6px;color:var(--p-warn)">${esc(p.naechstes)}</div>`:""}</div>`).join("")||'<div class="empty">Keine Projekte.</div>'}`;},
+  lernjournal(){return `<h2>Lernjournal</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Einträge der Lehrkräfte. Deine Eltern bekommen jeden Eintrag als Mitteilung.</div>${ljAlle().slice().reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}`;},
+  dokumente(){const Dk=L().dokumente||[];return `<h2>Dokumente</h2><table class="lt"><tr><th>Name</th><th>Fach</th><th>Stand</th><th>Geändert</th></tr>${Dk.map(d=>`<tr><td><b>${esc(d.name)}</b>${d.geteilt?`<br><span style="color:var(--p-muted);font-size:12px">geteilt mit ${esc(d.geteilt)}</span>`:""}</td><td>${esc(d.fach||"")}</td><td>${esc(d.stand||"")}</td><td style="white-space:nowrap">${esc(d.geaendert||"")}</td></tr>`).join("")||'<tr><td colspan="4" class="empty">Keine Dokumente.</td></tr>'}</table>`;},
+  mail(){const M=L().mails||[];return `<h2>Schul-Mail</h2><div style="color:var(--p-muted);margin:-6px 0 12px">${esc(L().adresse||"")}</div>${M.slice().reverse().map(m=>`<div class="pc"><div class="meta"><span>${m.ungelesen?"● ":""}${esc(m.von)}</span><span>${esc(kurzD(m.datum))}, ${esc(m.uhrzeit)}</span></div><div class="ttl">${esc(m.betreff)}</div><div style="white-space:pre-wrap">${esc(m.text)}</div></div>`).join("")||'<div class="empty">Posteingang leer.</div>'}`;}
+};
+const LNAV=[["uebersicht","Übersicht"],["stundenplan","Stundenplan"],["kalender","Kalender"],["aufgaben","Aufgaben"],["projekte","Projekte"],["lernjournal","Lernjournal"],["dokumente","Dokumente"],["mail","Schul-Mail"]];
+function renderLaptop(){
+  const el=$("#lscreen"), j=jetzt(), b=(live.besitz&&live.besitz.laptop)||{};
+  const n=(live.netz&&live.netz.laptop)||{}; const a=live.akku&&live.akku.laptop;
+  const top=`<div class="ltop"><span>Schulgerät · Covenant Ridge Academy · Aktivität wird protokolliert</span><span class="r"><span>${n.wlan===false?"Kein WLAN":esc(n.wlan_name||"WLAN")}</span>${a&&typeof a.prozent==="number"?`<span>${a.laedt?"⚡":""}${a.prozent} %</span>`:""}<span>${esc(kurzD(j.datum))} ${esc(j.uhrzeit)}</span></span></div>`;
+  if(b.kyle===false||b.zugriff===false){el.innerHTML=top+`<div class="lock"><b style="font-size:18px;color:var(--p-fg)">Der Schul-Laptop ist nicht greifbar.</b><div>${b.kyle===false?"Er ist gerade bei "+esc(b.bei||"jemand anderem")+".":esc(b.ort||"")}</div></div>`;return;}
+  if(a&&a.prozent<=0&&!a.laedt){el.innerHTML=top+`<div class="lock"><b style="font-size:18px;color:var(--p-fg)">Akku leer.</b><div>Der Laptop muss ans Netzteil.</div></div>`;return;}
+  const r=LV[lroute]?lroute:"uebersicht"; const offen=offeneAufg().filter(h=>h.late||Math.round((dt(h.faellig.split(" ")[0])-dt(j.datum))/864e5)<=1).length; const um=(L().mails||[]).filter(m=>m.ungelesen).length;
+  el.innerHTML=top+`<div class="lhead"><span class="crest">CR</span><div><b>Schulportal</b><small>Covenant Ridge Academy · Kyle Hotchner, 11. Klasse</small></div></div><div class="lbody"><nav class="lnav">${LNAV.map(([k,t])=>`<button aria-current="${k===r?"page":"false"}" onclick="lgo('${k}')">${t}${k==="aufgaben"&&offen?`<span class="cnt">${offen}</span>`:k==="mail"&&um?`<span class="cnt">${um}</span>`:""}</button>`).join("")}</nav><main class="lmain">${LV[r]()}</main></div><div class="lnote">Angemeldet über das Schulnetz. Nur für schulische Zwecke.</div>`;
+}
+
 /* ---- Routing und Rendern ---- */
 let route=""; const drafts={};
 function go(r){route=r;try{history.replaceState(null,"",r?"#"+r:location.pathname+location.search)}catch(e){}render();}
@@ -424,6 +513,7 @@ function andersWo(o){const b=(live.besitz&&live.besitz[o])||{};const n=o==="dc"?
 function toggleDc(){dc=!dc;document.getElementById("phone").classList.toggle("dc",dc);go("")}
 function render(){
   if(!D) return;
+  if(LAP){renderLaptop();return;}
   const act=document.activeElement, actId=act&&act.id, sel=act&&act.selectionStart;
   document.querySelectorAll("textarea[id]").forEach(t=>drafts[t.id]=t.value);
   const j=jetzt();
@@ -468,7 +558,8 @@ async function startLive(){
   db.doc("status/besitz").onSnapshot(s=>{live.besitz=s.exists?s.data():{};render()},fail);
   render();
 }
-fetch("daten.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;route=(location.hash||"").slice(1);render();startLive();})
+const fromHash=()=>{const h=(location.hash||"").slice(1);if(h==="laptop"||h.startsWith("laptop-")){setLap(true,h.slice(7));}else{route=h;if(LAP)setLap(false);else render();}};
+fetch("daten.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;fromHash();startLive();})
   .catch(()=>{$("#view").innerHTML='<div class="empty">Die Handydaten konnten nicht geladen werden.</div>'});
-window.addEventListener("hashchange",()=>{route=(location.hash||"").slice(1);render()});
+window.addEventListener("hashchange",fromHash);
 </script>

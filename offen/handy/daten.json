@@ -2718,5 +2718,50 @@
   }
  ],
  "hintergrund": "hintergrund-kyle.webp",
- "ich_bild": "gross/kyle.webp"
+ "ich_bild": "gross/kyle.webp",
+ "laptop": {
+  "_hinweis": "Schul-Laptop (Schulgerät, verwaltet von der Schul-IT). Dokumente und Schul-Mail hier nachführen; Stundenplan, Kalender, Aufgaben, Projekte und Lernjournal kommen aus denselben Daten wie im Handy.",
+  "adresse": "kyle.hotchner@students.covenantridge.org",
+  "dokumente": [
+   {
+    "name": "Französisch – Aufsatz (Subjonctif)",
+    "fach": "Französisch",
+    "stand": "fertig",
+    "geaendert": "Mi 14.11."
+   },
+   {
+    "name": "Französisch – Arbeitsblatt Subjonctif",
+    "fach": "Französisch",
+    "stand": "fertig (Lernbegleitung mit Mr Simon)",
+    "geaendert": "Mi 14.11."
+   },
+   {
+    "name": "Chemie – Laborprotokoll pH-Indikatoren",
+    "fach": "Chemie",
+    "stand": "begonnen: Titel, Ziel, Material",
+    "geaendert": "Mi 7.11."
+   },
+   {
+    "name": "Englisch – Gentrifizierung (Stellungnahme)",
+    "fach": "Englisch",
+    "stand": "Gliederung und Quellen von Natalie, dein Anteil fast leer",
+    "geaendert": "Mi 14.11.",
+    "geteilt": "Natalie"
+   },
+   {
+    "name": "MotorLab – Messreihe 2",
+    "fach": "Physik",
+    "stand": "Messwerte vollständig, Auswertung offen",
+    "geaendert": "Mi 14.11.",
+    "geteilt": "Sophie"
+   },
+   {
+    "name": "Mathematik – Aufgaben 8–11",
+    "fach": "Mathematik",
+    "stand": "fertig",
+    "geaendert": "Mi 14.11."
+   }
+  ],
+  "mails": []
+ }
 }
