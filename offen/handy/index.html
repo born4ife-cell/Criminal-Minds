@@ -58,6 +58,10 @@ header.bar .sub{font-size:12px;color:var(--muted)}
 .msg.out .meta{color:#a9d6cb}
 .msg .who{font-size:12px;font-weight:600;color:var(--accent);margin-bottom:2px}
 .msg img{border-radius:8px;display:block;margin-bottom:4px}
+.mrow{display:flex;gap:6px;align-items:flex-end;max-width:88%}
+.mrow.out{align-self:flex-end;flex-direction:row-reverse}
+.mrow .msg{max-width:none;min-width:0}
+.mav{width:28px;height:28px;border-radius:50%;object-fit:cover;flex:none;background:var(--panel2);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted)}
 /* Calendar */
 .tabs{display:flex;gap:6px;padding:10px 16px 0;flex-wrap:wrap}
 .tabs button{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:16px;padding:6px 12px;font-size:13px;cursor:pointer}
@@ -119,6 +123,8 @@ const dlabel=s=>{const d=dt(s);return `${WTL[d.getDay()]}, ${d.getDate()}. ${MON
 const G=()=>dc?"dc":"normal";
 const kontakte=()=>dc?D.dc.kontakte:D.kontakte;
 const kont=id=>kontakte().find(k=>k.id===id)||{name:id,bild:""};
+const ichBild=()=>dc?D.dc.ich_bild:D.ich_bild;
+const mav=von=>{const src=von==="ich"?ichBild():(kont(von).bild||kont(von).gross);return src?`<img class="mav" src="bilder/${esc(src)}" alt="">`:`<div class="mav">${esc(((von==="ich"?"Ich":kont(von).name)||"?")[0])}</div>`};
 const av=(k,cls="")=>{const src=k.gross||k.bild;return src?`<img class="av ${cls}" src="bilder/${esc(src)}" alt="">`:`<div class="av ${cls}">${esc((k.name||"?")[0])}</div>`};
 const COL={kyle:"var(--kyle)",jack:"var(--jack)",gemeinsam:"var(--fam)",eltern:"var(--eltern)"};
 const jetzt=()=>live.zeit||D.jetzt;
@@ -218,7 +224,7 @@ function chat(id){
     const out=m.von==="ich";
     const who=(!out&&c.gruppe)?`<div class="who">${esc(kont(m.von).name)}</div>`:"";
     const img=m.bild?`<img src="bilder/${esc(m.bild)}" alt="">`:"";
-    h+=`<div class="msg ${out?"out":""}">${who}${img}${esc(m.text)}<div class="meta">${esc(m.uhrzeit)}${ticks(m)}</div></div>`;
+    h+=`<div class="mrow ${out?"out":""}">${mav(out?"ich":(c.gruppe?m.von:id))}<div class="msg ${out?"out":""}">${who}${img}${esc(m.text)}<div class="meta">${esc(m.uhrzeit)}${ticks(m)}</div></div></div>`;
   }
   const sub=c.loeschen_min?`Selbstlöschend nach ${Math.round(c.loeschen_min/60)} Std.`:(c.gruppe?"Gruppe":(c.status||""));
   return bar(c.titel||k.name,sub,av(k),"chats")+`<div class="scroll" id="chatscroll"><div class="chat">${h||'<div class="empty">Noch keine Nachrichten.</div>'}</div>${pendingHint(c.nachrichten)}</div>${composer(id)}`;
@@ -329,7 +335,7 @@ function konto(){
 
 /* ---- DC-Apps ---- */
 function liveFor(mit){return live.msgs.filter(m=>m.mit===mit&&(m.geraet||"normal")==="dc");}
-function postList(L){return L.map(m=>`<div class="msg ${m.von==="ich"?"out":""}">${m.von!=="ich"?`<div class="who">${esc(kont(m.von).name||m.von)}</div>`:""}${esc(m.text)}<div class="meta">${esc(m.datum.slice(8,10)+"."+m.datum.slice(5,7)+".")} ${esc(m.uhrzeit)}${ticks(m)}</div></div>`).join("");}
+function postList(L){return L.map(m=>`<div class="mrow ${m.von==="ich"?"out":""}">${mav(m.von)}<div class="msg ${m.von==="ich"?"out":""}">${m.von!=="ich"?`<div class="who">${esc(kont(m.von).name||m.von)}</div>`:""}${esc(m.text)}<div class="meta">${esc(m.datum.slice(8,10)+"."+m.datum.slice(5,7)+".")} ${esc(m.uhrzeit)}${ticks(m)}</div></div></div>`).join("");}
 function foren(){
   const F=D.dc.foren||[];
   return bar("Foren","angemeldet als "+(F[0]?.nick||""))+`<div class="scroll">${F.map(f=>{const mit="forum-"+idsafe(f.name.toLowerCase());const L=liveFor(mit);
