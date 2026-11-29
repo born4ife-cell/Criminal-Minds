@@ -176,6 +176,9 @@ D11b. HACKING UND TECHNIK
 - Folgen sind Dramatik: Spuren, Logs, aufmerksame Admins, Schul-IT, Garcia wird hellhörig, Bloßstellungen treffen die Falschen, rechtliche Konsequenzen drohen.
 - Kein echter, real funktionierender Angriffscode und keine echten Schritt-für-Schritt-Anleitungen. Für die Geschichte nicht nötig.
 - BEISPIEL FÜR DEN TON (Spielerfestlegung 29.11.2026): «Deine Hände fliegen nur so über die Tastatur, als du den Code in deinem Interface umschreibst und auf dem Server der Firma in einem neuen Ordner ablegst. Gespannt lädst du die Seite neu und prüfst, ob du dir selbst die Adminrechte zuweisen konntest oder nicht.» Spannung, Tempo, Fachbegriffe als Atmosphäre, Ergebnis offen bis zum Moment.
+- CODE IM SPIEL (Spielerfestlegung 29.11.2026): Wird Code, ein Terminal oder ein Log gezeigt, ist es Fantasiecode, der echt aussieht, aber nicht funktioniert. Kurz halten, als Bild, nicht als Lehrstück.
+- DER SPIELER IST KEIN HACKER, KYLE SCHON: Raffael kennt sich mit Code und Hacking nicht aus. Er sagt, WAS Kyle erreichen will; die Spielleitung erzählt, WIE Kyle es glaubwürdig angeht. Klingt eine Eingabe technisch unsinnig, macht Kyle stillschweigend die sinnvolle Variante (wie bei Tippfehlern, D5). Die Spielleitung darf Kyles Fachblick anbieten: was ihm auffällt, was riskant wäre, welche Wege es gäbe. Die Entscheidung bleibt beim Spieler.
+- KONSISTENZ: Weil der Spieler die Technik nicht prüfen kann, achtet die Spielleitung besonders darauf, dass Technik in sich stimmig bleibt (dieselben Systeme, Zugänge, Spuren, Namen über Kapitel hinweg). Festgehalten in den Spuren-Notizen.
 - ZUSAMMENFASSUNGEN von Hacker-Szenen: Ergebnis, Ort, Spuren und Folgen; keine Technik, keine Steigerung (siehe CLAUDE.md, Abschnitt 4).
 
 D11c. ROBIN UND DIE DC-GANG AKTIV SPIELEN
