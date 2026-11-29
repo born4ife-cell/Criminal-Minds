@@ -12,7 +12,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Stark in Informatik, Mathematik, Technik, Analytik und Sport. Französisch ist seine grosse Schwäche.
 - Hobbys: Klettern (Team Anti-Gravity), Kung-Fu, Gaming (Counter-Strike und andere Shooter), Programmieren, Skateboard.
 - Kein Auto, kein Führerschein. Fahrrad und mehrere Skateboards.
-- Zimmerbild: `bilder/orte/zimmer-kyle.png`.
+- Zimmerbild: `bilder/orte/zimmer-kyle.png`. Auf dem Nachttisch eine Lavalampe, nachts immer an (seit dem Vorfall von 2014).
 
 ## Geräte
 - **Handy:** offizielles Familienhandy. Kontakte: Familienchat, Mom, Dad, Jack, Sophie, Natalie, Tyler, David, Yannick, Derek Morgan, Garcia, Spencer, Jessica, Onkel Sean.
