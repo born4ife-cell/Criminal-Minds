@@ -20,3 +20,4 @@ Jede Buchung wird exakt eingetragen: Datum, Uhrzeit, Ort, Betrag, neuer Stand. B
 | Mo 12.11.2018 | 12:34 | Mensa Akademie | -6.90 | 68.67 |
 | Di 13.11.2018 | 12:31 | Mensa Akademie | -7.50 | 61.17 |
 | Di 13.11.2018 | 22:30 | Stand zu Spielbeginn | | 61.17 |
+| Mi 14.11.2018 | 07:51 | Cafeteria Akademie (Blaubeermuffin) | -2.40 | 58.77 |
