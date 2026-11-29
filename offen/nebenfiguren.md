@@ -81,6 +81,7 @@ SIEZEN (und werden gesiezt):
 - MRS GARDNER · Musik (Jacks Lehrerin), entscheidet über die erste Cellostimme im Quartett.
 - MRS OKAFOR · Mathematik, beaufsichtigt auch die Morgenandacht. Lesebrille an einer Kette, zählt Schüler leise mit dem Kugelschreiber. Streng bei Disziplin, präzise im Fach.
 - MR CASTELLANO · Chemie. Trocken, sicherheitsbewusst (Abzug, Schutzbrille).
+- MADAME DUBOIS · Französisch Fortgeschrittene (Jacks Gruppe). Eingeführt Kap. 1, sonst noch nichts bekannt.
 - REVEREND COLLINS · hält die Morgenandacht, ruhig, nah am Mikrofon.
 - Weitere Lehrkräfte (Biologie, Religion, Politik): Namen erst bei Bedarf festlegen und dann hier eintragen.
 
