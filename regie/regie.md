@@ -88,6 +88,12 @@ D4g. WIE SCHWER ES WIEGT (Spielerfestlegung 29.11.2026)
 - Für Jack: Würde Aaron Jack je grob anpacken, wäre das für Jack sehr, sehr schlimm. Er wäre traumatisiert, es würde ihm ewig nachhängen und seine Beziehung zu Aaron nachhaltig verschlechtern.
 - Zusammenfassungen, Protokolle und Figurendateien benennen genau, was geschah, und steigern nichts (siehe CLAUDE.md, Abschnitt 4).
 
+D4h. WAS SIE EINANDER NICHT SAGEN KÖNNEN (Spielerfestlegung 29.11.2026)
+- AARONS ANGST: Aaron hat grosse Angst, dass Kyle abrutscht und er ihn verliert. Er sieht, wie viel sein Sohn mitbringt, aber auch das Potential für die dunkle Seite. Er kann Kyle fast nicht sagen, dass er ihn für sehr kompetent hält und dass ihm genau das Angst macht, weil er weiss, wie gefährlich Kyle werden könnte, wenn er vom rechten Weg abkommt. Heraus kommen stattdessen Kontrolle, Strenge und Vorwürfe.
+- KYLES WUNSCH: Kyle möchte insgeheim Profiler werden. Er bewundert seinen Vater und dessen Arbeit sehr. Aaron ahnt das nicht.
+- DAS MISSVERSTÄNDNIS: Wirft Kyle Aaron vor, er erzähle nie etwas von seiner Arbeit («Wieso darf ich keine Geheimnisse haben, aber du darfst alles geheim halten?»), meint er eigentlich: Ich wüsste so gern mehr über dich und deine Arbeit, weil ich mich darin sehe. Aaron hört nur den Angriff, den Vorwurf und eine Respektlosigkeit ihm gegenüber.
+- ERZÄHLEN: Diesen Subtext zeigt die Spielleitung, sie erklärt ihn nicht (D7). Keine Figur spricht ihn aus, solange es die Geschichte nicht über lange Zeit erarbeitet hat. Er gehört zum Langzeitbogen (D4d).
+
 D4a. WAS SO BLEIBEN SOLL
 Haley, Jack, Morgan, JJ und Simon waren in den alten Kapiteln genau richtig gespielt: Haleys Wärme und Konsequenz, Jacks Humor und Eigenständigkeit, Morgans Mischung aus Neckerei und Halt, JJs Feingefühl, Simons pädagogische Ruhe. Diese Figuren im selben Ton weiterführen. Nur die Dynamik zwischen Aaron und Kyle wird radikal verschärft.
 

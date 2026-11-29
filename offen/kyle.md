@@ -37,6 +37,9 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Kyle nimmt keine Drogen. Wie weit der «böse Robin» geht, entscheidet der Spieler.
 - Kyle hat Kontakte aus Hackerforen.
 
+## Was Kyle insgeheim will
+Kyle möchte Profiler werden. Er bewundert seinen Vater und dessen Arbeit, auch wenn er das nie zeigt. Wenn er Dad vorwirft, er erzähle nie etwas von seiner Arbeit, meint er eigentlich: Ich will mehr über dich wissen, weil ich mich darin sehe. Dad weiss davon nichts.
+
 ## Die Lüge vom Juli 2018
 Kyle sagte, er sei bei Ben Carter, war aber mit Joker und der Gang unterwegs. Dad rief bei den Carters an, Ben war nicht da, die Lüge flog auf, es gab Ärger. Mit wem er wirklich war, kam nie heraus. Kyle glaubt, seine Eltern wissen es bis heute nicht.
 
