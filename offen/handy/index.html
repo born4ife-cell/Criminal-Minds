@@ -411,8 +411,9 @@ function gesperrt(){
   const txt=b.kyle!==false&&b.zugriff===false?`${name} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:(g==="dc"?`Das DC-Handy ist gerade nicht bei dir.${b.bei?` (${wer})`:""}`:`Dein Handy hat gerade ${wer}.`);
   const tip=b.kyle!==false&&b.zugriff===false?`<div class="hint">Wenn Kyle es hervorholt, schreib es im Spielchat.</div>`:"";
   return `<div class="call"><div class="lab">Kein Zugriff</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}${tip}
-  ${hat(other)?`<button class="switch" onclick="toggleDc()">${other==="dc"?"DC-Handy hervorholen":"Zum normalen Handy"}</button>`:""}</div>`;
+  ${hat(other)?`<button class="switch" onclick="toggleDc()">${other==="dc"?"DC-Handy hervorholen":"Zum normalen Handy"}</button>`:andersWo(other)}</div>`;
 }
+function andersWo(o){const b=(live.besitz&&live.besitz[o])||{};const n=o==="dc"?"DC-Handy":"Normales Handy";const t=b.kyle===false?`${n}: bei ${esc(b.bei||"jemand anderem")}`:(b.zugriff===false?`${n}: ${esc(b.ort||"nicht griffbereit")}`:"");return t?`<div class="due" style="margin-top:14px">${t}</div>`:"";}
 function toggleDc(){dc=!dc;document.getElementById("phone").classList.toggle("dc",dc);go("")}
 function render(){
   if(!D) return;
