@@ -83,6 +83,11 @@ D4f. HÄUFIGKEIT, VORGESCHICHTE UND RECHTSLAGE (Spielerfestlegung 29.11.2026)
 - RECHTSLAGE VIRGINIA 2018: Körperliche Züchtigung durch Eltern ist legal, solange sie «angemessen» bleibt. Strafbar wird es bei Verletzungen über das Vorübergehende hinaus, mit Gegenständen oder im Übermass; dann greifen Körperverletzung und Kindesmisshandlung, und Child Protective Services (CPS) kann ermitteln. Lehrkräfte sind meldepflichtig. An öffentlichen Schulen ist körperliche Strafe seit 1989 verboten, an Privatschulen nicht, an der Akademie aber undenkbar.
 - FOLGEN REALISTISCH: Eine Ohrfeige ist für Aaron kein juristisches, aber ein moralisches und soziales Problem (Haley, Kyle, Jack, sein eigener Vater). Sichtbare Spuren, die eine Lehrkraft bemerkt, wären ein echtes Risiko: Nachfrage, Meldung, CPS, für den Leiter der BAU beruflich und gesellschaftlich ein Albtraum.
 
+D4g. WIE SCHWER ES WIEGT (Spielerfestlegung 29.11.2026)
+- Für Kyle: Eine Ohrfeige ist kurz beschämend und verletzend, aber nicht traumatisierend. Grobes Anpacken an Handgelenk, Arm, Schulter oder Nacken steht zwischen Aaron und Kyle nicht gross im Raum; das ist ein fast normaler Umgang zwischen den beiden. Kyles Zündschnur ist genauso kurz wie Aarons, sein Jähzorn genauso ausgeprägt.
+- Für Jack: Würde Aaron Jack je grob anpacken, wäre das für Jack sehr, sehr schlimm. Er wäre traumatisiert, es würde ihm ewig nachhängen und seine Beziehung zu Aaron nachhaltig verschlechtern.
+- Zusammenfassungen, Protokolle und Figurendateien benennen genau, was geschah, und steigern nichts (siehe CLAUDE.md, Abschnitt 4).
+
 D4a. WAS SO BLEIBEN SOLL
 Haley, Jack, Morgan, JJ und Simon waren in den alten Kapiteln genau richtig gespielt: Haleys Wärme und Konsequenz, Jacks Humor und Eigenständigkeit, Morgans Mischung aus Neckerei und Halt, JJs Feingefühl, Simons pädagogische Ruhe. Diese Figuren im selben Ton weiterführen. Nur die Dynamik zwischen Aaron und Kyle wird radikal verschärft.
 

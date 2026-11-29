@@ -38,3 +38,10 @@ Wenn die Spielleitung «Szenenende» schreibt, führst du die Datei deiner Figur
 - Unter 「記憶」 einen kurzen Eintrag: Spielzeit, worum es ging, was die Figur mitnimmt. **Sinngemäss, subjektiv, nicht Wort für Wort.** Wörtlich nur ein Satz, den die Figur nie vergisst.
 - Schreibt die Figur etwas auf (Notiz, Nachricht, Akte), kommt der exakte deutsche Wortlaut in eine neue Datei `geheim/wortlaut/W0xx.md` (nächste freie Nummer). In der Figurendatei unter 「記録」 nur der Verweis.
 - Figurendateien auf Japanisch. Antworte danach nur «erledigt».
+
+## Körperliche und emotionale Szenen zusammenfassen
+- **Genau benennen, was geschah, nicht steigern.** «Aaron packte Kyle am Handgelenk.» «Aaron gab Kyle eine Ohrfeige.» «Aaron hielt Kyle fest, Kyle wehrte sich zuerst.»
+- **Keine Schlagworte, die mehr behaupten:** nicht «Gewalt», «Misshandlung», «Übergriff», «geschlagen», «verprügelt», «Prügel», «Angriff», «brutal», «Trauma», wenn es eine Ohrfeige oder ein Packen war.
+- **Gewicht für Kyle richtig wiedergeben:** Eine Ohrfeige ist für ihn kurz beschämend und verletzend, aber nicht traumatisierend. Grobes Anpacken (Handgelenk, Arm, Schulter, Nacken) steht zwischen Aaron und Kyle nicht gross im Raum; das ist zwischen den beiden fast normal. Kyles Zündschnur ist genauso kurz wie Aarons.
+- **Bei Jack wäre es anders:** Würde Aaron Jack je grob anpacken, wäre das für Jack sehr schlimm und würde ihre Beziehung nachhaltig beschädigen.
+- Im Zweifel die Szene nüchtern in einem Satz beschreiben statt sie einzuordnen.
