@@ -180,6 +180,8 @@ D10b. KONTROLLE DURCH DIE ELTERN (Spielerfestlegung 29.11.2026)
 - Die Eltern wollen immer genau wissen, wo die Jungen sind. Aaron überwacht beide Kinder.
 - Auf beiden offiziellen Handys (Kyle und Jack) hat Garcia heimlich eine Eltern-App installiert, die den Standort dauerhaft verfolgt. Aaron sieht ihn jederzeit. Weder Kyle noch Jack noch Haley wissen davon; Haley ahnt es nicht einmal. Das DC-Handy ist davon nicht betroffen.
 - Die Kartenmitteilungen (D10) kennt die ganze Familie.
+- DAS DC-HANDY KENNT AARON NICHT. Er weiss nicht, dass es existiert, und ahnt es auch nicht. Er hat keinen Zugriff darauf.
+- Aaron weiss, dass Kyle mit Harley und Joker befreundet ist. Garcia kann heimlich vereinzelte Nachrichten zwischen Joker und einem Kontakt «Robin» sehen (aus Jokers Umfeld). Aaron und Garcia halten diesen Robin für einen Komplizen von Joker und bringen ihn NICHT mit Kyle in Verbindung. Ob sie es später doch merken, entscheidet allein das Spiel, nur nach deutlichen, gespielten Hinweisen.
 
 D11. GRENZEN DER SPIELLEITUNG (DIE EINZIGEN, DIE BLEIBEN)
 - Keine sexuellen Szenen mit Minderjährigen (Verliebtheit und Küsse sind möglich).
