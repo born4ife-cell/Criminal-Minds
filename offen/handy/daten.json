@@ -86,7 +86,8 @@
   {
    "id": "sean",
    "name": "Miyagi",
-   "bild": ""
+   "bild": "",
+   "loeschen_min": 480
   },
   {
    "id": "serverraum",

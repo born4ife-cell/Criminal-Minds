@@ -15,7 +15,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - Robin, das DC-Handy, die Foren, die Hacker-Kontakte: vor allen.
 - Harley, Joker und die DC-Gang: vor der Familie und den Freunden.
 - Die Lüge vom Juli (angeblich bei Ben Carter): Kyle glaubt, niemand weiss, wo er wirklich war.
-- Onkel Sean («Miyagi»): vor Dad.
+- Onkel Sean («Miyagi»): vor Dad. Der Chat löscht sich nach 8 Stunden von selbst.
 
 ## Offene Fragen und Spuren
 

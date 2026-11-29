@@ -28,6 +28,9 @@ Nur `offen/handy/daten.json`. Lies sie zuerst, ändere nur, was die Spielleitung
 - DC-Handy zusätzlich: `dc.foren` (Threads), `dc.briefkasten` (anonyme Hilfegesuche an Robin: `{"datum","uhrzeit","text","status": "offen"|"erledigt"}`), `dc.tor` (Lesezeichen, Verlauf), `dc.werkzeuge`, `dc.cloud`, `dc.vpn`.
 - `benachrichtigungen`: `{"app","uhrzeit","text"}`, höchstens die letzten 10 behalten. Ein DC-Ping heisst `{"app": "System", "uhrzeit": "…", "text": "Update verfügbar"}` (ohne Inhalt, ohne Absender).
 
+## Selbstlöschende Chats
+Kontakte mit `loeschen_min` (zurzeit sean: 480): Nachrichten, die zur aktuellen Spielzeit älter sind, werden nicht übernommen und dürfen aus `chats` entfernt werden.
+
 ## Kapitelende: Live-Nachrichten übernehmen
 Die Spielleitung gibt dir die Live-Nachrichten und Anrufe des Kapitels (aus dem Live-Speicher der Seite). Hänge sie wortgenau an die passenden Chats in `chats` bzw. `dc.chats` an (Felder `von`, `datum`, `uhrzeit`, `text`, `gelesen`), Briefkasten-Antworten unter `dc.briefkasten`, Anrufe unter `anrufe` bzw. `dc.anrufe`. Nichts weglassen, nichts umformulieren.
 

@@ -136,8 +136,10 @@ function allChats(g){
     if(!c){c={mit:m.mit,nachrichten:[]};base.push(c);}
     c.nachrichten.push(m);
   }
-  return base;
+  return base.map(c=>ablauf(g,c));
 }
+const minOf=(d,t)=>{const [y,m,dd]=d.split("-").map(Number);const [h,mi]=(t||"00:00").split(":").map(Number);return Date.UTC(y,m-1,dd,h,mi)/60000};
+function ablauf(g,c){const k=(g==="dc"?D.dc.kontakte:D.kontakte).find(x=>x.id===c.mit);const lim=k&&k.loeschen_min;if(!lim)return c;const j=jetzt(),now=minOf(j.datum,j.uhrzeit);return {...c,loeschen_min:lim,nachrichten:c.nachrichten.filter(m=>now-minOf(m.datum,m.uhrzeit)<lim)};}
 const key=(g,mit)=>g+":"+mit;
 function unread(g,c){
   const others=c.nachrichten.map((m,i)=>({m,i})).filter(x=>x.m.von!=="ich");
@@ -212,7 +214,8 @@ function chat(id){
     const img=m.bild?`<img src="bilder/${esc(m.bild)}" alt="">`:"";
     h+=`<div class="msg ${out?"out":""}">${who}${img}${esc(m.text)}<div class="meta">${esc(m.uhrzeit)}${ticks(m)}</div></div>`;
   }
-  return bar(c.titel||k.name,c.gruppe?"Gruppe":(c.status||""),av(k),"chats")+`<div class="scroll" id="chatscroll"><div class="chat">${h||'<div class="empty">Noch keine Nachrichten.</div>'}</div>${pendingHint(c.nachrichten)}</div>${composer(id)}`;
+  const sub=c.loeschen_min?`Selbstlöschend nach ${Math.round(c.loeschen_min/60)} Std.`:(c.gruppe?"Gruppe":(c.status||""));
+  return bar(c.titel||k.name,sub,av(k),"chats")+`<div class="scroll" id="chatscroll"><div class="chat">${h||'<div class="empty">Noch keine Nachrichten.</div>'}</div>${pendingHint(c.nachrichten)}</div>${composer(id)}`;
 }
 
 /* ---- Gelesen ---- */
