@@ -87,6 +87,14 @@ td.r{text-align:right}
 .call h2{font-size:30px;margin:4px 0 0}
 .call .btns{display:flex;gap:14px;margin-top:24px;width:100%}
 .call .btns div{flex:1;padding:14px;border-radius:30px;font-weight:600}
+.hint{background:var(--panel2);color:var(--muted);font-size:12.5px;border-radius:10px;padding:8px 10px;margin:10px 0;text-align:center}
+.ubadge{background:var(--accent);color:#04261f;border-radius:10px;padding:0 6px;text-align:center;margin-top:3px;font-size:11px}
+.comp{display:flex;gap:8px;padding:8px 10px;border-top:1px solid var(--line);background:var(--panel)}
+.comp textarea{flex:1;min-width:0;resize:none;background:var(--panel2);color:var(--fg);border:1px solid var(--line);border-radius:18px;padding:9px 14px;font:inherit;font-size:15px}
+.comp button{width:42px;height:42px;border-radius:50%;border:0;background:var(--accent);color:#04261f;font-size:18px;cursor:pointer;flex:none}
+.mini{background:var(--panel2);border:1px solid var(--line);color:var(--fg);border-radius:14px;padding:5px 10px;font-size:12px;cursor:pointer}
+.mini.call{background:#1e9a52;border-color:#1e9a52}
+.cb{flex:1;padding:14px;border-radius:30px;font-weight:600;border:0;color:#fff;font:inherit;font-weight:600;cursor:pointer}
 .dc{--accent:#c94a7a;--out:#5a1f37}
 .dc .screen-tint{color:#e9a6c1}
 @media (prefers-reduced-motion:no-preference){.view{animation:fade .18s ease-out}@keyframes fade{from{opacity:.6}to{opacity:1}}}
@@ -99,33 +107,60 @@ td.r{text-align:right}
 
 <script>
 const $=s=>document.querySelector(s);
-let D=null, dc=false;
-const WT=["So","Mo","Di","Mi","Do","Fr","Sa"];
+let D=null, dc=false, DB=null;
+const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,ok:false,warn:""};
 const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const dt=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const dlabel=s=>{const d=dt(s);return `${WTL[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`};
-const kont=id=>(dc?D.dc.kontakte:D.kontakte).find(k=>k.id===id)||{name:id,bild:""};
+const G=()=>dc?"dc":"normal";
+const kontakte=()=>dc?D.dc.kontakte:D.kontakte;
+const kont=id=>kontakte().find(k=>k.id===id)||{name:id,bild:""};
 const av=(k,cls="")=>k.bild?`<img class="av ${cls}" src="bilder/${esc(k.bild)}" alt="">`:`<div class="av ${cls}">${esc((k.name||"?")[0])}</div>`;
 const COL={kyle:"var(--kyle)",jack:"var(--jack)",gemeinsam:"var(--fam)",eltern:"var(--eltern)"};
+const jetzt=()=>live.zeit||D.jetzt;
+const SPECIAL=m=>m==="briefkasten"||String(m).startsWith("forum-");
+const idsafe=s=>String(s).replace(/[^a-zA-Z0-9_-]/g,"");
 
-function bar(title,sub="",img=""){return `<header class="bar"><button class="back" aria-label="Zurück" onclick="go('')">‹</button>${img}<div><h1>${esc(title)}</h1>${sub?`<div class="sub">${esc(sub)}</div>`:""}</div></header>`}
+function bar(title,sub="",img="",back=""){return `<header class="bar"><button class="back" aria-label="Zurück" onclick="go('${back}')">‹</button>${img}<div><h1>${esc(title)}</h1>${sub?`<div class="sub">${esc(sub)}</div>`:""}</div></header>`}
+
+/* ---- Chats: Grunddaten + Live-Nachrichten ---- */
+function allChats(g){
+  const base=(g==="dc"?D.dc.chats:D.chats).map(c=>({...c,nachrichten:c.nachrichten.slice()}));
+  for(const m of live.msgs){
+    if((m.geraet||"normal")!==g||SPECIAL(m.mit)) continue;
+    let c=base.find(x=>x.mit===m.mit);
+    if(!c){c={mit:m.mit,nachrichten:[]};base.push(c);}
+    c.nachrichten.push(m);
+  }
+  return base;
+}
+const key=(g,mit)=>g+":"+mit;
+function unread(g,c){
+  const others=c.nachrichten.map((m,i)=>({m,i})).filter(x=>x.m.von!=="ich");
+  const seen=live.gel[key(g,c.mit)];
+  if(seen===undefined) return others.filter(x=>x.m.gelesen===false||x.m.status!==undefined).length;
+  return others.filter(x=>x.i>=seen).length;
+}
+const lastOf=c=>{const m=c.nachrichten[c.nachrichten.length-1];return m?`${m.datum} ${m.uhrzeit}`:""};
 
 function home(){
-  const j=D.jetzt, chats=dc?D.dc.chats:D.chats;
-  const unread=chats.reduce((n,c)=>n+(c.ungelesen||0),0);
+  const j=jetzt(), g=G();
+  const unreadAll=allChats(g).reduce((n,c)=>n+unread(g,c),0);
   const notes=(dc?[]:D.benachrichtigungen||[]).slice(-4).reverse();
+  const offenBK=(D.dc.briefkasten||[]).filter(b=>b.status==="offen").length+live.msgs.filter(m=>m.mit==="briefkasten"&&m.von!=="ich"&&m.status==="neu").length;
   const apps=dc?[
-    ["chats","Nachrichten","#7a2a4a","✉",unread],
+    ["chats","Nachrichten","#7a2a4a","✉",unreadAll],
+    ["anrufe","Telefon","#5a2f4a","✆",0],
     ["foren","Foren","#4b3a7a","#",0],
-    ["briefkasten","Briefkasten","#8a5a2a","✦",(D.dc.briefkasten||[]).filter(b=>b.status==="offen").length],
+    ["briefkasten","Briefkasten","#8a5a2a","✦",offenBK],
     ["tor","Tor","#5a3f8f","◎",0],
     ["werkzeuge","Werkzeuge","#2f4a3a","›_",0],
     ["cloud","Cloud","#2f5470","☁",0],
   ]:[
-    ["chats","Nachrichten","#13836a","✉",unread],
-    ["anrufe","Telefon","#2a8f5c","✆",(D.anrufe||[]).filter(a=>a.verpasst&&!a.gesehen).length],
+    ["chats","Nachrichten","#13836a","✉",unreadAll],
+    ["anrufe","Telefon","#2a8f5c","✆",anrufListe("normal").filter(a=>a.verpasst&&!a.gesehen).length],
     ["kalender","Kalender","#2f6fb8","▦",0],
     ["stundenplan","Stundenplan","#3a7d8c","▤",0],
     ["hausaufgaben","Aufgaben","#b8742f","✓",0],
@@ -139,133 +174,208 @@ function home(){
     ${notes.length?`<div class="notes">${notes.map(n=>`<div class="note"><b>${esc(n.app)} · ${esc(n.uhrzeit)}</b>${esc(n.text)}</div>`).join("")}</div>`:""}
     <div class="grid">${apps.map(([id,l,c,ic,b])=>`<button class="app" onclick="go('${id}')"><i style="background:${c}">${ic}${b?`<span class="badge">${b}</span>`:""}</i>${l}</button>`).join("")}</div>
     <button class="switch" onclick="toggleDc()">${dc?"Zum normalen Handy":"DC-Handy hervorholen"}</button>
+    ${live.warn?`<div class="hint">${esc(live.warn)}</div>`:""}
   </div>`;
 }
 
 function chats(){
-  const list=dc?D.dc.chats:D.chats;
-  const body=list.length?list.slice().sort((a,b)=>last(b).localeCompare(last(a))).map(c=>{
-    const k=kont(c.mit), m=c.nachrichten[c.nachrichten.length-1]||{};
-    return `<button class="row" onclick="go('chat-${esc(c.mit)}')">${av(k)}<div class="mid"><div class="name">${esc(c.titel||k.name)}</div><div class="prev">${esc(m.text||"")}</div></div><div class="time">${esc(m.uhrzeit||"")}${c.ungelesen?`<div class="badge" style="background:var(--accent);color:#04261f;border-radius:10px;padding:0 6px;text-align:center;margin-top:3px">${c.ungelesen}</div>`:""}</div></button>`}).join("")
+  const g=G(), list=allChats(g);
+  const body=list.length?list.slice().sort((a,b)=>lastOf(b).localeCompare(lastOf(a))).map(c=>{
+    const k=kont(c.mit), m=c.nachrichten[c.nachrichten.length-1]||{}, u=unread(g,c);
+    return `<button class="row" onclick="go('chat-${esc(c.mit)}')">${av(k)}<div class="mid"><div class="name">${esc(c.titel||k.name)}</div><div class="prev">${m.von==="ich"?"Du: ":""}${esc(m.text||"")}</div></div><div class="time">${esc(m.uhrzeit||"")}${u?`<div class="ubadge">${u}</div>`:""}</div></button>`}).join("")
     :`<div class="empty">Noch keine Nachrichten.</div>`;
-  return bar(dc?"DC · Nachrichten":"Nachrichten")+`<div class="scroll">${body}</div>`;
+  return bar(dc?"DC · Nachrichten":"Nachrichten")+`<div class="scroll">${body}<button class="switch" onclick="go('kontakte')">Neuer Chat</button></div>`;
 }
-const last=c=>{const m=c.nachrichten[c.nachrichten.length-1];return m?`${m.datum} ${m.uhrzeit}`:""};
 
+function ticks(m){
+  if(m.von!=="ich") return "";
+  if(m.status==="neu") return " ✓";
+  return m.gelesen?` <span style="color:#5fd0ff">✓✓</span>`:" ✓✓";
+}
+function pendingHint(list){
+  return list.some(m=>m.von==="ich"&&m.status==="neu")?`<div class="hint">Gesendet. Schreib im Spielchat «📱», damit die Spielleitung antwortet.</div>`:"";
+}
+function composer(mit,ph="Nachricht schreiben …"){
+  if(!DB) return `<div class="hint">Schreiben geht nur in der veröffentlichten Handy-Seite.</div>`;
+  return `<form class="comp" onsubmit="event.preventDefault();senden('${esc(mit)}',this)"><textarea id="in-${idsafe(G()+mit)}" rows="1" placeholder="${esc(ph)}"></textarea><button aria-label="Senden">➤</button></form>`;
+}
 function chat(id){
-  const c=(dc?D.dc.chats:D.chats).find(x=>x.mit===id); if(!c) return chats();
+  const g=G(), c=allChats(g).find(x=>x.mit===id)||{mit:id,nachrichten:[]};
+  markRead(g,c);
   const k=kont(id); let lastDay="", h="";
   for(const m of c.nachrichten){
     if(m.datum!==lastDay){h+=`<div class="day">${esc(dlabel(m.datum))}</div>`;lastDay=m.datum}
     const out=m.von==="ich";
     const who=(!out&&c.gruppe)?`<div class="who">${esc(kont(m.von).name)}</div>`:"";
     const img=m.bild?`<img src="bilder/${esc(m.bild)}" alt="">`:"";
-    h+=`<div class="msg ${out?"out":""}">${who}${img}${esc(m.text)}<div class="meta">${esc(m.uhrzeit)}${out?(m.gelesen?" ✓✓":" ✓"):""}</div></div>`;
+    h+=`<div class="msg ${out?"out":""}">${who}${img}${esc(m.text)}<div class="meta">${esc(m.uhrzeit)}${ticks(m)}</div></div>`;
   }
-  return bar(c.titel||k.name,c.gruppe?"Gruppe":(c.status||""),av(k))+`<div class="scroll"><div class="chat">${h}</div></div>`;
+  return bar(c.titel||k.name,c.gruppe?"Gruppe":(c.status||""),av(k),"chats")+`<div class="scroll" id="chatscroll"><div class="chat">${h||'<div class="empty">Noch keine Nachrichten.</div>'}</div>${pendingHint(c.nachrichten)}</div>${composer(id)}`;
 }
 
+/* ---- Gelesen ---- */
+let gelWriting=false;
+async function markRead(g,c){
+  const k=key(g,c.mit), n=c.nachrichten.length;
+  if(live.gel[k]===n) return;
+  live.gel={...live.gel,[k]:n};
+  if(!DB||gelWriting) return;
+  gelWriting=true;
+  try{await DB.doc("status/gelesen").set(live.gel)}catch(e){}
+  gelWriting=false;
+}
+
+/* ---- Senden ---- */
+async function senden(mit,form){
+  const ta=form.querySelector("textarea"); const text=(ta.value||"").trim(); if(!text||!DB) return;
+  const j=jetzt(); ta.value=""; drafts[ta.id]="";
+  try{
+    await DB.collection("nachrichten").add({geraet:G(),mit,von:"ich",datum:j.datum,uhrzeit:j.uhrzeit,text,status:"neu",gelesen:false,ts:Date.now()});
+  }catch(e){ta.value=text;live.warn=e?.code==="quota_exceeded"?"Der Speicher des Handys ist voll. Sag der Spielleitung Bescheid.":"Senden hat nicht geklappt. Versuch es nochmal.";render();}
+}
+
+/* ---- Kontakte und Anrufe ---- */
+function anrufListe(g){
+  const base=(g==="dc"?(D.dc.anrufe||[]):(D.anrufe||[])).map(a=>({...a}));
+  for(const a of live.anrufe){ if((a.geraet||"normal")===g) base.push(a); }
+  return base.sort((a,b)=>(`${a.datum} ${a.uhrzeit}`).localeCompare(`${b.datum} ${b.uhrzeit}`));
+}
+function kontakteView(){
+  const K=kontakte().filter(k=>!["familie","serverraum","gang"].includes(k.id));
+  return bar("Kontakte","","", "")+`<div class="scroll">${K.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(k=>`<div class="row" style="cursor:default">${av(k)}<div class="mid"><div class="name">${esc(k.name)}</div></div><button class="mini" onclick="go('chat-${esc(k.id)}')">Nachricht</button><button class="mini call" onclick="anrufen('${esc(k.id)}')">Anrufen</button></div>`).join("")}</div>`;
+}
+function anrufe(){
+  const A=anrufListe(G()).slice().reverse();
+  const stat=a=>a.status==="waehlt"?"Wählt …":a.status==="besetzt"?"Besetzt":a.status==="abgelehnt"?"Abgelehnt":a.richtung==="aus"?"Ausgehend":a.verpasst?"Verpasst":"Eingehend";
+  return bar("Telefon")+`<div class="tabs"><button aria-pressed="true">Verlauf</button><button aria-pressed="false" onclick="go('kontakte')">Kontakte</button></div><div class="scroll">${A.map(a=>{const k=kont(a.mit);return `<div class="row" style="cursor:default">${av(k)}<div class="mid"><div class="name" style="${a.verpasst?"color:var(--bad)":""}">${esc(k.name)}</div><div class="prev">${stat(a)}${a.dauer?" · "+esc(a.dauer):""}</div></div><div class="time">${esc(a.datum.slice(8,10)+"."+a.datum.slice(5,7)+".")} ${esc(a.uhrzeit)}</div></div>`}).join("")||`<div class="empty">Keine Anrufe.</div>`}</div>`;
+}
+async function anrufen(mit){
+  if(!DB){live.warn="Anrufen geht nur in der veröffentlichten Handy-Seite.";go("");return;}
+  const j=jetzt();
+  try{await DB.collection("anrufe").add({geraet:G(),mit,richtung:"aus",status:"waehlt",datum:j.datum,uhrzeit:j.uhrzeit,ts:Date.now()});}catch(e){live.warn="Der Anruf konnte nicht gestartet werden.";}
+  go("waehlt-"+mit);
+}
+function waehlt(mit){
+  const k=kont(mit); const a=live.anrufe.filter(x=>x.mit===mit&&(x.geraet||"normal")===G()).slice(-1)[0];
+  const s=!a||a.status==="waehlt"?"Wählt …":a.status==="angenommen"?"Verbunden":a.status==="besetzt"?"Besetzt":a.status==="abgelehnt"?"Nimmt nicht ab":"Beendet";
+  return `<div class="call">${av(k,"lg")}<div class="lab">${esc(s)}</div><h2>${esc(k.name)}</h2>
+  ${(!a||a.status==="waehlt")?`<div class="hint">Schreib im Spielchat «📱», damit die Spielleitung den Anruf entgegennimmt.</div>`:""}
+  <div class="btns"><button class="cb" style="background:var(--bad)" onclick="go('anrufe')">Auflegen</button></div></div>`;
+}
+function eingehend(){
+  const a=live.anruf, k=(a.geraet==="dc"?D.dc.kontakte:D.kontakte).find(x=>x.id===a.mit)||{name:a.mit,bild:""};
+  return `<div class="call">${av(k,"lg")}<div class="lab">Eingehender Anruf${a.geraet==="dc"?" · DC-Handy":""}</div><h2>${esc(k.name)}</h2><div class="due">Mobiltelefon</div>
+  <div class="btns"><button class="cb" style="background:var(--bad)" onclick="anrufAntwort('abgelehnt')">Ablehnen</button><button class="cb" style="background:#1e9a52" onclick="anrufAntwort('angenommen')">Annehmen</button></div></div>`;
+}
+async function anrufAntwort(s){
+  if(!DB) return;
+  try{await DB.doc("status/anruf").update({status:s,antwort_ts:Date.now()});}catch(e){}
+  live.warn=s==="angenommen"?"Angenommen. Schreib im Spielchat «📱», dann spricht die Figur.":"Abgelehnt. Schreib im Spielchat «📱», damit die Spielleitung es weiss.";
+}
+
+/* ---- Kalender, Stundenplan, Projekte, Lernjournal, Aufgaben, Mail, Konto ---- */
 let calMode="kyle";
 function kalender(){
   const ev=D.kalender.filter(e=>calMode==="familie"||e.wer==="kyle"||e.wer==="gemeinsam");
-  const days=[...new Set(ev.map(e=>e.datum))].sort();
-  const today=D.jetzt.datum;
+  const days=[...new Set(ev.map(e=>e.datum))].sort(), today=jetzt().datum;
   const body=days.map(d=>{
     const es=ev.filter(e=>e.datum===d).sort((a,b)=>(a.von||"00").localeCompare(b.von||"00"));
     return `<div class="dayh ${d===today?"today":""}">${esc(dlabel(d))}${d===today?" · heute":""}</div>`+es.map(e=>`<div class="ev ${e.wichtig?"wichtig":""}" style="--c:${COL[e.wer]||"var(--muted)"}"><span class="tm">${esc(e.von||"")}${e.bis?"–"+esc(e.bis):""}</span><span>${esc(e.titel)}</span></div>`).join("");
   }).join("");
   return bar("Kalender")+`<div class="tabs"><button aria-pressed="${calMode==="kyle"}" onclick="calMode='kyle';render()">Mein Kalender</button><button aria-pressed="${calMode==="familie"}" onclick="calMode='familie';render()">Familienkalender</button></div>
   <div class="legend"><span style="--c:var(--kyle)">Kyle</span><span style="--c:var(--jack)">Jack</span><span style="--c:var(--fam)">Gemeinsam</span><span style="--c:var(--eltern)">Eltern</span></div>
-  <div class="scroll" id="calscroll">${body}</div>`;
+  <div class="scroll">${body}</div>`;
 }
-
-function lernjournal(){
-  const L=D.lernjournal.slice().reverse();
-  return bar("Lernjournal","Kyle Hotchner")+`<div class="scroll">${L.map(e=>`<div class="card"><div class="top"><span>${esc(dlabel(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""}</span><span>${esc(e.fach)}</span></div><div class="ttl">${esc(e.lehrkraft)}</div><div>${esc(e.text)}</div><div class="read">Gelesen: Mom ${e.gelesen?.mom?"✓":"–"} · Dad ${e.gelesen?.dad?"✓":"–"}</div></div>`).join("")||`<div class="empty">Keine Einträge.</div>`}</div>`;
-}
-
-function hausaufgaben(){
-  const now=`${D.jetzt.datum} ${D.jetzt.uhrzeit}`;
-  const H=D.hausaufgaben.slice().sort((a,b)=>(a.erledigt-b.erledigt)||a.faellig.localeCompare(b.faellig));
-  return bar("Aufgaben")+`<div class="scroll">${H.map(h=>{const [d,t]=h.faellig.split(" ");const late=!h.erledigt&&h.faellig<now;const soon=!h.erledigt&&!late&&(dt(d)-dt(D.jetzt.datum))/864e5<=2;
-    return `<div class="card chk"><span class="box ${h.erledigt?"on":""}"></span><div><div class="ttl">${esc(h.fach)}</div><div>${esc(h.aufgabe)}</div><div class="due ${late||soon?"soon":""}">${late?"Überfällig · ":""}fällig ${esc(dlabel(d))}${t&&t!=="23:59"?", "+esc(t):""}</div></div></div>`}).join("")}</div>`;
-}
-
-function mail(){
-  const M=(D.mails||[]).slice().reverse();
-  return bar("E-Mail")+`<div class="scroll">${M.map((m,i)=>`<button class="row" onclick="go('mail-${esc(m.id)}')"><div class="mid"><div class="name">${esc(m.von)}</div><div class="prev">${m.ungelesen?"● ":""}${esc(m.betreff)}</div></div><div class="time">${esc(m.uhrzeit)}</div></button>`).join("")||`<div class="empty">Posteingang leer.</div>`}</div>`;
-}
-function mailOne(id){
-  const m=(D.mails||[]).find(x=>x.id===id); if(!m) return mail();
-  return bar(m.betreff)+`<div class="scroll"><div class="card"><div class="top"><span>Von: ${esc(m.von)}</span><span>${esc(m.uhrzeit)}</span></div><div class="top"><span>An: ${esc(m.an||"Kyle Hotchner")}</span><span>${esc(dlabel(m.datum))}</span></div><div style="white-space:pre-wrap;margin-top:10px">${esc(m.text)}</div></div></div>`;
-}
-
-function konto(){
-  const k=D.konto;
-  return bar("Konto",k.karte)+`<div class="scroll"><div class="card"><div class="top"><span>Verfügbar</span><span>USD</span></div><div class="money">${k.stand.toFixed(2)}</div></div>
-  ${k.buchungen.length?`<table>${k.buchungen.slice().reverse().map(b=>`<tr><td>${esc(b.datum.slice(8,10)+"."+b.datum.slice(5,7)+".")} ${esc(b.uhrzeit)}<br><span style="color:var(--muted)">${esc(b.ort)}</span></td><td class="r">${b.betrag<0?"−":"+"}${Math.abs(b.betrag).toFixed(2)}</td></tr>`).join("")}</table>`:`<div class="empty">Keine Buchungen seit Spielbeginn.</div>`}</div>`;
-}
-
 function stundenplan(){
-  const SP=D.stundenplan||{}; const heute=WTL[dt(D.jetzt.datum).getDay()];
+  const SP=D.stundenplan||{}; const heute=WTL[dt(jetzt().datum).getDay()];
   return bar("Stundenplan","Herbstsemester 2018/19")+`<div class="scroll">${Object.entries(SP).map(([tag,rows])=>`<div class="dayh ${tag===heute?"today":""}">${esc(tag)}${tag===heute?" · heute":""}</div>`+rows.map(r=>`<div class="ev" style="--c:${/pause/i.test(r[2])?"var(--line)":"var(--kyle)"}"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")).join("")}</div>`;
 }
 function projekte(){
-  const P=D.projekte||[];
-  return bar("Projekte")+`<div class="scroll">${P.map(p=>`<div class="card"><div class="top"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div class="due soon" style="margin-top:6px">${esc(p.naechstes)}</div>`:""}</div>`).join("")||`<div class="empty">Keine Projekte.</div>`}</div>`;
+  return bar("Projekte")+`<div class="scroll">${(D.projekte||[]).map(p=>`<div class="card"><div class="top"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div class="due soon" style="margin-top:6px">${esc(p.naechstes)}</div>`:""}</div>`).join("")||`<div class="empty">Keine Projekte.</div>`}</div>`;
+}
+function lernjournal(){
+  return bar("Lernjournal","Kyle Hotchner")+`<div class="scroll">${D.lernjournal.slice().reverse().map(e=>`<div class="card"><div class="top"><span>${esc(dlabel(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""}</span><span>${esc(e.fach)}</span></div><div class="ttl">${esc(e.lehrkraft)}</div><div>${esc(e.text)}</div><div class="read">Gelesen: Mom ${e.gelesen?.mom?"✓":"–"} · Dad ${e.gelesen?.dad?"✓":"–"}</div></div>`).join("")||`<div class="empty">Keine Einträge.</div>`}</div>`;
+}
+function hausaufgaben(){
+  const j=jetzt(), now=`${j.datum} ${j.uhrzeit}`;
+  const H=D.hausaufgaben.slice().sort((a,b)=>(a.erledigt-b.erledigt)||a.faellig.localeCompare(b.faellig));
+  return bar("Aufgaben")+`<div class="scroll">${H.map(h=>{const [d,t]=h.faellig.split(" ");const late=!h.erledigt&&h.faellig<now;const soon=!h.erledigt&&!late&&(dt(d)-dt(j.datum))/864e5<=2;
+    return `<div class="card chk"><span class="box ${h.erledigt?"on":""}"></span><div><div class="ttl">${esc(h.fach)}</div><div>${esc(h.aufgabe)}</div><div class="due ${late||soon?"soon":""}">${late?"Überfällig · ":""}fällig ${esc(dlabel(d))}${t&&t!=="23:59"?", "+esc(t):""}</div></div></div>`}).join("")}</div>`;
+}
+function mail(){
+  return bar("E-Mail")+`<div class="scroll">${(D.mails||[]).slice().reverse().map(m=>`<button class="row" onclick="go('mail-${esc(m.id)}')"><div class="mid"><div class="name">${esc(m.von)}</div><div class="prev">${m.ungelesen?"● ":""}${esc(m.betreff)}</div></div><div class="time">${esc(m.uhrzeit)}</div></button>`).join("")||`<div class="empty">Posteingang leer.</div>`}</div>`;
+}
+function mailOne(id){
+  const m=(D.mails||[]).find(x=>x.id===id); if(!m) return mail();
+  return bar(m.betreff,"","","mail")+`<div class="scroll"><div class="card"><div class="top"><span>Von: ${esc(m.von)}</span><span>${esc(m.uhrzeit)}</span></div><div class="top"><span>An: ${esc(m.an||"Kyle Hotchner")}</span><span>${esc(dlabel(m.datum))}</span></div><div style="white-space:pre-wrap;margin-top:10px">${esc(m.text)}</div></div></div>`;
+}
+function konto(){
+  const k=D.konto;
+  return bar("Konto",k.karte)+`<div class="scroll"><div class="card"><div class="top"><span>Verfügbar</span><span>USD</span></div><div class="money">${Number(k.stand).toFixed(2)}</div></div>
+  ${k.buchungen.length?`<table>${k.buchungen.slice().reverse().map(b=>`<tr><td>${esc(b.datum.slice(8,10)+"."+b.datum.slice(5,7)+".")} ${esc(b.uhrzeit)}<br><span style="color:var(--muted)">${esc(b.ort)}</span></td><td class="r">${b.betrag<0?"−":"+"}${Math.abs(b.betrag).toFixed(2)}</td></tr>`).join("")}</table>`:`<div class="empty">Keine Buchungen seit Spielbeginn.</div>`}</div>`;
 }
 
+/* ---- DC-Apps ---- */
+function liveFor(mit){return live.msgs.filter(m=>m.mit===mit&&(m.geraet||"normal")==="dc");}
+function postList(L){return L.map(m=>`<div class="msg ${m.von==="ich"?"out":""}">${m.von!=="ich"?`<div class="who">${esc(kont(m.von).name||m.von)}</div>`:""}${esc(m.text)}<div class="meta">${esc(m.datum.slice(8,10)+"."+m.datum.slice(5,7)+".")} ${esc(m.uhrzeit)}${ticks(m)}</div></div>`).join("");}
 function foren(){
   const F=D.dc.foren||[];
-  return bar("Foren","angemeldet als "+(F[0]?.nick||""))+`<div class="scroll">${F.map(f=>`<div class="dayh">${esc(f.name)} · ${esc(f.bereich)}</div>`+f.threads.map(t=>`<div class="card"><div class="ttl">${esc(t.titel)}</div><div class="due">${t.eigen?"Dein Thread · ":""}${esc(t.antworten)} Antworten · ${esc(t.letzte)}</div></div>`).join("")).join("")}</div>`;
+  return bar("Foren","angemeldet als "+(F[0]?.nick||""))+`<div class="scroll">${F.map(f=>{const mit="forum-"+idsafe(f.name.toLowerCase());const L=liveFor(mit);
+    return `<div class="dayh">${esc(f.name)} · ${esc(f.bereich)}</div>`+f.threads.map(t=>`<div class="card"><div class="ttl">${esc(t.titel)}</div><div class="due">${t.eigen?"Dein Thread · ":""}${esc(t.antworten)} Antworten · ${esc(t.letzte)}</div></div>`).join("")+(L.length?`<div class="chat" style="padding:4px 0">${postList(L)}</div>`:"")+pendingHint(L)+composer(mit,"Beitrag in "+f.name+" schreiben …")}).join("")}</div>`;
 }
 function briefkasten(){
-  const B=(D.dc.briefkasten||[]).slice().reverse();
-  return bar("Briefkasten","anonyme Nachrichten an Robin")+`<div class="scroll">${B.map(b=>`<div class="card"><div class="top"><span>${esc(dlabel(b.datum))}, ${esc(b.uhrzeit)}</span><span style="color:${b.status==="offen"?"var(--warn)":"var(--muted)"}">${esc(b.status)}</span></div><div style="white-space:pre-wrap">${esc(b.text)}</div></div>`).join("")||`<div class="empty">Leer.</div>`}</div>`;
+  const B=(D.dc.briefkasten||[]), L=liveFor("briefkasten");
+  return bar("Briefkasten","anonyme Nachrichten an Robin")+`<div class="scroll">${B.map(b=>`<div class="card"><div class="top"><span>${esc(dlabel(b.datum))}, ${esc(b.uhrzeit)}</span><span style="color:${b.status==="offen"?"var(--warn)":"var(--muted)"}">${esc(b.status)}</span></div><div style="white-space:pre-wrap">${esc(b.text)}</div></div>`).join("")}
+  ${L.length?`<div class="chat" style="padding:4px 0">${postList(L.map(m=>m.von==="ich"?m:{...m,von:m.von==="anonym"?"Anonym":m.von}))}</div>`:""}${pendingHint(L)}</div>${composer("briefkasten","Antwort als Robin …")}`;
 }
 function tor(){
   const T=D.dc.tor||{lesezeichen:[],verlauf:[]};
   return bar("Tor-Browser")+`<div class="scroll"><div class="dayh">Lesezeichen</div>${T.lesezeichen.map(l=>`<div class="ev" style="--c:var(--accent)"><span>${esc(l)}</span></div>`).join("")}<div class="dayh">Verlauf</div>${T.verlauf.map(v=>`<div class="ev" style="--c:var(--line)"><span class="tm">${esc(v.datum)}</span><span>${esc(v.titel)}</span></div>`).join("")}</div>`;
 }
-function werkzeuge(){
-  return bar("Werkzeuge")+`<div class="scroll"><div class="grid">${(D.dc.werkzeuge||[]).map(w=>`<div class="app" style="cursor:default"><i style="background:var(--panel2);font-size:15px">${esc(w.slice(0,2))}</i>${esc(w)}</div>`).join("")}</div></div>`;
-}
+function werkzeuge(){return bar("Werkzeuge")+`<div class="scroll"><div class="grid">${(D.dc.werkzeuge||[]).map(w=>`<div class="app" style="cursor:default"><i style="background:var(--panel2);font-size:15px">${esc(w.slice(0,2))}</i>${esc(w)}</div>`).join("")}</div></div>`;}
 function cloud(){
   const c=D.dc.cloud||{}, v=D.dc.vpn||{};
   return bar("Cloud")+`<div class="scroll"><div class="card"><div class="ttl">${esc(c.anbieter||"")}</div><div>${esc(c.speicher||"")}</div><div class="due">Bezahlt bis ${c.bezahlt_bis?esc(dlabel(c.bezahlt_bis)):"?"} · ${esc(c.zahlung||"")}</div></div><div class="card"><div class="ttl">VPN ${v.aktiv?"aktiv":"aus"}</div><div class="due">Server: ${esc(v.server||"")}</div></div></div>`;
 }
 
-function anrufe(){
-  const A=(D.anrufe||[]).slice().reverse();
-  return bar("Telefon")+`<div class="scroll">${A.map(a=>{const k=kont(a.mit);return `<div class="row" style="cursor:default">${av(k)}<div class="mid"><div class="name" style="${a.verpasst?"color:var(--bad)":""}">${esc(k.name)}</div><div class="prev">${a.richtung==="aus"?"Ausgehend":a.verpasst?"Verpasst":"Eingehend"}${a.dauer?" · "+esc(a.dauer):""}</div></div><div class="time">${esc(a.datum.slice(8,10)+"."+a.datum.slice(5,7)+".")} ${esc(a.uhrzeit)}</div></div>`}).join("")||`<div class="empty">Keine Anrufe.</div>`}</div>`;
-}
-
-function eingehend(){
-  const a=D.anruf_laeuft; const k=kont(a.mit);
-  return `<div class="call">${av(k,"lg")}<div class="lab">Eingehender Anruf</div><h2>${esc(k.name)}</h2><div class="due">Mobiltelefon</div>
-  <div class="btns"><div style="background:var(--bad)">Ablehnen</div><div style="background:#1e9a52">Annehmen</div></div>
-  <div class="due" style="margin-top:10px">Antworte im Spielchat mit «annehmen» oder «ablehnen».</div></div>`;
-}
-
-let route="";
-function go(r){route=r;try{history.replaceState(null,"",r?"#"+r:location.pathname)}catch(e){}render();}
+/* ---- Routing und Rendern ---- */
+let route=""; const drafts={};
+function go(r){route=r;try{history.replaceState(null,"",r?"#"+r:location.pathname+location.search)}catch(e){}render();}
 function toggleDc(){dc=!dc;document.getElementById("phone").classList.toggle("dc",dc);go("")}
 function render(){
   if(!D) return;
-  $("#st-time").textContent=D.jetzt.uhrzeit;
+  const act=document.activeElement, actId=act&&act.id, sel=act&&act.selectionStart;
+  document.querySelectorAll("textarea[id]").forEach(t=>drafts[t.id]=t.value);
+  const j=jetzt();
+  $("#st-time").textContent=j.uhrzeit;
   $("#st-batt").textContent=(D.jetzt.akku??"")+"";
   $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?"DC · VPN":"DC"):"";
   const v=$("#view"); let h;
-  if(!dc && D.anruf_laeuft) h=eingehend();
+  if(live.anruf&&live.anruf.status==="klingelt") h=eingehend();
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
-  else h=({chats,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe,foren,briefkasten,tor,werkzeuge,cloud}[route]||home)();
+  else if(route.startsWith("waehlt-")) h=waehlt(route.slice(7));
+  else h=({chats,kontakte:kontakteView,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe,foren,briefkasten,tor,werkzeuge,cloud}[route]||home)();
   v.innerHTML=h;
-  if(route==="stundenplan"){const t=v.querySelector(".dayh.today");if(t)t.scrollIntoView({block:"start"});}
-  if(route==="kalender"){const t=v.querySelector(".dayh.today");if(t)t.scrollIntoView({block:"start"});}
-  if(route.startsWith("chat-")){const s=v.querySelector(".scroll");if(s)s.scrollTop=s.scrollHeight;}
+  document.querySelectorAll("textarea[id]").forEach(t=>{if(drafts[t.id])t.value=drafts[t.id];t.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();t.form.requestSubmit();}});});
+  if(actId){const n=document.getElementById(actId);if(n){n.focus();try{n.setSelectionRange(sel,sel)}catch(e){}}}
+  if(route==="kalender"||route==="stundenplan"){const t=v.querySelector(".dayh.today");if(t)t.scrollIntoView({block:"start"});}
+  const cs=document.getElementById("chatscroll"); if(cs) cs.scrollTop=cs.scrollHeight;
 }
-fetch("daten.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;route=(location.hash||"").slice(1);render()})
+
+async function startLive(){
+  let db=null; try{db=await window.claude?.use?.("db")}catch(e){}
+  if(!db){render();return;}
+  DB=db;
+  const fail=e=>{if(e&&e.code!=="unavailable"){live.warn="Live-Nachrichten sind gerade nicht erreichbar.";render();}};
+  db.collection("nachrichten").orderBy("ts").onSnapshot(s=>{live.msgs=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.collection("anrufe").orderBy("ts").onSnapshot(s=>{live.anrufe=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.doc("status/gelesen").onSnapshot(s=>{if(!gelWriting){live.gel={...(s.exists?s.data():{}),...live.gel};}render()},fail);
+  db.doc("status/zeit").onSnapshot(s=>{live.zeit=s.exists?s.data():null;render()},fail);
+  db.doc("status/anruf").onSnapshot(s=>{live.anruf=s.exists?s.data():null;render()},fail);
+  render();
+}
+fetch("daten.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;route=(location.hash||"").slice(1);render();startLive();})
   .catch(()=>{$("#view").innerHTML='<div class="empty">Die Handydaten konnten nicht geladen werden.</div>'});
 window.addEventListener("hashchange",()=>{route=(location.hash||"").slice(1);render()});
 </script>

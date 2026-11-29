@@ -124,12 +124,28 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 
 ## 6b. Kyles Handy
 
-- **Handy-Seite:** https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV (Seite `offen/handy/index.html`, Daten `offen/handy/daten.json`, Bilder `offen/handy/bilder/`).
-- **Im Chat:** Kurze Nachrichten, Anrufe und Pings zeigst du als abgesetzten Textblock im Spieltext (Absender, Uhrzeit, Text). Ein eingehender Anruf: Name, «Annehmen / Ablehnen», dann endet die Antwort.
-- **Auf der Seite:** das ganze Handy. Schreibt Raffael «Handy», «Kalender», «Lernjournal» oder Ähnliches, verweist du auf die Seite, nachdem sie aktuell ist.
-- **Nachführen:** Nach jeder Änderung (neue Nachricht, Termin, Eintrag, Buchung, Uhrzeit) gibst du dem Agent `handy` einen knappen Auftrag mit dem exakten Wortlaut. Sammle Änderungen und schick sie gebündelt, zum Beispiel am Ende einer Antwort.
-- **Veröffentlichen:** Danach die Seite neu veröffentlichen: Artifact-Publish mit `url` der Handy-Seite, `file_path` `offen/handy/index.html` und `files` `{"daten.json": "offen/handy/daten.json"}`. In einer neuen Sitzung die Seite vorher einmal mit `action: "read"` lesen, sonst wird der Publish abgelehnt. Neue Bilder zusätzlich unter `bilder/<name>` mitschicken.
-- **Nichts Geheimes** auf das Handy. Es zeigt nur, was Kyle sieht. Der gefälschte Eintrag und Ähnliches erscheinen erst zur Spielzeit.
+- **Handy-Seite:** https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV (Seite `offen/handy/index.html`, Grunddaten `offen/handy/daten.json`, Bilder `offen/handy/bilder/`).
+- **Zwei Datenquellen:**
+  1. `daten.json` (im Repository): Kalender, Stundenplan, Projekte, Aufgaben, Lernjournal, Konto, E-Mail, Foren, Briefkasten, Tor, Cloud und die Chat-Vorgeschichte. Führt der Agent `handy` (Haiku) nach. Danach veröffentlichst du die Seite neu.
+  2. **Live-Speicher der Seite** (Werkzeug `ArtifactData`, `url` der Handy-Seite): alle neuen Nachrichten, Anrufe, Gelesen-Status und die Spielzeit. Das schreibst und liest du selbst. Ein Neuveröffentlichen ist dafür nicht nötig, das Handy zeigt es sofort.
+- **Live-Speicher, Sammlungen:**
+  - `nachrichten`: ein Dokument pro Nachricht: `{geraet: "normal"|"dc", mit: "<kontakt-id>", von: "ich"|"<kontakt-id>", datum, uhrzeit, text, status, gelesen, ts}`. Sonderfälle für `mit`: `briefkasten` (anonyme Hilfegesuche, Absender `anonym`) und `forum-driftwood` bzw. `forum-relaynull` (Forenbeiträge, Absender ist der Nickname, z. B. `Zeile17`).
+  - `anrufe`: Anrufe, die Kyle im Handy startet: `{geraet, mit, richtung: "aus", status: "waehlt"|"angenommen"|"besetzt"|"abgelehnt"|"beendet", datum, uhrzeit, dauer, ts}`.
+  - `status/anruf`: eingehender Anruf. Zum Klingeln setzt du `{mit, geraet, status: "klingelt"}`. Kyle drückt Annehmen oder Ablehnen, dann steht dort `angenommen` oder `abgelehnt`. Nach dem Gespräch: `status: "keiner"`.
+  - `status/gelesen`: welche Chats Kyle wie weit gelesen hat (Schlüssel `normal:<id>` bzw. `dc:<id>`, Wert = Anzahl gesehener Nachrichten im Chat, Vorgeschichte mitgezählt).
+  - `status/zeit`: Spielzeit `{datum, uhrzeit}`. **Nachführen, sobald die Spielzeit springt.** Kyles neue Nachrichten bekommen diese Zeit.
+- **Wenn Raffael «📱» schreibt (oder bei jedem Zug, wenn das Handy im Spiel ist):**
+  1. `nachrichten` mit `status == "neu"` und `von == "ich"` abfragen, dazu `anrufe` mit `status == "waehlt"` und `status/anruf`.
+  2. Die Figuren antworten lassen (Agent oder du selbst, wie üblich). Antworten als neue Dokumente in `nachrichten` (`status: "zugestellt"`, `ts` grösser als Kyles Nachricht), alles mit `batch`.
+  3. Kyles Nachrichten auf `status: "zugestellt"` setzen, auf `gelesen: true`, sobald die Figur sie gelesen hat (blaue Haken). Eine Figur muss nicht sofort lesen oder antworten.
+  4. Anrufe: Status setzen. Das Gespräch selbst läuft schriftlich im Spielchat.
+  5. Im Spielchat kurz erzählen, was passiert, ohne die Nachrichten zu wiederholen, ausser die Szene braucht es.
+- **Gelesen auswerten:** `status/gelesen` zeigt, ob Kyle eine Nachricht gesehen hat. Figuren dürfen darauf reagieren, wenn der Messenger Lesebestätigungen zeigt.
+- **Im Spieltext:** Kurze Nachrichten, Anrufe und Pings zeigst du weiterhin als abgesetzten Textblock, wenn sie in der Szene wichtig sind. Ein eingehender Anruf im Spieltext: Name, «Annehmen / Ablehnen», dann endet die Antwort. Gleichzeitig `status/anruf` auf `klingelt` setzen.
+- **Neu veröffentlichen** (nur nach Änderungen an `daten.json` oder an der Seite): Artifact-Publish mit `url` der Handy-Seite, `file_path` `offen/handy/index.html`, `files` `{"daten.json": "offen/handy/daten.json"}`, `capabilities` weglassen. In einer neuen Sitzung die Seite vorher einmal mit `action: "read"` lesen, sonst wird der Publish abgelehnt.
+- **Kapitelende:** Der Agent `handy` übernimmt alle Live-Nachrichten und Anrufe des Kapitels wortgenau in `daten.json` (Vorgeschichte). Danach löschst du sie im Live-Speicher (`batch` mit `delete`) und setzt `status/gelesen` neu, damit nichts doppelt erscheint. Zuerst `daten.json` veröffentlichen, dann löschen.
+- **Kontaktnamen** sind Kyles Namen im Handy. Onkel Sean heisst dort «Miyagi» (Tarnung vor Aaron).
+- **Nichts Geheimes** aufs Handy. Es zeigt nur, was Kyle sieht.
 
 ## 7. Kapitel
 

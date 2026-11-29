@@ -74,7 +74,7 @@
   },
   {
    "id": "sean",
-   "name": "Onkel Sean",
+   "name": "Miyagi",
    "bild": ""
   },
   {
@@ -88,7 +88,6 @@
    "mit": "familie",
    "titel": "Familie",
    "gruppe": true,
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "mom",
@@ -185,7 +184,6 @@
   },
   {
    "mit": "mom",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "mom",
@@ -254,7 +252,6 @@
   },
   {
    "mit": "dad",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "dad",
@@ -302,7 +299,6 @@
   },
   {
    "mit": "jack",
-   "ungelesen": 1,
    "nachrichten": [
     {
      "von": "jack",
@@ -366,7 +362,6 @@
    "mit": "serverraum",
    "titel": "Serverraum",
    "gruppe": true,
-   "ungelesen": 4,
    "nachrichten": [
     {
      "von": "tyler",
@@ -463,7 +458,6 @@
   },
   {
    "mit": "sophie",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "sophie",
@@ -518,7 +512,6 @@
   },
   {
    "mit": "natalie",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "natalie",
@@ -559,7 +552,6 @@
   },
   {
    "mit": "tyler",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "tyler",
@@ -586,7 +578,6 @@
   },
   {
    "mit": "david",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "david",
@@ -613,7 +604,6 @@
   },
   {
    "mit": "yannick",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "yannick",
@@ -640,7 +630,6 @@
   },
   {
    "mit": "morgan",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "morgan",
@@ -681,7 +670,6 @@
   },
   {
    "mit": "garcia",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "ich",
@@ -722,7 +710,6 @@
   },
   {
    "mit": "reid",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "reid",
@@ -742,7 +729,6 @@
   },
   {
    "mit": "jessica",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "jessica",
@@ -769,7 +755,6 @@
   },
   {
    "mit": "sean",
-   "ungelesen": 0,
    "nachrichten": [
     {
      "von": "ich",
@@ -1558,7 +1543,6 @@
   "chats": [
    {
     "mit": "harley",
-    "ungelesen": 0,
     "nachrichten": [
      {
       "von": "harley",
@@ -1599,7 +1583,6 @@
    },
    {
     "mit": "joker",
-    "ungelesen": 0,
     "nachrichten": [
      {
       "von": "joker",
@@ -1635,7 +1618,6 @@
     "mit": "gang",
     "titel": "Gotham After Dark",
     "gruppe": true,
-    "ungelesen": 0,
     "nachrichten": [
      {
       "von": "harley",
@@ -1690,7 +1672,6 @@
    },
    {
     "mit": "zeile17",
-    "ungelesen": 0,
     "nachrichten": [
      {
       "von": "ich",
@@ -1724,7 +1705,6 @@
    },
    {
     "mit": "m0rrigan",
-    "ungelesen": 0,
     "nachrichten": [
      {
       "von": "m0rrigan",
@@ -1856,9 +1836,9 @@
   "vpn": {
    "aktiv": true,
    "server": "Reykjavík"
-  }
+  },
+  "anrufe": []
  },
- "anruf_laeuft": null,
  "stundenplan": {
   "Montag": [
    [
