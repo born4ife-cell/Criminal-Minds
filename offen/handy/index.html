@@ -108,7 +108,7 @@ td.r{text-align:right}
 <script>
 const $=s=>document.querySelector(s);
 let D=null, dc=false, DB=null;
-const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,ok:false,warn:""};
+const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},ok:false,warn:""};
 const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -341,6 +341,14 @@ function cloud(){
 /* ---- Routing und Rendern ---- */
 let route=""; const drafts={};
 function go(r){route=r;try{history.replaceState(null,"",r?"#"+r:location.pathname+location.search)}catch(e){}render();}
+const hat=g=>{const b=live.besitz&&live.besitz[g];return !(b&&b.kyle===false)};
+function gesperrt(){
+  const g=G(), b=(live.besitz&&live.besitz[g])||{}, other=g==="dc"?"normal":"dc";
+  const wer=b.bei?esc(b.bei):"jemand anderes";
+  const txt=g==="dc"?`Das DC-Handy ist gerade nicht bei dir.${b.bei?` (${wer})`:""}`:`Dein Handy hat gerade ${wer}.`;
+  return `<div class="call"><div class="lab">Kein Zugriff</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}
+  ${hat(other)?`<button class="switch" onclick="toggleDc()">${other==="dc"?"DC-Handy hervorholen":"Zum normalen Handy"}</button>`:""}</div>`;
+}
 function toggleDc(){dc=!dc;document.getElementById("phone").classList.toggle("dc",dc);go("")}
 function render(){
   if(!D) return;
@@ -350,8 +358,10 @@ function render(){
   $("#st-time").textContent=j.uhrzeit;
   $("#st-batt").textContent=(D.jetzt.akku??"")+"";
   $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?"DC · VPN":"DC"):"";
+  if(!dc&&!hat("normal")&&hat("dc")){dc=true;document.getElementById("phone").classList.add("dc");}
   const v=$("#view"); let h;
-  if(live.anruf&&live.anruf.status==="klingelt") h=eingehend();
+  if(!hat(G())) h=gesperrt();
+  else if(live.anruf&&live.anruf.status==="klingelt"&&(live.anruf.geraet||"normal")===G()) h=eingehend();
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
   else if(route.startsWith("waehlt-")) h=waehlt(route.slice(7));
@@ -373,6 +383,7 @@ async function startLive(){
   db.doc("status/gelesen").onSnapshot(s=>{if(!gelWriting){live.gel={...(s.exists?s.data():{}),...live.gel};}render()},fail);
   db.doc("status/zeit").onSnapshot(s=>{live.zeit=s.exists?s.data():null;render()},fail);
   db.doc("status/anruf").onSnapshot(s=>{live.anruf=s.exists?s.data():null;render()},fail);
+  db.doc("status/besitz").onSnapshot(s=>{live.besitz=s.exists?s.data():{};render()},fail);
   render();
 }
 fetch("daten.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;route=(location.hash||"").slice(1);render();startLive();})
