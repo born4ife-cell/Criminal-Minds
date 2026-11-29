@@ -15,7 +15,8 @@
   {
    "id": "dad",
    "name": "Dad",
-   "bild": "aaron.png"
+   "bild": "aaron.png",
+   "gross": "gross/aaron.webp"
   },
   {
    "id": "jack",
