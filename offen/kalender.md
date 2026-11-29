@@ -1,0 +1,146 @@
+FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
+V7 Neustart · Herbstsemester 2018/19 · Stand: Mittwoch, 14.11.2018, 06:55
+Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
+Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
+Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
+
+====================================================================
+1. BEDIENUNG IM SPIEL
+====================================================================
+- Der Spieler kann jederzeit «Kalender», «Hausaufgaben» oder «Lernjournal» abrufen. Die Spielleitung zeigt dann eine Oberfläche (Widget) mit dem aktuellen Stand.
+- Neue Hausaufgaben und Abgabefristen aus gespielten oder geraffte Lektionen werden automatisch eingetragen.
+- Wenn Kyle eine Aufgabe erledigt (gespielt oder auf Spielerwunsch gerafft), wird sie abgehakt. Qualität und Note ergeben sich plausibel (Französisch bleibt schwierig).
+- Nicht erledigte Aufgaben haben Folgen (Lernjournal-Eintrag, Lehrerreaktion, Elternbenachrichtigung).
+- Private Termine erscheinen nur im gemeinsamen Kalender, wenn jemand sie einträgt.
+- Lernjournal: Nach jeder Lektion trägt die Lehrkraft ein; beide Eltern erhalten eine Push-Nachricht. Lesebestätigungen sind sichtbar.
+
+====================================================================
+2. WOCHENSTUNDENPLAN (VERBINDLICH)
+====================================================================
+Zeit | Kyle | Jack
+MONTAG
+07:55–08:15 | Morgenandacht | Morgenandacht (gemeinsam)
+08:20–09:20 | Mathematik | Mathematik (gemeinsam)
+09:30–10:20 | Französisch – Grundgruppe (Laurent) | Französisch – Fortgeschrittene
+10:30–11:20 | Geschichte (Mitchell) | Geschichte (gemeinsam)
+11:30–12:20 | Informatik | Literaturwerkstatt
+12:20–13:00 | Mittagspause | Mittagspause
+13:00–14:00 | Englisch (Parker) | Musiktheorie und Gehörbildung
+14:10–15:00 | Religion und Ethik | Religion und Ethik (gemeinsam)
+15:10–16:00 | Kung-Fu (Henderson) | Cello – Einzelunterricht
+
+DIENSTAG
+07:55–08:15 | Morgenandacht | Morgenandacht (gemeinsam)
+08:20–08:55 | Informatik – Förderprogramm (Bennett; erst nach Aufnahme) / bis dahin individuelle Lernzeit | Individuelle Lernzeit
+09:00–09:50 | Englisch (Parker) | Literatur und Textanalyse
+10:00–10:40 | Sport – Basketball (Henderson) | Sport – Basketball (gemeinsam)
+10:50–11:30 | Physik (Sullivan) | Physik – andere Arbeitsgruppe
+11:40–12:20 | Französisch – Grundgruppe (Laurent) | Französisch – Fortgeschrittene
+12:20–13:00 | Mittagspause | Mittagspause
+13:00–16:00 | Bouldern – Anti-Gravity (Coach Reyes) | Bouldern – Anti-Gravity (gemeinsamer Block, andere Routen)
+
+MITTWOCH
+07:55–08:15 | Morgenandacht | Morgenandacht (gemeinsam)
+08:20–09:20 | Mathematik | Mathematik (gemeinsam)
+09:30–10:15 | Lernbegleitung / freie Lernzeit (Simon nach Bedarf) | Individuelle Lernzeit
+10:15–11:15 | Chemie | Chemie – andere Arbeitsgruppe
+11:25–12:20 | Englisch (Parker) | Englisch (gemeinsam)
+12:20–13:00 | Mittagspause | Mittagspause
+13:00–13:50 | Geschichte – Projektarbeit (Mitchell) | Musikgeschichte – Projektarbeit
+14:00–15:00 | Physik – Laborarbeit (Sullivan, MotorLab mit Sophie) | Orchesterprobe
+15:10–16:00 | Informatik – Projektzeit | Informatik – Musikprojekt / Lernzeit
+
+DONNERSTAG
+07:55–08:15 | Morgenandacht | Morgenandacht (gemeinsam)
+08:20–09:20 | Biologie | Biologie (gemeinsam)
+09:30–10:20 | Französisch – Grundgruppe (Laurent) | Französisch – Fortgeschrittene
+10:30–11:20 | Mathematik | Mathematik (gemeinsam)
+11:30–12:20 | Politik und Gesellschaft | Politik und Gesellschaft (gemeinsam)
+12:20–13:00 | Mittagspause | Mittagspause
+13:00–14:00 | Physik (Sullivan) | Physik – andere Arbeitsgruppe
+14:10–15:20 | Individuelle Projektarbeit | Literaturprojekt
+15:30–16:00 | Informatik – Förderprogramm (Bennett; Probesitzung 15.11.) | Schach – Strategie und Logik
+
+FREITAG
+07:55–08:15 | Morgenandacht | Morgenandacht (gemeinsam)
+08:20–09:20 | Englisch und Literatur (Parker) | Englisch und Literatur (gemeinsam)
+09:30–10:20 | Französisch – Grundgruppe (Laurent) | Französisch – Fortgeschrittene
+10:30–11:20 | Chemie / Biologie | Chemie / Biologie – andere Gruppe
+11:30–12:20 | Mathematik | Mathematik (gemeinsam)
+12:20–13:00 | Mittagspause | Mittagspause
+13:00–14:00 | Soziales Gemeinschaftsprojekt | Soziales Gemeinschaftsprojekt (gemeinsam)
+14:10–15:00 | Kung-Fu (Henderson) | Sport – Badminton
+15:10–16:00 | Lernjournal und Wochenabschluss | Lernjournal und Wochenabschluss
+
+SAMSTAG
+09:00–10:20 | Behavioral Psychology & Criminology – Theorie (mit Natalie und Tyler) | Music, Composition & Performance – Theorie
+10:20–10:35 | Pause | Pause
+10:35–12:00 | Behavioral Psychology & Criminology – Fallbesprechung, Hypothesen, Ethik | Music, Composition & Performance – Cello, Kammermusik, Ensemble
+
+====================================================================
+3. TERMINE DER STARTWOCHE
+====================================================================
+MI 14.11.
+- 07:25 Abfahrt zur Schule mit Mom (violett)
+- 18:00 Abendessen; Dad «versucht es» (grau, mit Fragezeichen)
+
+DO 15.11.
+- 13:00–16:00 Mom: frei (Eintrag «Zeit für mich»)
+- 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner, Musiksaal (grün)
+- 15:30 Kyle: Probesitzung Informatik-Förderprogramm, Bennett, Informatiklabor (blau, «Einladung», nur wenn Kyle zusagt)
+- 20:00–21:15 Mom: Yoga (grau)
+- Kyle und Jack: Heimweg mit dem Bus oder mit Rebecca Marsh (Mom regelt das bis Mittwochabend)
+
+FR 16.11.
+- bis 16:00 Kyle: Anmeldeformular Förderprogramm mit Elternunterschrift bei Bennett abgeben (blau, rot markiert)
+- 14:10 Kyle: Kung-Fu bei Henderson. WARNUNG: nächste Verspätung diese Woche = Disziplinarmeldung + Elterngespräch (blau, rot markiert)
+- ab 19:45 Jack: Jam-Session mit Ethan und Maya im Keller (grün)
+
+SA 17.11.
+- 09:00–12:00 Samstagsmodule (beide)
+- Nachmittag offen
+
+SO 18.11.
+- 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag)
+- danach frei
+
+THANKSGIVING-WOCHE (fest eingeplant)
+- Mi 21.11.: letzter Schultag vor den Ferien, Unterricht bis 12:00.
+- Do 22.11.: THANKSGIVING. Familienessen bei den Hotchners gegen 15:00 (Truthahn; Haley und Jack kochen und backen ab dem Morgen, Kürbiskuchen von Jack). Gäste: Jessica sicher, Sean sehr wahrscheinlich; weitere Gäste (z. B. Haleys Mutter, BAU-Freunde) entscheidet die Spielleitung passend zur Lage. Aarons Anwesenheit hängt vom Fall ab.
+- Fr 23.11.–So 25.11.: schulfrei.
+
+====================================================================
+4. HAUSAUFGABEN UND ABGABEN – KYLE (Status zu Spielbeginn)
+====================================================================
+[ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6) · Test Do 15.11., 08:20
+[ ] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) + Text 120 Wörter «Le transport public dans ma ville» · fällig Do 15.11., 09:30
+[ ] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 · fällig Do 15.11., 10:30
+[ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · fällig Fr 16.11., 10:30
+[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil · fällig Fr 16.11., 08:20
+[ ] Förderprogramm: Anmeldeformular mit Elternunterschrift · fällig Fr 16.11., 16:00
+[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie) · fällig Di 20.11., 10:50
+[ ] Lernjournal: Wochenreflexion · Fr 16.11., 15:10
+[ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
+
+====================================================================
+5. HAUSAUFGABEN UND ABGABEN – JACK (sichtbar im Familienkalender)
+====================================================================
+[ ] Biologie: Begriffstest Zellatmung · Do 15.11.
+[ ] Französisch Fortgeschrittene: Dissertation courte «Faut-il interdire les portables à l'école?» · Do 15.11.
+[ ] Mathematik: S. 112, Nr. 4–11 · Do 15.11.
+[ ] Quartett-Vorspiel vorbereiten (Schubert, 1. Cellostimme) · Do 15.11.
+[ ] Literaturwerkstatt: Kurzgeschichte, Entwurf · Mo 19.11.
+[ ] Musikprojekt «Through the Ages»: Zeitleiste 1600–1750 · Mi 21.11.
+
+====================================================================
+6. LERNJOURNAL – LETZTE EINTRÄGE VOR SPIELBEGINN (für Kyle und Eltern sichtbar)
+====================================================================
+Mo 12.11., Geschichte, Mr Mitchell: «Kyle störte die Stunde mit einer politischen Grundsatzdiskussion. Quellenanalyse nicht abgegeben. Neue Frist 19.11.»
+Mo 12.11., Kung-Fu, Mr Henderson: «Technisch stark, hilft Jüngeren. 4 Minuten zu spät.»
+Di 13.11., Sport, Mr Henderson: «Heute 5 Minuten zu spät. Dritte Verspätung diesen Monat (7/4/5 Min.). Schriftliche Warnung: Bei der nächsten Verspätung in dieser Woche erfolgt eine Disziplinarmeldung an die Schulleitung und ein Elterngespräch.»
+Di 13.11., Physik, Mr Sullivan: «Sehr gute Weiterentwicklung der MotorLab-Auswertung mit Sophie. Präzise, kreativ, ausgezeichnete Zusammenarbeit.»
+Di 13.11., Französisch, Madame Laurent: «Verweigerte die Dialogübung mit Ulrich Weber. Respektloser Ton gegenüber der Lehrperson. Arbeitshaltung ungenügend.»
+Di 13.11., Klettern, Coach Reyes: «Als Einziger im Team die violette Route (6C+) geschafft. Starke Problemlösung, hat Natalie bei der Routenplanung geholfen.»
+Di 13.11., 19:12, Mitteilung Mr Bennett an beide Eltern: Einladung Informatik-Förderprogramm (E-Mail, siehe offen/chronik.md).
+Lesebestätigungen: Haley alle gelesen. Aaron: Laurent, Henderson, Mitchell gelesen (unterwegs); Sullivan und Reyes ungelesen.

@@ -1,0 +1,37 @@
+# Kyle Hotchner: was Kyle ist, weiss und hat
+
+Spielerfigur. Raffael darf alles hier lesen. Hier steht nur, was Kyle selbst weiss.
+Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
+
+> Die vollständige Figurenakte (alte Datei 03) fehlt noch. Sie wird eingearbeitet, sobald sie hochgeladen ist.
+
+## Grunddaten
+- 16 Jahre, Zwillingsbruder von Jack. Eltern Aaron (43, leitet die BAU) und Haley (unterrichtet an der Akademie).
+- Wohnt extern: 1847 Willow Creek Drive, Stafford, Virginia 22554.
+- ADHS (Diagnose mit 7 oder 8). Nimmt an Schultagen morgens Methylphenidat, mag es nicht, lässt es gern weg. Am Wochenende nichts.
+- Stark in Informatik, Mathematik, Technik, Analytik und Sport. Französisch ist seine grosse Schwäche.
+- Hobbys: Klettern (Team Anti-Gravity), Kung-Fu, Gaming (Counter-Strike und andere Shooter), Programmieren, Skateboard.
+- Kein Auto, kein Führerschein. Fahrrad und mehrere Skateboards.
+- Zimmerbild: `bilder/orte/zimmer-kyle.png`.
+
+## Geräte
+- **Handy:** offizielles Familienhandy. Kontakte: Familienchat, Mom, Dad, Jack, Sophie, Natalie, Tyler, David, Yannick, Derek Morgan, Garcia, Spencer, Jessica, Onkel Sean.
+- **DC-Handy:** einziges geheimes Handy, nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
+- **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender.
+- **DC-Laptop:** einziger geheimer Laptop, im Kleiderschrank versteckt.
+- **Schul-Laptop** und **Gaming-Laptop** (offen im Zimmer).
+- **Visa-Zusatzkarte** (elternfinanziert), siehe `offen/aufzeichnungen/konto.md`.
+
+## Robin
+- **Schul-Robin:** der anonyme Helfer, der für andere Regeln bricht.
+- **Cliquen-Robin:** der «gefallene Robin» in der DC-Gang bei Harley und Joker. Sie kennen nur Robin, nicht Kyle Hotchner.
+- Kyle nimmt keine Drogen. Wie weit der «böse Robin» geht, entscheidet der Spieler.
+- Kyle hat Kontakte aus Hackerforen.
+
+## Kindheit
+Siehe `offen/chronik.md`, Abschnitt 3: die Vase, die Zimmertür, das Muster.
+
+## Strafen und Regeln
+- Zu Spielbeginn keine laufenden Strafen.
+- Hausregeln: Gaming unter der Woche bis 22:00, ab 23:00 kein WLAN, Ausgang unter der Woche bis 22:00. Ämtli: Müll und Spülmaschine.
+- Taschengeld: 50 USD pro Monat.
