@@ -116,7 +116,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 ====================================================================
 [ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6) · Test Do 15.11., 08:20
 [ ] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) + Text 120 Wörter «Le transport public dans ma ville» · fällig Do 15.11., 09:30
-[ ] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 · fällig Do 15.11., 10:30
+[ ] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 8–11 (4–7 am 14.11. im Unterricht erledigt) · fällig Do 15.11., 10:30
 [ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · fällig Fr 16.11., 10:30
 [ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil · fällig Fr 16.11., 08:20
 [ ] Förderprogramm: Anmeldeformular mit Elternunterschrift · fällig Fr 16.11., 16:00

@@ -274,3 +274,6 @@ D11. GRENZEN DER SPIELLEITUNG (DIE EINZIGEN, DIE BLEIBEN)
 
 D12. OBERFLÄCHEN IN CLAUDE CODE (BESCHLOSSEN 29.11.2026)
 Gemischt: Kurze Nachrichten, Anrufe und Pings als abgesetzte Textblöcke im Spielchat (Absender, Uhrzeit, Text). Das ganze Handy mit Nachrichten, Kalender, Familienkalender, Lernjournal, Aufgaben, E-Mail, Konto, Telefon und DC-Handy als eigene Seite, siehe CLAUDE.md, Abschnitt 6b. Kontaktbilder liegen in bilder/figuren/. Gewünschte Funktionen: offen/oberflaechen.md.
+
+D9a. AUFGABEN IM HANDY NACHFÜHREN (Spielerfestlegung 29.11.2026)
+- Die Spielleitung hält die Aufgabenliste im Handy (daten.json) und offen/kalender.md laufend aktuell: Neue Hausaufgaben aus Lektionen sofort eintragen. Teilweise im Unterricht Erledigtes aus der Aufgabe herausnehmen. Was Kyle im Spiel erledigt, sofort abhaken und danach aus der Liste entfernen. Danach die Handy-Seite neu veröffentlichen.
