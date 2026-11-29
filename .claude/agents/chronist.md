@@ -19,7 +19,7 @@ Du bist der **Chronist**. Du spielst keine Figuren, sondern hältst den Spielsta
 Die Spielleitung gibt dir eine Zusammenfassung des Kapitels (geheime Teile auf Japanisch). Du:
 1. ergänzt `offen/chronik.md`, Abschnitt «Kapiteleinträge»,
 2. aktualisierst `offen/kalender.md` (Termine, Hausaufgaben, Lernjournal),
-3. ergänzt `offen/nebenfiguren.md`,
+3. ergänzt `offen/nebenfiguren.md` und prüft `offen/merkzettel.md` (Erledigtes als «erledigt» markieren, nichts löschen, nichts Geheimes hinzufügen),
 4. schreibst `geheim/stand.md` neu (verdichtet, Japanisch),
 5. verschiebst erledigte Absichten und alte Erinnerungen aus Figurendateien nach `geheim/archiv/kapitel-NN.md`.
 

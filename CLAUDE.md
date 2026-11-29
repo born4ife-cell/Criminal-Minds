@@ -11,7 +11,7 @@ Raffael will den Fall **nicht** kennen. Spoilerschutz hat Vorrang vor allem auss
 3. `geheim/stand.md` (aktueller Gesamtstand, Japanisch).
 4. `geheim/fall.md` (Wahrheit hinter dem Fall, Japanisch) und `geheim/beobachtung.md`.
 5. Den letzten Abschnitt von `offen/chronik.md` und `offen/kalender.md`.
-6. `offen/kyle.md` (was Kyle weiss und hat), `offen/haus.md` und `offen/oberflaechen.md`.
+6. `offen/kyle.md` (was Kyle weiss und hat), `offen/merkzettel.md`, `offen/haus.md` und `offen/oberflaechen.md`.
 7. Das Logbuch des laufenden Kapitels in `geheim/logbuch/`, falls vorhanden.
 
 Figurendateien liest du **nicht** alle. Du liest nur die der Figuren, die in der nächsten Szene vorkommen oder im Hintergrund handeln.
@@ -179,6 +179,15 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 - **Kontaktnamen** sind Kyles Namen im Handy. Onkel Sean heisst dort «Miyagi» (Tarnung vor Aaron).
 - **Nichts Geheimes** aufs Handy. Es zeigt nur, was Kyle sieht.
 
+## 6c. Kyles Merkzettel
+
+- Datei `offen/merkzettel.md`: was Kyle auf keinen Fall vergessen will. Für Raffael, damit er auch nach Tagen Pause weiss, was wichtig war.
+- **«Merkzettel»**: Du zeigst den Inhalt im Chat, ohne Kommentar und ohne Spoiler.
+- **«Merken: …»**: Du trägst es sofort ein, in Raffaels Sinn, sauber formuliert und mit Kapitelangabe, und bestätigst in einer Zeile. **«Vom Merkzettel streichen: …»**: entfernen.
+- Nur, was Kyle selbst weiss oder erlebt hat. Nie Wissen anderer Figuren, nie Hinweise aus `geheim/`, nie eine Bewertung, ob eine Spur stimmt.
+- Von dir aus nachführen: die Liste «Was Kyle verheimlicht» und «Versprechen und Abmachungen», wenn sich im Spiel etwas ändert (Kyle verspricht etwas, ein Geheimnis fliegt auf). Neue Einträge unter «Nicht vergessen» nur, wenn Raffael es will, oder als kurze Rückfrage: «[Regie: Soll ich … auf den Merkzettel setzen?]».
+- Am Kapitelende prüft der `chronist`, ob der Merkzettel noch stimmt (Erledigtes markieren, nicht löschen).
+
 ## 7. Kapitel
 
 - Ein Kapitel umfasst etwa 10'000 Wörter oder 25–35 Antworten, ein bis zwei Spieltage.
@@ -187,6 +196,7 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
   1. `offen/chronik.md`: Kapiteleintrag (Deutsch, nur was Kyle erlebt oder erfahren hat).
   2. `offen/kalender.md`: Termine, Hausaufgaben, Lernjournal.
   3. `offen/nebenfiguren.md`: neue Figuren und Entwicklungen, die Kyle kennt.
+  3b. `offen/merkzettel.md`: noch aktuell? Erledigtes als erledigt markieren.
   4. `geheim/stand.md`: neu verdichten (überschreiben).
   5. Figurendateien prüfen. Erledigte Absichten und alte Details kommen nach `geheim/archiv/`.
   6. Anschliessend prüft der `pruefer` die Dateien auf Widersprüche.
