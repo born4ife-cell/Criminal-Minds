@@ -166,6 +166,10 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
     - Bei 15 % und darunter wird die Anzeige rot; bei 0 % ist das Handy aus (die Seite zeigt «Akku leer»), Nachrichten kommen erst wieder, wenn es geladen ist.
     - Raffael kann im Handy auf die Akkuanzeige tippen, um das Ladekabel an- oder abzustecken (`laedt` wechselt, `von_kyle: true`). Prüfe dann, ob das in der Szene geht (Kabel, Steckdose, Powerbank). Wenn nicht, setz `laedt` zurück und erzähl kurz, warum.
   - `lernjournal`: **neue Lernjournal-Einträge** ab Spielbeginn, ein Dokument pro Eintrag: `{datum, uhrzeit, fach, lehrkraft, text, gelesen: {mom, dad}, neu: true}`. Das Handy zeigt sie sofort, ohne Neuveröffentlichen. Lesebestätigungen der Eltern (`gelesen`) nachführen, sobald Mom oder Dad den Eintrag gelesen haben.
+  - `status/netz`: Empfang beider Handys: `{normal: {balken: 0–4, wlan: true|false, wlan_name, ort}, dc: {…}}`. Nachführen bei jedem Ortswechsel. Kaum oder kein Netz: Keller, Kletterhalle, Lost Places, Fahrstuhl, abgelegene Orte. Zu Hause und in der Schule gibt es WLAN (das Schul-WLAN loggt Geräte). Das DC-Handy geht nie ins Heim- oder Schul-WLAN, nur Mobilfunk mit VPN. Ab 23:00 ist das WLAN der Jungen zu Hause aus (Hausregel), dann nur Mobilfunk. Ohne Netz (und ohne WLAN) kommt nichts an: eingehende Nachrichten hältst du zurück, bis wieder Empfang da ist. Kyles Nachrichten ohne Netz tragen `offline: true` (Uhr-Symbol); du stellst sie erst zu, wenn er wieder Empfang hat.
+  - `status/daten`: Datenvolumen: `{normal: {monat, limit_mb, verbraucht_mb}, dc: {…}}`. Normales Handy 2 GB pro Monat, DC-Handy 5 GB (Prepaid). Nur ohne WLAN zählt es: Nachrichten kaum, Fotos ein paar MB, Video, Navigation oder Streaming 50–150 MB pro Stunde, Hacken über das DC-Handy je nach Aufwand. Ist es aufgebraucht, gehen mobil keine Daten mehr (nur noch WLAN, Anrufe und SMS). Am Monatsersten zurück auf 0.
+  - `status/modus`: Ton: `{normal: "laut"|"vibration"|"lautlos", dc: "lautlos"}`. Raffael stellt das selbst im Handy um. Es entscheidet, ob Kyle etwas bemerkt: laut hört jeder in der Nähe (auch Lehrkräfte, Aaron); Vibration spürt Kyle nur, wenn das Handy am Körper ist (Hosentasche), nicht im Rucksack oder Spind; lautlos bemerkt er nichts, bis er draufschaut.
+  - `status/sperre`: Bildschirmzeit, die die Eltern über ihre App setzen: `{normal: {aktiv: true, von: "23:00", bis: "06:30", grund: "…"}}`. In der Zeit ist das normale Handy gesperrt, nur Anrufe an Mom und Dad gehen. Zurzeit ist keine Sperre gesetzt; Aaron oder Haley können sie im Spiel einführen (Strafe, Kontrolle). Das DC-Handy kennen sie nicht, darauf gibt es keine Sperre.
   - `status/zeit`: Spielzeit `{datum, uhrzeit}`. **Nachführen, sobald die Spielzeit springt.** Kyles neue Nachrichten bekommen diese Zeit.
 - **Wenn Raffael «📱» schreibt (oder bei jedem Zug, wenn das Handy im Spiel ist):**
   1. `nachrichten` mit `status == "neu"` und `von == "ich"` abfragen, dazu `anrufe` mit `status == "waehlt"` und `status/anruf`.
@@ -207,7 +211,7 @@ Das wird leicht vergessen. Geh es **nach jeder Lektion** (gespielt oder gerafft)
 2. **Hausaufgaben und Termine:** Neue Aufgaben, Abgaben und Termine ins Handy (`daten.json` über den Agent `handy`, dann neu veröffentlichen) und in `offen/kalender.md`.
 3. **Konto:** Jede Kartenzahlung exakt in `offen/aufzeichnungen/konto.md` und im Handy. Aaron bekommt eine Mitteilung.
 4. **Spielzeit:** `status/zeit` auf die aktuelle Spielzeit.
-5. **Akku** beider Handys, **Besitz** der Handys.
+5. **Akku**, **Besitz**, **Netz** und **Datenvolumen** beider Handys.
 6. **Logbuch** und Figurendateien (Abschnitt 5).
 
 ## 7. Kapitel

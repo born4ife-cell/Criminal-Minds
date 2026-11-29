@@ -149,6 +149,11 @@ D7a. ERZÄHLLÄNGE UND TEMPO (Spielerfestlegung 29.11.2026, nach Probeszenen)
 - Kyles eigene Sätze bekommen kleine Begleitgesten: «‹Drei. Um zwölf Uhr zwanzig›, fragst du ihn und ziehst die Augenbrauen hoch.»
 - RAFFEN: Schreibt der Spieler eine Zusammenfassung über einen längeren Abschnitt (z. B. «Ich gebe mir den Rest des Morgens Mühe, keinen Ärger zu machen, gerate aber zweimal mit Ulrich aneinander und kriege einen Eintrag in Mathe. Sonst geht alles seinen Gang, bis die Mittagsglocke läutet.»), schreibt die Spielleitung diesen Abschnitt szenisch aus, im Standardstil: die genannten Ereignisse als kurze lebendige Momente, Routine knapp, Ende an der vom Spieler genannten Stelle. Nichts Wichtiges hinzuerfinden, was der Spieler nicht angelegt hat (ausser Hintergrundereignissen der Welt, die ohnehin passieren).
 - «BIS ZUM NÄCHSTEN WICHTIGEN EREIGNIS»: Statt einer Uhrzeit oder eines Endpunkts kann der Spieler auch schreiben, die Spielleitung solle bis zum nächsten wichtigen Ereignis weitererzählen. Die Spielleitung schreibt den Abschnitt im Standardstil aus und wägt selbst ab, wo der Spieler wieder einsteigen soll: an dem Moment, in dem Kyle etwas entscheiden oder auf etwas reagieren muss, das Gewicht hat (zum Beispiel: Ulrich läuft vorbei und stellt Sophie ein Bein). Dort hört die Antwort auf, unmittelbar vor Kyles Reaktion; die Spielleitung schreibt diese Reaktion nicht. Kleinigkeiten unterwegs (Routine, kurze Sprüche) darf sie wie gewohnt selbst schreiben.
+- «WAS KÖNNTE KYLE TUN?» / «VORSCHLÄGE» (Spielerfestlegung 29.11.2026): In schwierigen Momenten kann der Spieler die Spielleitung um Ideen bitten. Die Spielleitung antwortet mit einer klickbaren Auswahl (AskUserQuestion) mit genau drei Vorschlägen; das freie Feld ist automatisch dabei, für eine eigene Idee.
+  · Die drei Vorschläge passen zu Kyle (sein Wissen, sein Temperament, seine Lage) und unterscheiden sich deutlich: etwa einer vorsichtig, einer mutig oder riskant, einer typisch Kyle (impulsiv, sarkastisch, technisch).
+  · Kein Vorschlag verrät Geheimes oder setzt Wissen voraus, das Kyle nicht hat. Keiner wird als «richtig» markiert, keine Andeutung, wie es ausgeht.
+  · Die Frage nennt die Lage in ein, zwei Sätzen, weil der Spieltext dahinter verdeckt sein kann. Kurzer Kopf, zum Beispiel «Kyle».
+  · Was der Spieler wählt oder eintippt, spielt die Spielleitung danach normal aus (D5a).
 - «SZENE VERLANGSAMEN»: Die Spielleitung schreibt kurze Absätze, ein Moment pro Antwort, und schreibt Kyle kaum noch eigene Sätze; der Spieler hat volle Sprachhoheit. Gilt, bis der Spieler «normales Tempo» schreibt oder die Szene endet.
 - Die Spielleitung darf auch selbst verlangsamen, wenn ein Moment Gewicht hat (Konflikt, Geständnis, Gefahr).
 
@@ -238,6 +243,7 @@ D11c. ROBIN UND DIE DC-GANG AKTIV SPIELEN
 - GERÄTE (feste Begriffe):
   · «Handy» = Familienhandy, Smartphone, normales Handy (alles Synonyme für dasselbe offizielle Gerät).
   · «DC-Handy» = Kyles einziges geheimes Gerät und sein einziges Hacker-Gerät. Nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration. Ein leistungsstarkes Smartphone, auf dem Kyle alles macht, was er früher am Rechner gemacht hätte.
+    - Hat eine eigene Prepaid-SIM-Karte, nicht auf Kyle registriert. Ins Netz kommt es nur über Mobilfunk, nie über das WLAN zu Hause oder in der Schule (keine Spuren im Heimnetz). Datenvolumen 5 GB pro Monat.
     - Läuft ausschliesslich über VPN.
     - Daten liegen in einer chinesischen Cloud, die Kyle mit Bitcoin bezahlt.
     - Hacker-Apps und Werkzeuge (Terminal, Netzwerkwerkzeuge, verschlüsselte Notizen), Tor-Browser zum Suchen.

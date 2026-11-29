@@ -11,6 +11,7 @@ Schreibt Raffael «Handy», erscheint Kyles Handybildschirm mit den Apps. Von do
 - **E-Mail.**
 - **Anrufe:** Eingehender Anruf mit Name, Bild, Annehmen und Ablehnen. Danach endet die Antwort.
 - **Konto:** Junior Family Card (`offen/aufzeichnungen/konto.md`).
+- **Einstellungen:** Netz und WLAN, Datenvolumen, Ton (laut, Vibration, lautlos, umstellbar), Bildschirmzeit der Eltern. Oben in der Statusleiste: Uhrzeit, Ton-Symbol (antippen zum Umstellen), Empfang, Akku.
 - **DC-Ping:** getarnter Hinweis ohne Inhalt, wenn auf dem DC-Handy etwas eingeht.
 
 ## Abendritual der Hotchners

@@ -103,14 +103,14 @@ td.r{text-align:right}
 </style>
 
 <div class="phone" id="phone">
-  <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><span>▂▄▆</span><button class="batt" id="st-batt" onclick="laden()" aria-label="Akku: zum Laden antippen">--</button></span></div>
+  <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><button class="batt" id="st-ton" onclick="tonWechsel()" aria-label="Ton umschalten" style="border:0">🔔</button><span id="st-netz">▂▄▆</span><button class="batt" id="st-batt" onclick="laden()" aria-label="Akku: zum Laden antippen">--</button></span></div>
   <div class="view" id="view"><div class="empty">Handy startet …</div></div>
 </div>
 
 <script>
 const $=s=>document.querySelector(s);
 let D=null, dc=false, DB=null;
-const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,lj:[],ok:false,warn:""};
+const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,lj:[],netz:{},sperre:{},modus:{},daten:{},ok:false,warn:""};
 const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -162,6 +162,7 @@ function home(){
     ["tor","Tor","#5a3f8f","◎",0],
     ["werkzeuge","Werkzeuge","#2f4a3a","›_",0],
     ["cloud","Cloud","#2f5470","☁",0],
+    ["einstellungen","Einstellungen","#55606a","⚙",0],
   ]:[
     ["chats","Nachrichten","#13836a","✉",unreadAll],
     ["anrufe","Telefon","#2a8f5c","✆",anrufListe("normal").filter(a=>a.verpasst&&!a.gesehen).length],
@@ -172,6 +173,7 @@ function home(){
     ["lernjournal","Lernjournal","#6b4fb3","✎",ljAlle().filter(e=>e.neu).length],
     ["mail","E-Mail","#3c5a99","@",(D.mails||[]).filter(m=>m.ungelesen).length],
     ["konto","Konto","#2d7d4f","$",0],
+    ["einstellungen","Einstellungen","#55606a","⚙",0],
   ];
   return `<div class="scroll ${dc?"screen-tint":""}">
     <div class="clock"><div class="t">${esc(j.uhrzeit)}</div><div class="d">${esc(dlabel(j.datum))}</div></div>
@@ -193,10 +195,11 @@ function chats(){
 
 function ticks(m){
   if(m.von!=="ich") return "";
-  if(m.status==="neu") return " ✓";
+  if(m.status==="neu") return m.offline?" 🕓":" ✓";
   return m.gelesen?` <span style="color:#5fd0ff">✓✓</span>`:" ✓✓";
 }
 function pendingHint(list){
+  if(!online(G())&&list.some(m=>m.von==="ich"&&m.status==="neu"&&m.offline)) return `<div class="hint">Kein Netz. Die Nachricht wird gesendet, sobald du Empfang hast. Schreib im Spielchat «📱».</div>`;
   return list.some(m=>m.von==="ich"&&m.status==="neu")?`<div class="hint">Gesendet. Schreib im Spielchat «📱», damit die Spielleitung antwortet.</div>`:"";
 }
 function composer(mit,ph="Nachricht schreiben …"){
@@ -235,7 +238,7 @@ async function senden(mit,form){
   const ta=form.querySelector("textarea"); const text=(ta.value||"").trim(); if(!text||!DB) return;
   const j=jetzt(); ta.value=""; drafts[ta.id]="";
   try{
-    await DB.collection("nachrichten").add({geraet:G(),mit,von:"ich",datum:j.datum,uhrzeit:j.uhrzeit,text,status:"neu",gelesen:false,ts:Date.now()});
+    await DB.collection("nachrichten").add({geraet:G(),mit,von:"ich",datum:j.datum,uhrzeit:j.uhrzeit,text,status:"neu",offline:!online(G()),gelesen:false,ts:Date.now()});
   }catch(e){ta.value=text;live.warn=e?.code==="quota_exceeded"?"Der Speicher des Handys ist voll. Sag der Spielleitung Bescheid.":"Senden hat nicht geklappt. Versuch es nochmal.";render();}
 }
 
@@ -357,6 +360,31 @@ async function laden(){
   try{await DB.doc("status/akku").set(neu);live.warn=!a.laedt?"Angesteckt. Schreib im Spielchat kurz, wo du das Handy lädst.":"Ladekabel ab.";}catch(e){live.warn="Das hat nicht geklappt.";}
   render();
 }
+const BAR=["Kein Netz","▂","▂▄","▂▄▆","▂▄▆█"];
+const netzOf=g=>{const n=live.netz&&live.netz[g];return n||{balken:3,wlan:false}};
+const datenLeer=g=>{const d=live.daten&&live.daten[g];return d&&d.limit_mb&&d.verbraucht_mb>=d.limit_mb};
+const online=g=>{const n=netzOf(g);return n.wlan||(n.balken>0&&!datenLeer(g))};
+const TON={laut:"🔔",vibration:"📳",lautlos:"🔕"};
+const tonOf=g=>(live.modus&&live.modus[g])||(g==="dc"?"lautlos":"vibration");
+async function tonWechsel(){
+  if(!DB||!hat(G()))return;
+  const g=G(),order=["laut","vibration","lautlos"],n=order[(order.indexOf(tonOf(g))+1)%3];
+  try{await DB.doc("status/modus").set({...(live.modus||{}),[g]:n});}catch(e){}
+}
+const minNow=()=>{const j=jetzt();const [h,m]=j.uhrzeit.split(":").map(Number);return h*60+m};
+const hm=t=>{const [h,m]=(t||"00:00").split(":").map(Number);return h*60+m};
+function gesperrtZeit(g){const s=live.sperre&&live.sperre[g];if(!s||!s.aktiv)return null;const a=hm(s.von),b=hm(s.bis),n=minNow();const drin=a<=b?(n>=a&&n<b):(n>=a||n<b);return drin?s:null;}
+function sperrBild(s){return `<div class="call"><div class="lab">Bildschirmzeit</div><h2 style="font-size:22px">Gesperrt bis ${esc(s.bis)}</h2><div class="due">${esc(s.grund||"Eingestellt von deinen Eltern")}</div><div class="hint">Anrufe an Mom und Dad gehen trotzdem.</div><div class="btns"><button class="cb" style="background:#1e9a52" onclick="anrufen('mom')">Mom anrufen</button><button class="cb" style="background:#1e9a52" onclick="anrufen('dad')">Dad anrufen</button></div></div>`;}
+function einstellungen(){
+  const g=G(),n=netzOf(g),d=(live.daten&&live.daten[g])||null,s=live.sperre&&live.sperre[g];
+  const pct=d&&d.limit_mb?Math.min(100,Math.round(100*d.verbraucht_mb/d.limit_mb)):null;
+  return bar("Einstellungen")+`<div class="scroll">
+  <div class="card"><div class="ttl">Netz</div><div>${n.wlan?"WLAN verbunden"+(n.wlan_name?" ("+esc(n.wlan_name)+")":""):(n.balken>0?"Mobilfunk "+BAR[n.balken]:"Kein Netz")}${n.ort?` · ${esc(n.ort)}`:""}</div>${datenLeer(g)&&!n.wlan?`<div class="due soon">Datenvolumen aufgebraucht: mobil keine Daten mehr.</div>`:""}</div>
+  ${d?`<div class="card"><div class="ttl">Datenvolumen ${esc(d.monat||"")}</div><div>${(d.verbraucht_mb/1024).toFixed(2)} von ${(d.limit_mb/1024).toFixed(1)} GB</div><div style="height:6px;background:var(--panel2);border-radius:3px;margin-top:6px"><div style="height:6px;width:${pct}%;background:${pct>=90?"var(--bad)":"var(--accent)"};border-radius:3px"></div></div></div>`:""}
+  <div class="card"><div class="ttl">Ton</div><div class="tabs" style="padding:6px 0 0">${["laut","vibration","lautlos"].map(m=>`<button aria-pressed="${tonOf(g)===m}" onclick="DB&&DB.doc('status/modus').set({...(live.modus||{}),${JSON.stringify(g)}:'${m}'})">${TON[m]} ${m==="laut"?"Laut":m==="vibration"?"Vibration":"Lautlos"}</button>`).join("")}</div></div>
+  ${g==="normal"?`<div class="card"><div class="ttl">Bildschirmzeit</div><div class="due">${s&&s.aktiv?`Gesperrt ${esc(s.von)}–${esc(s.bis)} · ${esc(s.grund||"eingestellt von deinen Eltern")}`:"Keine Sperrzeit eingestellt."}</div></div>`:""}
+  </div>`;
+}
 const hat=g=>{const b=live.besitz&&live.besitz[g];return !(b&&(b.kyle===false||b.zugriff===false))};
 function gesperrt(){
   const g=G(), b=(live.besitz&&live.besitz[g])||{}, other=g==="dc"?"normal":"dc";
@@ -376,15 +404,17 @@ function render(){
   $("#st-time").textContent=j.uhrzeit;
   {const a=akkuOf(G()), el=$("#st-batt"); el.textContent=a?(a.laedt?"⚡":"")+a.prozent+" %":"–"; el.className="batt"+(a&&a.laedt?" charge":a&&a.prozent<=15?" low":"");}
   $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?"DC · VPN":"DC"):"";
+  {const n=netzOf(G());$("#st-netz").textContent=n.wlan?"WLAN":(n.balken>0?(datenLeer(G())?BAR[n.balken]+" ✕":BAR[n.balken]):"Kein Netz");$("#st-ton").textContent=TON[tonOf(G())];}
   if(!dc&&!hat("normal")&&hat("dc")){dc=true;document.getElementById("phone").classList.add("dc");}
   const v=$("#view"); let h;
   if(!hat(G())) h=gesperrt();
+  else if(gesperrtZeit(G())&&!route.startsWith("waehlt-")) h=sperrBild(gesperrtZeit(G()));
   else if(leer(G())) h=`<div class="call"><div class="lab">Akku leer</div><h2 style="font-size:22px">${dc?"Das DC-Handy":"Dein Handy"} ist aus.</h2><div class="due">Steck es ein, um es zu laden.</div><button class="switch" onclick="laden()">Ladekabel anstecken</button></div>`;
   else if(live.anruf&&live.anruf.status==="klingelt"&&(live.anruf.geraet||"normal")===G()) h=eingehend();
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
   else if(route.startsWith("waehlt-")) h=waehlt(route.slice(7));
-  else h=({chats,kontakte:kontakteView,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe,foren,briefkasten,tor,werkzeuge,cloud}[route]||home)();
+  else h=({chats,kontakte:kontakteView,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe,foren,briefkasten,tor,werkzeuge,cloud,einstellungen}[route]||home)();
   v.innerHTML=h;
   document.querySelectorAll("textarea[id]").forEach(t=>{if(drafts[t.id])t.value=drafts[t.id];t.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();t.form.requestSubmit();}});});
   if(actId){const n=document.getElementById(actId);if(n){n.focus();try{n.setSelectionRange(sel,sel)}catch(e){}}}
@@ -404,6 +434,10 @@ async function startLive(){
   db.doc("status/anruf").onSnapshot(s=>{live.anruf=s.exists?s.data():null;render()},fail);
   db.collection("lernjournal").onSnapshot(s=>{live.lj=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
   db.doc("status/akku").onSnapshot(s=>{live.akku=s.exists?s.data():null;render()},fail);
+  db.doc("status/netz").onSnapshot(s=>{live.netz=s.exists?s.data():{};render()},fail);
+  db.doc("status/sperre").onSnapshot(s=>{live.sperre=s.exists?s.data():{};render()},fail);
+  db.doc("status/modus").onSnapshot(s=>{live.modus=s.exists?s.data():{};render()},fail);
+  db.doc("status/daten").onSnapshot(s=>{live.daten=s.exists?s.data():{};render()},fail);
   db.doc("status/besitz").onSnapshot(s=>{live.besitz=s.exists?s.data():{};render()},fail);
   render();
 }
