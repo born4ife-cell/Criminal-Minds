@@ -7,6 +7,7 @@ Spielerlesbar. Grundwelt, Spielregeln und Wissensstand der Figuren zum Start.
 - K08 / F10 «zwei geheime Smartphones pink/marineblau, Linux-Laptop» → ein DC-Handy und ein DC-Laptop (`regie/regie.md` D11c).
 - K14 / F20 Startszene → wird neu festgelegt (siehe `offen/chronik.md`).
 - K18 Wortumfang → `regie/regie.md` D3.
+- «Keine Auswahlmenüs als Standard» (Spielregeln, Rollen) → Ausnahme für Technikszenen: `regie/regie.md` D11b.
 - Alles zur Überwachung von Harley und Joker (K11, K12, F15, F24, F31, B. AARON/GARCIA/HALEY, C. Überwachung) und Akte 13 → ersetzt durch `regie/regie.md` D10b und D10c: Aaron und Garcia überwachen nur Joker (Akte, Kameras), keine Chats; Aaron weiss nichts vom DC-Handy und nichts von Robin; Haley weiss nichts von Joker.
 - F11 / F16 / F17 (Ortung nur bedingt, Karte zeigt Aaron keine Gegenstände) → ersetzt durch `regie/regie.md` D10 und D10b: dauerhafte Ortung beider offizieller Handys, Aaron sieht bei jeder Kartenzahlung Ort und Art des Kaufs.
 - Alle Verweise auf nummerierte Dateien (17/18, 20–25 usw.) und auf Kapitelprotokolle zum Hochladen sind veraltet. Ablauf jetzt nach `CLAUDE.md`.
