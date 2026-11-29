@@ -231,6 +231,7 @@ D11b. HACKING UND TECHNIK
   · Gilt auch ausserhalb von Technikszenen, wenn der Spieler ausdrücklich eine Auswahl wünscht. Sonst bleibt D7 (keine Auswahl am Ende der Antwort).
   · Nur bei echten Weichen, nicht bei jedem Schritt. Ausserhalb von Technikszenen gilt weiter D7.
 - KONSISTENZ: Weil der Spieler die Technik nicht prüfen kann, achtet die Spielleitung besonders darauf, dass Technik in sich stimmig bleibt (dieselben Systeme, Zugänge, Spuren, Namen über Kapitel hinweg). Festgehalten in den Spuren-Notizen.
+- GELÖSCHT IST NICHT WEG (Spielerfestlegung 29.11.2026): Gelöschte oder selbstlöschende Nachrichten sind für normale Augen weg, für Forensik (Garcia, FBI, fähige Hacker) mit Zugriff aufs Gerät oft nicht. Gründliches, bewusstes Löschen durch Kyle hinterlässt viel weniger; das verschlüsselte DC-Handy ist für Aussenstehende kaum zu knacken. Abwägung nach CLAUDE.md, Abschnitt 6b.
 - ZUSAMMENFASSUNGEN von Hacker-Szenen: Ergebnis, Ort, Spuren und Folgen; keine Technik, keine Steigerung (siehe CLAUDE.md, Abschnitt 4).
 
 D11c. ROBIN UND DIE DC-GANG AKTIV SPIELEN
