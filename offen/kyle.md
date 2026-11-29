@@ -8,7 +8,9 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 ## Grunddaten
 - 16 Jahre, Zwillingsbruder von Jack. Eltern Aaron (43, leitet die BAU) und Haley (unterrichtet an der Akademie).
 - Wohnt extern: 1847 Willow Creek Drive, Stafford, Virginia 22554.
-- ADHS (Diagnose mit 7 oder 8). Nimmt an Schultagen morgens Methylphenidat, mag es nicht, lässt es gern weg. Am Wochenende nichts.
+- ADHS (Diagnose mit 7 oder 8). Nimmt an Schultagen morgens Methylphenidat, freiwillig, weil es ihm hilft. Vergisst es aber regelmässig. Am Wochenende nichts.
+- Glaubt nicht an Gott, lehnt die Kirche ab. Einmal den Gottesdienst geschwänzt: einer der schlimmsten Ärger überhaupt, Mom stand ganz auf Dads Seite.
+- Französisch: schlägt jedes Wort nach, hasst es, braucht ewig.
 - Stark in Informatik, Mathematik, Technik, Analytik und Sport. Französisch ist seine grosse Schwäche.
 - Hobbys: Klettern (Team Anti-Gravity), Kung-Fu, Gaming (Counter-Strike und andere Shooter), Programmieren, Skateboard.
 - Kein Auto, kein Führerschein. Fahrrad und mehrere Skateboards.
@@ -24,7 +26,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
   - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle eingeladen, neugierig, schnell misstrauisch, englisch).
 - **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender.
 - **Kein geheimer Laptop.**
-- **Schul-Laptop** und **Gaming-Laptop** (offen im Zimmer).
+- **Schul-Laptop** und **Gaming-PC** (stationär, zwei Bildschirme, im Zimmer). Counter-Strike und andere Shooter, ohne feste Online-Freunde, nur zum Abschalten.
 - **Junior Family Card** (Prepaid, von den Eltern aufgeladen), siehe `offen/aufzeichnungen/konto.md`. Kyle weiss: Dad bekommt bei jeder Zahlung eine Mitteilung, was und wo er gekauft hat. Mom findet das falsch, darüber streiten die Eltern regelmässig.
 
 ## Robin

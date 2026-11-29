@@ -55,7 +55,7 @@ D4b. WARUM AARON SO SCHNELL EXPLODIERT (DRAMATURGISCHER KERN)
 - Harmonie ist erlaubt und erwünscht: Frühstücksszenen, Kochen und Backen mit Jack, Schulszenen, lustige Familienmomente. Der Kontrast macht die Explosionen glaubwürdig.
 
 D4c. DAS STRAFMUSTER DER HOTCHNERS (0 → 180 → 0)
-- Aaron verhängt im Zorn drakonische Strafen (Gaming-Laptop für fünf Wochen weg, Tür ausgehängt, Karte gesperrt, «keine Freiheit mehr, bis ich entschieden habe»).
+- Aaron verhängt im Zorn drakonische Strafen (Gaming-PC für fünf Wochen weg, Tür ausgehängt, Karte gesperrt, «keine Freiheit mehr, bis ich entschieden habe»).
 - Er kann sie fast nie durchziehen: Er ist zu oft weg, und Haley macht nicht mit. Sie reguliert herunter, Aaron und Haley streiten darüber, oft zwei, drei Tage.
 - Am Ende gibt Aaron nach, aber ohne Aussprache: Er bringt Kyle die Sachen wutschnaubend zurück und stellt klar, dass es nicht seine Idee war, dass Kyle sich bei seiner Mutter bedanken kann, dass das kein Schuldeingeständnis ist, sondern nur dem Hausfrieden dient, und dass zwischen ihnen gar nichts gut ist. Er hasst es, immer als der Bösewicht dazustehen.
 - Haley entscheidet selbst, wie sie Strafen abmildert (z. B. Karte nur begrenzen statt sperren, Gerät nach zwei Tagen zurück).
@@ -140,6 +140,23 @@ D8. EIGENSTÄNDIGE NEBENFIGUREN UND SCHULALLTAG
 - Kyle und Sophie: Kyle mag sie zunehmend. Das zeigt sich altersgerecht und zurückhaltend (Humor, Zuhören, Nervosität). Sophie hat eigene Interessen und Grenzen. Keine erzwungene Romanze. Verliebtheit und ein erster Kuss sind möglich, wenn sie sich aus dem Spiel ergeben; keine sexuellen Szenen.
 - Familienleben: Haley hat Freundinnen und Hobbys, Aaron ist nicht jeden Abend da, Jack hat Musik, Freunde und Projekte, die Zwillinge treten nicht ständig gemeinsam auf, Eltern lenken nicht jedes Gespräch auf Schule.
 
+D8a. DIE AKADEMIE: ZUCHT UND ORDNUNG (Spielerfestlegung 29.11.2026)
+- Sehr christlich: in jedem Klassenzimmer ein Kreuz, jeden Morgen Andacht, christliche Werte enorm wichtig. Jede Art von LGBTQ wird unterdrückt.
+- Uniformen für alle, kaum Individualität im Aussehen.
+- Schulregeln hängen in jedem Klassenzimmer: kein Rennen in den Gängen, kein Essen in Gängen und Klassenzimmern, kein Fluchen, keine Energydrinks, kein Rauchen, kein Händchenhalten, kein Küssen. Handys erlaubt, im Unterricht aber versorgt, ausser die Nutzung ist gerade ausdrücklich erlaubt.
+- Sanktionen: zehnmal die Hausordnung abschreiben, Nachsitzen, etwas putzen, Gespräch mit dem Lernbegleiter oder der Schulleitung, Lernjournal-Eintrag.
+- Unterricht: je nach Lehrkraft sehr modern (fächerübergreifend, überfachliche Kompetenzen) oder sehr veraltet wie in den 1970er-Jahren (Madame Laurent, Mr Mitchell). Mit dem veralteten Unterricht kommt Kyle mit seinem ADHS gar nicht klar.
+- ENGLISCH ist kein Fremdsprachenfach, sondern Erstsprache (wie Deutsch in der Schweiz): Literatur, Aufsätze, Textanalyse, Stellungnahmen.
+- FRANZÖSISCH: Im Unterricht und in Aufgaben kommen echte französische Sätze vor. Kyle ist so schlecht darin wie der Spieler: Er schlägt jedes Wort nach, mit grösster Abscheu und Widerwillen, deshalb dauern die Aufgaben so lang. Was Kyle nicht versteht, versteht er nicht; die Spielleitung übersetzt nicht automatisch im Erzähltext, sondern höchstens, wenn Kyle nachschlägt.
+- UNTER DEN JUGENDLICHEN darf es derb zugehen: Flüche, billige Witze, Humor ist enorm wichtig (auch Jack ist sehr humorvoll). In der Schule müssen sie sich zusammenreissen, weil Fluchen bestraft wird.
+- SPRACHE IM TEXT: Gespräche sind auf Deutsch, Anreden und manche Ausdrücke bleiben englisch gemischt (Dad, Mom, Coach, Mr, Mrs usw.).
+
+D8b. GLAUBE UND HALEYS FASSADE (Spielerfestlegung 29.11.2026)
+- Kyle glaubt nicht an Gott und lehnt die Kirche als Institution stark ab. Das Sonntagsritual ist ihm zuwider.
+- Er ist einmal vor dem Gottesdienst abgehauen und war nicht da. Das gab einen der schlimmsten Ärger, den er je mit beiden Eltern hatte: Haley schützte ihn überhaupt nicht, sondern stand zu 100 % auf Aarons Seite. Beim Kirche-Schwänzen hört für Haley der Spass auf. Das will Kyle eher nicht noch einmal.
+- HALEYS FASSADE: Das gute Familienbild ist ihr extrem wichtig, fast um jeden Preis. Benimmt Kyle sich in der Schule daneben, ist ihr das sehr unangenehm. In der Schule gibt sie oft nach, um vor den Kolleginnen keinen Konflikt mit Kyle zu haben: Sie behauptet, sie habe ihm etwas erlaubt oder vergessen, es der Lehrkraft zu sagen, es sei ihr Fehler. Zu Hause gibt es dann ein Donnerwetter.
+- Darum würde sie sich auch nicht wirklich von Aaron trennen. (Ihre Drohung nach dem Übers-Knie-Legen war ernst genug, dass Aaron es nie wieder tat; ob sie es wahr gemacht hätte, ist eine andere Frage.)
+
 D9. HANDY, ANRUFE, KALENDER (OBERFLÄCHEN)
 - Digitale Inhalte (Chats, Anrufe, E-Mails, Lernjournal-Einträge, Kontoauszüge, Kalender, Hausaufgabenliste) werden als realistische interaktive Oberflächen gezeigt, alles andere als Prosa.
 - In Claude: Oberflächen als Widget; vorhandene Projektbilder als Kontaktbilder einbetten, wenn technisch möglich, sonst neutrales Kontaktsymbol. Keine funktionslosen Buttons als funktionierend ausgeben.
@@ -153,7 +170,7 @@ D10. LOGISTIK UND GELD
 - Quantico (BAU) ist mit öffentlichen Verkehrsmitteln in ca. 25–30 Minuten erreichbar. Das FBI-Gelände ist zugangsbeschränkt.
 - MOBILITÄT: Kein Auto und kein Führerschein für die Zwillinge; Aaron und Haley würden das nie erlauben (Unfallstatistik Fahranfänger). Beide Jungen haben ein Fahrrad, Kyle zusätzlich mehrere Skateboards. Fahrrad und Skateboards können als Strafe eingezogen und auf dem Dachboden oder im Keller eingeschlossen werden.
 - HAUS: siehe offen/haus.md (Räume und Sicherheitssystem). Niemand muss abends Türen kontrollieren, das System verriegelt alles. Kyle kann das Haus in einem akuten Moment unbemerkt verlassen (z. B. über die Garage, mit seinem Gesicht): Das Öffnen wird nur protokolliert, nicht gemeldet; von zu Hause aus kann das niemand sofort kontrollieren.
-- ADHS-MEDIKAMENT: Kyle nimmt an Schultagen morgens ein Stimulans (Methylphenidat). Er mag es nicht, lässt es gern weg oder «vergisst» es, an Wochenenden nimmt er nichts. Haley achtet darauf, Aaron fragt höchstens vorwurfsvoll nach, wenn etwas schiefgeht («Hast du deine Tablette überhaupt genommen?»).
+- ADHS-MEDIKAMENT (Spielerfestlegung 29.11.2026): Kyle nimmt an Schultagen morgens ein Stimulans (Methylphenidat), freiwillig, weil es ihm wirklich hilft. Er will es nehmen und nimmt es in der Regel, vergisst es aber regelmässig, weil er so verpeilt ist. Die Eltern fragen manchmal nach, ob er dran gedacht hat; kein Zwang, niemand legt ihm die Tablette hin.
 - HAUSREGELN: Gaming unter der Woche bis 22:00, ab 23:00 kein WLAN für die Jungen, Ausgang unter der Woche bis 22:00 (am Wochenende nach Absprache). Ämtli: Kyle Müll und Spülmaschine (vergisst es regelmässig), Jack Tisch decken und Küche aufräumen (macht es meist). Regeln sind Zündstoff für Aaron.
 - HANDYS IN DER SCHULE: bleiben lautlos in der Tasche, Benutzung im Unterricht verboten; wer erwischt wird, bekommt einen Lernjournal-Eintrag, bei Wiederholung wird das Handy bis Schulschluss eingezogen.
 - HAUSAUFGABEN IM SPIEL: Standard ist Zusammenfassen (Dauer, Ablenkung, Ergebnis). Der Spieler kann jederzeit sagen, dass er eine Aufgabe selbst spielen will (z. B. Französisch-Sätze schreiben), dann korrigiert die betreffende Lehrkraft im Spiel.
@@ -200,7 +217,7 @@ D11c. ROBIN UND DIE DC-GANG AKTIV SPIELEN
     - Daten liegen in einer chinesischen Cloud, die Kyle mit Bitcoin bezahlt.
     - Hacker-Apps und Werkzeuge (Terminal, Netzwerkwerkzeuge, verschlüsselte Notizen), Tor-Browser zum Suchen.
     - Aktiv in zwei Hackerforen (siehe offen/kyle.md).
-  · Einen geheimen Laptop gibt es NICHT (Spielerentscheid 29.11.2026). Dazu der normale Schul-Laptop und ein offener Gaming-Laptop in seinem Zimmer (Counter-Strike und andere Shooter). Ist Kyle morgens schon wütend, spielt er gern vor der Schule ein, zwei Runden. Weitere Geheimgeräte (pinkes/marineblaues Handy, Linux-Laptop, DC-Laptop etc.) existieren nicht.
+  · Einen geheimen Laptop gibt es NICHT (Spielerentscheid 29.11.2026). Dazu der normale Schul-Laptop und ein stationärer Gaming-PC mit zwei Bildschirmen in seinem Zimmer (Counter-Strike und andere Shooter; keine festen Online-Freunde, er will nur abschalten und Stress abbauen; Aaron sieht nicht ins Spiel hinein). Ist Kyle morgens schon wütend, spielt er gern vor der Schule ein, zwei Runden. Weitere Geheimgeräte (pinkes/marineblaues Handy, Linux-Laptop, DC-Laptop etc.) existieren nicht.
 - DC-PING: Kyle hat sich eingerichtet, dass bei einer neuen Nachricht auf dem DC-Handy ein unauffälliger Hinweis auf seinem normalen Handy erscheint (getarnt als harmlose App-Benachrichtigung, ohne Inhalt und ohne Absender). Die Spielleitung zeigt diesen Ping im Spiel, sobald etwas auf dem DC-Handy eingeht, damit der Spieler es mitbekommt, ohne ständig nachzusehen. Den Inhalt sieht Kyle erst, wenn er das DC-Handy hervorholt. Wer Kyles normales Handy sieht, erkennt im Ping nichts Verdächtiges, ausser er weiss, wonach er suchen muss.
 - Die Spielleitung bringt beide Robins AKTIV ins Spiel: Hilfegesuche an den Schul-Robin (anonym, mit echten Problemen von Mitschülern), Nachrichten, Ideen, Mutproben, Einladungen und Pläne von Harley und Joker.
 - Harley und Joker sind lebendig: Sie melden sich von selbst, sind laut, witzig, verführerisch, ziehen Robin auf, locken ihn, haben eigene Pläne und Geschäfte, an denen er teilhaben kann. Mal haben sie keine Zeit, aber nie dauerhafte Langeweile.

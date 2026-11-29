@@ -217,22 +217,8 @@
     {
      "von": "mom",
      "datum": "2018-11-12",
-     "uhrzeit": "07:52",
-     "text": "Tablette?",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-12",
      "uhrzeit": "07:58",
-     "text": "ja",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-12",
-     "uhrzeit": "07:58",
-     "text": "Danke. Und Kung-Fu ist heute um 15:10, nicht 15:20.",
+     "text": "Und denk dran: Kung-Fu ist heute um 15:10, nicht 15:20.",
      "gelesen": true
     },
     {
@@ -789,7 +775,7 @@
      "von": "ich",
      "datum": "2018-10-24",
      "uhrzeit": "23:11",
-     "text": "er hat mir den gaming laptop für 2 wochen weggenommen weil ich 20 min zu spät war",
+     "text": "er hat mir den gaming pc für 2 wochen weggenommen weil ich 20 min zu spät war",
      "gelesen": true
     },
     {
