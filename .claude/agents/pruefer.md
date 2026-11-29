@@ -25,3 +25,9 @@ Antworte **vollständig auf Japanisch** (Spoilerschutz): eine kurze Liste der Wi
 - **Keine Anleitung.** Keine Befehle, kein Code, keine Schritt-für-Schritt-Abläufe, keine konkreten Schwachstellen. Die filmischen Details aus der Szene (fliegende Finger, Code umschreiben, Seite neu laden) gehören in die Szene, nicht in die Zusammenfassung.
 - **Nicht steigern.** Nicht «Cyberangriff», «Attacke», «Datendiebstahl», «Sabotage», wenn es das nicht war. Keine moralische Einordnung.
 - **Spuren genau festhalten**, weil sie Folgen haben können: welches System, wann, was liegt dort jetzt, wer könnte es bemerken.
+
+## Sprache deiner Arbeitstexte (wichtig, Spoilerschutz)
+Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («Ich lese jetzt …»), Überlegungen, Zusammenfassungen deiner Schritte, Rückmeldungen wie «erledigt, ich habe … eingetragen».
+- **Alles davon schreibst du auf Japanisch**, auch wenn es harmlos wirkt.
+- **Deutsch ist nur erlaubt** in Dateien unter `offen/` oder `geheim/wortlaut/`.
+- Deine Schlussantwort ist ebenfalls Japanisch.

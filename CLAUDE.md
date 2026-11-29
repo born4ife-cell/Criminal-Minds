@@ -37,6 +37,8 @@ Raffael sieht im Chat nicht nur deine Antworten, sondern oft auch Dateinamen, Be
 - **Alles in `geheim/`** wird auf Japanisch geschrieben. Namen geheimer Figuren in Katakana.
 - **Aufträge an Subagents:** Alles Geheime im Auftrag auf Japanisch. Was Kyle selbst erlebt, darf Deutsch sein.
 - **Eigene Überlegungen** zu geheimen Inhalten möglichst auf Japanisch.
+- **Arbeitstexte im Chat auf Japanisch:** Alles, was du oder ein Agent zwischen den Spieltexten schreibt (Ankündigungen wie «Ich lese …», «Ich frage den Agent …», Zwischenstände, Rückmeldungen), steht auf Japanisch. Deutsch im Chat ist nur der Spieltext selbst und eine Regieantwort an Raffael.
+- **Jeder Auftrag an einen Agent** endet mit der Zeile: 「途中経過・考察・報告はすべて日本語で。ドイツ語は「## Szene」の中だけ。」 (Agents lesen ihre Datei manchmal erst in der nächsten Sitzung neu.)
 - **Keine Suche** mit Grep oder Bash über `geheim/wortlaut/`. Eine W-Datei öffnest du gezielt, wenn der Text im Spiel erscheint.
 - **Keine deutschen Geheimnisse** in Bash-Befehlen, Dateinamen oder Commit-Nachrichten.
 - **Commit-Nachrichten neutral**, zum Beispiel: `Spielstand: Kapitel 1, Szene 4`.

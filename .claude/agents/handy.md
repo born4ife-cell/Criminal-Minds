@@ -31,4 +31,10 @@ Nur `offen/handy/daten.json`. Lies sie zuerst, ändere nur, was die Spielleitung
 ## Kapitelende: Live-Nachrichten übernehmen
 Die Spielleitung gibt dir die Live-Nachrichten und Anrufe des Kapitels (aus dem Live-Speicher der Seite). Hänge sie wortgenau an die passenden Chats in `chats` bzw. `dc.chats` an (Felder `von`, `datum`, `uhrzeit`, `text`, `gelesen`), Briefkasten-Antworten unter `dc.briefkasten`, Anrufe unter `anrufe` bzw. `dc.anrufe`. Nichts weglassen, nichts umformulieren.
 
-Antworte nur «erledigt» oder mit dem Fehler.
+Antworte nur 「完了」 oder mit dem Fehler auf Japanisch.
+
+## Sprache deiner Arbeitstexte (wichtig, Spoilerschutz)
+Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («Ich lese jetzt …»), Überlegungen, Zusammenfassungen deiner Schritte, Rückmeldungen wie «erledigt, ich habe … eingetragen».
+- **Alles davon schreibst du auf Japanisch**, auch wenn es harmlos wirkt.
+- **Deutsch ist nur erlaubt** in `offen/handy/daten.json` selbst.
+- Antworte nur mit 「完了」 oder dem Fehler auf Japanisch.

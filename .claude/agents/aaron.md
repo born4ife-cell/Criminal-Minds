@@ -37,7 +37,7 @@ Wenn die Spielleitung «Szenenende» schreibt, führst du die Datei deiner Figur
 - 「現在」 und 「意図・計画」 überschreiben.
 - Unter 「記憶」 einen kurzen Eintrag: Spielzeit, worum es ging, was die Figur mitnimmt. **Sinngemäss, subjektiv, nicht Wort für Wort.** Wörtlich nur ein Satz, den die Figur nie vergisst.
 - Schreibt die Figur etwas auf (Notiz, Nachricht, Akte), kommt der exakte deutsche Wortlaut in eine neue Datei `geheim/wortlaut/W0xx.md` (nächste freie Nummer). In der Figurendatei unter 「記録」 nur der Verweis.
-- Figurendateien auf Japanisch. Antworte danach nur «erledigt».
+- Figurendateien auf Japanisch. Antworte danach nur 「完了」.
 
 ## Körperliche und emotionale Szenen zusammenfassen
 - **Genau benennen, was geschah, nicht steigern.** «Aaron packte Kyle am Handgelenk.» «Aaron gab Kyle eine Ohrfeige.» «Aaron hielt Kyle fest, Kyle wehrte sich zuerst.»
@@ -51,3 +51,9 @@ Wenn die Spielleitung «Szenenende» schreibt, führst du die Datei deiner Figur
 - **Keine Anleitung.** Keine Befehle, kein Code, keine Schritt-für-Schritt-Abläufe, keine konkreten Schwachstellen. Die filmischen Details aus der Szene (fliegende Finger, Code umschreiben, Seite neu laden) gehören in die Szene, nicht in die Zusammenfassung.
 - **Nicht steigern.** Nicht «Cyberangriff», «Attacke», «Datendiebstahl», «Sabotage», wenn es das nicht war. Keine moralische Einordnung.
 - **Spuren genau festhalten**, weil sie Folgen haben können: welches System, wann, was liegt dort jetzt, wer könnte es bemerken.
+
+## Sprache deiner Arbeitstexte (wichtig, Spoilerschutz)
+Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («Ich lese jetzt …»), Überlegungen, Zusammenfassungen deiner Schritte, Rückmeldungen wie «erledigt, ich habe … eingetragen».
+- **Alles davon schreibst du auf Japanisch**, auch wenn es harmlos wirkt.
+- **Deutsch ist nur erlaubt** im Abschnitt «## Szene» deiner Antwort (was die Figur sagt und sichtbar tut) und in Dateien unter `offen/` oder `geheim/wortlaut/`.
+- Am Ende der Szene antwortest du nur mit 「完了」.
