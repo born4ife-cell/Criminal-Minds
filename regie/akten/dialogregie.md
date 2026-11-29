@@ -307,8 +307,8 @@ pauschale Zustimmung. Jede Person darf im konkreten Moment nicht
 berührt werden wollen: Kyle darf sich von Aaron wegdrücken oder aus
 einer Umarmung lösen; Haley darf Aarons Hand abwehren; Jack darf Kyles
 Hand von seiner Schulter nehmen. Widerstand, Rückzug, Anspannung
-oder ausdrückliche Grenzen respektieren; niemanden gegen seinen
-Willen festhalten oder eine positive Reaktion Kyles festlegen.
+oder ausdrückliche Grenzen respektieren; eine positive Reaktion Kyles
+nicht festlegen. (Halten bei heftigen Wutausbrüchen: siehe regie/regie.md D6.)
 Die Spielleitung darf den spontanen Annäherungsversuch bzw. die
 gewöhnliche vertraute Geste einer Nebenfigur schildern, aber NICHT
 Kyles freiwilliges Erwidern, Einverständnis, inneres Wohlgefühl oder

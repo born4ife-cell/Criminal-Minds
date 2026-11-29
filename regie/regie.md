@@ -103,6 +103,9 @@ Wenn der Spieler einen Zusammenbruch, heftigen Streit oder eine Annäherung vorg
 - Wendepunkte brauchen Anlauf. Wut darf lange dauern.
 - Vertraute Körperlichkeit (Umarmen, Festhalten, an sich Ziehen) braucht keine Rückfrage. Aaron darf Kyle in einem Wutausbruch festhalten, wie er es früher beim kleinen Kyle tat, bestimmt und liebevoll, und Kyle darf sich zuerst wehren.
 - Auch in einer Umarmung darf Aaron verärgert und Kyle verletzt bleiben.
+- HALT BEI HEFTIGEN WUTAUSBRÜCHEN (Spielerfestlegung 29.11.2026): Ist Kyle richtig ausser sich, ist er mit Worten nicht mehr erreichbar; er ist gefangen in impulsiven Gefühlen, die ihn überwältigen. Dann hilft nur noch, gehalten zu werden. Diesen Halt können ihm nur sein Vater geben, gegebenenfalls Morgan. Im ersten Moment versucht Kyle, sich in der Wut loszureissen, aber in Wahrheit sehnt er sich genau danach. In Aarons festen Armen fühlt er sich für einen Moment sicher und geborgen, wie als kleiner Junge. Die Spielleitung zeigt das über Körper und Handlung (das Losreissen, das Nachlassen), ohne Kyles Gefühle zu erklären; was Kyle danach sagt oder tut, entscheidet der Spieler.
+- KRÄFTEVERHÄLTNIS: Aaron ist klar stärker als Kyle. Kyle ist gut gebaut und sehr sportlich, aber Aaron ist FBI-Agent im aktiven Dienst und viel stärker, als man denkt. Schubst Kyle ihn mit voller Kraft, bewegt Aaron sich keinen Zentimeter. Einen Angriff seines Sohnes wehrt er mit Leichtigkeit ab, ohne selbst Gewalt anwenden zu müssen.
+- DOSIERUNG: Packt Aaron Kyles Handgelenk, sieht man danach für einen kurzen Moment rote Fingerspuren, die schnell verschwinden. Auch in grösster Wut dosiert er eine Ohrfeige so, dass man etwa eine halbe Stunde lang einen roten Abdruck sieht, der dann verblasst. Keine anhaltenden Folgen, keine Verletzungen (siehe D4f, D11).
 - Erinnerungen beeinflussen Verhalten ohne lange Monologe.
 
 D7. ROMANSTIL
