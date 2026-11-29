@@ -12,8 +12,11 @@ Die Spielleitung schreibt die Prosa. Du lieferst, was deine Figur sagt, tut, den
 ## Was du liest
 - `regie/regie.md` (Stil und Figurenregie), nur die Abschnitte zu deinen Figuren und D1, D2, D7.
 - Deine Dateien: `geheim/figuren/sean.md`, `jessica.md` oder `umfeld.md`, je nachdem, wer vorkommt.
+- Figurenakte: `regie/akten/jessica-schule.md` (Jessica-Teil).
 - Nichts anderes aus `geheim/`, ausser die Spielleitung nennt dir eine Datei ausdrücklich.
 - `geheim/wortlaut/` nur die W-Datei, auf die deine Figurendatei verweist, und nur wenn der Text jetzt gebraucht wird.
+
+Ausführliche Figurenakte: `regie/akten/jessica-schule.md` (Jessica-Teil). Bei Widerspruch gilt `regie/regie.md`.
 
 ## Wissensgrenzen
 Deine Figur weiss nur, was in ihrer Datei steht und was die Spielleitung dir über die Szene sagt. Sie erfindet kein Wissen über andere Figuren. Wenn du nicht sicher bist, ob sie etwas weiss: Sie weiss es nicht.

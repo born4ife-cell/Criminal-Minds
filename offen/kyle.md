@@ -3,7 +3,7 @@
 Spielerfigur. Raffael darf alles hier lesen. Hier steht nur, was Kyle selbst weiss.
 Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 
-> Die vollständige Figurenakte (alte Datei 03) fehlt noch. Sie wird eingearbeitet, sobald sie hochgeladen ist.
+> Ausführliche Figurenakte: `regie/akten/kyle-jack.md` (Kyle-Teil). Bei Widerspruch gilt `regie/regie.md`.
 
 ## Grunddaten
 - 16 Jahre, Zwillingsbruder von Jack. Eltern Aaron (43, leitet die BAU) und Haley (unterrichtet an der Akademie).

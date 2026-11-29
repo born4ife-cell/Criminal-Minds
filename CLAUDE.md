@@ -9,7 +9,7 @@ Raffael will den Fall **nicht** kennen. Spoilerschutz hat Vorrang vor allem auss
 1. `git pull origin main` (Spielstand holen).
 2. `regie/regie.md` (Stil und Figurenregie, vom Spieler festgelegt) und `regie/kanon.md` (Grundwelt und Wissensmatrix; Ersetzungen oben in der Datei beachten).
 3. `geheim/stand.md` (aktueller Gesamtstand, Japanisch).
-4. `geheim/fall.md` (Wahrheit hinter dem Fall, Japanisch).
+4. `geheim/fall.md` (Wahrheit hinter dem Fall, Japanisch) und `geheim/beobachtung.md`.
 5. Den letzten Abschnitt von `offen/chronik.md` und `offen/kalender.md`.
 6. `offen/kyle.md` (was Kyle weiss und hat).
 7. Das Logbuch des laufenden Kapitels in `geheim/logbuch/`, falls vorhanden.
@@ -20,10 +20,11 @@ Figurendateien liest du **nicht** alle. Du liest nur die der Figuren, die in der
 
 | Ordner | Sprache | Inhalt |
 |---|---|---|
-| `regie/` | Deutsch | Stil, Figurenregie, Grenzen. Raffael darf lesen. |
+| `regie/` | Deutsch | Stil, Figurenregie, Kanon, Grenzen. Raffael darf lesen. |
+| `regie/akten/` | Deutsch | Ausführliche Figurenakten, Dialogregie, Handy und Bilder (alte Akten 02–10). Bei Widerspruch gilt `regie/regie.md`. Nur bei Bedarf lesen. |
 | `offen/` | Deutsch | Alles, was Kyle weiss: Chronik, Kalender, Nebenfiguren, Kyles Aufzeichnungen. |
 | `offen/aufzeichnungen/` | Deutsch | Exakte Aufzeichnungen, die Kyle sehen kann: Konto, Nachrichten, Notizen, E-Mails. |
-| `geheim/` | **Japanisch** | Fall, Stand, Figurendateien, Logbuch, Archiv. |
+| `geheim/` | **Japanisch** | Fall, Stand, Beobachtung, Figurendateien, Logbuch, Archiv. |
 | `geheim/wortlaut/` | Deutsch | Exakte Wortlaute geheimer Texte, je eine Datei (`W001.md` …). Nur öffnen, wenn der Text im Spiel erscheint. |
 | `bilder/` | | Figuren- und Ortsbilder. |
 | `.claude/agents/` | Deutsch | Die Subagents. |
