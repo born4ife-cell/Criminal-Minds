@@ -144,5 +144,5 @@ Di 13.11., Sport, Mr Henderson: «Heute 5 Minuten zu spät. Dritte Verspätung d
 Di 13.11., Physik, Mr Sullivan: «Sehr gute Weiterentwicklung der MotorLab-Auswertung mit Sophie. Präzise, kreativ, ausgezeichnete Zusammenarbeit.»
 Di 13.11., Französisch, Madame Laurent: «Verweigerte die Dialogübung mit Ulrich Weber. Respektloser Ton gegenüber der Lehrperson. Arbeitshaltung ungenügend.»
 Di 13.11., Klettern, Coach Reyes: «Als Einziger im Team die violette Route (6C+) geschafft. Starke Problemlösung, hat Natalie bei der Routenplanung geholfen.»
-Di 13.11., 19:12, Mitteilung Mr Bennett an beide Eltern: Einladung Informatik-Förderprogramm (E-Mail, siehe offen/chronik.md).
+Di 13.11., 19:12, Mitteilung Mr Bennett an beide Eltern: Einladung Informatik-Förderprogramm (E-Mail an die Eltern; Haley hat Kyle beim Abendessen davon erzählt).
 Lesebestätigungen: Haley alle gelesen. Aaron: Laurent, Henderson, Mitchell gelesen (unterwegs); Sullivan und Reyes ungelesen.

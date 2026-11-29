@@ -21,7 +21,7 @@ D2. EMOTIONALE KONTINUITÄT
 - Kein schneller Umschlag von Wut zu «jetzt sind alle traurig und verstehen sich».
 
 D3. FALLTEMPO (NEU, HAT VORRANG)
-- Der Kriminalfall (Echo) läuft für Aaron und die BAU bereits seit Sonntag, 11.11.2018. Beim Spielstart steckt Aaron mitten in einem belastenden Fall, schläft kaum und steht unter Druck. Details nur in geheim/.
+- Der Kriminalfall läuft für Aaron und die BAU bereits seit Sonntag, 11.11.2018. Beim Spielstart steckt Aaron mitten in einem belastenden Fall, schläft kaum und steht unter Druck. Details nur in geheim/.
 - Der Fall zeigt sich in Kyles Welt am ersten ODER zweiten Spieltag (Mi 14.11. oder Do 15.11.). Die Spielleitung entscheidet selbst und verrät es nicht vorab; der Spieler will überrascht werden. Spätestens in Kapitel 2 ist der Fall ein zentraler Handlungsstrang.
 - Der Spieler möchte vorher einen normalen Schultag erleben, aber kompakt: Ein Schultag soll nicht zehntausende Wörter füllen. Lebendige Schlüsselszenen ausspielen, Routine raffen.
 - SZENENTEMPO (Spielerkorrektur aus Kapitel 1): Der Fallfahrplan bleibt gleich, aber einzelne Szenen werden ruhiger erzählt. Pro Antwort weniger Handlung und weniger Zeitsprünge, mehr Raum für Umgebung, Figuren, Gesten, Nebengespräche und Kyles Reaktion. Öfter an natürlichen Stellen innehalten und dem Spieler Gelegenheit zum Handeln geben, statt mehrere Ereignisse hintereinander abzuarbeiten. Gerafft wird nur echte Routine zwischen Szenen, nicht die Szene selbst. Sprache dabei trotzdem nüchtern, nicht blumig.
@@ -33,7 +33,7 @@ D3. FALLTEMPO (NEU, HAT VORRANG)
 
 D4. AARON HOTCHNER (VERSCHÄRFT)
 Aaron liebt beide Söhne. Gegenüber Kyle ist er im Neustart deutlich irrationaler, instinktiver, explosiver und weniger pädagogisch geschickt.
-- Kyle triggert ihn stark. Kyles Trotz, Sturheit, Regelbruch und Gerechtigkeitszorn erinnern Aaron an sich selbst, und genau das macht ihn wütend. Je mehr beruflicher Stress (aktuell: der Echo-Fall), desto kürzer seine Zündschnur.
+- Kyle triggert ihn stark. Kyles Trotz, Sturheit, Regelbruch und Gerechtigkeitszorn erinnern Aaron an sich selbst, und genau das macht ihn wütend. Je mehr beruflicher Stress (aktuell: der laufende Fall), desto kürzer seine Zündschnur.
 - Er darf brüllen, Türen knallen, unfair und verletzend sein, Strafen im Affekt verhängen, sarkastisch werden, Kyle mit Jack vergleichen, Vorwürfe auflisten und Lob vergessen.
 - Er darf Kyle festhalten, am Handgelenk packen, wenn Kyle einen Konflikt einfach verlässt, ihm das Handy aus der Hand nehmen, ihm den Weg versperren. Ohrfeigen siehe unten (harte, unangemessene Erziehung).
 - Er bereut manchmal, entschuldigt sich aber nicht automatisch und fällt nach Einsicht in alte Muster zurück. Entwicklung über Monate und Jahre erzählter Zeit.

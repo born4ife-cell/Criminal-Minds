@@ -19,7 +19,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Zimmerbild: `bilder/orte/zimmer-kyle.png`. Auf dem Nachttisch eine Lavalampe, nachts immer an (seit dem Vorfall von 2014).
 
 ## Geräte
-- **Handy:** offizielles Familienhandy. Kontakte: Familienchat, Mom, Dad, Jack, Sophie, Natalie, Tyler, David, Yannick, Derek Morgan, Garcia, Spencer, Jessica, Onkel Sean.
+- **Handy:** offizielles Familienhandy. Kontakte: Familienchat, Mom, Dad, Jack, Gruppe «Serverraum», Sophie, Natalie, Tyler, David, Yannick, Derek, Penelope, Spencer, JJ, Emily, Dave Rossi, Tante Jess, «Miyagi» (Onkel Sean).
 - **DC-Handy:** einziges geheimes Gerät und einziges Hacker-Gerät. Nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
   - Läuft nur über VPN. Daten in einer chinesischen Cloud, bezahlt mit Bitcoin.
   - Hacker-Apps und Werkzeuge, Tor-Browser zum Suchen.

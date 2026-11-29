@@ -50,7 +50,7 @@ KEINE bestehenden Strafen zu Spielbeginn (kein Hausarrest). Aaron kann im Spiel 
 ====================================================================
 4. GERÄTE UND KONTAKTE ZU SPIELBEGINN
 ====================================================================
-- Offizielles Familienhandy: Familienchat, Mom, Dad, Jack, Freunde (Sophie, Natalie, Tyler, David, Yannick), Derek Morgan, Garcia, Spencer, Jessica, Onkel Sean.
+- Offizielles Familienhandy: Familienchat, Mom, Dad, Jack, Gruppe «Serverraum», Sophie, Natalie, Tyler, David, Yannick, Derek (Morgan), Penelope (Garcia), Spencer (Reid), JJ, Emily (Prentiss), Dave Rossi, Tante Jess, Onkel Sean (gespeichert als «Miyagi»).
 - DC-Handy (geheim, nur Robin): Harley, Joker, weitere Gangmitglieder, Hacker-Kontakte aus Foren. Letzter Kontakt mit der Gang: einige Tage her, nicht ausgespielt.
 - Kein geheimer Laptop. Alles Geheime läuft über das DC-Handy (VPN, chinesische Cloud, mit Bitcoin bezahlt, Hacker-Apps, Tor-Browser, zwei Foren). Dazu der normale Schul-Laptop und der Gaming-PC mit zwei Bildschirmen (Counter-Strike u. a.). Weitere Geheimgeräte existieren nicht.
 - DC-Ping: Neue Nachrichten auf dem DC-Handy lösen einen getarnten, inhaltslosen Hinweis auf dem normalen Handy aus (Details in regie/regie.md, D11c).
