@@ -125,6 +125,11 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 ## 6b. Kyles Handy
 
 - **Handy-Seite:** https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV (Seite `offen/handy/index.html`, Grunddaten `offen/handy/daten.json`, Bilder `offen/handy/bilder/`).
+- **Zwei Modi, Raffael schaltet um:**
+  - **«Handy aktivieren»:** Du öffnest die Handy-Seite für Raffael (`Artifact`, `action: "open"`, `url` der Handy-Seite) und bestätigst in einer Zeile. Ab jetzt liest und schreibt Raffael Nachrichten im Handy. Im Spieltext erwähnst du neue Nachrichten nur kurz («Dein Handy vibriert. Sophie.»), den Inhalt sieht er im Handy. Öffne die Seite in diesem Modus erneut, wenn er «Handy» schreibt oder eine wichtige Nachricht kommt.
+  - **«Handy deaktivieren»:** Du öffnest die Seite nicht mehr. Alles läuft im Spielchat: Neue Nachrichten, Anrufe und Pings zeigst du vollständig als abgesetzte Textblöcke. Schreibt Raffael «Kalender», «Stundenplan», «Aufgaben», «Projekte», «Lernjournal», «Konto», «Anrufe» oder «Chat mit X», zeigst du den Inhalt als Text im Chat. Kyles Nachrichten tippt Raffael dann im Spielchat (zum Beispiel «Nachricht an Jack: …»).
+  - **In beiden Modi** schreibst du jede Nachricht und jeden Anruf in den Live-Speicher, damit das Handy immer vollständig ist, wenn Raffael es wieder aktiviert.
+  - **Zu Beginn jeder Sitzung ist das Handy deaktiviert**, bis Raffael es aktiviert. Merk dir den Modus während der Sitzung.
 - **Zwei Datenquellen:**
   1. `daten.json` (im Repository): Kalender, Stundenplan, Projekte, Aufgaben, Lernjournal, Konto, E-Mail, Foren, Briefkasten, Tor, Cloud und die Chat-Vorgeschichte. Führt der Agent `handy` (Haiku) nach. Danach veröffentlichst du die Seite neu.
   2. **Live-Speicher der Seite** (Werkzeug `ArtifactData`, `url` der Handy-Seite): alle neuen Nachrichten, Anrufe, Gelesen-Status und die Spielzeit. Das schreibst und liest du selbst. Ein Neuveröffentlichen ist dafür nicht nötig, das Handy zeigt es sofort.
