@@ -26,7 +26,8 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 ## Versprechen und Abmachungen
 
-- **Mit Jack (Mi 14.11.):** Maya bleibt draussen. Kyle lügt Dad nicht mehr an. Den Namen gibt Jack selbst, wenn nötig.
+- **Mit Jack (Mi 14.11., 16:11):** Jack sagt Dad nicht sofort, was Kyle ihm anvertraut. Bedingungen: Ist jemand in Gefahr, schweigt er nicht, sagt es Kyle aber vorher ins Gesicht. Fragt Dad ihn direkt, lügt er nicht.
+- **Mit Jack (Mi 14.11., morgens):** Maya bleibt draussen. Kyle lügt Dad nicht mehr an. Den Namen gibt Jack selbst, wenn nötig.
 - **Dads Regeln seit Di 13.11.:** Keiner geht allein irgendwohin, Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00. Kyle hält sich komplett aus dem Fall raus.
 - **Mom:** Im Auto (Mi 07:25) will sie «ganz» hören, worum es ging.
 - **Harley und Joker:** Kyle hat für Freitag, 16.11., ca. 21:30, zugesagt («bin dabei, was immer ihr geplant habt»). Den Ort schickt Harley am Freitagnachmittag.
