@@ -357,12 +357,14 @@ async function laden(){
   try{await DB.doc("status/akku").set(neu);live.warn=!a.laedt?"Angesteckt. Schreib im Spielchat kurz, wo du das Handy lädst.":"Ladekabel ab.";}catch(e){live.warn="Das hat nicht geklappt.";}
   render();
 }
-const hat=g=>{const b=live.besitz&&live.besitz[g];return !(b&&b.kyle===false)};
+const hat=g=>{const b=live.besitz&&live.besitz[g];return !(b&&(b.kyle===false||b.zugriff===false))};
 function gesperrt(){
   const g=G(), b=(live.besitz&&live.besitz[g])||{}, other=g==="dc"?"normal":"dc";
   const wer=b.bei?esc(b.bei):"jemand anderes";
-  const txt=g==="dc"?`Das DC-Handy ist gerade nicht bei dir.${b.bei?` (${wer})`:""}`:`Dein Handy hat gerade ${wer}.`;
-  return `<div class="call"><div class="lab">Kein Zugriff</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}
+  const name=g==="dc"?"Das DC-Handy":"Dein Handy";
+  const txt=b.kyle!==false&&b.zugriff===false?`${name} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:(g==="dc"?`Das DC-Handy ist gerade nicht bei dir.${b.bei?` (${wer})`:""}`:`Dein Handy hat gerade ${wer}.`);
+  const tip=b.kyle!==false&&b.zugriff===false?`<div class="hint">Wenn Kyle es hervorholt, schreib es im Spielchat.</div>`:"";
+  return `<div class="call"><div class="lab">Kein Zugriff</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}${tip}
   ${hat(other)?`<button class="switch" onclick="toggleDc()">${other==="dc"?"DC-Handy hervorholen":"Zum normalen Handy"}</button>`:""}</div>`;
 }
 function toggleDc(){dc=!dc;document.getElementById("phone").classList.toggle("dc",dc);go("")}
