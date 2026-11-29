@@ -1494,7 +1494,7 @@
  ],
  "konto": {
   "karte": "Junior Family Card ••• 4417",
-  "stand": 58.77,
+  "stand": 51.87,
   "buchungen": [
    {
     "datum": "2018-11-01",
@@ -1579,6 +1579,12 @@
     "uhrzeit": "07:51",
     "ort": "Cafeteria Akademie (Blaubeermuffin)",
     "betrag": -2.4
+   },
+   {
+    "datum": "2018-11-14",
+    "uhrzeit": "12:29",
+    "ort": "Mensa Akademie",
+    "betrag": -6.9
    }
   ]
  },
