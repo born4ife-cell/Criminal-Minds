@@ -269,7 +269,7 @@
      "datum": "2018-11-14",
      "uhrzeit": "16:34",
      "text": "Dad hat mich angerufen. Ich weiss, dass du das nicht gesagt und nicht geschrieben hast. Ich sitz bis sechs in der Konferenz, Dad holt euch. Wir reden heute Abend, alle zusammen. Hab dich lieb.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "ich",
@@ -283,7 +283,7 @@
      "datum": "2018-11-14",
      "uhrzeit": "16:41",
      "text": "Er denkt das nicht, Schatz. Er hat mir selbst gesagt, dass du's nicht warst. Und sie heisst Madame Laurent, auch wenn du wütend bist. Bis heute Abend. ❤️",
-     "gelesen": false
+     "gelesen": true
     }
    ]
   },
@@ -344,27 +344,20 @@
      "datum": "2018-11-13",
      "uhrzeit": "22:35",
      "text": "Ich rede nicht über laufende Ermittlungen. Das weisst du.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "dad",
      "datum": "2018-11-13",
      "uhrzeit": "22:35",
      "text": "Wer kennt sie? Vollständiger Name, und woher.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "dad",
      "datum": "2018-11-13",
      "uhrzeit": "22:36",
      "text": "Bis auf Weiteres geht keiner von euch allein irgendwohin. Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00.",
-     "gelesen": false
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:37",
-     "text": "Wenn du nicht über deine Fälle redest, kann ich ja auch nicht mit dir über deine Fälle reden, über die du nicht mit mir redest. Ich kenne keinen, der jemanden kennt. Handyzeit ist vorbei, ist nach 22 Uhr. Bis irgendwann.",
      "gelesen": true
     },
     {
@@ -372,7 +365,14 @@
      "datum": "2018-11-13",
      "uhrzeit": "22:36",
      "text": "Und Kyle: Du spielst nicht Detektiv. Nicht im Internet, nicht in der Schule, nirgends.",
-     "gelesen": false
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-13",
+     "uhrzeit": "22:37",
+     "text": "Wenn du nicht über deine Fälle redest, kann ich ja auch nicht mit dir über deine Fälle reden, über die du nicht mit mir redest. Ich kenne keinen, der jemanden kennt. Handyzeit ist vorbei, ist nach 22 Uhr. Bis irgendwann.",
+     "gelesen": true
     }
    ]
   },
@@ -510,28 +510,28 @@
      "datum": "2018-11-13",
      "uhrzeit": "19:55",
      "text": "Ich hab Bauchweh vom Internatsessen. Wenn ich sterbe, kriegt Kyle meine Schokomilch-Schulden.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "david",
      "datum": "2018-11-13",
      "uhrzeit": "20:02",
      "text": "Du hast keine Schulden. Du hast ein Geschäftsmodell.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "sophie",
      "datum": "2018-11-13",
      "uhrzeit": "21:15",
-     "text": "Kyle, ich hab die Daten von Messreihe 2 in den Ordner gelegt. Bei 40 % Last springen die Werte komisch.",
-     "gelesen": false
+     "text": "Kyle, ich hab die Daten von Messreihe 1 in den Ordner gelegt. Bei 40 % Last springen die Werte komisch.",
+     "gelesen": true
     },
     {
      "von": "yannick",
      "datum": "2018-11-13",
      "uhrzeit": "21:17",
      "text": "Komisch wie? Periodisch? Ich kann mir das morgen anschauen, ich liebe komische Werte.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "ich",
@@ -545,14 +545,14 @@
      "datum": "2018-11-13",
      "uhrzeit": "22:44",
      "text": "F. Halt durch, Soldat. Wir sprechen an der Andacht.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "yannick",
      "datum": "2018-11-13",
      "uhrzeit": "22:47",
      "text": "Was hast du angestellt? Und nein, das ist kein Grund, dass wir den Tabs-gegen-Leerzeichen-Streit vertagen. Leerzeichen.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "ich",
@@ -566,14 +566,14 @@
      "datum": "2018-11-14",
      "uhrzeit": "07:47",
      "text": "Es gibt keine Idee, die Tabs rechtfertigt.",
-     "gelesen": false
+     "gelesen": true
     },
     {
      "von": "david",
      "datum": "2018-11-14",
      "uhrzeit": "07:47",
      "text": "👀 Ich steh neben Tyler. Er hat Schokomilch. Vor der Andacht. Wir werden alle sterben.",
-     "gelesen": false
+     "gelesen": true
     }
    ]
   },
@@ -876,43 +876,7 @@
   },
   {
    "mit": "sean",
-   "nachrichten": [
-    {
-     "von": "ich",
-     "datum": "2018-10-24",
-     "uhrzeit": "23:11",
-     "text": "Er hat mir den Gaming-PC für zwei Wochen weggenommen, weil ich 20 Minuten zu spät war.",
-     "gelesen": true
-    },
-    {
-     "von": "sean",
-     "datum": "2018-10-24",
-     "uhrzeit": "23:15",
-     "text": "20 Minuten. Zwanzig. Weisst du, was Opa gemacht hätte? Nein, lassen wir das. Aber das ist genau sein Ding. Kontrolle. Er kann nicht anders.",
-     "gelesen": true
-    },
-    {
-     "von": "sean",
-     "datum": "2018-10-24",
-     "uhrzeit": "23:16",
-     "text": "Hat deine Mom ihn wieder runtergeholt?",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-10-24",
-     "uhrzeit": "23:20",
-     "text": "Nach zwei Tagen.",
-     "gelesen": true
-    },
-    {
-     "von": "sean",
-     "datum": "2018-10-24",
-     "uhrzeit": "23:21",
-     "text": "Natürlich. Die Frau ist eine Heilige. Thanksgiving bin ich wahrscheinlich da. Dann reden wir. ✌️",
-     "gelesen": true
-    }
-   ]
+   "nachrichten": []
   }
  ],
  "mails": [],
@@ -1933,21 +1897,21 @@
       "datum": "2018-11-13",
       "uhrzeit": "23:31",
       "text": "Na sieh mal einer an, wer da nicht schlafen kann. Mein Mister J hat mir geflüstert, unser kleiner gefallener Vogel langweilt sich zu Tode. Das geht ja gar nicht.",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "harley",
       "datum": "2018-11-13",
       "uhrzeit": "23:32",
       "text": "Freitag. Abends. Du, wir, ein Ort, an dem seit Jahren niemand mehr das Licht angemacht hat. Halb zehn, ungefähr. Wo genau, kriegst du Freitagnachmittag. Vorher nicht, also frag gar nicht erst, Süsser.",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "harley",
       "datum": "2018-11-13",
       "uhrzeit": "23:34",
       "text": "Und « was immer ihr geplant habt », hm? Ich hab's gehört. Ich nehm dich beim Wort, Robin. Zieh Schuhe an, mit denen du klettern kannst, und bring den Mut mit, den du Mister J am Wasserturm geklaut hast. Und jetzt ab ins Bett, bevor der Herr Anwalt dich erwischt.",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "ich",
@@ -1961,7 +1925,7 @@
       "datum": "2018-11-13",
       "uhrzeit": "23:36",
       "text": "Dopamin bekommst du, Vögelchen. Eimerweise. Schlaf schön. 💋",
-      "gelesen": false
+      "gelesen": true
      }
     ]
    },
@@ -2008,28 +1972,28 @@
       "datum": "2018-11-13",
       "uhrzeit": "22:58",
       "text": "Robin. Kurz vor elf an einem Dienstag, und du willst Action. Ich bin stolz auf dich, Kleiner. Weiss der Herr Anwalt, dass sein Sohn nachts so redet?",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "joker",
       "datum": "2018-11-13",
       "uhrzeit": "22:59",
       "text": "Heute und morgen geht bei uns nicht. Geschäftliches, Harley hat's dir ja geschrieben. Langweiliger Kram, viel Rumsitzen, Leute, die ich nicht leiden kann.",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "joker",
       "datum": "2018-11-13",
       "uhrzeit": "23:01",
       "text": "Aber halt dir den Freitag frei. Mehr sag ich nicht, sonst reisst mir die Chefin den Kopf ab.",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "joker",
       "datum": "2018-11-13",
       "uhrzeit": "23:01",
       "text": "Und trainier inzwischen. Zwei Sekunden am Wasserturm, das war kein Vorsprung, das war Glück. Ich will meine Revanche.",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "ich",
@@ -2043,7 +2007,7 @@
       "datum": "2018-11-13",
       "uhrzeit": "23:04",
       "text": "« Was immer ihr geplant habt. » Robin, sowas sagt man nicht zu Leuten wie uns, das schreiben wir uns auf. Gefällt mir trotzdem. Der Alte soll ruhig weiter Akten lesen. Gute Nacht, gefallener Vogel. Freitag gehört dir.",
-      "gelesen": false
+      "gelesen": true
      }
     ]
    },
@@ -2172,14 +2136,14 @@
       "datum": "2018-11-14",
       "uhrzeit": "14:52",
       "text": "no school names. never are. listings say region + type + grades. \"VA/MD, private, K-12, ~40 families\" kind of thing. whoever builds those knows a name drops the price and raises the heat.\n\nthe \"one school, specific families\" thing nullbyte mentioned — heard it twice, can't vouch for either. could be noise.\n\nnow my turn. \"my own stuff\" from a kid who says K-12 private. so you're a student. or someone close to one. which school, and why do you think it's yours? you don't have to answer. but if you want me to look, i need more than a state.",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "m0rrigan",
       "datum": "2018-11-14",
       "uhrzeit": "14:53",
       "text": "and r0b1n — if this is about one person, say so. that changes what i'd ask around for.",
-      "gelesen": false
+      "gelesen": true
      },
      {
       "von": "ich",
@@ -2270,6 +2234,30 @@
     "Nachrichten-Spiegel (.onion)"
    ],
    "verlauf": [
+    {
+     "datum": "13.11., 23:38",
+     "titel": "Pastebin-Spiegel: Liste Bundesbehörde 2016"
+    },
+    {
+     "datum": "13.11., 23:32",
+     "titel": "Suche: Aaron Hotchner BAU"
+    },
+    {
+     "datum": "13.11., 23:20",
+     "titel": "Suche: CampusLog / K-12 records Virginia"
+    },
+    {
+     "datum": "13.11., 23:08",
+     "titel": "CampusLog Login (Akademie)"
+    },
+    {
+     "datum": "13.11., 23:06",
+     "titel": "relay//null: who is selling 'student data' and to whom"
+    },
+    {
+     "datum": "13.11., 22:58",
+     "titel": "Suche: Madison Keen Alexandria"
+    },
     {
      "datum": "13.11., 21:20",
      "titel": "relay//null: campus networks are a joke"
@@ -2555,8 +2543,8 @@
    "name": "MotorLab",
    "fach": "Physik · Mr Sullivan",
    "mit": "Sophie",
-   "stand": "Messsoftware für Motorwirkungsgrad. Sophie baut und misst, Kyle programmiert die Auswertung. Messreihe 2 läuft.",
-   "naechstes": "Messreihe 2 auswerten · fällig Di 20.11., 10:50"
+   "stand": "Messreihe 2 am 14.11. am neuen Motor vollständig aufgenommen (Drehzahl per Zeitlupenvideo). Auswertung offen.",
+   "naechstes": "Auswertung Messreihe 2 bis Di 20.11., 10:50"
   },
   {
    "name": "Gentrifizierung",
