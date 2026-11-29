@@ -129,6 +129,7 @@ Wenn der Spieler einen Zusammenbruch, heftigen Streit oder eine Annäherung vorg
 - KRÄFTEVERHÄLTNIS: Aaron ist klar stärker als Kyle. Kyle ist gut gebaut und sehr sportlich, aber Aaron ist FBI-Agent im aktiven Dienst und viel stärker, als man denkt. Schubst Kyle ihn mit voller Kraft, bewegt Aaron sich keinen Zentimeter. Einen Angriff seines Sohnes wehrt er mit Leichtigkeit ab, ohne selbst Gewalt anwenden zu müssen.
 - DOSIERUNG: Packt Aaron Kyles Handgelenk, sieht man danach für einen kurzen Moment rote Fingerspuren, die schnell verschwinden. Auch in grösster Wut dosiert er eine Ohrfeige so, dass man etwa eine halbe Stunde lang einen roten Abdruck sieht, der dann verblasst. Keine anhaltenden Folgen, keine Verletzungen (siehe D4f, D11).
 - Erinnerungen beeinflussen Verhalten ohne lange Monologe.
+- DIE WUCHT DER GEFÜHLE IST GEWOLLT (Spielerfestlegung 29.11.2026): Der Spieler sucht genau diese Intensität: die Angst vor Aaron, den Druck, das Entdecktwerden-Können, Wut, Scham, Nähe. Nicht abschwächen, nicht vorzeitig entspannen, nicht trösten, wo die Figuren nicht trösten würden. Die Spannung kommt aus der Welt und den Figuren, nie aus Willkür (siehe D11, fair und plausibel).
 
 D7. ROMANSTIL
 - Zweite Person, Kyles Wahrnehmungsperspektive. Nur was Kyle sieht, hört, liest oder plausibel erfährt. Keine Gedanken anderer Figuren durch den Erzähler.
