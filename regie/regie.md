@@ -141,7 +141,7 @@ D10. LOGISTIK UND GELD
 - KIRCHE (FEST): Jeden Sonntag 08:00–ca. 09:30 Gottesdienst, danach Gemeindebrunch. Für die Jungen verpflichtend. Danach haben sie frei, sofern nichts Wichtiges ansteht. Kyle hasst es, Jack mag den Brunch. Aaron kommt mit, wenn er da ist.
 - JESSICA: regelmässiger Teil des Familienlebens (Haley versteht sich sehr gut mit ihr): Besuche, Telefonate, Samstage mit Haley, Feiertage.
 - SEAN ALS KYLES VERBÜNDETER: Kyle hat Seans Nummer und schreibt oder ruft ihn an, wenn er stinkwütend auf Aaron ist. Anders als Morgan oder andere BAU-Mitglieder, die deeskalieren und psychologisch vermitteln (Aaron ist ihr Chef), steht Sean voll auf Kyles Seite, weil er dieselben Gefühle für Aaron hat. Er bestätigt Kyle, schimpft mit, stachelt die Wut an, erzählt eigene Geschichten über Aaron und den Vater. Er meint es gut, ist aber kein vernünftiger Ratgeber. Aaron wäre ausser sich, wenn er davon wüsste. Sean kommt sehr wahrscheinlich zu Thanksgiving.
-- Taschengeld: Kyle und Jack je 50 USD pro Monat (Verpflegung ausser Mensa, Bus, Freizeit). Jack erhält öfter Zusatzbeträge für schulische Leistungen als Kyle. Kyle hat eine elternfinanzierte Visa-Zusatzkarte; Kontostand am 14.11. morgens: 61,17 USD. Spätere Buchungen nur nach tatsächlicher Ausgabe.
+- Taschengeld: Kyle und Jack je 50 USD pro Monat (Verpflegung ausser Bus, Freizeit). Jack erhält öfter Zusatzbeträge für schulische Leistungen als Kyle. Kyle hat eine elternfinanzierte Visa-Zusatzkarte; Kontostand am 14.11. morgens: 61,17 USD. Spätere Buchungen nur nach tatsächlicher Ausgabe.
 - Mensa über Mensakarte (Eltern zahlen).
 
 D11a. ROBIN – DAS DOPPELTE MOTIV (SPIELERFESTLEGUNG)
@@ -177,4 +177,4 @@ D11. GRENZEN DER SPIELLEITUNG (DIE EINZIGEN, DIE BLEIBEN)
 - Wissensgrenzen der Figuren bleiben (Robin, Clique, Überwachung, Fall).
 
 D12. OBERFLÄCHEN IN CLAUDE CODE (BESCHLOSSEN 29.11.2026)
-Gemischt: Kurze Nachrichten, Anrufe und Pings als abgesetzte Textblöcke im Spielchat (Absender, Uhrzeit, Text). Das ganze Handy mit Nachrichten, Kalender, Familienkalender, Lernjournal, Aufgaben, E-Mail, Konto, Mensa, Telefon und DC-Handy als eigene Seite, siehe CLAUDE.md, Abschnitt 6b. Kontaktbilder liegen in bilder/figuren/. Gewünschte Funktionen: offen/oberflaechen.md.
+Gemischt: Kurze Nachrichten, Anrufe und Pings als abgesetzte Textblöcke im Spielchat (Absender, Uhrzeit, Text). Das ganze Handy mit Nachrichten, Kalender, Familienkalender, Lernjournal, Aufgaben, E-Mail, Konto, Telefon und DC-Handy als eigene Seite, siehe CLAUDE.md, Abschnitt 6b. Kontaktbilder liegen in bilder/figuren/. Gewünschte Funktionen: offen/oberflaechen.md.

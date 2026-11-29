@@ -81,8 +81,6 @@ header.bar .sub{font-size:12px;color:var(--muted)}
 table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
 td{padding:7px 4px;border-bottom:1px solid var(--line)}
 td.r{text-align:right}
-.dish{display:flex;gap:12px;align-items:center}
-.dish .p{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
 /* Call */
 .call{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:30px;text-align:center}
 .call .lab{color:var(--muted);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
@@ -122,13 +120,14 @@ function home(){
     ["chats","Nachrichten","#7a2a4a","✉",unread],
   ]:[
     ["chats","Nachrichten","#13836a","✉",unread],
+    ["anrufe","Telefon","#2a8f5c","✆",(D.anrufe||[]).filter(a=>a.verpasst&&!a.gesehen).length],
     ["kalender","Kalender","#2f6fb8","▦",0],
-    ["lernjournal","Lernjournal","#6b4fb3","✎",(D.lernjournal||[]).filter(e=>e.neu).length],
+    ["stundenplan","Stundenplan","#3a7d8c","▤",0],
     ["hausaufgaben","Aufgaben","#b8742f","✓",0],
+    ["projekte","Projekte","#8c6a2e","◆",0],
+    ["lernjournal","Lernjournal","#6b4fb3","✎",(D.lernjournal||[]).filter(e=>e.neu).length],
     ["mail","E-Mail","#3c5a99","@",(D.mails||[]).filter(m=>m.ungelesen).length],
     ["konto","Konto","#2d7d4f","$",0],
-    ["mensa","Mensa","#a5493a","◍",0],
-    ["anrufe","Telefon","#2a8f5c","✆",(D.anrufe||[]).filter(a=>a.verpasst&&!a.gesehen).length],
   ];
   return `<div class="scroll ${dc?"screen-tint":""}">
     <div class="clock"><div class="t">${esc(j.uhrzeit)}</div><div class="d">${esc(dlabel(j.datum))}</div></div>
@@ -202,11 +201,13 @@ function konto(){
   ${k.buchungen.length?`<table>${k.buchungen.slice().reverse().map(b=>`<tr><td>${esc(b.datum.slice(8,10)+"."+b.datum.slice(5,7)+".")} ${esc(b.uhrzeit)}<br><span style="color:var(--muted)">${esc(b.ort)}</span></td><td class="r">${b.betrag<0?"−":"+"}${Math.abs(b.betrag).toFixed(2)}</td></tr>`).join("")}</table>`:`<div class="empty">Keine Buchungen seit Spielbeginn.</div>`}</div>`;
 }
 
-function mensa(){
-  const m=D.mensa;
-  if(!m) return bar("Mensa")+`<div class="empty">Kein Menü hinterlegt.</div>`;
-  return bar("Mensa",dlabel(m.datum)+" · bezahlt mit Mensakarte")+`<div class="scroll">${m.gerichte.map(g=>`<div class="card dish"><div><div class="ttl">${esc(g.name)}</div><div class="due">${esc(g.beilage||"")}</div></div><span class="p">$${g.preis.toFixed(2)}</span></div>`).join("")}
-  ${m.extras?.length?`<table>${m.extras.map(x=>`<tr><td>${esc(x.name)}</td><td class="r">$${x.preis.toFixed(2)}</td></tr>`).join("")}</table>`:""}</div>`;
+function stundenplan(){
+  const SP=D.stundenplan||{}; const heute=WTL[dt(D.jetzt.datum).getDay()];
+  return bar("Stundenplan","Herbstsemester 2018/19")+`<div class="scroll">${Object.entries(SP).map(([tag,rows])=>`<div class="dayh ${tag===heute?"today":""}">${esc(tag)}${tag===heute?" · heute":""}</div>`+rows.map(r=>`<div class="ev" style="--c:${/pause/i.test(r[2])?"var(--line)":"var(--kyle)"}"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")).join("")}</div>`;
+}
+function projekte(){
+  const P=D.projekte||[];
+  return bar("Projekte")+`<div class="scroll">${P.map(p=>`<div class="card"><div class="top"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div class="due soon" style="margin-top:6px">${esc(p.naechstes)}</div>`:""}</div>`).join("")||`<div class="empty">Keine Projekte.</div>`}</div>`;
 }
 
 function anrufe(){
@@ -233,8 +234,9 @@ function render(){
   if(!dc && D.anruf_laeuft) h=eingehend();
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
-  else h=({chats,kalender,lernjournal,hausaufgaben,mail,konto,mensa,anrufe}[route]||home)();
+  else h=({chats,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe}[route]||home)();
   v.innerHTML=h;
+  if(route==="stundenplan"){const t=v.querySelector(".dayh.today");if(t)t.scrollIntoView({block:"start"});}
   if(route==="kalender"){const t=v.querySelector(".dayh.today");if(t)t.scrollIntoView({block:"start"});}
   if(route.startsWith("chat-")){const s=v.querySelector(".scroll");if(s)s.scrollTop=s.scrollHeight;}
 }

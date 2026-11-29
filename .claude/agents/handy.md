@@ -1,6 +1,6 @@
 ---
 name: handy
-description: "Führt Kyles Handy nach (offen/handy/daten.json): Nachrichten, Kalender, Lernjournal, Aufgaben, Konto, Anrufe, Mensa, DC-Handy. Reine Buchhaltung."
+description: "Führt Kyles Handy nach (offen/handy/daten.json): Nachrichten, Kalender, Lernjournal, Aufgaben, Konto, Anrufe, DC-Handy. Reine Buchhaltung."
 model: haiku
 tools: Read, Edit, Write
 ---
@@ -23,7 +23,8 @@ Nur `offen/handy/daten.json`. Lies sie zuerst, ändere nur, was die Spielleitung
 - `mails`: `{"id","von","an","datum","uhrzeit","betreff","text","ungelesen": true}`.
 - `anrufe`: `{"mit","datum","uhrzeit","richtung": "ein"|"aus","verpasst": bool,"dauer": "3:12"}`.
 - `anruf_laeuft`: `{"mit": "<kontakt-id>"}` während ein Anruf eingeht, sonst `null`.
+- `projekte`: `{"name","fach","mit","stand","naechstes"}`. Stand und nächster Schritt überschreiben, wenn sich etwas ändert.
+- `stundenplan`: nur ändern, wenn sich der Plan dauerhaft ändert (zum Beispiel nach Aufnahme ins Förderprogramm).
 - `benachrichtigungen`: `{"app","uhrzeit","text"}`, höchstens die letzten 10 behalten. Ein DC-Ping heisst `{"app": "System", "uhrzeit": "…", "text": "Update verfügbar"}` (ohne Inhalt, ohne Absender).
-- `mensa`: Menü des Tages.
 
 Antworte nur «erledigt» oder mit dem Fehler.

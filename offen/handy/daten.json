@@ -779,43 +779,279 @@
   ],
   "chats": []
  },
- "mensa": {
-  "datum": "2018-11-13",
-  "gerichte": [
-   {
-    "name": "Double Cheeseburger",
-    "beilage": "mit Pommes frites",
-    "preis": 7.5
-   },
-   {
-    "name": "Crispy Chicken Wrap",
-    "beilage": "mit Potato Wedges",
-    "preis": 6.9
-   },
-   {
-    "name": "Penne al Pomodoro",
-    "beilage": "mit Parmesan",
-    "preis": 5.8
-   }
+ "anruf_laeuft": null,
+ "stundenplan": {
+  "Montag": [
+   [
+    "07:55",
+    "08:15",
+    "Morgenandacht"
+   ],
+   [
+    "08:20",
+    "09:20",
+    "Mathematik"
+   ],
+   [
+    "09:30",
+    "10:20",
+    "Französisch Grundgruppe (Laurent)"
+   ],
+   [
+    "10:30",
+    "11:20",
+    "Geschichte (Mitchell)"
+   ],
+   [
+    "11:30",
+    "12:20",
+    "Informatik"
+   ],
+   [
+    "12:20",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "14:00",
+    "Englisch (Parker)"
+   ],
+   [
+    "14:10",
+    "15:00",
+    "Religion und Ethik"
+   ],
+   [
+    "15:10",
+    "16:00",
+    "Kung-Fu (Henderson)"
+   ]
   ],
-  "extras": [
-   {
-    "name": "Coca-Cola",
-    "preis": 1.8
-   },
-   {
-    "name": "Eistee",
-    "preis": 1.8
-   },
-   {
-    "name": "Schokoladenmuffin",
-    "preis": 2.2
-   },
-   {
-    "name": "Brownie",
-    "preis": 2.5
-   }
+  "Dienstag": [
+   [
+    "07:55",
+    "08:15",
+    "Morgenandacht"
+   ],
+   [
+    "08:20",
+    "08:55",
+    "Förderprogramm (Bennett) / bis Aufnahme Lernzeit"
+   ],
+   [
+    "09:00",
+    "09:50",
+    "Englisch (Parker)"
+   ],
+   [
+    "10:00",
+    "10:40",
+    "Basketball (Henderson)"
+   ],
+   [
+    "10:50",
+    "11:30",
+    "Physik (Sullivan)"
+   ],
+   [
+    "11:40",
+    "12:20",
+    "Französisch Grundgruppe (Laurent)"
+   ],
+   [
+    "12:20",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "16:00",
+    "Bouldern, Team Anti-Gravity (Coach Reyes)"
+   ]
+  ],
+  "Mittwoch": [
+   [
+    "07:55",
+    "08:15",
+    "Morgenandacht"
+   ],
+   [
+    "08:20",
+    "09:20",
+    "Mathematik"
+   ],
+   [
+    "09:30",
+    "10:15",
+    "Lernbegleitung / freie Lernzeit (Simon)"
+   ],
+   [
+    "10:15",
+    "11:15",
+    "Chemie"
+   ],
+   [
+    "11:25",
+    "12:20",
+    "Englisch (Parker)"
+   ],
+   [
+    "12:20",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "13:50",
+    "Geschichte Projektarbeit (Mitchell)"
+   ],
+   [
+    "14:00",
+    "15:00",
+    "Physik Labor, MotorLab mit Sophie (Sullivan)"
+   ],
+   [
+    "15:10",
+    "16:00",
+    "Informatik Projektzeit"
+   ]
+  ],
+  "Donnerstag": [
+   [
+    "07:55",
+    "08:15",
+    "Morgenandacht"
+   ],
+   [
+    "08:20",
+    "09:20",
+    "Biologie"
+   ],
+   [
+    "09:30",
+    "10:20",
+    "Französisch Grundgruppe (Laurent)"
+   ],
+   [
+    "10:30",
+    "11:20",
+    "Mathematik"
+   ],
+   [
+    "11:30",
+    "12:20",
+    "Politik und Gesellschaft"
+   ],
+   [
+    "12:20",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "14:00",
+    "Physik (Sullivan)"
+   ],
+   [
+    "14:10",
+    "15:20",
+    "Individuelle Projektarbeit"
+   ],
+   [
+    "15:30",
+    "16:00",
+    "Förderprogramm (Bennett) / Probesitzung 15.11."
+   ]
+  ],
+  "Freitag": [
+   [
+    "07:55",
+    "08:15",
+    "Morgenandacht"
+   ],
+   [
+    "08:20",
+    "09:20",
+    "Englisch und Literatur (Parker)"
+   ],
+   [
+    "09:30",
+    "10:20",
+    "Französisch Grundgruppe (Laurent)"
+   ],
+   [
+    "10:30",
+    "11:20",
+    "Chemie / Biologie"
+   ],
+   [
+    "11:30",
+    "12:20",
+    "Mathematik"
+   ],
+   [
+    "12:20",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "14:00",
+    "Soziales Gemeinschaftsprojekt"
+   ],
+   [
+    "14:10",
+    "15:00",
+    "Kung-Fu (Henderson)"
+   ],
+   [
+    "15:10",
+    "16:00",
+    "Lernjournal und Wochenabschluss"
+   ]
+  ],
+  "Samstag": [
+   [
+    "09:00",
+    "10:20",
+    "Behavioral Psychology & Criminology: Theorie (mit Natalie und Tyler)"
+   ],
+   [
+    "10:35",
+    "12:00",
+    "Behavioral Psychology & Criminology: Fallbesprechung"
+   ]
   ]
  },
- "anruf_laeuft": null
+ "projekte": [
+  {
+   "name": "MotorLab",
+   "fach": "Physik · Mr Sullivan",
+   "mit": "Sophie",
+   "stand": "Messsoftware für Motorwirkungsgrad. Sophie baut und misst, Kyle programmiert die Auswertung. Messreihe 2 läuft.",
+   "naechstes": "Messreihe 2 auswerten · fällig Di 20.11., 10:50"
+  },
+  {
+   "name": "Gentrifizierung",
+   "fach": "Englisch · Mrs Parker",
+   "mit": "Natalie",
+   "stand": "Partnerarbeit, gemeinsame Stellungnahme.",
+   "naechstes": "Eigener Anteil 400 Wörter · fällig Fr 16.11., 08:20"
+  },
+  {
+   "name": "Semesterarbeit",
+   "fach": "Samstagsmodul Behavioral Psychology & Criminology",
+   "mit": "",
+   "stand": "Noch kein Thema.",
+   "naechstes": "Themenvorschlag · fällig Fr 30.11."
+  },
+  {
+   "name": "Informatik-Förderprogramm",
+   "fach": "Mr Bennett",
+   "mit": "",
+   "stand": "Eingeladen (einer von sechs Plätzen).",
+   "naechstes": "Probesitzung Do 15.11., 15:30 · Anmeldeformular mit Elternunterschrift bis Fr 16.11., 16:00"
+  }
+ ]
 }
