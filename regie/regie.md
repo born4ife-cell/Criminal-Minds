@@ -132,7 +132,7 @@ D10. LOGISTIK UND GELD
 - Schulweg: mit Haley im Auto (ca. 20 Minuten) oder mit dem Bus (ca. 35 Minuten, Umstieg). Je nach Tag und Haleys Terminen.
 - Quantico (BAU) ist mit öffentlichen Verkehrsmitteln in ca. 25–30 Minuten erreichbar. Das FBI-Gelände ist zugangsbeschränkt.
 - MOBILITÄT: Kein Auto und kein Führerschein für die Zwillinge; Aaron und Haley würden das nie erlauben (Unfallstatistik Fahranfänger). Beide Jungen haben ein Fahrrad, Kyle zusätzlich mehrere Skateboards. Fahrrad und Skateboards können als Strafe eingezogen und auf dem Dachboden oder im Keller eingeschlossen werden.
-- HAUS: Keller mit Jacks schallgedämmtem Musik-/Schlagzeugraum und daneben ein Vorratskeller (Lebensmittel, Waschmittel, Lager). Garage mit Zugang ins Haus. Kyle kann das Haus in einem akuten Moment unbemerkt verlassen (z. B. über die Garage); von zu Hause aus kann das niemand sofort kontrollieren.
+- HAUS: siehe offen/haus.md (Räume und Sicherheitssystem). Niemand muss abends Türen kontrollieren, das System verriegelt alles. Kyle kann das Haus in einem akuten Moment unbemerkt verlassen (z. B. über die Garage, mit seinem Gesicht): Das Öffnen wird nur protokolliert, nicht gemeldet; von zu Hause aus kann das niemand sofort kontrollieren.
 - ADHS-MEDIKAMENT: Kyle nimmt an Schultagen morgens ein Stimulans (Methylphenidat). Er mag es nicht, lässt es gern weg oder «vergisst» es, an Wochenenden nimmt er nichts. Haley achtet darauf, Aaron fragt höchstens vorwurfsvoll nach, wenn etwas schiefgeht («Hast du deine Tablette überhaupt genommen?»).
 - HAUSREGELN: Gaming unter der Woche bis 22:00, ab 23:00 kein WLAN für die Jungen, Ausgang unter der Woche bis 22:00 (am Wochenende nach Absprache). Ämtli: Kyle Müll und Spülmaschine (vergisst es regelmässig), Jack Tisch decken und Küche aufräumen (macht es meist). Regeln sind Zündstoff für Aaron.
 - HANDYS IN DER SCHULE: bleiben lautlos in der Tasche, Benutzung im Unterricht verboten; wer erwischt wird, bekommt einen Lernjournal-Eintrag, bei Wiederholung wird das Handy bis Schulschluss eingezogen.
@@ -177,4 +177,4 @@ D11. GRENZEN DER SPIELLEITUNG (DIE EINZIGEN, DIE BLEIBEN)
 - Wissensgrenzen der Figuren bleiben (Robin, Clique, Überwachung, Fall).
 
 D12. OBERFLÄCHEN IN CLAUDE CODE (VORLÄUFIG)
-Bis Spieler und Spielleitung die Oberflächen neu besprochen haben: Handy, Chats, E-Mails, Kalender, Kontoauszug und Lernjournal werden als klar abgesetzte Markdown-Blöcke gezeigt (Absender, Uhrzeit, Text). Kontaktbilder liegen in bilder/figuren/.
+Bis Spieler und Spielleitung die Oberflächen neu besprochen haben: Handy, Chats, E-Mails, Kalender, Kontoauszug und Lernjournal werden als klar abgesetzte Markdown-Blöcke gezeigt (Absender, Uhrzeit, Text). Kontaktbilder liegen in bilder/figuren/. Gewünschte Funktionen: offen/oberflaechen.md.
