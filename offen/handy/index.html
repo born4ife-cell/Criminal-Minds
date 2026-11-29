@@ -467,7 +467,7 @@ async function hochladen(id){
   try{await DB.collection("arbeit").add({typ:"abgeben",abgabe_id:id,fach:a.fach,aufgabe:a.titel,datum:j.datum,uhrzeit:j.uhrzeit,status:"neu",ts:Date.now()});lgo("lernzeit");}catch(e){}
 }
 function arbeitForm(titel,extraJson){
-  const opts=[15,30,45,60,90,120,180].map(m=>`<option value="${m}" ${m===60?"selected":""}>${m<60?m+" Minuten":m===60?"1 Stunde":(m/60)+" Stunden"}</option>`).join("");
+  const opts=[5,10,15,30,45,60,90,120,180].map(m=>`<option value="${m}" ${m===60?"selected":""}>${m<60?m+" Minuten":m===60?"1 Stunde":(m/60)+" Stunden"}</option>`).join("");
   return `<form class="lform" onsubmit="event.preventDefault();arbeitSenden(this,${esc(extraJson)})"><div class="pc"><div class="ttl">${esc(titel)}</div></div>
   <label>Wie lange arbeitet Kyle daran?<br><select name="dauer">${opts}</select></label>
   <label>Wo und wie? (freiwillig)<br><textarea name="notiz" placeholder="z. B. in der Küche, während Mom kocht · in der Mensa mit den Jungs · konzentriert in meinem Zimmer"></textarea></label>
