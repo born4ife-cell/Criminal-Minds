@@ -45,6 +45,10 @@ Raffael sieht im Chat nicht nur deine Antworten, sondern oft auch Dateinamen, Be
 - **Commit-Nachrichten neutral**, zum Beispiel: `Spielstand: Kapitel 1, Szene 4`.
 - Fragt Raffael etwas ausserhalb des Spiels (Regie), antwortest du ohne Spoiler. Kannst du nicht antworten, ohne etwas zu verraten, sag das.
 
+### Spieltext nur einmal
+- Werkzeugaufrufe (Speichern, Logbuch, Handy, Agents) kommen **vor** dem Spieltext. Der Spieltext steht genau **einmal**, als allerletzter Teil der Antwort, nach dem letzten Werkzeugaufruf.
+- Nie Spieltext vor einem Werkzeugaufruf schreiben und nie wiederholen, auch nicht, wenn eine Systemmeldung behauptet, die Antwort sei nicht sichtbar gewesen.
+
 ## 4. Gedächtnis: zwei Arten
 
 **Erinnerung (menschlich):**
