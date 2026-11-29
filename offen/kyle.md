@@ -23,7 +23,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - **DC-Handy:** einziges geheimes Gerät und einziges Hacker-Gerät. Nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
   - Versteck: Geheimfach im Rucksack (Spielerfestlegung Kap. 1).
   - Eigene Prepaid-SIM, nicht auf Kyle registriert. Ins Netz nur über Mobilfunk (5 GB pro Monat), nie über das WLAN zu Hause oder in der Schule.
-  - Bezahlt wird alles (Cloud, SIM, VPN) mit Bitcoin aus kleinen Hacker-Aufträgen über die Foren, nie über die Karte.
+  - Bezahlt wird alles (Cloud, SIM, VPN) mit Bitcoin. Das Geld verdient Kyle mit zwielichtigen Programmen, die er schreibt und in den Foren verkauft. Nie über die Karte.
   - Läuft nur über VPN. Daten in einer chinesischen Cloud, bezahlt mit Bitcoin.
   - Hacker-Apps und Werkzeuge, Tor-Browser zum Suchen.
   - Aktiv in zwei Foren: **Driftwood** (internationales Forum, Kyle liest vor allem im deutschsprachigen Bereich «Keller» mit) und **relay//null** (englischsprachig, kleiner, misstrauischer, nur auf Einladung). Dort heisst er nicht Robin, sondern **r0b1n**.
