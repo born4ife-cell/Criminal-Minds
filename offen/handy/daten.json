@@ -1352,6 +1352,20 @@
    "bis": "",
    "titel": "Geburtstag Kyle und Jack (17) 🎂",
    "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "16:05",
+   "bis": "",
+   "titel": "Jungs: Heimweg mit Rebecca Marsh? (angefragt, sonst Bus zusammen)",
+   "wer": "eltern"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "16:00",
+   "bis": "",
+   "titel": "Jungs: Heimweg zusammen mit dem Bus",
+   "wer": "eltern"
   }
  ],
  "hausaufgaben": [
@@ -1474,6 +1488,16 @@
    "text": "Als Einziger im Team die violette Route (6C+) geschafft. Starke Problemlösung, hat Natalie bei der Routenplanung geholfen.",
    "gelesen": {
     "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2018-11-14",
+   "fach": "Mathematik",
+   "lehrkraft": "Mrs Okafor",
+   "text": "Aktive Mitarbeit. Löste Aufgabe 5 (exponentielles Wachstum) an der Tafel korrekt und zügig, auch mit Funktionsansatz. Vorzeichenfehler bei Nr. 7, mit Hilfe korrigiert. Ton beim Melden etwas vorlaut. Nr. 8–11 als Hausaufgabe bis Do 15.11.",
+   "gelesen": {
+    "mom": false,
     "dad": false
    }
   }
