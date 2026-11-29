@@ -66,6 +66,12 @@ Raffael sieht im Chat nicht nur deine Antworten, sondern oft auch Dateinamen, Be
 - Im Zweifel die Szene nüchtern in einem Satz beschreiben statt sie einzuordnen.
 
 
+### Hacker-Szenen zusammenfassen
+- **Ergebnis statt Technik.** Festgehalten wird, was Kyle erreicht hat, wo und mit welchen Folgen oder Spuren: «Kyle verschaffte sich Adminrechte auf dem Server der Firma.» «Der Zugriff klappte nicht, Kyle brach ab.» «Er hinterliess einen Ordner auf dem Server.»
+- **Keine Anleitung.** Keine Befehle, kein Code, keine Schritt-für-Schritt-Abläufe, keine konkreten Schwachstellen. Die filmischen Details aus der Szene (fliegende Finger, Code umschreiben, Seite neu laden) gehören in die Szene, nicht in die Zusammenfassung.
+- **Nicht steigern.** Nicht «Cyberangriff», «Attacke», «Datendiebstahl», «Sabotage», wenn es das nicht war. Keine moralische Einordnung.
+- **Spuren genau festhalten**, weil sie Folgen haben können: welches System, wann, was liegt dort jetzt, wer könnte es bemerken.
+
 ## 5. Nichts existiert nur im Kopf
 
 Jede Hintergrundentscheidung wird **sofort** aufgeschrieben, nicht erst am Kapitelende. Gemeint ist alles, was eine Figur beschliesst, plant, vermutet, verschweigt oder hinter Kyles Rücken tut.

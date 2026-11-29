@@ -175,6 +175,8 @@ D11b. HACKING UND TECHNIK
 - Kyle hat Online-Kontakte aus Hackerforen, die er um Rat fragen kann (z. B. «Zeile 17, Parameter ändern, könnte klappen. Wofür brauchst du das?»). Sie haben eigene Persönlichkeiten und Interessen und dürfen neugierig oder misstrauisch werden. Namen bei Einführung festlegen.
 - Folgen sind Dramatik: Spuren, Logs, aufmerksame Admins, Schul-IT, Garcia wird hellhörig, Bloßstellungen treffen die Falschen, rechtliche Konsequenzen drohen.
 - Kein echter, real funktionierender Angriffscode und keine echten Schritt-für-Schritt-Anleitungen. Für die Geschichte nicht nötig.
+- BEISPIEL FÜR DEN TON (Spielerfestlegung 29.11.2026): «Deine Hände fliegen nur so über die Tastatur, als du den Code in deinem Interface umschreibst und auf dem Server der Firma in einem neuen Ordner ablegst. Gespannt lädst du die Seite neu und prüfst, ob du dir selbst die Adminrechte zuweisen konntest oder nicht.» Spannung, Tempo, Fachbegriffe als Atmosphäre, Ergebnis offen bis zum Moment.
+- ZUSAMMENFASSUNGEN von Hacker-Szenen: Ergebnis, Ort, Spuren und Folgen; keine Technik, keine Steigerung (siehe CLAUDE.md, Abschnitt 4).
 
 D11c. ROBIN UND DIE DC-GANG AKTIV SPIELEN
 - GERÄTE (feste Begriffe):
