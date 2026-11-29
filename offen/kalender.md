@@ -115,7 +115,8 @@ THANKSGIVING-WOCHE (fest eingeplant)
 4. HAUSAUFGABEN UND ABGABEN – KYLE (Status zu Spielbeginn)
 ====================================================================
 [ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6) · Test Do 15.11., 08:20
-[ ] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) + Text 120 Wörter «Le transport public dans ma ville» · fällig Do 15.11., 09:30
+[ ] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» (ca. 50 Wörter geschrieben) · fällig Do 15.11., 09:30
+[x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [ ] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 8–11 (4–7 am 14.11. im Unterricht erledigt) · fällig Do 15.11., 10:30
 [ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · fällig Fr 16.11., 10:30
 [ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil · fällig Fr 16.11., 08:20
@@ -151,4 +152,4 @@ Lesebestätigungen: Haley alle gelesen. Aaron: Laurent, Henderson, Mitchell gele
 7. LERNJOURNAL – EINTRÄGE SEIT SPIELBEGINN (exakt, laufend nachführen)
 ====================================================================
 Mi 14.11., 09:21, Mathematik, Mrs Okafor: «Aktive Mitarbeit. Löste Aufgabe 5 (exponentielles Wachstum) an der Tafel korrekt und zügig, auch mit Funktionsansatz. Vorzeichenfehler bei Nr. 7, mit Hilfe korrigiert. Ton beim Melden etwas vorlaut. Nr. 8–11 als Hausaufgabe bis Do 15.11.»
-
+Mi 14.11., 10:14, Lernbegleitung, Simon: «Kyle hat selbstständig an Französisch gearbeitet: Arbeitsblatt Subjonctif (20 Sätze) fertig, Text «Le transport public» begonnen (ca. 50 Wörter). Hat trotz Müdigkeit konzentriert durchgezogen. Wochenplanung kurz besprochen: Kung-Fu Fr 14:10 pünktlich, Formular Förderprogramm bis Fr, Mitchell bis Mo.»
