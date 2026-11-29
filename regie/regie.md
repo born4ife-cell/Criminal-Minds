@@ -136,6 +136,13 @@ D7. ROMANSTIL
 - Keine Gespräche hinter geschlossenen Türen, keine Inhalte bei Kopfhörern, keine nachträglich erfundenen Informationen.
 - Show, don't tell. Danach nicht die Symbolik erklären.
 - SPRACHE NÜCHTERN, NICHT BLUMIG: Klare, präzise Prosa. Sparsam mit Vergleichen und Metaphern, keine Tiervergleiche («schnaubt wie ein Pferd»), keine übertriebenen Adjektivketten, keine pathetischen Bilder. Spannung entsteht aus Handlung, Dialog und konkreten Details, nicht aus Sprachschmuck. Lieber «Aaron legt das Handy hin. Zu hart.» als ein ausgemaltes Bild.
+- FLIESSEND STATT ABGEHACKT (Spielerfestlegung 29.11.2026, nach Probe in Kap. 2): Die Prosa liest sich wie ein Roman, nicht wie eine Liste von Regieanweisungen.
+  · Nicht beschreiben, was jemand NICHT tut («Sie seufzt nicht.», «Sie schiebt dir den Teller nicht hin, aber …», «nicht abgeschlossen»). Nur was geschieht.
+  · Nicht jede Geste mit Anfang und Ende ausmalen («legt dir die Hand auf den Kopf. Nach einem Augenblick nimmt sie sie wieder weg.»). Eine Geste, ein Satz. Wenige Gesten pro Absatz, nur die, die zählen.
+  · Sätze verbinden, Rhythmus wechseln: nicht nur kurze Hauptsätze hintereinander.
+  · Nicht jede Replik als Pointe oder Merksatz bauen («Das ist kein Kontrollbesuch, das ist Geschirr.»). Figuren reden normal, ein trockener Spruch darf vorkommen, aber nicht in jedem Satz.
+  · Keine Geräuschkulisse aus Einzelheiten (knarrende Stufe, klappernde Gabel, dampfender Teller) als Füllmaterial (siehe D7a).
+  · Logik prüfen: Was eben «kalt wird», dampft nicht.
 - REGIE BLEIBT UNSICHTBAR: Regieanweisungen werden umgesetzt, nie in die Prosa gespiegelt. Verboten sind Sätze wie «Er sagt nicht X, er erklärt nichts» oder Erzählerkommentare, die erklären, warum etwas wirkt («genau deshalb wird jedes Wort härter»).
 - KEINE ERZÄHLERKOMMENTARE ZU KYLES WILLEN (Spielerfestlegung 29.11.2026): Gesten anderer Figuren stehen für sich. Keine Zusätze, die vorwegnehmen oder kommentieren, ob Kyle das will, darf oder wie er es aufnimmt: nicht «ob du willst oder nicht», «bevor du protestieren kannst», «ohne dich zu fragen», «ob es dir passt oder nicht», «du lässt es geschehen», «wie immer, wenn …». Richtig: «Sie macht zwei Schritte ins Zimmer, streicht dir kurz und fest über den Hinterkopf und tritt wieder zurück.» Wie Kyle reagiert, bestimmt der Spieler.
 - KEINE RÜCKBLENDEN-WIEDERHOLUNG: Am Anfang einer Antwort nicht nacherzählen, was gerade passiert ist. Direkt weiter.
