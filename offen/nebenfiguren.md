@@ -118,3 +118,21 @@ LETZTE ENTWICKLUNG:
 7. KAPITELPFLEGE
 ====================================================================
 Nach jedem Kapitel fortschreiben, auch mit Statusnotiz «geprüft, keine neuen Fakten». Keine Täterinformationen, keine geheimen Motive.
+
+KAPITEL 1 (13.–14.11.2018), was Kyle erlebt hat
+- MADAME DUBOIS (Französisch Fortgeschrittene, Jacks Gruppe): keine neuen Fakten. Kyle kennt sie nur vom Namen.
+- MRS OKAFOR (Mathe): Mi 09:21 Eintrag, Kyle löste Aufgabe 5 an der Tafel korrekt, Ton «etwas vorlaut». Nr. 8–11 bis Do.
+- MR CASTELLANO (Chemie): Mi Titration mit Natalie, einmal an die Schutzbrille erinnert. Protokoll pH-Indikatoren fällig Fr 10:30.
+- MR MITCHELL (Geschichte): Mi 07:52 ermahnte er Kyle auf dem Flur wegen des Muffins (kein Eintrag), 13:00 notierte er 30 Sekunden Verspätung. Die Stunde verlief sachlich. Mitchell wirkte zurückhaltend, nicht feindlich.
+- SIMON (Lerncoach): Mi 09:30–10:15 Lernbegleitung, Französisch (Subjonctif-Blatt fertig), Wochenplanung. Kyle sprach das Thema Laurent nicht an, Simon hat kein Gespräch angesetzt.
+- MR BENNETT (Informatik): lobte Kyles Bildauswertungs-Modul ausdrücklich («genau die Arbeitsweise, die ich mir im Förderprogramm wünsche»). Probesitzung Do 15:30, Formular bis Fr 16:00.
+- SOPHIE: Mi MotorLab-Messreihe 2 mit Kyle; Kyle schenkte ihr um 12:59 einen Karottenmuffin (2.60 USD).
+- NATALIE: Chemie-Titration und Englisch (Gliederung/Quellen von ihr, Kyle liegt zurück).
+- DAVID: löste mit Kyle Mathe Nr. 8–10 in der Mittagspause, hörte im Flur, wie Kyle fluchte.
+- MAYA (Jacks Freundin, Bratsche): kannte Maddie aus dem Orchester (sass neben ihr). Sie sah am Mi 16:06 den gefälschten Eintrag, wirkte still und erschüttert. Dad kennt nur ihren Vornamen. Sie darf nach Mom zu ihnen kommen.
+- ETHAN: sah den Eintrag ebenfalls («So einfach kann man so etwas schreiben?»).
+- MADDIE: Orchestermitschülerin, seit Sa 10.11. vermisst, in der Nacht zum Mi gefunden (Nachrichten 23:40).
+- ONKEL SEAN («Miyagi»): hielt zu Kyle, bietet sein Sofa an, kommt Thanksgiving. Chat in der Spielwelt gelöscht (siehe aufzeichnungen/miyagi-chat-2018-11-14.md). Dad weiss nichts davon.
+- M0RRIGAN (relay//null, Kyles Forenkontakt): antwortete Mi 14:52 ohne Schulnamen (nur Region, Art, Stufe; Gerücht über «eine Schule» unsicher). Kyle schrieb Mi 16:07 zurück, keine Antwort mehr bis Kapitelende.
+- HARLEY und JOKER: Harley lud Kyle für Fr 16.11., ca. 21:30, an einen verlassenen Ort ein; Ort kommt Freitagnachmittag. Kyle sagte zu.
+- REBECCA MARSH: Mom hat sie für Do 15.11. als Abholung angefragt, Antwort offen.
