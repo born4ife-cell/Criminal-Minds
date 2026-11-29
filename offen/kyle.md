@@ -6,7 +6,8 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 > Ausführliche Figurenakte: `regie/akten/kyle-jack.md` (Kyle-Teil). Bei Widerspruch gilt `regie/regie.md`.
 
 ## Grunddaten
-- 16 Jahre, Zwillingsbruder von Jack. Eltern Aaron (43, leitet die BAU) und Haley (unterrichtet an der Akademie).
+- 16 Jahre, geboren am 9. Januar 2002, elf Minuten vor Jack. Die Zwillinge werden am 9. Januar 2019 siebzehn.
+- Zwillingsbruder von Jack. Eltern Aaron (43, leitet die BAU) und Haley (unterrichtet an der Akademie).
 - Wohnt extern: 1847 Willow Creek Drive, Stafford, Virginia 22554.
 - ADHS (Diagnose mit 7 oder 8). Nimmt an Schultagen morgens Methylphenidat, freiwillig, weil es ihm hilft. Vergisst es aber regelmässig. Am Wochenende nichts.
 - Glaubt nicht an Gott, lehnt die Kirche ab. Einmal den Gottesdienst geschwänzt: einer der schlimmsten Ärger überhaupt, Mom stand ganz auf Dads Seite.

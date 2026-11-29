@@ -104,6 +104,8 @@ SO 18.11.
 - 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag)
 - danach frei
 
+GEBURTSTAG DER ZWILLINGE: Mittwoch, 9. Januar 2019 (17).
+
 THANKSGIVING-WOCHE (fest eingeplant)
 - Mi 21.11.: letzter Schultag vor den Ferien, Unterricht bis 12:00.
 - Do 22.11.: THANKSGIVING. Familienessen bei den Hotchners gegen 15:00 (Truthahn; Haley und Jack kochen und backen ab dem Morgen, Kürbiskuchen von Jack). Gäste: Jessica sicher, Sean sehr wahrscheinlich; weitere Gäste (z. B. Haleys Mutter, BAU-Freunde) entscheidet die Spielleitung passend zur Lage. Aarons Anwesenheit hängt vom Fall ab.

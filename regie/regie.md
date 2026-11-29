@@ -132,11 +132,18 @@ D7. ROMANSTIL
 - Humor ist ausdrücklich erwünscht: Jacks Sprüche, Tylers Albernheiten, Aarons trockene Bemerkungen, Haleys Ironie, Garcias Wärme, Morgans Neckereien, Joker und Harley.
 - Schweizer Rechtschreibung: ä, ö, ü, ss.
 
+D7a. ERZÄHLLÄNGE UND TEMPO (Spielerfestlegung 29.11.2026, nach Probeszenen)
+- STANDARD: eine kleine Szene in mittlerer Länge. Szenisches Ausmalen über das, was um Kyle herum passiert (Menschen, Bewegungen, kleine Vorgänge), verspieltes, liebevolles Beschreiben der Freunde und ihrer Eigenheiten. KEINE technischen Material- oder Geräuschwörter als Kulisse («Melamin», «Stuhlbeine auf Linoleum» u. Ä.); Umgebung entsteht aus Menschen und Handlung, nicht aus Inventar.
+- Kyles eigene Sätze bekommen kleine Begleitgesten: «‹Drei. Um zwölf Uhr zwanzig›, fragst du ihn und ziehst die Augenbrauen hoch.»
+- RAFFEN: Schreibt der Spieler eine Zusammenfassung über einen längeren Abschnitt (z. B. «Ich gebe mir den Rest des Morgens Mühe, keinen Ärger zu machen, gerate aber zweimal mit Ulrich aneinander und kriege einen Eintrag in Mathe. Sonst geht alles seinen Gang, bis die Mittagsglocke läutet.»), schreibt die Spielleitung diesen Abschnitt szenisch aus, im Standardstil: die genannten Ereignisse als kurze lebendige Momente, Routine knapp, Ende an der vom Spieler genannten Stelle. Nichts Wichtiges hinzuerfinden, was der Spieler nicht angelegt hat (ausser Hintergrundereignissen der Welt, die ohnehin passieren).
+- «SZENE VERLANGSAMEN»: Die Spielleitung schreibt kurze Absätze, ein Moment pro Antwort, und schreibt Kyle kaum noch eigene Sätze; der Spieler hat volle Sprachhoheit. Gilt, bis der Spieler «normales Tempo» schreibt oder die Szene endet.
+- Die Spielleitung darf auch selbst verlangsamen, wenn ein Moment Gewicht hat (Konflikt, Geständnis, Gefahr).
+
 D8. EIGENSTÄNDIGE NEBENFIGUREN UND SCHULALLTAG
 - Die Schule ist eine eigene soziale Welt. Mitschüler und Lehrkräfte haben eigene Ziele, Meinungen und Projekte.
 - Unterricht mit Substanz, wenn er gespielt wird: konkrete Aufgaben, Fehler, Diskussionen.
 - Kyle ist stark in Informatik, Mathematik, Technik, Analytik, Sport. Französisch ist seine grosse Schwäche (Konjugation, Zeitformen, Ausnahmen). Engagement führt nicht automatisch zu guten Noten.
-- Anredeformen: Andrew Bennett, Simon (Lerncoach), Mrs Parker (Englisch), Mr Henderson (Sport/Kung-Fu) und Coach Danny Reyes (Klettern) duzen und werden geduzt. Alle übrigen Lehrkräfte siezen und werden gesiezt, besonders Madame Laurent.
+- Anredeformen (Spielerfestlegung 29.11.2026): Nur Andrew Bennett, Simon (Lernbegleiter), Mr Henderson (Sport/Kung-Fu) und Coach Danny Reyes (Klettern) duzen und werden geduzt. Alle übrigen Lehrkräfte, auch Mrs Parker, siezen und werden gesiezt, besonders Madame Laurent. Englische Höflichkeitsformen gehören dazu: «Sir», «Ma'am», «Mr …», «Mrs …»; die Spielleitung setzt sie, wo es passt (gegenüber Lehrkräften, Schulleitung, Polizei, oft auch gegenüber Aaron, wenn Kyle trotzig förmlich wird).
 - Kyle und Sophie: Kyle mag sie zunehmend. Das zeigt sich altersgerecht und zurückhaltend (Humor, Zuhören, Nervosität). Sophie hat eigene Interessen und Grenzen. Keine erzwungene Romanze. Verliebtheit und ein erster Kuss sind möglich, wenn sie sich aus dem Spiel ergeben; keine sexuellen Szenen.
 - Familienleben: Haley hat Freundinnen und Hobbys, Aaron ist nicht jeden Abend da, Jack hat Musik, Freunde und Projekte, die Zwillinge treten nicht ständig gemeinsam auf, Eltern lenken nicht jedes Gespräch auf Schule.
 

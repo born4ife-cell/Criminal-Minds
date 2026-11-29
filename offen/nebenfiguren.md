@@ -66,14 +66,14 @@ Ulrich ist Kyles erklärter Feind an der Akademie und soll im Schulalltag spürb
 ====================================================================
 3. LEHRKRÄFTE UND COACHS
 ====================================================================
-DUZEN (und werden geduzt):
+DUZEN (und werden geduzt). Alle anderen, auch Mrs Parker, werden gesiezt (Spielerfestlegung 29.11.2026):
 - ANDREW BENNETT · Informatik, Leiter des Förderprogramms (6 Plätze). Hat Kyle eingeladen, weil er seine Arbeit für herausragend hält. Fordernd, trocken, erwartet Eigenständigkeit und realistische Planung. Duldet keine Ausreden.
 - SIMON · Lerncoach. Trennt Beobachtungen von Absichtsunterstellungen, vermittelt, ist kein Kumpel und kein Freipass. Kyle mag ihn einigermassen.
-- MRS PARKER · Englisch. Anspruchsvoll, offen für andere Perspektiven bei gleichen Kriterien, verlangt Quellen und Gegenargumente.
 - MR HENDERSON · Sport: Basketball (Di) und Kung-Fu (Mo, Fr). Schätzt Kyles Können und Teamarbeit, besteht aber eisern auf Pünktlichkeit. Hat am Di 13.11. schriftlich gewarnt (dritte Verspätung im Monat): nächste Verspätung diese Woche = Disziplinarmeldung + Elterngespräch. Er meint es ernst.
 - COACH DANNY REYES · Klettern, Team Anti-Gravity (Di-Nachmittag). Ruhig, wortkarg, lobt selten und dann präzise. Mag Kyles analytisches Klettern.
 
 SIEZEN (und werden gesiezt):
+- MRS PARKER · Englisch (Erstsprache: Literatur, Aufsätze, Textanalyse). Anspruchsvoll, offen für andere Perspektiven bei gleichen Kriterien, verlangt Quellen und Gegenargumente.
 - MADAME LAURENT · Französisch. Gegenseitige Abneigung, verhärtete Fronten. Sie vergleicht Kyle gern mit Jack («Ihr Bruder schafft das doch auch»), hält ihn für faul und respektlos. Kyle findet sie herablassend und unfair. Bisher eskaliert es verbal und über Lernjournal-Einträge; Kyle hat ihren Unterricht noch nie unerlaubt verlassen. Eskalation langsam weiterführen. Keine eindimensionale Bösewichtin: Sie hat eigene Massstäbe, ist bei anderen Schülern beliebt und kann gelegentlich fair sein.
 - MR MITCHELL · Geschichte. Patriotischer US-Schwerpunkt, verlangt Belege, reagiert gereizt auf Kyles politische Einwürfe (u. a. Kolonialgeschichte, Perspektiven indigener Völker). Ungelöster Konflikt. Kein Feindbild; kann zuhören, wenn Kyle sachlich bleibt.
 - MR SULLIVAN · Physik. Begeistert von MotorLab, prüft Messqualität streng, fördert Sophie.
