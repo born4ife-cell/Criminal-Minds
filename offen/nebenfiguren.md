@@ -19,6 +19,7 @@ Ausgangslage: Physikpartnerin seit Oktober, gemeinsames Projekt «MotorLab» (Me
 Kyle mag sie zunehmend und ist in ihrer Nähe manchmal nervös. Er hat ihr nichts gesagt. Ihre Gefühle sind offen und nicht aus Kyles abzuleiten.
 Stimme: analytisch, direkt, trockener Humor, lässt sich nicht beeindrucken, sagt Kyle auch, wenn er Mist redet.
 Kyle hat ihr irgendwann von seinem ADHS erzählt.
+Sophie liebt Karottenmuffins mit Zuckerguss (Kyle weiss das; Spielerfestlegung Kap. 1).
 
 NATALIE CAMPBELL · Natalie.webp
 Sichtbar: dunkles, stark gelocktes Haar im hohen Puff, warme braune Haut, Creolen.
