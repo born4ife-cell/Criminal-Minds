@@ -126,7 +126,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil (noch weitgehend offen, Natalie hat Gliederung und Quellen) · fällig Fr 16.11., 08:20
 [ ] Förderprogramm: Anmeldeformular mit Elternunterschrift (Mom unterschreibt Mi Abend) · fällig Fr 16.11., 16:00 · Probesitzung Do 15.11., 15:30
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
-[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie) · fällig Di 20.11., 10:50
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Messreihe 2 aufgenommen Mi 14.11.) · fällig Di 20.11., 10:50
 [ ] Lernjournal: Wochenreflexion · Fr 16.11., 15:10
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
 
@@ -161,5 +161,5 @@ Mi 14.11., 11:15, Chemie, Mr Castellano: «Säure-Base-Titration im Labor mit Na
 Mi 14.11., 12:20, Englisch, Mrs Parker: «Arbeitszeit für die Partnerarbeit Gentrifizierung. Natalie hat Gliederung und Quellen vorbereitet, Kyles Anteil ist noch weitgehend offen. Gute Gegenargumente in der Diskussion, beim Schreiben wenig Fokus. Abgabe Fr 16.11., 08:20.»
 Mi 14.11., 13:50, Geschichte, Mr Mitchell: «30 Sekunden zu spät. Bildanalyse «American Progress» (Gast) mit Tyler. Kyle vertrat eine kritische Lesart, diesmal sachlich und höflich vorgetragen. Die Stellungnahme verfehlte die Aufgabenstellung teilweise. Erinnerung: Quellenanalyse Monroe-Doktrin bis Mo 19.11.»
 Mi 14.11., 15:00, Physik, Mr Sullivan: «Hervorragende Laborstunde. Kyle und Sophie haben am neuen Motor die Messreihe 2 vollständig aufgenommen. Als der Drehzahlmesser ausfiel, hat Kyle die Drehzahl über die Zeitlupenkamera des Handys und eine Markierung auf der Welle bestimmt und die Werte gegen die Stromaufnahme geprüft. Ungewöhnlicher, aber sauber begründeter Ansatz, der über die Aufgabe hinausgeht. Vorbildliche Zusammenarbeit, klare Aufgabenteilung. Weiter so.»
-Mi 14.11., 15:58, Französisch, Mme Laurent: «Kyle hat heute im Unterricht erklärt, er werde nicht mehr nach Hause kommen, wenn sein Vater ihn noch einmal vor der Familie blossstellt. Ich bitte die Eltern, das ernst zu nehmen. Er meint es so.»
+Mi 14.11., 15:58, Französisch, Mme Laurent (Stand 18:45: nach Dad, Mom und Jack gefälscht; mittwochs kein Französisch für Kyle, Signatur «Mme». Dad lässt den Eintrag sichern.): «Kyle hat heute im Unterricht erklärt, er werde nicht mehr nach Hause kommen, wenn sein Vater ihn noch einmal vor der Familie blossstellt. Ich bitte die Eltern, das ernst zu nehmen. Er meint es so.»
 Mi 14.11., 16:00, Informatik, Mr Bennett: «Ausgezeichnete Projektzeit. Kyle hat seine spontane Bildauswertung aus dem Physiklabor in ein sauberes, wiederverwendbares Modul umgebaut, mit Tests und einer Fehlergrenze für hohe Drehzahlen. Klares Ziel, klares Ergebnis, gute Dokumentation. Hat David bei einem Fehler geholfen, ohne ihm die Lösung abzunehmen. Genau die Arbeitsweise, die ich mir im Förderprogramm wünsche.»
