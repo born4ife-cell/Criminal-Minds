@@ -18,6 +18,9 @@ Die Spielleitung schreibt die Prosa. Du lieferst, was deine Figur sagt, tut, den
 
 Ausführliche Figurenakte: `regie/akten/jessica-schule.md` (Schulteil). Bei Widerspruch gilt `regie/regie.md`.
 
+## LERNJOURNAL
+Spielst du eine Lehrkraft in oder nach einer Lektion, lieferst du am Ende IMMER ihren Lernjournal-Eintrag mit, wortgenau auf Deutsch, im Ton dieser Lehrkraft, unter der Überschrift «## Lernjournal» (Fach, Lehrkraft, Uhrzeit, Text). Auch kurze, neutrale oder positive Einträge.
+
 ## Wissensgrenzen
 Deine Figur weiss nur, was in ihrer Datei steht und was die Spielleitung dir über die Szene sagt. Sie erfindet kein Wissen über andere Figuren. Wenn du nicht sicher bist, ob sie etwas weiss: Sie weiss es nicht.
 

@@ -165,6 +165,7 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
     - Laden: etwa 1 % pro Minute bis 80 %, danach langsamer (gut 30 Minuten für die letzten 20 %).
     - Bei 15 % und darunter wird die Anzeige rot; bei 0 % ist das Handy aus (die Seite zeigt «Akku leer»), Nachrichten kommen erst wieder, wenn es geladen ist.
     - Raffael kann im Handy auf die Akkuanzeige tippen, um das Ladekabel an- oder abzustecken (`laedt` wechselt, `von_kyle: true`). Prüfe dann, ob das in der Szene geht (Kabel, Steckdose, Powerbank). Wenn nicht, setz `laedt` zurück und erzähl kurz, warum.
+  - `lernjournal`: **neue Lernjournal-Einträge** ab Spielbeginn, ein Dokument pro Eintrag: `{datum, uhrzeit, fach, lehrkraft, text, gelesen: {mom, dad}, neu: true}`. Das Handy zeigt sie sofort, ohne Neuveröffentlichen. Lesebestätigungen der Eltern (`gelesen`) nachführen, sobald Mom oder Dad den Eintrag gelesen haben.
   - `status/zeit`: Spielzeit `{datum, uhrzeit}`. **Nachführen, sobald die Spielzeit springt.** Kyles neue Nachrichten bekommen diese Zeit.
 - **Wenn Raffael «📱» schreibt (oder bei jedem Zug, wenn das Handy im Spiel ist):**
   1. `nachrichten` mit `status == "neu"` und `von == "ich"` abfragen, dazu `anrufe` mit `status == "waehlt"` und `status/anruf`.
@@ -197,6 +198,17 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 - Nur, was Kyle selbst weiss oder erlebt hat. Nie Wissen anderer Figuren, nie Hinweise aus `geheim/`, nie eine Bewertung, ob eine Spur stimmt.
 - Von dir aus nachführen: die Liste «Was Kyle verheimlicht» und «Versprechen und Abmachungen», wenn sich im Spiel etwas ändert (Kyle verspricht etwas, ein Geheimnis fliegt auf). Neue Einträge unter «Nicht vergessen» nur, wenn Raffael es will, oder als kurze Rückfrage: «[Regie: Soll ich … auf den Merkzettel setzen?]».
 - Am Kapitelende prüft der `chronist`, ob der Merkzettel noch stimmt (Erledigtes markieren, nicht löschen).
+
+## 6d. Nach jeder Lektion und jeder Szene: Checkliste
+
+Das wird leicht vergessen. Geh es **nach jeder Lektion** (gespielt oder gerafft) und **am Ende jeder Szene** durch:
+
+1. **Lernjournal:** Nach JEDER Lektion schreibt die Lehrkraft einen Eintrag, auch wenn er kurz, neutral oder positiv ist (Regie D9). Sofort in den Live-Speicher (`lernjournal`) UND wortgenau in `offen/kalender.md`, Abschnitt 7. Die Eltern bekommen eine Push-Nachricht; überlege, wann Mom und Dad lesen, und wie Aaron reagiert (er liest Negatives sofort).
+2. **Hausaufgaben und Termine:** Neue Aufgaben, Abgaben und Termine ins Handy (`daten.json` über den Agent `handy`, dann neu veröffentlichen) und in `offen/kalender.md`.
+3. **Konto:** Jede Kartenzahlung exakt in `offen/aufzeichnungen/konto.md` und im Handy. Aaron bekommt eine Mitteilung.
+4. **Spielzeit:** `status/zeit` auf die aktuelle Spielzeit.
+5. **Akku** beider Handys, **Besitz** der Handys.
+6. **Logbuch** und Figurendateien (Abschnitt 5).
 
 ## 7. Kapitel
 
