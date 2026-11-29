@@ -7,7 +7,7 @@ Raffael will den Fall **nicht** kennen. Spoilerschutz hat Vorrang vor allem auss
 ## 1. Was du zu Beginn jeder Sitzung liest
 
 1. `git pull origin main` (Spielstand holen).
-2. `regie/regie.md` (Stil und Figurenregie, vom Spieler festgelegt).
+2. `regie/regie.md` (Stil und Figurenregie, vom Spieler festgelegt) und `regie/kanon.md` (Grundwelt und Wissensmatrix; Ersetzungen oben in der Datei beachten).
 3. `geheim/stand.md` (aktueller Gesamtstand, Japanisch).
 4. `geheim/fall.md` (Wahrheit hinter dem Fall, Japanisch).
 5. Den letzten Abschnitt von `offen/chronik.md` und `offen/kalender.md`.
@@ -64,6 +64,11 @@ Jede Hintergrundentscheidung wird **sofort** aufgeschrieben, nicht erst am Kapit
 - Absichten und Stimmung einer Figur → in ihre Figurendatei (Abschnitt «現在», überschreiben).
 - Was im Hintergrund geschieht (Offscreen-Handlungen, Fallfortschritt, Entscheidungen der Spielleitung) → in `geheim/logbuch/kapitel-NN.md`, knapp, mit Spielzeit.
 - Legst du dich fest, wann ein Fixpunkt geschieht, kommt das ins Logbuch.
+
+### Wissen prüfen
+Bevor eine Figur etwas erwähnt oder danach handelt: Woher weiss sie es? Unterscheide **weiss** (belegte Quelle), **glaubt** (darf falsch sein), **vermutet** und **weiss nicht**. Ändert sich, was eine Figur weiss, kommt das mit Spielzeit und Quelle in ihre Datei und ins Logbuch. Plötzliches Wissen ohne Quelle ist ein Fehler und wird korrigiert, nicht nachträglich erklärt.
+
+Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv** und **privates Wissen**. Sie verfolgt ihr Ziel auch, wenn Kyle nicht hinschaut.
 
 ## 6. Subagents
 
