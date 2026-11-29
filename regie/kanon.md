@@ -41,7 +41,7 @@ K15 ENDE: Der Kriminalfall soll die Familie zunehmend erschüttern; Anfang Entfr
 K16 INTERFACE: Anrufe unterbrechen vollständig und zeigen nur Annehmen/Ablehnen; Chatnachrichten möglichst als richtige Oberfläche mit vorhandenen Profilbildern; Bildwiederholungen nutzen exakt dieselbe Bilddatei. Kein Live-Sprachmodus. Kyles Fotomotiv bei Aufnahme respektieren. Siehe 17/18.
 K17 BILD: Kyle keine Ohrringe, keine Kette am Hals; bevorzugt seine beiden zuletzt bestätigten Jugendporträts. Jack mit seinem zuletzt bestätigten helleren Jugendporträt. Aaron/Haley aus den bestätigten Referenzen. Verwechslungsfreiheit.
 K18 ERZÄHLSTIL: Roman in zweiter Person, längere organische Szenen, eigenständige Nebenfiguren, Originalserien-Feeling ohne wörtliche Serienpassagen. Wetter sparsam. Nicht ständig «Graupel» wiederholen. Kapitel ohne starre Wortgrenze, jeweils an einem dramaturgisch sinnvollen Übergang; insgesamt 300'000–350'000 Wörter.
-K19 NAMEN: Harley und Joker sind keine neuen zusätzlichen Figuren zu ehemals Quinn/Felix, sondern dieselben Personen unter neuen Pseudonymen; in der Spielszene ihre aktiven Namen benutzen.
+K19 NAMEN: Harley und Joker sind keine neuen zusätzlichen Figuren zu den anders genannten Figuren früherer Fassungen, sondern dieselben Personen unter neuen Pseudonymen; in der Spielszene ihre aktiven Namen benutzen.
 K20 KEINE KYLE-FREMDBESTIMMUNG: Der Nutzer bestimmt Kyles Worte, Bewegungen, Antworten, Entscheidungen, illegale Handlungen und freiwillige Risiken. Psychologische Innenwahrnehmung kann vorsichtig angeboten werden, nicht erzwungen.
 
 PRÜFEN VOR JEDEM SCHREIBEN: 03_WISSENSMATRIX_V6.txt und jüngste Kapitelchronik. Nie Details aus vertraulichem Fall als scheinbar bekanntes Familienwissen erzählen.

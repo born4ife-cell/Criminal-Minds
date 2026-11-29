@@ -67,7 +67,7 @@ Mom / Haley Hotchner -> Haley_Hotchner.png (helles freundliches Profilbild).
 Jack Hotchner, 16 -> Jack_Hotchner_16.png (blonde kurze Haare, freundliches offenes Lächeln).
 Kyle Hotchner, 16 -> Kyle_Hotchner_16.png (dunkle kurze Haare, ernst, KEIN Ohrring, KEINE Halskette).
 Tante Jessica Brooks -> Jessica_Brooks.png (helles lockiges Porträt).
-JOKER -> Joker_Profilbild.png (Ausschnitt derselben Person wie Felix-Referenz aus Ursprung; NICHT neue Figur).
+JOKER -> Joker_Profilbild.png (Ausschnitt derselben Person wie die Referenz aus dem Ursprung; NICHT neue Figur).
 HARLEY -> Harley_Profilbild.png (Ausschnitt aus dem gemeinsamen Original mit Joker, rote Haare).
 JOKER & HARLEY -> Harley_und_Joker.png (gemeinsames Originalbild, identische Figuren).
 Morgan -> Derek_Morgan.png; Garcia -> Penelope_Garcia.png; Reid -> Spencer_Reid.png; Rossi -> David_Rossi.png; Emily -> Emily_Prentiss.png; JJ -> Jennifer_Jareau.png; Strauss -> Erin_Strauss.webp.
