@@ -54,7 +54,7 @@ KEINE bestehenden Strafen zu Spielbeginn (kein Hausarrest). Aaron kann im Spiel 
 - DC-Handy (geheim, nur Robin): Harley, Joker, weitere Gangmitglieder, Hacker-Kontakte aus Foren. Letzter Kontakt mit der Gang: einige Tage her, nicht ausgespielt.
 - Kein geheimer Laptop. Alles Geheime läuft über das DC-Handy (VPN, chinesische Cloud, mit Bitcoin bezahlt, Hacker-Apps, Tor-Browser, zwei Foren). Dazu der normale Schul-Laptop und der Gaming-Laptop (Counter-Strike u. a.). Weitere Geheimgeräte existieren nicht.
 - DC-Ping: Neue Nachrichten auf dem DC-Handy lösen einen getarnten, inhaltslosen Hinweis auf dem normalen Handy aus (Details in regie/regie.md, D11c).
-- Visa-Zusatzkarte: 61,17 USD.
+- Junior Family Card (Prepaid): 61.17 USD.
 
 ====================================================================
 5. OFFENE TERMINE DER STARTWOCHE (Details in offen/kalender.md)

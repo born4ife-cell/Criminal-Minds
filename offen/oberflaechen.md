@@ -10,7 +10,7 @@ Schreibt Raffael «Handy», erscheint Kyles Handybildschirm mit den Apps. Von do
 - **Nachrichten:** Chats mit Profilbildern aus `bilder/figuren/`.
 - **E-Mail.**
 - **Anrufe:** Eingehender Anruf mit Name, Bild, Annehmen und Ablehnen. Danach endet die Antwort.
-- **Konto:** Visa-Zusatzkarte (`offen/aufzeichnungen/konto.md`).
+- **Konto:** Junior Family Card (`offen/aufzeichnungen/konto.md`).
 - **DC-Ping:** getarnter Hinweis ohne Inhalt, wenn auf dem DC-Handy etwas eingeht.
 
 ## Abendritual der Hotchners

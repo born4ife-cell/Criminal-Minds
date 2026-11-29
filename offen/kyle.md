@@ -25,7 +25,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender.
 - **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-Laptop** (offen im Zimmer).
-- **Visa-Zusatzkarte** (elternfinanziert), siehe `offen/aufzeichnungen/konto.md`.
+- **Junior Family Card** (Prepaid, von den Eltern aufgeladen), siehe `offen/aufzeichnungen/konto.md`. Kyle weiss: Dad bekommt bei jeder Zahlung eine Mitteilung, was und wo er gekauft hat. Mom findet das falsch, darüber streiten die Eltern regelmässig.
 
 ## Robin
 - **Schul-Robin:** der anonyme Helfer, der für andere Regeln bricht.
@@ -39,4 +39,4 @@ Siehe `offen/chronik.md`, Abschnitt 3: die Vase, die Zimmertür, das Muster.
 ## Strafen und Regeln
 - Zu Spielbeginn keine laufenden Strafen.
 - Hausregeln: Gaming unter der Woche bis 22:00, ab 23:00 kein WLAN, Ausgang unter der Woche bis 22:00. Ämtli: Müll und Spülmaschine.
-- Taschengeld: 50 USD pro Monat.
+- Taschengeld: 50 USD pro Monat. Davon zahlt Kyle Mensa, die Bus-Monatskarte (19.99 USD) und Freizeit. Strafe: Taschengeld gestrichen (ausser Buskarte). Belohnung: 5 bis 50 USD extra.

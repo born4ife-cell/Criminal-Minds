@@ -1492,9 +1492,88 @@
   }
  ],
  "konto": {
-  "karte": "Visa Zusatzkarte ••• 4417",
+  "karte": "Junior Family Card ••• 4417",
   "stand": 61.17,
-  "buchungen": []
+  "buchungen": [
+   {
+    "datum": "2018-11-01",
+    "uhrzeit": "07:00",
+    "ort": "Taschengeld November (Eltern)",
+    "betrag": 50.0
+   },
+   {
+    "datum": "2018-11-01",
+    "uhrzeit": "07:01",
+    "ort": "Bus-Monatskarte Schüler, November",
+    "betrag": -19.99
+   },
+   {
+    "datum": "2018-11-01",
+    "uhrzeit": "12:31",
+    "ort": "Mensa Akademie",
+    "betrag": -6.9
+   },
+   {
+    "datum": "2018-11-02",
+    "uhrzeit": "12:28",
+    "ort": "Mensa Akademie",
+    "betrag": -5.8
+   },
+   {
+    "datum": "2018-11-05",
+    "uhrzeit": "12:35",
+    "ort": "Mensa Akademie",
+    "betrag": -7.5
+   },
+   {
+    "datum": "2018-11-06",
+    "uhrzeit": "12:30",
+    "ort": "Mensa Akademie",
+    "betrag": -5.8
+   },
+   {
+    "datum": "2018-11-07",
+    "uhrzeit": "12:33",
+    "ort": "Mensa Akademie",
+    "betrag": -6.9
+   },
+   {
+    "datum": "2018-11-07",
+    "uhrzeit": "19:40",
+    "ort": "Belohnung Mathetest A- (Mom)",
+    "betrag": 15.0
+   },
+   {
+    "datum": "2018-11-08",
+    "uhrzeit": "12:40",
+    "ort": "Mensa Akademie",
+    "betrag": -7.5
+   },
+   {
+    "datum": "2018-11-09",
+    "uhrzeit": "12:29",
+    "ort": "Mensa Akademie",
+    "betrag": -5.8
+   },
+   {
+    "datum": "2018-11-10",
+    "uhrzeit": "16:05",
+    "ort": "Steam Guthaben, online",
+    "betrag": -10.0
+   },
+   {
+    "datum": "2018-11-12",
+    "uhrzeit": "12:34",
+    "ort": "Mensa Akademie",
+    "betrag": -6.9
+   },
+   {
+    "datum": "2018-11-13",
+    "uhrzeit": "12:31",
+    "ort": "Mensa Akademie",
+    "betrag": -7.5
+   }
+  ]
  },
  "anrufe": [
   {

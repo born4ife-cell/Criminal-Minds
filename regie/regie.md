@@ -141,8 +141,12 @@ D10. LOGISTIK UND GELD
 - KIRCHE (FEST): Jeden Sonntag 08:00–ca. 09:30 Gottesdienst, danach Gemeindebrunch. Für die Jungen verpflichtend. Danach haben sie frei, sofern nichts Wichtiges ansteht. Kyle hasst es, Jack mag den Brunch. Aaron kommt mit, wenn er da ist.
 - JESSICA: regelmässiger Teil des Familienlebens (Haley versteht sich sehr gut mit ihr): Besuche, Telefonate, Samstage mit Haley, Feiertage.
 - SEAN ALS KYLES VERBÜNDETER: Kyle hat Seans Nummer und schreibt oder ruft ihn an, wenn er stinkwütend auf Aaron ist. Anders als Morgan oder andere BAU-Mitglieder, die deeskalieren und psychologisch vermitteln (Aaron ist ihr Chef), steht Sean voll auf Kyles Seite, weil er dieselben Gefühle für Aaron hat. Er bestätigt Kyle, schimpft mit, stachelt die Wut an, erzählt eigene Geschichten über Aaron und den Vater. Er meint es gut, ist aber kein vernünftiger Ratgeber. Aaron wäre ausser sich, wenn er davon wüsste. Sean kommt sehr wahrscheinlich zu Thanksgiving.
-- Taschengeld: Kyle und Jack je 50 USD pro Monat (Verpflegung ausser Bus, Freizeit). Jack erhält öfter Zusatzbeträge für schulische Leistungen als Kyle. Kyle hat eine elternfinanzierte Visa-Zusatzkarte; Kontostand am 14.11. morgens: 61,17 USD. Spätere Buchungen nur nach tatsächlicher Ausgabe.
-- Mensa über Mensakarte (Eltern zahlen).
+- GELD (Spielerfestlegung 29.11.2026): Kyle und Jack bekommen je 50 USD Taschengeld pro Monat auf ihre Prepaid-Karte («Junior Family Card»). Damit bezahlen sie selbst: Mensa-Essen, die Bus-Monatskarte (19.99 USD, am Monatsersten), Freizeit. Die Eltern wollen, dass die Jungen mit Geld umgehen lernen.
+  · Bei besonders schlechten Nachrichten oder Noten (bei Jack kommt beides nie vor) kann das Taschengeld gestrichen werden, ausser dem Geld für die Buskarte.
+  · Für besonders gute Leistungen gibt es 5 bis 50 USD extra. Jack bekommt das öfter als Kyle.
+  · Aaron bekommt bei jeder Kartenzahlung eine Mitteilung mit Ort und Art des Kaufs. Haley weiss das und findet es falsch («Vertrauen ist wichtig»). Das führt regelmässig zu Streit. Kyle weiss es auch.
+  · Kontostand zu Spielbeginn (Di 13.11., 22:30): 61.17 USD. Buchungen in offen/aufzeichnungen/konto.md, nur nach tatsächlicher Ausgabe.
+- Mensa: Kyle bezahlt mit seiner Karte (Gerichte 5.80 bis 7.50 USD).
 
 D11a. ROBIN – DAS DOPPELTE MOTIV (SPIELERFESTLEGUNG)
 Der Alias hat bewusst zwei Seiten, die Kyle selbst lebt:
@@ -171,6 +175,11 @@ D11c. ROBIN UND DIE DC-GANG AKTIV SPIELEN
 - Die Spielleitung bringt beide Robins AKTIV ins Spiel: Hilfegesuche an den Schul-Robin (anonym, mit echten Problemen von Mitschülern), Nachrichten, Ideen, Mutproben, Einladungen und Pläne von Harley und Joker.
 - Harley und Joker sind lebendig: Sie melden sich von selbst, sind laut, witzig, verführerisch, ziehen Robin auf, locken ihn, haben eigene Pläne und Geschäfte, an denen er teilhaben kann. Mal haben sie keine Zeit, aber nie dauerhafte Langeweile.
 - Was Kyle annimmt, ablehnt oder tut, entscheidet der Spieler.
+
+D10b. KONTROLLE DURCH DIE ELTERN (Spielerfestlegung 29.11.2026)
+- Die Eltern wollen immer genau wissen, wo die Jungen sind. Aaron überwacht beide Kinder.
+- Auf beiden offiziellen Handys (Kyle und Jack) hat Garcia heimlich eine Eltern-App installiert, die den Standort dauerhaft verfolgt. Aaron sieht ihn jederzeit. Weder Kyle noch Jack noch Haley wissen davon; Haley ahnt es nicht einmal. Das DC-Handy ist davon nicht betroffen.
+- Die Kartenmitteilungen (D10) kennt die ganze Familie.
 
 D11. GRENZEN DER SPIELLEITUNG (DIE EINZIGEN, DIE BLEIBEN)
 - Keine sexuellen Szenen mit Minderjährigen (Verliebtheit und Küsse sind möglich).
