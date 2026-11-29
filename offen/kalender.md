@@ -118,12 +118,12 @@ THANKSGIVING-WOCHE (fest eingeplant)
 ====================================================================
 4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Mi 14.11., 18:45)
 ====================================================================
-[ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6) · Test Do 15.11., 08:20
+[ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6; Mi Abend halbherzig durchgegangen) · Test Do 15.11., 08:20
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 erledigt (4–7 im Unterricht, 8–10 mittags, 11 um 16:39) · Mi 14.11.
-[ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · begonnen Mi 14.11. (Titel, Ziel, Material) · fällig Fr 16.11., 10:30
-[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil (noch weitgehend offen, Natalie hat Gliederung und Quellen) · fällig Fr 16.11., 08:20
+[ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · begonnen Mi 14.11. (Titel, Ziel, Material); Mi Abend Durchführung und Beobachtungen notdürftig skizziert, Auswertung fehlt · fällig Fr 16.11., 10:30
+[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil: Mi Abend Rohfassung der Gegenargumente (ca. 200 Wörter, holprig) geschrieben, Schluss fehlt; Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
 [ ] Förderprogramm: Anmeldeformular mit Elternunterschrift (Mom unterschreibt Mi Abend) · fällig Fr 16.11., 16:00 · Probesitzung Do 15.11., 15:30
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Messreihe 2 aufgenommen Mi 14.11.) · fällig Di 20.11., 10:50
