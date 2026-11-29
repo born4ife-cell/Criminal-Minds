@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Dienstag, 13.11.2018, 22:30 (Spielbeginn)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Mittwoch, 14.11.2018, 18:45 (Ende Kapitel 1)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -80,16 +80,20 @@ SAMSTAG
 ====================================================================
 3. TERMINE DER STARTWOCHE
 ====================================================================
-MI 14.11.
-- 07:25 Abfahrt zur Schule mit Mom (violett)
-- 18:00 Abendessen; Dad «versucht es» (grau, mit Fragezeichen)
+MI 14.11. (erledigt)
+- 07:25 Abfahrt zur Schule mit Mom (violett) · erledigt
+- 16:44 Dad holte Kyle und Jack an der Akademie ab (statt Bus, Mom hatte 16:15–18:00 Konferenz)
+- 18:00 Abendessen: Kyle ass oben in seinem Zimmer, Jack, Mom und Dad unten (Lasagne)
 
 DO 15.11.
+- Morgens: Dad fährt Kyle und Jack zur Schule (Dad trägt das; Kyles Handy und Powerbank bleiben bei Dad)
+- Heimweg: Mom hat Rebecca Marsh angefragt (Antwort offen). Sonst Bus, beide zusammen, nach Ankunft zu Hause bei Mom/Dad melden. Kyle und Jack dürfen nicht allein irgendwohin.
+- 08:20 Kyle: Biologie-Begriffstest Zellatmung (Lernkarten Kap. 6)
 - 13:00–16:00 Mom: frei (Eintrag «Zeit für mich»)
 - 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner, Musiksaal (grün)
 - 15:30 Kyle: Probesitzung Informatik-Förderprogramm, Bennett, Informatiklabor (blau, «Einladung», nur wenn Kyle zusagt)
 - 20:00–21:15 Mom: Yoga (grau)
-- Kyle und Jack: Heimweg mit dem Bus oder mit Rebecca Marsh (Mom regelt das bis Mittwochabend)
+- Mom wollte die Rebecca-Anfrage am Mittwoch klären; Stand Mi 18:45: Antwort offen.
 
 FR 16.11.
 - bis 16:00 Kyle: Anmeldeformular Förderprogramm mit Elternunterschrift bei Bennett abgeben (blau, rot markiert)
@@ -112,15 +116,15 @@ THANKSGIVING-WOCHE (fest eingeplant)
 - Fr 23.11.–So 25.11.: schulfrei.
 
 ====================================================================
-4. HAUSAUFGABEN UND ABGABEN – KYLE (Status zu Spielbeginn)
+4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Mi 14.11., 18:45)
 ====================================================================
 [ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6) · Test Do 15.11., 08:20
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 · erledigt Mi 14.11. (Nr. 11 um 16:39)
 [ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · begonnen Mi 14.11. (Titel, Ziel, Material) · fällig Fr 16.11., 10:30
-[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil · fällig Fr 16.11., 08:20
-[ ] Förderprogramm: Anmeldeformular mit Elternunterschrift · fällig Fr 16.11., 16:00
+[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil (noch weitgehend offen, Natalie hat Gliederung und Quellen) · fällig Fr 16.11., 08:20
+[ ] Förderprogramm: Anmeldeformular mit Elternunterschrift (Mom unterschreibt Mi Abend) · fällig Fr 16.11., 16:00 · Probesitzung Do 15.11., 15:30
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie) · fällig Di 20.11., 10:50
 [ ] Lernjournal: Wochenreflexion · Fr 16.11., 15:10

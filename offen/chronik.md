@@ -64,4 +64,44 @@ KEINE bestehenden Strafen zu Spielbeginn (kein Hausarrest). Aaron kann im Spiel 
 ====================================================================
 6. KAPITELEINTRÄGE
 ====================================================================
-(Noch leer. Nach Kapitel 1 hier fortschreiben. Die Abschnitte 1–5 bleiben dabei vollständig erhalten.)
+(Nach jedem Kapitel hier fortschreiben. Die Abschnitte 1–5 bleiben dabei vollständig erhalten.)
+
+--------------------------------------------------------------------
+KAPITEL 1 · Di 13.11.2018, 22:30, bis Mi 14.11.2018, ca. 18:45
+--------------------------------------------------------------------
+DIENSTAGABEND (13.11.)
+- Jack bringt Kyle eine Nachricht von Maya: Ihre Orchesterfreundin Maddie ist seit Samstag verschwunden (steht auch in den Lokalnachrichten). Kyle schreibt Dad (22:32), ob das sein Fall sei und ob man Freunde warnen müsse. Dad antwortet knapp: Er rede nicht über Fälle, Kyle solle einen Namen nennen, nicht allein raus, 22:00 heisst 22:00, kein Detektivspielen.
+- Kyle antwortet spitz und nimmt dann zurück, er kenne niemanden. Dad ruft an, Kyle nimmt zunächst nicht ab, dann kommt «Nimm ab»; Dad verlangt den Namen und kündigt an, am Morgen darüber zu reden, das Handy solle zu Mom. Kyle sagt «Hol's dir doch …», legt auf, stellt auf Flugmodus. Mom hat das im Flur gesehen und fragt nach; Kyle gibt ihr das Handy freiwillig (22:42). Mom will am Morgen im Auto alles hören.
+- In der Nacht (DC-Handy): Kyle sucht im Tor-Browser nach Maddie (nur öffentliche Nachrichten), liest den relay//null-Thread «who is selling 'student data'» (siehe Merkzettel und aufzeichnungen/forum-relaynull.md), sieht sich das CampusLog von aussen an und loggt sich dann mit seinem eigenen Schülerkonto über VPN ein (23:27). Er sieht nur seine eigenen Einträge, nichts Auffälliges. Spur: ein Login-Eintrag auf seinem Konto, IP-Adresse in Island. Kyle schreibt m0rrigan eine DM (23:26).
+- Kyle sucht auch nach Dad und der BAU: öffentliche Artikel (Pressekonferenz, Fall Thomas Lund 2012, Prozess Gary Lund 2015) und ein geleaktes Behördenverzeichnis von 2016 mit Dads Namen und Quantico-Durchwahl. Kyle, Jack und die Adresse stehen nirgends.
+- Harley schreibt Kyle (23:31–23:34): Freitag, ca. 21:30, an einem verlassenen Ort, den sie Freitagnachmittag schickt. Kyle sagt zu («bin dabei, was immer ihr geplant habt»).
+- Kyle schläft gegen 00:35. Dad kommt nachts (01:40) heim, deckt Jack zu, schliesst Kyles Fenster und legt ihm die Hand auf den Kopf.
+
+MITTWOCH MORGEN (14.11.)
+- 06:50: Jack weckt Kyle und sagt, Maddie sei gefunden worden (Nachrichten 23:40). Sie vereinbaren: Kyle lügt Dad nicht mehr an, Maya bleibt draussen, Jack sei die Quelle und nenne den Namen selbst, wenn nötig.
+- 06:55 Frühstück: Dad verlangt den Namen und stellt das Handy gegen den Namen in Aussicht. Kyle sagt, was abgemacht war: Jack habe ihm eine Nachricht gezeigt. Jack nennt Maya (nur den Vornamen). Dad: Jack habe nichts falsch gemacht, er kündige Kontakt zu Maya vorher an, Jack solle den Nachnamen schicken. Kyle bekommt sein Handy von Mom (Dad: «Danke deinem Bruder»), die Regeln von gestern gelten weiter, er soll sich vom Fall komplett fernhalten. Dad fährt vor ihnen ab. Kyle nimmt seine Tablette (heute genommen).
+- 07:18 Mom gibt das Handy zurück, weil Kyle es freiwillig abgegeben hat. Im Auto (07:25–07:45) erzählen Kyle und Jack Mom alles. Mom: Die erste Sorge war richtig, der Ton und die Lüge nicht; sie stützt Dads Regeln. Beide fahren heute zusammen mit dem Bus heim, Donnerstag soll Rebecca sie abholen, Kyle soll Dad ein Dankeschön schreiben, Mom unterschreibt das Bennett-Formular heute Abend, sie sei stolz auf ihn. Maya darf zu ihnen kommen.
+- 07:46 Kyle schreibt Miyagi (Onkel Sean) und beschwert sich; Sean antwortet um 10:21 (auf Kyles Seite, kommt an Thanksgiving). Mittags schreibt Kyle ihm mehr, Sean wiederholt sein Angebot, bei ihm zu übernachten (siehe offen/aufzeichnungen/miyagi-chat-2018-11-14.md).
+
+SCHULTAG (14.11.)
+- 07:51 Blaubeermuffin in der Cafeteria (2.40). Mr Mitchell sieht ihn auf dem Flur essen, nur Ermahnung.
+- 08:20 Mathe bei Mrs Okafor (Tafelaufgabe richtig, Ton vorlaut). 09:30–10:15 Lernbegleitung mit Simon: Französischblatt (Subjonctif) fertig, Text begonnen. Chemie bei Mr Castellano (Titration mit Natalie, Protokoll fällig Fr). Englisch bei Mrs Parker (Natalie hat Gliederung und Quellen, Kyles Anteil fast offen). Mittagspause: Mathe-Aufgaben 8–10 mit David.
+- 12:59 Kyle kauft Sophie einen Karottenmuffin (2.60). Geschichte: 30 Sekunden zu spät (von Mitchell notiert), sachliche Diskussion. Physik: Mit Sophie MotorLab-Messreihe 2 aufgenommen, bei Ausfall des Drehzahlmessers per Zeitlupenkamera gelöst (Sullivan lobt). Informatik: Bennett lobt Kyles Modul.
+- 15:58 erscheint ein Lernjournal-Eintrag von «Mme Laurent», Kyle habe gesagt, er komme nicht mehr heim, wenn sein Vater ihn nochmals blossstelle. Kyle hat das nie gesagt. Mittwochs hat er kein Französisch, die Signatur lautet «Mme» statt «Madame». Dad ruft an (16:01), Kyle erklärt, er habe nichts geschrieben; Dad befiehlt: nicht in den Bus, im Schulhaus bei Leuten warten, in etwa 40 Minuten holt er sie ab; Jack soll nichts erfahren. Kyle zeigt den Eintrag trotzdem Jack, Ethan und Maya (16:06). Jack zeigt ihm Dads SMS an Jack. Alle halten den Eintrag für eine Fälschung.
+- Im Übungsraum 4 erzählt Kyle Jack von den Datenverkäufen im Forum (ohne Quelle), dass er mit einer Person aus dem Forum geschrieben hat und Garcia es bestimmt längst gefunden hat. Kyle packt Jack dabei einmal kräftig am Arm und lässt gleich los. Jack verspricht: nicht sofort zu Dad, bei konkreter Gefahr sagt er es Dad, Kyle erfährt es vorher. Treffen mit der Forenperson nirgends in echt. Heute Abend reden sie noch einmal.
+- Im Forum (relay//null) hat m0rrigan um 14:52 geantwortet: kein Schulname, nur Region, Art und Stufe der Schule, die Geschichte von «einer Schule» sei zweimal gefallen, aber unsicher. Kyle antwortet 16:07: Das Lernjournal werde nachweislich missbraucht, er habe heute einen gefälschten Eintrag gesehen. Keine Antwort mehr.
+- Französischaufsatz im Übungsraum fertig (viele Fehler), Mathe Nr. 11 fertig.
+
+HEIMFAHRT UND ABEND (14.11.)
+- 16:44 Dad holt Kyle und Jack ab. Kurz zuvor bestätigt: Mme Laurent hat den Eintrag nicht geschrieben, Dad lässt ihn sichern. Dad nennt ihn einen «dummen Streich, zur Sicherheit». Jack berichtet auf Nachfrage ehrlich, dass Kyle ihm den Eintrag gezeigt hat. Dad rügt Kyle kalt für den Ungehorsam.
+- 16:48 Kyle sagt, Dads Anweisungen seien Quatsch, er sei ja nie da. Dad hält am Rand an, schreit (bricht einen Satz ab) und verlangt Handy und Powerbank. Kyle wirft das Handy vor Jacks Füsse und versteckt die Powerbank im Rucksack. Dad steigt aus, öffnet die Hintertür, zieht den Rucksack heran und nimmt die Powerbank. Das DC-Handy im Geheimfach bleibt unentdeckt. Dad sagt, das Werfen sei genau wie bei Kyles Onkel, seit vierzig Jahren, und schlägt die Tür zu. Kyle selbst fasst er nicht an. Danach schweigen alle.
+- 17:08 zu Hause: Dad telefoniert draussen in der Einfahrt. Kyle nimmt das Handy von der Rückbank, löscht den Chat mit Miyagi und legt es mit dem Display nach unten zurück. Dad dreht sich um und sieht nur, wie Kyle sich zurückzieht. Jack hat alles gesehen. Kyle knallt die Zimmertür zu.
+- Dad hat Handy und Powerbank an sich genommen (bleibt bis auf Weiteres so). 17:35 Dad an der Tür: Kyle antwortet «Lass mich in Ruhe»; Dad: «Nichts zu sagen ist auch eine Antwort», 18:30 unten. Kyle spielt Counter-Strike mit Headset.
+- 18:21 Mom kommt heim und redet mit Dad. 18:29 Mom kommt zu Kyle: Der Eintrag ist gefälscht, 10 Minuten am Tisch bitte. Kyle verweigert, weint, Mom lässt ihn heute oben essen (sie bringt einen Teller), das Spiel ist aus, morgen früh fährt Dad.
+- 18:32 Kyle schreit, Dad solle verschwinden, kümmere sich lieber um andere, er hasse ihn, er steige nie wieder ein. Mom schliesst die Tür, Dad kommt hoch, bleibt in der Tür: «Wünsch dir das nicht.» Kyle stösst Dad und schlägt mit den Fäusten auf Brust und Schulter. Dad packt seine Handgelenke, hält ihn fest, Kyle wehrt sich zuerst. Dad: «Es reicht.» Kyle sackt zusammen, hält Dads Hemd, weint. Dad setzt sich mit ihm auf die Bettkante: «Ich geh nirgendwohin.»
+- Kyle sagt, er hasse ihn nicht wirklich. Dad: «Ich weiss.» Er küsst ihm kurz auf die Haare und sagt nach einer Weile: «Die Lasagne wird kalt.»
+
+STAND ZUM KAPITELENDE
+- Nichts ist geklärt: Handy und Powerbank bei Dad, Dad fährt Kyle und Jack morgen, Dads Regeln (nicht allein, 22:00, raus aus dem Fall) gelten, Kyle hat den Befehl missachtet. Dankeschön an Dad steht aus.
+- Kyle hat das DC-Handy noch (im Rucksack). Die Zusage an Harley und Joker für Freitag steht; der Ort kommt Freitagnachmittag, aber ohne sein normales Handy und mit Dads Regeln ist offen, wie das gehen soll.
+- Konto am Kapitelende: 49.27 USD.
