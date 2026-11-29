@@ -142,6 +142,18 @@ body{flex-direction:column;align-items:center}
 .lnote{font-size:12px;color:var(--p-muted);border-top:1px solid var(--p-line);padding:6px 16px;background:var(--p-card)}
 .lday{font-weight:600;margin:16px 0 6px}.lday.today{color:var(--p-acc)}
 .lmain .empty{color:var(--p-muted)}
+.paper{background:#fff;border:1px solid var(--p-line);border-radius:6px;padding:16px 18px;white-space:pre-wrap;line-height:1.55;font-family:Georgia,"Times New Roman",serif;font-size:15px}
+.grade{font-size:28px;font-weight:700;color:var(--p-acc);font-variant-numeric:tabular-nums}
+.anm{border-left:3px solid var(--p-acc);background:var(--p-acc2);padding:6px 10px;margin:6px 0;border-radius:0 6px 6px 0;font-size:13px}
+.anm i{color:var(--p-muted);font-style:normal;display:block;font-size:12px}
+.seb{flex:1;display:flex;flex-direction:column;background:#eef1f4}
+.seb .sbar{display:flex;justify-content:space-between;align-items:center;background:#0f3b5f;color:#fff;padding:8px 14px;font-size:13px}
+.seb .sbar b{font-size:14px}
+.seb .sbody{flex:1;overflow:auto;padding:18px 20px}
+.q{background:#fff;border:1px solid var(--p-line);border-radius:6px;padding:12px 14px;margin-bottom:10px}
+.q .qh{display:flex;justify-content:space-between;font-size:12px;color:var(--p-muted);margin-bottom:4px}
+.q .ans{margin-top:8px;padding:8px 10px;background:#f7f9fb;border:1px dashed var(--p-line);border-radius:4px;white-space:pre-wrap}
+.back2{background:none;border:0;color:var(--p-acc);font:inherit;cursor:pointer;padding:0;margin-bottom:10px}
 .lscreen .lock{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:40px;text-align:center;color:var(--p-muted)}
 .spw{display:grid;grid-template-columns:repeat(5,minmax(150px,1fr));gap:8px;overflow-x:auto}
 .spw .col{background:var(--p-card);border:1px solid var(--p-line);border-radius:8px;padding:8px}
@@ -162,7 +174,7 @@ body{flex-direction:column;align-items:center}
 <script>
 const $=s=>document.querySelector(s);
 let D=null, dc=false, DB=null;
-const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,lj:[],netz:{},sperre:{},modus:{},daten:{},btc:[],ok:false,warn:""};
+const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,lj:[],netz:{},sperre:{},modus:{},daten:{},btc:[],abg:[],pr:[],ok:false,warn:""};
 const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -426,6 +438,13 @@ function setLap(on,r){LAP=on;lroute=r||"";document.body.classList.toggle("lap-on
   try{history.replaceState(null,"",on?"#laptop"+(lroute?"-"+lroute:""):(route?"#"+route:location.pathname+location.search))}catch(e){} render();}
 function lgo(r){setLap(true,r);const m=document.querySelector(".lmain");if(m)m.scrollTop=0;}
 const L=()=>D.laptop||{};
+const ABG_ST={offen:["offen",""],entwurf:["Entwurf","warn"],abgegeben:["abgegeben",""],verspaetet:["verspätet abgegeben","warn"],korrigiert:["korrigiert","ok"],fehlt:["nicht abgegeben","bad"]};
+const stTag=st=>{const x=ABG_ST[st]||[st||"",""];return `<span class="tag ${x[1]}">${esc(x[0])}</span>`};
+const note=x=>x.note?`${esc(x.note)}${typeof x.prozent==="number"?` <span style="color:var(--p-muted);font-weight:400;font-size:13px">(${x.prozent} %)</span>`:""}`:"";
+const letter=p=>p>=93?"A":p>=90?"A−":p>=87?"B+":p>=83?"B":p>=80?"B−":p>=77?"C+":p>=73?"C":p>=70?"C−":p>=67?"D+":p>=60?"D":"F";
+const abgaben=()=>live.abg.slice().sort((a,b)=>String(a.frist||"").localeCompare(String(b.frist||"")));
+const pruef=()=>live.pr.slice().sort((a,b)=>(a.datum+(a.von||"")).localeCompare(b.datum+(b.von||"")));
+const laeuft=()=>live.pr.find(x=>x.status==="laeuft");
 const offeneAufg=()=>{const j=jetzt(),now=`${j.datum} ${j.uhrzeit}`;return (D.hausaufgaben||[]).filter(h=>!h.erledigt).map(h=>({...h,late:h.faellig<now})).sort((a,b)=>a.faellig.localeCompare(b.faellig));};
 const kurzD=d=>{const x=dt(d);return `${WTL[x.getDay()].slice(0,2)} ${x.getDate()}.${x.getMonth()+1}.`};
 function faelligTag(h){const j=jetzt();const [d,t]=h.faellig.split(" ");const tage=Math.round((dt(d)-dt(j.datum))/864e5);
@@ -438,7 +457,7 @@ const LV={
   uebersicht(){const A=offeneAufg();const j=jetzt();const mt=morgenTag();const SP=D.stundenplan||{};
     const hh=Math.floor(minNow()/60);return `<h2>${hh<11?"Guten Morgen":hh<18?"Hallo":"Guten Abend"}, Kyle</h2><div class="lgrid"><div><h3>Heute · ${esc(dlabel(j.datum))}</h3><div class="pc">${heuteSP()}</div>${SP[mt]?`<h3>Morgen · ${esc(mt)}</h3><div class="pc">${SP[mt].map(r=>`<div class="lrow"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")}</div>`:""}</div>
     <div><h3>Nächste Abgaben</h3><div class="pc">${A.slice(0,6).map(h=>`<div class="lrow" style="flex-direction:column;gap:2px"><span><b>${esc(h.fach)}</b> · ${esc(h.aufgabe)}</span><span>${faelligTag(h)}</span></div>`).join("")||'<div class="empty">Nichts offen.</div>'}</div>
-    <h3>Lernjournal · neueste Einträge</h3>${ljAlle().slice(-3).reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}</div></div>`;},
+    ${live.pr.filter(x=>x.status==="geplant").length?`<h3>Nächste Prüfungen</h3><div class="pc">${pruef().filter(x=>x.status==="geplant").slice(0,3).map(x=>`<div class="lrow"><span class="tm">${esc(kurzD(x.datum))}${x.von?", "+esc(x.von):""}</span><span><b>${esc(x.fach)}</b> · ${esc(x.titel)}</span></div>`).join("")}</div>`:""}${live.abg.concat(live.pr).filter(x=>x.status==="korrigiert").length?`<h3>Neue Korrekturen</h3><div class="pc">${live.abg.concat(live.pr).filter(x=>x.status==="korrigiert").slice(-3).reverse().map(x=>`<div class="lrow"><span><b>${esc(x.fach)}</b> · ${esc(x.titel)}</span><span style="margin-left:auto"><b>${esc(x.note||"")}</b></span></div>`).join("")}</div>`:""}<h3>Lernjournal · neueste Einträge</h3>${ljAlle().slice(-3).reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}</div></div>`;},
   stundenplan(){const SP=D.stundenplan||{};const heute=WTL[dt(jetzt().datum).getDay()];
     return `<h2>Stundenplan</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Herbstsemester 2018/19 · Kyle Hotchner</div><div class="spw">${Object.entries(SP).map(([t,rows])=>`<div class="col ${t===heute?"today":""}"><div class="lday ${t===heute?"today":""}" style="margin-top:0">${esc(t)}</div>${rows.map(r=>`<div class="l"><span>${esc(r[0])}–${esc(r[1])}</span>${esc(r[2])}</div>`).join("")}</div>`).join("")}</div>`;},
   kalender(){const ev=(D.kalender||[]).filter(e=>e.wer==="kyle"||e.wer==="gemeinsam");const days=[...new Set(ev.map(e=>e.datum))].sort();const today=jetzt().datum;
@@ -448,17 +467,37 @@ const LV={
   projekte(){return `<h2>Projekte</h2>${(D.projekte||[]).map(p=>`<div class="pc"><div class="meta"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div style="margin-top:6px;color:var(--p-warn)">${esc(p.naechstes)}</div>`:""}</div>`).join("")||'<div class="empty">Keine Projekte.</div>'}`;},
   lernjournal(){return `<h2>Lernjournal</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Einträge der Lehrkräfte. Deine Eltern bekommen jeden Eintrag als Mitteilung.</div>${ljAlle().slice().reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}`;},
   dokumente(){const Dk=L().dokumente||[];return `<h2>Dokumente</h2><table class="lt"><tr><th>Name</th><th>Fach</th><th>Stand</th><th>Geändert</th></tr>${Dk.map(d=>`<tr><td><b>${esc(d.name)}</b>${d.geteilt?`<br><span style="color:var(--p-muted);font-size:12px">geteilt mit ${esc(d.geteilt)}</span>`:""}</td><td>${esc(d.fach||"")}</td><td>${esc(d.stand||"")}</td><td style="white-space:nowrap">${esc(d.geaendert||"")}</td></tr>`).join("")||'<tr><td colspan="4" class="empty">Keine Dokumente.</td></tr>'}</table>`;},
+  abgaben(){const A=abgaben();
+    return `<h2>Abgaben</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Hochgeladene Arbeiten, Korrekturen und Noten. Deine Eltern sehen Noten und Rückmeldungen.</div>${A.length?`<table class="lt"><tr><th>Fach</th><th>Arbeit</th><th>Frist</th><th>Status</th><th>Note</th></tr>${A.map(a=>`<tr style="cursor:pointer" onclick="lgo('abgabe-${esc(a.id)}')"><td><b>${esc(a.fach)}</b></td><td>${esc(a.titel)}<br><span style="color:var(--p-muted);font-size:12px">${esc(a.lehrkraft||"")}</span></td><td style="white-space:nowrap">${a.frist?esc(kurzD(a.frist.split(" ")[0]))+", "+esc(a.frist.split(" ")[1]||""):""}</td><td>${stTag(a.status)}</td><td style="white-space:nowrap"><b>${note(a)}</b></td></tr>`).join("")}</table>`:'<div class="empty">Noch keine Abgaben.</div>'}`;},
+  abgabe(id){const a=live.abg.find(x=>x.id===id);if(!a)return LV.abgaben();
+    return `<button class="back2" onclick="lgo('abgaben')">‹ Alle Abgaben</button><h2>${esc(a.titel)}</h2><div class="meta" style="color:var(--p-muted);margin:-6px 0 12px">${esc(a.fach)} · ${esc(a.lehrkraft||"")} · Frist ${esc(a.frist||"")}</div>
+    <div class="pc"><div class="meta"><span>${stTag(a.status)}${a.abgegeben_am?" · hochgeladen "+esc(a.abgegeben_am):""}${a.woerter?" · "+esc(a.woerter)+" Wörter":""}</span><span>${a.eltern_gesehen?`Eltern: Mom ${a.eltern_gesehen.mom?"✓":"–"} · Dad ${a.eltern_gesehen.dad?"✓":"–"}`:""}</span></div></div>
+    ${a.note?`<h3>Korrektur${a.korrigiert_am?" · "+esc(a.korrigiert_am):""}</h3><div class="pc"><div class="grade">${note(a)}</div>${a.kommentar?`<div style="margin-top:6px">${esc(a.kommentar)}</div>`:""}${(a.anmerkungen||[]).map(n=>`<div class="anm"><i>${esc(n.stelle||"")}</i>${esc(n.text)}</div>`).join("")}</div>`:""}
+    ${a.text?`<h3>Deine Abgabe</h3><div class="paper">${esc(a.text)}</div>`:""}`;},
+  pruefungen(){const P=pruef();
+    return `<h2>Prüfungen</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Digitale Prüfungen laufen im Safe Exam Browser. Ergebnisse sehen auch deine Eltern.</div>${P.length?`<table class="lt"><tr><th>Datum</th><th>Fach</th><th>Prüfung</th><th>Status</th><th>Note</th></tr>${P.map(x=>`<tr style="cursor:pointer" onclick="lgo('pruefung-${esc(x.id)}')"><td style="white-space:nowrap">${esc(kurzD(x.datum))}${x.von?", "+esc(x.von):""}</td><td><b>${esc(x.fach)}</b></td><td>${esc(x.titel)}</td><td>${stTag({geplant:"offen",laeuft:"entwurf",abgegeben:"abgegeben",korrigiert:"korrigiert"}[x.status]||x.status).replace("Entwurf","läuft").replace(">offen<",">geplant<")}</td><td style="white-space:nowrap"><b>${note(x)}</b></td></tr>`).join("")}</table>`:'<div class="empty">Keine Prüfungen eingetragen.</div>'}`;},
+  pruefung(id){const x=live.pr.find(y=>y.id===id);if(!x)return LV.pruefungen();const F=x.fragen||[];const zeig=x.status==="abgegeben"||x.status==="korrigiert";
+    return `<button class="back2" onclick="lgo('pruefungen')">‹ Alle Prüfungen</button><h2>${esc(x.titel)}</h2><div style="color:var(--p-muted);margin:-6px 0 12px">${esc(x.fach)} · ${esc(x.lehrkraft||"")} · ${esc(dlabel(x.datum))}${x.von?", "+esc(x.von):""}${x.dauer_min?" · "+esc(x.dauer_min)+" Min.":""}</div>
+    ${x.note?`<div class="pc"><div class="grade">${note(x)}</div>${typeof x.punkte==="number"?`<div>${x.punkte} von ${esc(x.max)} Punkten</div>`:""}${x.kommentar?`<div style="margin-top:6px">${esc(x.kommentar)}</div>`:""}</div>`:""}
+    ${zeig?F.map(q=>`<div class="q"><div class="qh"><span>Aufgabe ${esc(q.nr)}</span><span>${typeof q.erreicht==="number"?q.erreicht+" / ":""}${esc(q.punkte)} P.</span></div><div>${esc(q.frage)}</div>${q.antwort!=null?`<div class="ans">${esc(q.antwort)}</div>`:""}${q.kommentar?`<div class="anm">${esc(q.kommentar)}</div>`:""}</div>`).join(""):'<div class="empty">Die Aufgaben sind erst während der Prüfung sichtbar.</div>'}`;},
+  noten(){const all=[...live.abg.filter(a=>typeof a.prozent==="number").map(a=>({...a,art:"Abgabe"})),...live.pr.filter(a=>typeof a.prozent==="number").map(a=>({...a,art:"Prüfung"})),...(L().noten||[]).map(a=>({...a,art:a.art||"Note"}))];
+    const F=[...new Set(all.map(a=>a.fach))].sort();
+    return `<h2>Noten</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Herbstsemester 2018/19 · für Eltern sichtbar</div>${F.length?`<table class="lt"><tr><th>Fach</th><th>Einzelnoten</th><th>Schnitt</th></tr>${F.map(f=>{const N=all.filter(a=>a.fach===f);const avg=Math.round(N.reduce((n,a)=>n+a.prozent,0)/N.length);return `<tr><td><b>${esc(f)}</b></td><td>${N.map(a=>`${esc(a.art)} «${esc(a.titel)}»: <b>${esc(a.note||letter(a.prozent))}</b> (${a.prozent} %)`).join("<br>")}</td><td style="white-space:nowrap"><b>${letter(avg)}</b> (${avg} %)</td></tr>`}).join("")}</table>`:'<div class="empty">Noch keine Noten in diesem Semester.</div>'}`;},
   mail(){const M=L().mails||[];return `<h2>Schul-Mail</h2><div style="color:var(--p-muted);margin:-6px 0 12px">${esc(L().adresse||"")}</div>${M.slice().reverse().map(m=>`<div class="pc"><div class="meta"><span>${m.ungelesen?"● ":""}${esc(m.von)}</span><span>${esc(kurzD(m.datum))}, ${esc(m.uhrzeit)}</span></div><div class="ttl">${esc(m.betreff)}</div><div style="white-space:pre-wrap">${esc(m.text)}</div></div>`).join("")||'<div class="empty">Posteingang leer.</div>'}`;}
 };
-const LNAV=[["uebersicht","Übersicht"],["stundenplan","Stundenplan"],["kalender","Kalender"],["aufgaben","Aufgaben"],["projekte","Projekte"],["lernjournal","Lernjournal"],["dokumente","Dokumente"],["mail","Schul-Mail"]];
+const LNAV=[["uebersicht","Übersicht"],["stundenplan","Stundenplan"],["kalender","Kalender"],["aufgaben","Aufgaben"],["abgaben","Abgaben"],["pruefungen","Prüfungen"],["noten","Noten"],["projekte","Projekte"],["lernjournal","Lernjournal"],["dokumente","Dokumente"],["mail","Schul-Mail"]];
 function renderLaptop(){
   const el=$("#lscreen"), j=jetzt(), b=(live.besitz&&live.besitz.laptop)||{};
   const n=(live.netz&&live.netz.laptop)||{}; const a=live.akku&&live.akku.laptop;
   const top=`<div class="ltop"><span>Schulgerät · Covenant Ridge Academy · Aktivität wird protokolliert</span><span class="r"><span>${n.wlan===false?"Kein WLAN":esc(n.wlan_name||"WLAN")}</span>${a&&typeof a.prozent==="number"?`<span>${a.laedt?"⚡":""}${a.prozent} %</span>`:""}<span>${esc(kurzD(j.datum))} ${esc(j.uhrzeit)}</span></span></div>`;
   if(b.kyle===false||b.zugriff===false){el.innerHTML=top+`<div class="lock"><b style="font-size:18px;color:var(--p-fg)">Der Schul-Laptop ist nicht greifbar.</b><div>${b.kyle===false?"Er ist gerade bei "+esc(b.bei||"jemand anderem")+".":esc(b.ort||"")}</div></div>`;return;}
   if(a&&a.prozent<=0&&!a.laedt){el.innerHTML=top+`<div class="lock"><b style="font-size:18px;color:var(--p-fg)">Akku leer.</b><div>Der Laptop muss ans Netzteil.</div></div>`;return;}
-  const r=LV[lroute]?lroute:"uebersicht"; const offen=offeneAufg().filter(h=>h.late||Math.round((dt(h.faellig.split(" ")[0])-dt(j.datum))/864e5)<=1).length; const um=(L().mails||[]).filter(m=>m.ungelesen).length;
-  el.innerHTML=top+`<div class="lhead"><span class="crest">CR</span><div><b>Schulportal</b><small>Covenant Ridge Academy · Kyle Hotchner, 11. Klasse</small></div></div><div class="lbody"><nav class="lnav">${LNAV.map(([k,t])=>`<button aria-current="${k===r?"page":"false"}" onclick="lgo('${k}')">${t}${k==="aufgaben"&&offen?`<span class="cnt">${offen}</span>`:k==="mail"&&um?`<span class="cnt">${um}</span>`:""}</button>`).join("")}</nav><main class="lmain">${LV[r]()}</main></div><div class="lnote">Angemeldet über das Schulnetz. Nur für schulische Zwecke.</div>`;
+  const pl=laeuft();
+  if(pl){const F=pl.fragen||[];const rest=pl.bis?Math.max(0,hm(pl.bis)-minNow()):null;
+    el.innerHTML=`<div class="seb"><div class="sbar"><b>Safe Exam Browser</b><span>${esc(pl.fach)} · ${esc(pl.titel)}</span><span>${rest!=null?"noch "+rest+" Min.":""} · ${esc(j.uhrzeit)}</span></div><div class="sbody"><div style="color:var(--p-muted);margin-bottom:10px">Gesperrter Prüfungsmodus. Andere Programme, Internet und Chats sind blockiert. Die Arbeit wird bei Zeitablauf automatisch abgegeben.</div>${F.map(q=>`<div class="q"><div class="qh"><span>Aufgabe ${esc(q.nr)}</span><span>${esc(q.punkte)} P.</span></div><div>${esc(q.frage)}</div>${q.antwort!=null?`<div class="ans">${esc(q.antwort)}</div>`:""}</div>`).join("")||'<div class="empty">Die Prüfung wird geladen …</div>'}</div></div>`;return;}
+  const [rk,...rp]=lroute.split("-"); const r=LV[rk]?rk:"uebersicht"; const arg=rp.join("-");
+  const navr={abgabe:"abgaben",pruefung:"pruefungen"}[r]||r; const offen=offeneAufg().filter(h=>h.late||Math.round((dt(h.faellig.split(" ")[0])-dt(j.datum))/864e5)<=1).length; const um=(L().mails||[]).filter(m=>m.ungelesen).length; const neuK=live.abg.filter(a=>a.status==="korrigiert"&&!a.gesehen).length+live.pr.filter(a=>a.status==="korrigiert"&&!a.gesehen).length;
+  el.innerHTML=top+`<div class="lhead"><span class="crest">CR</span><div><b>Schulportal</b><small>Covenant Ridge Academy · Kyle Hotchner, 11. Klasse</small></div></div><div class="lbody"><nav class="lnav">${LNAV.map(([k,t])=>`<button aria-current="${k===navr?"page":"false"}" onclick="lgo('${k}')">${t}${k==="aufgaben"&&offen?`<span class="cnt">${offen}</span>`:k==="mail"&&um?`<span class="cnt">${um}</span>`:k==="noten"&&neuK?`<span class="cnt">${neuK}</span>`:""}</button>`).join("")}</nav><main class="lmain">${LV[r](arg)}</main></div><div class="lnote">Angemeldet über das Schulnetz. Nur für schulische Zwecke.</div>`;
 }
 
 /* ---- Routing und Rendern ---- */
@@ -555,6 +594,8 @@ async function startLive(){
   db.doc("status/sperre").onSnapshot(s=>{live.sperre=s.exists?s.data():{};render()},fail);
   db.doc("status/modus").onSnapshot(s=>{live.modus=s.exists?s.data():{};render()},fail);
   db.doc("status/daten").onSnapshot(s=>{live.daten=s.exists?s.data():{};render()},fail);
+  db.collection("abgaben").onSnapshot(s=>{live.abg=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.collection("pruefungen").onSnapshot(s=>{live.pr=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
   db.doc("status/besitz").onSnapshot(s=>{live.besitz=s.exists?s.data():{};render()},fail);
   render();
 }
