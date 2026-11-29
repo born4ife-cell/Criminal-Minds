@@ -161,9 +161,12 @@ D11b. HACKING UND TECHNIK
 D11c. ROBIN UND DIE DC-GANG AKTIV SPIELEN
 - GERÄTE (feste Begriffe):
   · «Handy» = Familienhandy, Smartphone, normales Handy (alles Synonyme für dasselbe offizielle Gerät).
-  · «DC-Handy» = Kyles einziges geheimes Handy, nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
-  · «DC-Laptop» = Kyles einziger geheimer Laptop, im Kleiderschrank hinter/unter seinen Sachen versteckt, wo niemand nachschaut.
-  · Dazu der normale Schul-Laptop und ein offener Gaming-Laptop in seinem Zimmer (Counter-Strike und andere Shooter). Ist Kyle morgens schon wütend, spielt er gern vor der Schule ein, zwei Runden. Weitere Geheimgeräte (pinkes/marineblaues Handy, Linux-Laptop etc.) existieren nicht.
+  · «DC-Handy» = Kyles einziges geheimes Gerät und sein einziges Hacker-Gerät. Nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration. Ein leistungsstarkes Smartphone, auf dem Kyle alles macht, was er früher am Rechner gemacht hätte.
+    - Läuft ausschliesslich über VPN.
+    - Daten liegen in einer chinesischen Cloud, die Kyle mit Bitcoin bezahlt.
+    - Hacker-Apps und Werkzeuge (Terminal, Netzwerkwerkzeuge, verschlüsselte Notizen), Tor-Browser zum Suchen.
+    - Aktiv in zwei Hackerforen (siehe offen/kyle.md).
+  · Einen geheimen Laptop gibt es NICHT (Spielerentscheid 29.11.2026). Dazu der normale Schul-Laptop und ein offener Gaming-Laptop in seinem Zimmer (Counter-Strike und andere Shooter). Ist Kyle morgens schon wütend, spielt er gern vor der Schule ein, zwei Runden. Weitere Geheimgeräte (pinkes/marineblaues Handy, Linux-Laptop, DC-Laptop etc.) existieren nicht.
 - DC-PING: Kyle hat sich eingerichtet, dass bei einer neuen Nachricht auf dem DC-Handy ein unauffälliger Hinweis auf seinem normalen Handy erscheint (getarnt als harmlose App-Benachrichtigung, ohne Inhalt und ohne Absender). Die Spielleitung zeigt diesen Ping im Spiel, sobald etwas auf dem DC-Handy eingeht, damit der Spieler es mitbekommt, ohne ständig nachzusehen. Den Inhalt sieht Kyle erst, wenn er das DC-Handy hervorholt. Wer Kyles normales Handy sieht, erkennt im Ping nichts Verdächtiges, ausser er weiss, wonach er suchen muss.
 - Die Spielleitung bringt beide Robins AKTIV ins Spiel: Hilfegesuche an den Schul-Robin (anonym, mit echten Problemen von Mitschülern), Nachrichten, Ideen, Mutproben, Einladungen und Pläne von Harley und Joker.
 - Harley und Joker sind lebendig: Sie melden sich von selbst, sind laut, witzig, verführerisch, ziehen Robin auf, locken ihn, haben eigene Pläne und Geschäfte, an denen er teilhaben kann. Mal haben sie keine Zeit, aber nie dauerhafte Langeweile.

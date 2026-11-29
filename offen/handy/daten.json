@@ -76,9 +76,739 @@
    "id": "sean",
    "name": "Onkel Sean",
    "bild": ""
+  },
+  {
+   "id": "serverraum",
+   "name": "Serverraum",
+   "bild": ""
   }
  ],
- "chats": [],
+ "chats": [
+  {
+   "mit": "familie",
+   "titel": "Familie",
+   "gruppe": true,
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "mom",
+     "datum": "2018-11-08",
+     "uhrzeit": "17:42",
+     "text": "Freitag Abendessen 18:30. Jack kocht. Anwesenheitspflicht 😊",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-08",
+     "uhrzeit": "17:43",
+     "text": "Es gibt Risotto. Wer zu spät kommt, kriegt den Rand.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-08",
+     "uhrzeit": "17:50",
+     "text": "risotto hat keinen rand",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-08",
+     "uhrzeit": "17:50",
+     "text": "Bei mir schon.",
+     "gelesen": true
+    },
+    {
+     "von": "dad",
+     "datum": "2018-11-11",
+     "uhrzeit": "09:12",
+     "text": "Muss los. Neuer Fall. Wartet nicht mit dem Essen.",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-11",
+     "uhrzeit": "09:13",
+     "text": "Ok. Pass auf dich auf.",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-12",
+     "uhrzeit": "07:10",
+     "text": "Jungs, heute Abend seid ihr allein. Pizza im Tiefkühler, Gemüse ist auch im Kühlschrank, ich weiss, dass ihr es seht. Dad und ich gehen essen.",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-12",
+     "uhrzeit": "07:11",
+     "text": "Viel Spass euch 💐",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-12",
+     "uhrzeit": "20:41",
+     "text": "Planänderung. Ich bin in 20 Minuten zu Hause.",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-12",
+     "uhrzeit": "20:42",
+     "text": "Alles ok?",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-12",
+     "uhrzeit": "20:44",
+     "text": "Ja. Lasst mir ein Stück Pizza übrig.",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-13",
+     "uhrzeit": "16:02",
+     "text": "Hole euch beide um 16:15 beim Kletterraum ab.",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-13",
+     "uhrzeit": "16:02",
+     "text": "👍",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "mom",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "mom",
+     "datum": "2018-11-12",
+     "uhrzeit": "07:52",
+     "text": "Tablette?",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-12",
+     "uhrzeit": "07:58",
+     "text": "ja",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-12",
+     "uhrzeit": "07:58",
+     "text": "Danke. Und Kung-Fu ist heute um 15:10, nicht 15:20.",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-12",
+     "uhrzeit": "16:31",
+     "text": "Mr Henderson hat 4 Minuten eingetragen. Kyle.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-12",
+     "uhrzeit": "16:40",
+     "text": "ich musste noch meine sachen aus dem spind holen",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-12",
+     "uhrzeit": "16:41",
+     "text": "Dann holst du sie vorher. Wir reden heute Abend.",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-13",
+     "uhrzeit": "15:58",
+     "text": "Violette Route! Coach Reyes hat es eingetragen. Ich bin so stolz auf dich ❤️",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-13",
+     "uhrzeit": "16:01",
+     "text": "war nicht so schwer",
+     "gelesen": true
+    },
+    {
+     "von": "mom",
+     "datum": "2018-11-13",
+     "uhrzeit": "16:01",
+     "text": "Doch. War es.",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "dad",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "dad",
+     "datum": "2018-11-02",
+     "uhrzeit": "18:20",
+     "text": "Bin um 19 Uhr da. Mülltonne steht noch an der Strasse.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-02",
+     "uhrzeit": "18:35",
+     "text": "erledigt",
+     "gelesen": true
+    },
+    {
+     "von": "dad",
+     "datum": "2018-11-06",
+     "uhrzeit": "21:04",
+     "text": "Mom sagt, du hast den Mathetest zurück. Wie?",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-06",
+     "uhrzeit": "21:30",
+     "text": "A-",
+     "gelesen": true
+    },
+    {
+     "von": "dad",
+     "datum": "2018-11-06",
+     "uhrzeit": "21:31",
+     "text": "Gut.",
+     "gelesen": true
+    },
+    {
+     "von": "dad",
+     "datum": "2018-11-13",
+     "uhrzeit": "15:12",
+     "text": "Henderson. Dritte Verspätung diesen Monat. Und Laurent. Wir reden, wenn ich zu Hause bin.",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "jack",
+   "ungelesen": 1,
+   "nachrichten": [
+    {
+     "von": "jack",
+     "datum": "2018-11-09",
+     "uhrzeit": "07:21",
+     "text": "Du hast mein Ladekabel.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-09",
+     "uhrzeit": "07:24",
+     "text": "beweis es",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-09",
+     "uhrzeit": "07:24",
+     "text": "Es hat einen Aufkleber mit meinem Namen drauf, Kyle.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-09",
+     "uhrzeit": "07:25",
+     "text": "du bist so ein streber dass du dein ladekabel beschriftest",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-09",
+     "uhrzeit": "07:25",
+     "text": "Und trotzdem ist es bei dir.",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-12",
+     "uhrzeit": "13:10",
+     "text": "Laurent hat in meiner Gruppe gefragt, ob du «immer so» bist. Ich hab gesagt, nur dienstags bis sonntags.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-12",
+     "uhrzeit": "13:14",
+     "text": "verräter",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-13",
+     "uhrzeit": "21:52",
+     "text": "Wenn ich den zweiten Satz noch einmal spiele, hörst du dann bitte auf, gegen deinen Boxsack zu hauen? Man hört es bis in den Keller.",
+     "gelesen": false
+    }
+   ]
+  },
+  {
+   "mit": "serverraum",
+   "titel": "Serverraum",
+   "gruppe": true,
+   "ungelesen": 4,
+   "nachrichten": [
+    {
+     "von": "tyler",
+     "datum": "2018-11-10",
+     "uhrzeit": "14:03",
+     "text": "Wer Schokomilch will, muss mir ein Kompliment machen.",
+     "gelesen": true
+    },
+    {
+     "von": "david",
+     "datum": "2018-11-10",
+     "uhrzeit": "14:05",
+     "text": "Deine Hoodies haben eine konsequente Farbpalette.",
+     "gelesen": true
+    },
+    {
+     "von": "tyler",
+     "datum": "2018-11-10",
+     "uhrzeit": "14:05",
+     "text": "Akzeptiert.",
+     "gelesen": true
+    },
+    {
+     "von": "natalie",
+     "datum": "2018-11-10",
+     "uhrzeit": "14:10",
+     "text": "Das war kein Kompliment, das war eine Feststellung.",
+     "gelesen": true
+    },
+    {
+     "von": "yannick",
+     "datum": "2018-11-12",
+     "uhrzeit": "12:41",
+     "text": "Hat jemand gesehen, dass Ulrich in Französisch wieder so getan hat, als würde er Kyle helfen wollen? Ich hab gesehen, dass er dabei gegrinst hat. Also nicht gegrinst, eher so mit dem linken Mundwinkel. Das ist statistisch ein Grinsen.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-12",
+     "uhrzeit": "12:45",
+     "text": "er hat gefragt ob ich «sprachlich gefördert» werde",
+     "gelesen": true
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-12",
+     "uhrzeit": "12:46",
+     "text": "Ignorier ihn. Er will genau das.",
+     "gelesen": true
+    },
+    {
+     "von": "tyler",
+     "datum": "2018-11-13",
+     "uhrzeit": "15:40",
+     "text": "VIOLETT. KYLE HAT VIOLETT GESCHAFFT.",
+     "gelesen": true
+    },
+    {
+     "von": "natalie",
+     "datum": "2018-11-13",
+     "uhrzeit": "15:41",
+     "text": "Er hat mir dabei noch die Route erklärt. Während er drin hing. Unerträglich.",
+     "gelesen": true
+    },
+    {
+     "von": "tyler",
+     "datum": "2018-11-13",
+     "uhrzeit": "19:55",
+     "text": "Ich hab Bauchweh vom Internatsessen. Wenn ich sterbe, kriegt Kyle meine Schokomilch-Schulden.",
+     "gelesen": false
+    },
+    {
+     "von": "david",
+     "datum": "2018-11-13",
+     "uhrzeit": "20:02",
+     "text": "Du hast keine Schulden. Du hast ein Geschäftsmodell.",
+     "gelesen": false
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-13",
+     "uhrzeit": "21:15",
+     "text": "Kyle, ich hab die Daten von Messreihe 2 in den Ordner gelegt. Bei 40 % Last springen die Werte komisch.",
+     "gelesen": false
+    },
+    {
+     "von": "yannick",
+     "datum": "2018-11-13",
+     "uhrzeit": "21:17",
+     "text": "Komisch wie? Periodisch? Ich kann mir das morgen anschauen, ich liebe komische Werte.",
+     "gelesen": false
+    }
+   ]
+  },
+  {
+   "mit": "sophie",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "sophie",
+     "datum": "2018-11-07",
+     "uhrzeit": "19:20",
+     "text": "Hast du die Kalibrierung angepasst oder war das Zufall, dass es heute geklappt hat?",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-07",
+     "uhrzeit": "19:31",
+     "text": "angepasst. offset war falsch",
+     "gelesen": true
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-07",
+     "uhrzeit": "19:32",
+     "text": "Kannst du mir morgen zeigen, wo? Ich will es verstehen, nicht nur abnicken.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-07",
+     "uhrzeit": "19:33",
+     "text": "klar",
+     "gelesen": true
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-11",
+     "uhrzeit": "16:12",
+     "text": "Ich hab die Oberfläche umgebaut. Die Knöpfe sind jetzt da, wo ein Mensch sie suchen würde.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-11",
+     "uhrzeit": "16:20",
+     "text": "respektlos gegenüber meinem design",
+     "gelesen": true
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-11",
+     "uhrzeit": "16:20",
+     "text": "Dein Design war ein grauer Kasten mit dem Wort START.",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "natalie",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "natalie",
+     "datum": "2018-11-12",
+     "uhrzeit": "18:05",
+     "text": "Gentrifizierung: Ich schreib die Einleitung und den Teil über Mieten. Du nimmst Schulen und Verkehr?",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-12",
+     "uhrzeit": "18:30",
+     "text": "ok",
+     "gelesen": true
+    },
+    {
+     "von": "natalie",
+     "datum": "2018-11-12",
+     "uhrzeit": "18:31",
+     "text": "400 Wörter, Kyle. Nicht 120 und ein Diagramm.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-12",
+     "uhrzeit": "18:32",
+     "text": "das diagramm wäre gut gewesen",
+     "gelesen": true
+    },
+    {
+     "von": "natalie",
+     "datum": "2018-11-12",
+     "uhrzeit": "18:32",
+     "text": "Freitag 08:20. Ich mein es ernst.",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "tyler",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "tyler",
+     "datum": "2018-11-05",
+     "uhrzeit": "22:14",
+     "text": "bro. wenn henderson fragt, ich hab knieschmerzen",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-05",
+     "uhrzeit": "22:15",
+     "text": "hast du knieschmerzen",
+     "gelesen": true
+    },
+    {
+     "von": "tyler",
+     "datum": "2018-11-05",
+     "uhrzeit": "22:15",
+     "text": "ab morgen ja",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "david",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "david",
+     "datum": "2018-11-09",
+     "uhrzeit": "16:40",
+     "text": "Bennett hat heute im Programm gesagt, er schaut sich «ein paar externe Arbeiten» an. Ich sag nur.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-09",
+     "uhrzeit": "16:52",
+     "text": "was soll das heissen",
+     "gelesen": true
+    },
+    {
+     "von": "david",
+     "datum": "2018-11-09",
+     "uhrzeit": "16:53",
+     "text": "Weiss ich nicht. Ich hab nur gesagt, dass ich es sag.",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "yannick",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "yannick",
+     "datum": "2018-11-04",
+     "uhrzeit": "20:10",
+     "text": "Ich hab dein Sortierproblem von Freitag nochmal angeschaut. Wenn du die Liste vorher nach dem zweiten Schlüssel ordnest, sparst du dir den ganzen zweiten Durchlauf. Das ist eigentlich wunderschön.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-04",
+     "uhrzeit": "20:30",
+     "text": "du bist wunderschön",
+     "gelesen": true
+    },
+    {
+     "von": "yannick",
+     "datum": "2018-11-04",
+     "uhrzeit": "20:30",
+     "text": "Danke. Das hat mir noch nie jemand gesagt. Wegen eines Algorithmus.",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "morgan",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "morgan",
+     "datum": "2018-11-03",
+     "uhrzeit": "11:02",
+     "text": "Revanche? Du hast letztes Mal nur gewonnen, weil ich dich hab gewinnen lassen.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-03",
+     "uhrzeit": "11:05",
+     "text": "du hast keuchend auf dem boden gelegen",
+     "gelesen": true
+    },
+    {
+     "von": "morgan",
+     "datum": "2018-11-03",
+     "uhrzeit": "11:05",
+     "text": "Taktisch. Samstag in zwei Wochen?",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-03",
+     "uhrzeit": "11:06",
+     "text": "deal",
+     "gelesen": true
+    },
+    {
+     "von": "morgan",
+     "datum": "2018-11-12",
+     "uhrzeit": "22:48",
+     "text": "Sorry, Kleiner. Samstag wird nichts. Arbeit. Ich mach's wieder gut.",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "garcia",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "ich",
+     "datum": "2018-11-01",
+     "uhrzeit": "17:22",
+     "text": "hallo du sonne des fbi. kennst du eine gute bibliothek für messdaten in python?",
+     "gelesen": true
+    },
+    {
+     "von": "garcia",
+     "datum": "2018-11-01",
+     "uhrzeit": "17:24",
+     "text": "KYLE!!! 🌈💖 Mein Lieblingsprogrammierer! Natürlich kenne ich eine. Ich kenne alle. Ich schick dir drei, und du sagst mir, welche dir am besten gefällt, damit ich recht haben kann.",
+     "gelesen": true
+    },
+    {
+     "von": "garcia",
+     "datum": "2018-11-01",
+     "uhrzeit": "17:30",
+     "text": "Und kommentier deinen Code. Für mich. Für die Welt.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-01",
+     "uhrzeit": "17:31",
+     "text": "code der sich erklären muss ist schlechter code",
+     "gelesen": true
+    },
+    {
+     "von": "garcia",
+     "datum": "2018-11-01",
+     "uhrzeit": "17:31",
+     "text": "Das sagen alle, bevor sie ihren eigenen Code nach drei Monaten lesen. 💅",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "reid",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "reid",
+     "datum": "2018-11-08",
+     "uhrzeit": "21:05",
+     "text": "Jack sagt, du hältst Schach für «Mathe mit Pferden». Das ist erstaunlich nah an der Wahrheit, aber unvollständig. Wenn du willst, zeig ich dir am Wochenende, warum.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-08",
+     "uhrzeit": "21:40",
+     "text": "vielleicht",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "jessica",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "jessica",
+     "datum": "2018-11-10",
+     "uhrzeit": "10:15",
+     "text": "Thanksgiving: Ich bring den Kartoffelstock mit. Sag deinem Bruder, er soll nicht wieder versuchen, ihn «zu verbessern».",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-10",
+     "uhrzeit": "10:30",
+     "text": "er hat letztes jahr rosmarin reingetan",
+     "gelesen": true
+    },
+    {
+     "von": "jessica",
+     "datum": "2018-11-10",
+     "uhrzeit": "10:31",
+     "text": "Ich weiss. Ich hab es nicht vergessen.",
+     "gelesen": true
+    }
+   ]
+  },
+  {
+   "mit": "sean",
+   "ungelesen": 0,
+   "nachrichten": [
+    {
+     "von": "ich",
+     "datum": "2018-10-24",
+     "uhrzeit": "23:11",
+     "text": "er hat mir den gaming laptop für 2 wochen weggenommen weil ich 20 min zu spät war",
+     "gelesen": true
+    },
+    {
+     "von": "sean",
+     "datum": "2018-10-24",
+     "uhrzeit": "23:15",
+     "text": "20 Minuten. Zwanzig. Weisst du, was Opa gemacht hätte? Nein, lassen wir das. Aber das ist genau sein Ding. Kontrolle. Er kann nicht anders.",
+     "gelesen": true
+    },
+    {
+     "von": "sean",
+     "datum": "2018-10-24",
+     "uhrzeit": "23:16",
+     "text": "Hat deine Mom ihn wieder runtergeholt?",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-10-24",
+     "uhrzeit": "23:20",
+     "text": "nach 2 tagen",
+     "gelesen": true
+    },
+    {
+     "von": "sean",
+     "datum": "2018-10-24",
+     "uhrzeit": "23:21",
+     "text": "Natürlich. Die Frau ist eine Heilige. Thanksgiving bin ich wahrscheinlich da. Dann reden wir. ✌️",
+     "gelesen": true
+    }
+   ]
+  }
+ ],
  "mails": [],
  "kalender": [
   {
@@ -752,7 +1482,40 @@
   "stand": 61.17,
   "buchungen": []
  },
- "anrufe": [],
+ "anrufe": [
+  {
+   "mit": "mom",
+   "datum": "2018-11-12",
+   "uhrzeit": "16:35",
+   "richtung": "ein",
+   "verpasst": false,
+   "dauer": "1:48"
+  },
+  {
+   "mit": "dad",
+   "datum": "2018-11-11",
+   "uhrzeit": "20:10",
+   "richtung": "ein",
+   "verpasst": true,
+   "gesehen": true
+  },
+  {
+   "mit": "morgan",
+   "datum": "2018-11-03",
+   "uhrzeit": "11:10",
+   "richtung": "aus",
+   "verpasst": false,
+   "dauer": "4:02"
+  },
+  {
+   "mit": "sean",
+   "datum": "2018-10-24",
+   "uhrzeit": "23:24",
+   "richtung": "aus",
+   "verpasst": false,
+   "dauer": "21:37"
+  }
+ ],
  "benachrichtigungen": [],
  "dc": {
   "kontakte": [
@@ -775,9 +1538,325 @@
     "id": "tom",
     "name": "Tom",
     "bild": "tom.png"
+   },
+   {
+    "id": "zeile17",
+    "name": "Zeile17",
+    "bild": ""
+   },
+   {
+    "id": "m0rrigan",
+    "name": "m0rrigan",
+    "bild": ""
+   },
+   {
+    "id": "gang",
+    "name": "Gotham After Dark",
+    "bild": ""
    }
   ],
-  "chats": []
+  "chats": [
+   {
+    "mit": "harley",
+    "ungelesen": 0,
+    "nachrichten": [
+     {
+      "von": "harley",
+      "datum": "2018-11-03",
+      "uhrzeit": "23:58",
+      "text": "Unser kleiner Vogel ist heute über das Dach vom Wasserturm, als hätte er Flügel. Joker ist immer noch beleidigt. 🃏💔",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2018-11-04",
+      "uhrzeit": "00:03",
+      "text": "er war 2 sekunden langsamer",
+      "gelesen": true
+     },
+     {
+      "von": "harley",
+      "datum": "2018-11-04",
+      "uhrzeit": "00:03",
+      "text": "Sag ihm das nicht. Er zählt Sekunden wie andere Leute Geld.",
+      "gelesen": true
+     },
+     {
+      "von": "harley",
+      "datum": "2018-11-10",
+      "uhrzeit": "18:40",
+      "text": "Diese Woche wird's ruhig bei uns. Geschäftliches. Langweilig, wichtig, du weisst schon. Ich meld mich, Vögelchen. 💋",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2018-11-10",
+      "uhrzeit": "18:45",
+      "text": "ok",
+      "gelesen": true
+     }
+    ]
+   },
+   {
+    "mit": "joker",
+    "ungelesen": 0,
+    "nachrichten": [
+     {
+      "von": "joker",
+      "datum": "2018-11-04",
+      "uhrzeit": "00:20",
+      "text": "2 Sekunden. Ich hatte die schlechtere Linie.",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2018-11-04",
+      "uhrzeit": "00:21",
+      "text": "du hattest die linie die du gewählt hast",
+      "gelesen": true
+     },
+     {
+      "von": "joker",
+      "datum": "2018-11-04",
+      "uhrzeit": "00:21",
+      "text": "Haha. Frech. Gefällt mir. Nächstes Mal such ich dir die Linie aus, Kleiner.",
+      "gelesen": true
+     },
+     {
+      "von": "joker",
+      "datum": "2018-11-04",
+      "uhrzeit": "00:23",
+      "text": "Und danke, dass du Naomi heimgebracht hast. Harley sagt danke. Ich sag auch danke. Sag's keinem.",
+      "gelesen": true
+     }
+    ]
+   },
+   {
+    "mit": "gang",
+    "titel": "Gotham After Dark",
+    "gruppe": true,
+    "ungelesen": 0,
+    "nachrichten": [
+     {
+      "von": "harley",
+      "datum": "2018-11-03",
+      "uhrzeit": "20:15",
+      "text": "Wasserturm, 22 Uhr. Wer nicht kommt, ist ein Stadtrat.",
+      "gelesen": true
+     },
+     {
+      "von": "tom",
+      "datum": "2018-11-03",
+      "uhrzeit": "20:20",
+      "text": "bin da",
+      "gelesen": true
+     },
+     {
+      "von": "naomi",
+      "datum": "2018-11-03",
+      "uhrzeit": "20:31",
+      "text": "Ich komm, aber ich klettere nicht auf den Turm. Ich halte die Lampe.",
+      "gelesen": true
+     },
+     {
+      "von": "joker",
+      "datum": "2018-11-03",
+      "uhrzeit": "20:32",
+      "text": "Robin hält auch immer die Lampe. Robin ist unser nüchterner Leuchtturm. 🔦",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2018-11-03",
+      "uhrzeit": "20:35",
+      "text": "robin klettert schneller als du",
+      "gelesen": true
+     },
+     {
+      "von": "joker",
+      "datum": "2018-11-03",
+      "uhrzeit": "20:35",
+      "text": "WIR WERDEN SEHEN",
+      "gelesen": true
+     },
+     {
+      "von": "naomi",
+      "datum": "2018-11-04",
+      "uhrzeit": "01:12",
+      "text": "Bin zu Hause. Danke R.",
+      "gelesen": true
+     }
+    ]
+   },
+   {
+    "mit": "zeile17",
+    "ungelesen": 0,
+    "nachrichten": [
+     {
+      "von": "ich",
+      "datum": "2018-11-08",
+      "uhrzeit": "22:10",
+      "text": "frage: gelöschte fotos aus einem gruppenchat-backup wiederherstellen. nicht meins. jemand will nur seine eigenen bilder zurück",
+      "gelesen": true
+     },
+     {
+      "von": "zeile17",
+      "datum": "2018-11-08",
+      "uhrzeit": "22:31",
+      "text": "Wofür brauchst du das?",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2018-11-08",
+      "uhrzeit": "22:33",
+      "text": "hab ich gesagt",
+      "gelesen": true
+     },
+     {
+      "von": "zeile17",
+      "datum": "2018-11-08",
+      "uhrzeit": "22:40",
+      "text": "Du hast gesagt, was. Nicht wofür. Egal. Kommt drauf an, wo das Backup liegt. Lokal: gute Chancen. Cloud: vergiss es ohne Zugang. Schick mir nichts, was mit Namen zu tun hat.",
+      "gelesen": true
+     }
+    ]
+   },
+   {
+    "mit": "m0rrigan",
+    "ungelesen": 0,
+    "nachrichten": [
+     {
+      "von": "m0rrigan",
+      "datum": "2018-10-22",
+      "uhrzeit": "02:14",
+      "text": "you're in. relay//null. don't post for two weeks, just read. people here notice things.",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2018-10-22",
+      "uhrzeit": "02:20",
+      "text": "thanks",
+      "gelesen": true
+     },
+     {
+      "von": "m0rrigan",
+      "datum": "2018-10-22",
+      "uhrzeit": "02:21",
+      "text": "not a favor. you solved the puzzle. but i'll be watching what you ask.",
+      "gelesen": true
+     }
+    ]
+   }
+  ],
+  "foren": [
+   {
+    "name": "Driftwood",
+    "bereich": "Keller (deutschsprachig)",
+    "nick": "r0b1n",
+    "threads": [
+     {
+      "titel": "VPN-Leaks auf Android erkennen",
+      "antworten": 41,
+      "letzte": "13.11., 20:12"
+     },
+     {
+      "titel": "Warum eure Schul-WLANs euch hassen (Erfahrungsthread)",
+      "antworten": 118,
+      "letzte": "13.11., 18:55"
+     },
+     {
+      "titel": "Bitcoin für Anfänger, die nicht auffallen wollen",
+      "antworten": 66,
+      "letzte": "12.11., 23:40"
+     },
+     {
+      "titel": "r0b1n: Backup-Wiederherstellung, Frage (beantwortet)",
+      "antworten": 3,
+      "letzte": "08.11., 22:58",
+      "eigen": true
+     }
+    ]
+   },
+   {
+    "name": "relay//null",
+    "bereich": "nur auf Einladung",
+    "nick": "r0b1n",
+    "threads": [
+     {
+      "titel": "[read only] newcomers: the rules",
+      "antworten": 0,
+      "letzte": "angeheftet"
+     },
+     {
+      "titel": "campus networks are a joke (and that's the problem)",
+      "antworten": 27,
+      "letzte": "13.11., 21:30"
+     },
+     {
+      "titel": "who is selling 'student data' and to whom",
+      "antworten": 9,
+      "letzte": "11.11., 03:17"
+     }
+    ]
+   }
+  ],
+  "briefkasten": [
+   {
+    "datum": "2018-10-30",
+    "uhrzeit": "21:12",
+    "text": "Hi Robin, danke für letztes Mal. Ich hab bestanden. Ich sag es keinem. Versprochen.",
+    "status": "erledigt"
+   },
+   {
+    "datum": "2018-11-10",
+    "uhrzeit": "23:47",
+    "text": "Hallo Robin. Ich weiss nicht, ob das hier echt ist. Jemand aus der 9. hat ein Foto von mir in einen Gruppenchat gestellt, das ich nicht wollte. Es ist nichts Schlimmes, aber alle lachen. Kannst du es da rausholen? Bitte. Ich kann sonst niemandem fragen.",
+    "status": "offen"
+   }
+  ],
+  "tor": {
+   "lesezeichen": [
+    "Driftwood (.onion)",
+    "relay//null (.onion)",
+    "Nachrichten-Spiegel (.onion)"
+   ],
+   "verlauf": [
+    {
+     "datum": "13.11., 21:20",
+     "titel": "relay//null: campus networks are a joke"
+    },
+    {
+     "datum": "12.11., 23:41",
+     "titel": "Driftwood: Bitcoin für Anfänger, die nicht auffallen wollen"
+    },
+    {
+     "datum": "10.11., 23:58",
+     "titel": "Suche: Gruppenchat Bild entfernen Meldung"
+    }
+   ]
+  },
+  "werkzeuge": [
+   "Terminal",
+   "Netzwerkscanner",
+   "Paketmitschnitt",
+   "Passwortprüfer",
+   "Verschlüsselte Notizen",
+   "Tor-Browser",
+   "VPN",
+   "Cloud-Client"
+  ],
+  "cloud": {
+   "anbieter": "Chinesische Cloud (Shenzhen)",
+   "bezahlt_bis": "2018-12-05",
+   "zahlung": "Bitcoin, monatlich",
+   "speicher": "38 % belegt"
+  },
+  "vpn": {
+   "aktiv": true,
+   "server": "Reykjavík"
+  }
  },
  "anruf_laeuft": null,
  "stundenplan": {

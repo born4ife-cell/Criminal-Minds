@@ -25,6 +25,7 @@ Nur `offen/handy/daten.json`. Lies sie zuerst, ändere nur, was die Spielleitung
 - `anruf_laeuft`: `{"mit": "<kontakt-id>"}` während ein Anruf eingeht, sonst `null`.
 - `projekte`: `{"name","fach","mit","stand","naechstes"}`. Stand und nächster Schritt überschreiben, wenn sich etwas ändert.
 - `stundenplan`: nur ändern, wenn sich der Plan dauerhaft ändert (zum Beispiel nach Aufnahme ins Förderprogramm).
+- DC-Handy zusätzlich: `dc.foren` (Threads), `dc.briefkasten` (anonyme Hilfegesuche an Robin: `{"datum","uhrzeit","text","status": "offen"|"erledigt"}`), `dc.tor` (Lesezeichen, Verlauf), `dc.werkzeuge`, `dc.cloud`, `dc.vpn`.
 - `benachrichtigungen`: `{"app","uhrzeit","text"}`, höchstens die letzten 10 behalten. Ein DC-Ping heisst `{"app": "System", "uhrzeit": "…", "text": "Update verfügbar"}` (ohne Inhalt, ohne Absender).
 
 Antworte nur «erledigt» oder mit dem Fehler.

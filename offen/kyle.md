@@ -16,9 +16,13 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 
 ## Geräte
 - **Handy:** offizielles Familienhandy. Kontakte: Familienchat, Mom, Dad, Jack, Sophie, Natalie, Tyler, David, Yannick, Derek Morgan, Garcia, Spencer, Jessica, Onkel Sean.
-- **DC-Handy:** einziges geheimes Handy, nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
+- **DC-Handy:** einziges geheimes Gerät und einziges Hacker-Gerät. Nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
+  - Läuft nur über VPN. Daten in einer chinesischen Cloud, bezahlt mit Bitcoin.
+  - Hacker-Apps und Werkzeuge, Tor-Browser zum Suchen.
+  - Aktiv in zwei Foren: **Driftwood** (internationales Forum, Kyle liest vor allem im deutschsprachigen Bereich «Keller» mit) und **relay//null** (englischsprachig, kleiner, misstrauischer, nur auf Einladung). Dort heisst er nicht Robin, sondern **r0b1n**.
+  - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle eingeladen, neugierig, schnell misstrauisch, englisch).
 - **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender.
-- **DC-Laptop:** einziger geheimer Laptop, im Kleiderschrank versteckt.
+- **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-Laptop** (offen im Zimmer).
 - **Visa-Zusatzkarte** (elternfinanziert), siehe `offen/aufzeichnungen/konto.md`.
 

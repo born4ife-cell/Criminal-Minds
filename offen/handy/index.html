@@ -118,6 +118,11 @@ function home(){
   const notes=(dc?[]:D.benachrichtigungen||[]).slice(-4).reverse();
   const apps=dc?[
     ["chats","Nachrichten","#7a2a4a","✉",unread],
+    ["foren","Foren","#4b3a7a","#",0],
+    ["briefkasten","Briefkasten","#8a5a2a","✦",(D.dc.briefkasten||[]).filter(b=>b.status==="offen").length],
+    ["tor","Tor","#5a3f8f","◎",0],
+    ["werkzeuge","Werkzeuge","#2f4a3a","›_",0],
+    ["cloud","Cloud","#2f5470","☁",0],
   ]:[
     ["chats","Nachrichten","#13836a","✉",unread],
     ["anrufe","Telefon","#2a8f5c","✆",(D.anrufe||[]).filter(a=>a.verpasst&&!a.gesehen).length],
@@ -210,6 +215,26 @@ function projekte(){
   return bar("Projekte")+`<div class="scroll">${P.map(p=>`<div class="card"><div class="top"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div class="due soon" style="margin-top:6px">${esc(p.naechstes)}</div>`:""}</div>`).join("")||`<div class="empty">Keine Projekte.</div>`}</div>`;
 }
 
+function foren(){
+  const F=D.dc.foren||[];
+  return bar("Foren","angemeldet als "+(F[0]?.nick||""))+`<div class="scroll">${F.map(f=>`<div class="dayh">${esc(f.name)} · ${esc(f.bereich)}</div>`+f.threads.map(t=>`<div class="card"><div class="ttl">${esc(t.titel)}</div><div class="due">${t.eigen?"Dein Thread · ":""}${esc(t.antworten)} Antworten · ${esc(t.letzte)}</div></div>`).join("")).join("")}</div>`;
+}
+function briefkasten(){
+  const B=(D.dc.briefkasten||[]).slice().reverse();
+  return bar("Briefkasten","anonyme Nachrichten an Robin")+`<div class="scroll">${B.map(b=>`<div class="card"><div class="top"><span>${esc(dlabel(b.datum))}, ${esc(b.uhrzeit)}</span><span style="color:${b.status==="offen"?"var(--warn)":"var(--muted)"}">${esc(b.status)}</span></div><div style="white-space:pre-wrap">${esc(b.text)}</div></div>`).join("")||`<div class="empty">Leer.</div>`}</div>`;
+}
+function tor(){
+  const T=D.dc.tor||{lesezeichen:[],verlauf:[]};
+  return bar("Tor-Browser")+`<div class="scroll"><div class="dayh">Lesezeichen</div>${T.lesezeichen.map(l=>`<div class="ev" style="--c:var(--accent)"><span>${esc(l)}</span></div>`).join("")}<div class="dayh">Verlauf</div>${T.verlauf.map(v=>`<div class="ev" style="--c:var(--line)"><span class="tm">${esc(v.datum)}</span><span>${esc(v.titel)}</span></div>`).join("")}</div>`;
+}
+function werkzeuge(){
+  return bar("Werkzeuge")+`<div class="scroll"><div class="grid">${(D.dc.werkzeuge||[]).map(w=>`<div class="app" style="cursor:default"><i style="background:var(--panel2);font-size:15px">${esc(w.slice(0,2))}</i>${esc(w)}</div>`).join("")}</div></div>`;
+}
+function cloud(){
+  const c=D.dc.cloud||{}, v=D.dc.vpn||{};
+  return bar("Cloud")+`<div class="scroll"><div class="card"><div class="ttl">${esc(c.anbieter||"")}</div><div>${esc(c.speicher||"")}</div><div class="due">Bezahlt bis ${c.bezahlt_bis?esc(dlabel(c.bezahlt_bis)):"?"} · ${esc(c.zahlung||"")}</div></div><div class="card"><div class="ttl">VPN ${v.aktiv?"aktiv":"aus"}</div><div class="due">Server: ${esc(v.server||"")}</div></div></div>`;
+}
+
 function anrufe(){
   const A=(D.anrufe||[]).slice().reverse();
   return bar("Telefon")+`<div class="scroll">${A.map(a=>{const k=kont(a.mit);return `<div class="row" style="cursor:default">${av(k)}<div class="mid"><div class="name" style="${a.verpasst?"color:var(--bad)":""}">${esc(k.name)}</div><div class="prev">${a.richtung==="aus"?"Ausgehend":a.verpasst?"Verpasst":"Eingehend"}${a.dauer?" · "+esc(a.dauer):""}</div></div><div class="time">${esc(a.datum.slice(8,10)+"."+a.datum.slice(5,7)+".")} ${esc(a.uhrzeit)}</div></div>`}).join("")||`<div class="empty">Keine Anrufe.</div>`}</div>`;
@@ -229,12 +254,12 @@ function render(){
   if(!D) return;
   $("#st-time").textContent=D.jetzt.uhrzeit;
   $("#st-batt").textContent=(D.jetzt.akku??"")+"";
-  $("#st-mode").textContent=dc?"DC":"";
+  $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?"DC · VPN":"DC"):"";
   const v=$("#view"); let h;
   if(!dc && D.anruf_laeuft) h=eingehend();
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
-  else h=({chats,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe}[route]||home)();
+  else h=({chats,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe,foren,briefkasten,tor,werkzeuge,cloud}[route]||home)();
   v.innerHTML=h;
   if(route==="stundenplan"){const t=v.querySelector(".dayh.today");if(t)t.scrollIntoView({block:"start"});}
   if(route==="kalender"){const t=v.querySelector(".dayh.today");if(t)t.scrollIntoView({block:"start"});}
