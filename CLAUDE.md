@@ -138,6 +138,8 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 ```
 
 Die Prosa schreibst **du**. Du formst die Dialoge der Agents in den Erzählstil aus `regie/regie.md`, ohne ihren Sinn zu verändern.
+- **Rohmaterial, nicht Vorlage:** Die Zeilen unter «## Szene» sind Notizen, keine fertige Prosa. Übernimm nicht ihre Satzform und nicht jede Geste. Wähle aus, was zählt, kürze, verbinde und schreib es neu, fliessend wie in einem Roman (`regie/regie.md`, D7 «Fliessend statt abgehackt»). Repliken darfst du glätten, damit die Figur natürlich redet; der Sinn bleibt.
+- **Figuren-Agents im Vordergrund starten** (`run_in_background: false`). Sonst erscheint ihr Rohbericht als eigene Meldung im Chat, und Raffael liest die Szene zweimal, einmal roh und einmal als Prosa.
 
 ### Wissensgrenzen
 
