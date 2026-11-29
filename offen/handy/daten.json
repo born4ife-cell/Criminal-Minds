@@ -1494,7 +1494,7 @@
  ],
  "konto": {
   "karte": "Junior Family Card ••• 4417",
-  "stand": 51.87,
+  "stand": 49.27,
   "buchungen": [
    {
     "datum": "2018-11-01",
@@ -1585,6 +1585,12 @@
     "uhrzeit": "12:29",
     "ort": "Mensa Akademie",
     "betrag": -6.9
+   },
+   {
+    "datum": "2018-11-14",
+    "uhrzeit": "12:59",
+    "ort": "Mensa Akademie (Karottenmuffin)",
+    "betrag": -2.6
    }
   ]
  },
