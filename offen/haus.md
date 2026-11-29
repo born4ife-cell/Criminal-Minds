@@ -10,16 +10,20 @@ Bilder: `bilder/orte/kueche-wohnzimmer.png`, `bilder/orte/zimmer-kyle.png`, `bil
 - **Aarons Arbeitszimmer** gleich links neben der Haustür, abschliessbar. Hier stand früher Omamas Vase.
 - **Wohnzimmer** mit Kamin, Sofa, Haleys Kintsugi-Stücken; geht offen über in **Küche mit Kücheninsel und Essbereich**. Terrassentür vom Essbereich in den Garten.
 - **Waschküche** hinter der Küche, von dort die Tür in die **Doppelgarage** (Aarons und Haleys Autos, Fahrräder, Kyles Skateboards an der Wand).
-- Gäste-WC unter der Treppe.
+- **Gäste-WC** unter der Treppe.
 
 **Obergeschoss**
-- Der Flur oben liegt direkt über dem Eingang. **Kyles Zimmer** ist das erste rechts an der Treppe, über der Garage: Er hört, wenn das Garagentor aufgeht und wenn die Haustür piept. Daneben **das Bad der Jungen**, dann **Jacks Zimmer** (teilt eine Wand mit Kyles Zimmer; Jack hört den Boxsack).
+- Der Flur oben liegt direkt über dem Eingang. **Kyles Zimmer** ist das erste rechts an der Treppe, über der Garage: Er hört, wenn das Garagentor aufgeht und wenn die Haustür piept. Daneben **Jacks Zimmer** (teilt eine Wand mit Kyles Zimmer; Jack hört den Boxsack).
+- **Gegenüber von Kyles Zimmer das Badezimmer der Jungen** mit Badewanne, Dusche, Doppellavabo und Klo.
 - Am anderen Ende des Flurs das **Elternschlafzimmer** mit eigenem Bad. Von dort hört man aus Kyles Zimmer nur Lautes (Schreien, Türenknallen).
-- **Gästezimmer** gegenüber der Treppe (Jessica, Sean oder Haleys Mutter, wenn sie übernachten).
+- **Gästezimmer** neben dem Elternschlafzimmer (Jessica, Sean oder Haleys Mutter, wenn sie übernachten).
 - Im Flurdecke die Klappe zum **Dachboden**: Dort schliesst Aaron eingezogene Sachen ein (Skateboards, Gaming-Zubehör). Abschliessbar.
 
 **Keller**
-- **Jacks schallgedämmter Musik- und Schlagzeugraum**, daneben der **Vorratskeller** (Lebensmittel, Waschmittel, Lager), Heizung und Technik der Alarmanlage. Kaum Handyempfang, aber WLAN.
+- **Jacks schallgedämmter Musik- und Schlagzeugraum**.
+- Daneben der **Wirtschaftsraum**: Vorräte (Lebensmittel, Getränke, Waschmittel), Schachteln und alles, was gelagert wird.
+- Heizung und Technik der Alarmanlage.
+- Kaum Handyempfang, aber WLAN.
 
 **Wege und Geräusche**
 - Hinaus kommt man nur durch Türen (Haustür, Terrassentür, Garage), jedes Öffnen wird protokolliert. Der leiseste Weg nachts: Treppe, Küche, Waschküche, Garage.
