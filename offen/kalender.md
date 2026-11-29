@@ -115,7 +115,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 4. HAUSAUFGABEN UND ABGABEN – KYLE (Status zu Spielbeginn)
 ====================================================================
 [ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6) · Test Do 15.11., 08:20
-[ ] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» (ca. 50 Wörter geschrieben) · fällig Do 15.11., 09:30
+[x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [ ] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 11 (4–7 im Unterricht, 8–10 in der Mittagspause am 14.11. erledigt) · fällig Do 15.11., 10:30
 [ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · fällig Fr 16.11., 10:30
