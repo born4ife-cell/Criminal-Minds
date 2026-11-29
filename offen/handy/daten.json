@@ -1499,12 +1499,14 @@
    "gelesen": {
     "mom": false,
     "dad": false
-   }
+   },
+   "uhrzeit": "09:21",
+   "neu": true
   }
  ],
  "konto": {
   "karte": "Junior Family Card ••• 4417",
-  "stand": 61.17,
+  "stand": 58.77,
   "buchungen": [
    {
     "datum": "2018-11-01",
@@ -1583,6 +1585,12 @@
     "uhrzeit": "12:31",
     "ort": "Mensa Akademie",
     "betrag": -7.5
+   },
+   {
+    "datum": "2018-11-14",
+    "uhrzeit": "07:51",
+    "ort": "Cafeteria Akademie (Blaubeermuffin)",
+    "betrag": -2.4
    }
   ]
  },
@@ -1620,7 +1628,18 @@
    "dauer": "21:37"
   }
  ],
- "benachrichtigungen": [],
+ "benachrichtigungen": [
+  {
+   "app": "Lernjournal",
+   "uhrzeit": "09:21",
+   "text": "Neuer Eintrag: Mathematik, Mrs Okafor"
+  },
+  {
+   "app": "Familienkalender",
+   "uhrzeit": "09:22",
+   "text": "Mom hat 2 Termine hinzugefügt (Heimweg Mi und Do)"
+  }
+ ],
  "dc": {
   "kontakte": [
    {
