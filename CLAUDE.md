@@ -124,7 +124,7 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 
 ## 6b. Kyles Handy
 
-- **Handy-Seite:** https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV (Seite `offen/handy/index.html`, Grunddaten `offen/handy/daten.json`, Bilder `offen/handy/bilder/`).
+- **Handy-Seite:** https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV (Seite `offen/handy/index.html`, Grunddaten `offen/handy/daten.json`, Bilder `offen/handy/bilder/`, grosse Profilbilder `offen/handy/bilder/gross/`, Feld `gross` im Kontakt).
 - **Zwei Modi, Raffael schaltet um:**
   - **«Handy aktivieren»:** Du öffnest die Handy-Seite einmal für Raffael (`Artifact`, `action: "open"`, `url` der Handy-Seite) und bestätigst in einer Zeile. Ab jetzt liest und schreibt Raffael Nachrichten im Handy.
     - **Das Handy ist ein Gegenstand in der Szene.** Wenn Kyle es benutzt oder etwas eingeht, erzählst du das im Spieltext, zum Beispiel: «Du ziehst dein Handy aus der Hosentasche und entsperrst es.» oder «In deiner Tasche vibriert es zweimal kurz.» Danach setzt du eine Zeile mit dem Link: **[Kyles Handy](https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV)**. Raffael öffnet es selbst mit einem Klick. Öffne die Seite nicht ungefragt.

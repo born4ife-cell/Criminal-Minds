@@ -117,7 +117,7 @@ const dlabel=s=>{const d=dt(s);return `${WTL[d.getDay()]}, ${d.getDate()}. ${MON
 const G=()=>dc?"dc":"normal";
 const kontakte=()=>dc?D.dc.kontakte:D.kontakte;
 const kont=id=>kontakte().find(k=>k.id===id)||{name:id,bild:""};
-const av=(k,cls="")=>k.bild?`<img class="av ${cls}" src="bilder/${esc(k.bild)}" alt="">`:`<div class="av ${cls}">${esc((k.name||"?")[0])}</div>`;
+const av=(k,cls="")=>{const src=k.gross||k.bild;return src?`<img class="av ${cls}" src="bilder/${esc(src)}" alt="">`:`<div class="av ${cls}">${esc((k.name||"?")[0])}</div>`};
 const COL={kyle:"var(--kyle)",jack:"var(--jack)",gemeinsam:"var(--fam)",eltern:"var(--eltern)"};
 const jetzt=()=>live.zeit||D.jetzt;
 const SPECIAL=m=>m==="briefkasten"||String(m).startsWith("forum-");

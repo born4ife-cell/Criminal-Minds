@@ -20,7 +20,8 @@
   {
    "id": "jack",
    "name": "Jack",
-   "bild": "jack.png"
+   "bild": "jack.png",
+   "gross": "gross/jack.webp"
   },
   {
    "id": "familie",
@@ -30,47 +31,56 @@
   {
    "id": "sophie",
    "name": "Sophie",
-   "bild": "sophie.webp"
+   "bild": "sophie.webp",
+   "gross": "gross/sophie.webp"
   },
   {
    "id": "natalie",
    "name": "Natalie",
-   "bild": "natalie.webp"
+   "bild": "natalie.webp",
+   "gross": "gross/natalie.webp"
   },
   {
    "id": "tyler",
    "name": "Tyler",
-   "bild": "tyler.png"
+   "bild": "tyler.png",
+   "gross": "gross/tyler.webp"
   },
   {
    "id": "david",
    "name": "David",
-   "bild": "david.webp"
+   "bild": "david.webp",
+   "gross": "gross/david.webp"
   },
   {
    "id": "yannick",
    "name": "Yannick",
-   "bild": "yannick.webp"
+   "bild": "yannick.webp",
+   "gross": "gross/yannick.webp"
   },
   {
    "id": "morgan",
    "name": "Derek",
-   "bild": "morgan.png"
+   "bild": "morgan.png",
+   "gross": "gross/morgan.webp"
   },
   {
    "id": "garcia",
    "name": "Penelope",
-   "bild": "garcia.png"
+   "bild": "garcia.png",
+   "gross": "gross/garcia.webp"
   },
   {
    "id": "reid",
    "name": "Spencer",
-   "bild": "reid.png"
+   "bild": "reid.png",
+   "gross": "gross/reid.webp"
   },
   {
    "id": "jessica",
    "name": "Tante Jess",
-   "bild": "jessica.png"
+   "bild": "jessica.png",
+   "gross": "gross/jessica.webp"
   },
   {
    "id": "sean",
@@ -81,6 +91,24 @@
    "id": "serverraum",
    "name": "Serverraum",
    "bild": ""
+  },
+  {
+   "id": "jj",
+   "name": "JJ",
+   "bild": "",
+   "gross": "gross/jj.webp"
+  },
+  {
+   "id": "prentiss",
+   "name": "Emily",
+   "bild": "",
+   "gross": "gross/prentiss.webp"
+  },
+  {
+   "id": "rossi",
+   "name": "Dave Rossi",
+   "bild": "",
+   "gross": "gross/rossi.webp"
   }
  ],
  "chats": [
