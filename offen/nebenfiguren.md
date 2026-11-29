@@ -98,7 +98,7 @@ Jack ist an der Akademie sehr beliebt, Kyles Freunde mögen ihn auch.
 ====================================================================
 - REBECCA MARSH · Kollegin und langjährige Freundin, liebt Romane, Lesezirkel.
 - NORA WHITCOMB · Freundin aus dem Yoga, Innenarchitektin, trockener Humor.
-- LINDA CARTER · Nachbarin, backt gern, zwei ältere Kinder. Nicht mit Mrs Parker verwechseln.
+- LINDA CARTER · Nachbarin, backt gern, zwei ältere Kinder, darunter Ben (18), bei dem Kyle im Juli angeblich einen Abend verbrachte (die Lüge flog auf). Nicht mit Mrs Parker verwechseln.
 - JESSICA BROOKS · Haleys Schwester .
 
 ====================================================================

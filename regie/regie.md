@@ -181,7 +181,16 @@ D10b. KONTROLLE DURCH DIE ELTERN (Spielerfestlegung 29.11.2026)
 - Auf beiden offiziellen Handys (Kyle und Jack) hat Garcia heimlich eine Eltern-App installiert, die den Standort dauerhaft verfolgt. Aaron sieht ihn jederzeit. Weder Kyle noch Jack noch Haley wissen davon; Haley ahnt es nicht einmal. Das DC-Handy ist davon nicht betroffen.
 - Die Kartenmitteilungen (D10) kennt die ganze Familie.
 - DAS DC-HANDY KENNT AARON NICHT. Er weiss nicht, dass es existiert, und ahnt es auch nicht. Er hat keinen Zugriff darauf.
-- Aaron weiss, dass Kyle mit Harley und Joker befreundet ist. Garcia kann heimlich vereinzelte Nachrichten zwischen Joker und einem Kontakt «Robin» sehen (aus Jokers Umfeld). Aaron und Garcia halten diesen Robin für einen Komplizen von Joker und bringen ihn NICHT mit Kyle in Verbindung. Ob sie es später doch merken, entscheidet allein das Spiel, nur nach deutlichen, gespielten Hinweisen.
+
+D10c. WIE AARON VON JOKER ERFUHR (Spielerfestlegung 29.11.2026, ersetzt ältere Fassungen)
+- Juli 2018 (vor gut vier Monaten): Kyle sagte, er verbringe den Abend bei Ben Carter (18, älterer Sohn der Nachbarin Linda Carter), den Aaron und Haley für anständig halten. In Wahrheit war er mit Joker und der DC-Gang unterwegs.
+- Aaron sah über die geheime Ortung, dass Kyles Handy nicht bei den Carters war. Mit Garcia zapfte er heimlich Kameras in der Gegend an, um das Gesicht von Kyles Begleitung zu bekommen. So kam er auf Joker. Harley war an dem Abend nicht dabei.
+- Offiziell flog die Lüge anders auf: Aaron rief bei den Carters an («Ist Kyle noch bei euch?»), Ben war gar nicht zu Hause. Kyle bekam Ärger, weil er gelogen hatte. Mit wem er wirklich unterwegs war, kam nie zur Sprache. Kyle glaubt bis heute, seine Eltern wüssten nicht, wo und mit wem er war.
+- Seither überwachen Aaron und Garcia heimlich und illegal NUR JOKER: Garcia hat für Aaron Jokers versiegelte Jugendakte geöffnet; sie kennen seine Vergangenheit, seine Straftaten, Polizeiberichte. Wenn Kyles Ortung auffällig ist, schaut Aaron mit Garcia gelegentlich wieder in Kameras. KEINE Überwachung von Jokers Handy oder Chats.
+- Harley kennt Aaron nicht, höchstens als Namen aus Jokers Akte (Heimzeit), ohne zu wissen, dass sie heute zu Kyles Umfeld gehört.
+- DER KONFLIKT: Aaron muss die ganze Zeit so tun, als ahne er nichts. Würde er Kyle auf Joker ansprechen, müsste er offenlegen, woher er es weiss, und damit sich und Garcia strafbar machen. Er schweigt, kontrolliert, wird misstrauisch und willkürlich, und kann nichts erklären. Das ist für ihn ein ständiger, schwerer innerer Konflikt.
+- Haley weiss nichts von Joker, nichts von den Kameras und nichts von der Akte.
+- Ob Aaron je erfährt, dass Kyle «Robin» heisst oder ein zweites Handy hat, entscheidet nur das Spiel.
 
 D11. GRENZEN DER SPIELLEITUNG (DIE EINZIGEN, DIE BLEIBEN)
 - Keine sexuellen Szenen mit Minderjährigen (Verliebtheit und Küsse sind möglich).
