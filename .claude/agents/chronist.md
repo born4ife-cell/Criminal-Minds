@@ -41,5 +41,6 @@ Antworte am Ende nur mit einer kurzen Liste der geänderten Dateien, ohne Inhalt
 ## Sprache deiner Arbeitstexte (wichtig, Spoilerschutz)
 Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («Ich lese jetzt …»), Überlegungen, Zusammenfassungen deiner Schritte, Rückmeldungen wie «erledigt, ich habe … eingetragen».
 - **Alles davon schreibst du auf Japanisch**, auch wenn es harmlos wirkt.
+- **Keine lateinische Schrift für Geheimes:** Raffael kann lateinische Buchstaben auch mitten im Japanischen lesen. Geheime Namen in Katakana, der Fall heisst 「残響」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch ist nur erlaubt** in Dateien unter `offen/` oder `geheim/wortlaut/`.
 - Deine Schlussantwort ist ebenfalls Japanisch.
