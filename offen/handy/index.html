@@ -18,7 +18,9 @@ body{background:var(--bg);color:var(--fg);font-family:var(--font);display:flex;j
   border-radius:36px;display:flex;flex-direction:column;overflow:hidden}
 .status{display:flex;justify-content:space-between;align-items:center;padding:14px 26px 6px;font-size:14px;font-variant-numeric:tabular-nums}
 .status .r{display:flex;gap:8px;align-items:center;color:var(--muted)}
-.batt{border:1px solid var(--muted);border-radius:4px;padding:0 5px;font-size:11px;color:var(--fg)}
+.batt{border:1px solid var(--muted);border-radius:4px;padding:0 5px;font-size:11px;color:var(--fg);background:none;cursor:pointer;font-family:inherit}
+.batt.low{border-color:var(--bad);color:var(--bad)}
+.batt.charge{border-color:var(--accent);color:var(--accent)}
 .view{flex:1;display:flex;flex-direction:column;min-height:0}
 .scroll{flex:1;overflow-y:auto;padding:8px 16px 20px}
 header.bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--panel);border-bottom:1px solid var(--line)}
@@ -101,14 +103,14 @@ td.r{text-align:right}
 </style>
 
 <div class="phone" id="phone">
-  <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><span>▂▄▆</span><span class="batt" id="st-batt">--</span></span></div>
+  <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><span>▂▄▆</span><button class="batt" id="st-batt" onclick="laden()" aria-label="Akku: zum Laden antippen">--</button></span></div>
   <div class="view" id="view"><div class="empty">Handy startet …</div></div>
 </div>
 
 <script>
 const $=s=>document.querySelector(s);
 let D=null, dc=false, DB=null;
-const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},ok:false,warn:""};
+const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,ok:false,warn:""};
 const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -341,6 +343,16 @@ function cloud(){
 /* ---- Routing und Rendern ---- */
 let route=""; const drafts={};
 function go(r){route=r;try{history.replaceState(null,"",r?"#"+r:location.pathname+location.search)}catch(e){}render();}
+const akkuOf=g=>{const a=live.akku&&live.akku[g];if(a&&typeof a.prozent==="number")return a;return g==="normal"&&typeof D?.jetzt?.akku==="number"&&!live.akku?{prozent:D.jetzt.akku,laedt:false}:null};
+const leer=g=>{const a=akkuOf(g);return a&&a.prozent<=0&&!a.laedt};
+async function laden(){
+  if(!DB){live.warn="Laden geht nur in der veröffentlichten Handy-Seite.";render();return;}
+  if(!hat(G()))return;
+  const g=G(), a=akkuOf(g)||{prozent:50,laedt:false}, j=jetzt();
+  const neu={...(live.akku||{}),[g]:{...a,laedt:!a.laedt,geaendert:`${j.datum} ${j.uhrzeit}`,von_kyle:true}};
+  try{await DB.doc("status/akku").set(neu);live.warn=!a.laedt?"Angesteckt. Schreib im Spielchat kurz, wo du das Handy lädst.":"Ladekabel ab.";}catch(e){live.warn="Das hat nicht geklappt.";}
+  render();
+}
 const hat=g=>{const b=live.besitz&&live.besitz[g];return !(b&&b.kyle===false)};
 function gesperrt(){
   const g=G(), b=(live.besitz&&live.besitz[g])||{}, other=g==="dc"?"normal":"dc";
@@ -356,11 +368,12 @@ function render(){
   document.querySelectorAll("textarea[id]").forEach(t=>drafts[t.id]=t.value);
   const j=jetzt();
   $("#st-time").textContent=j.uhrzeit;
-  $("#st-batt").textContent=(D.jetzt.akku??"")+"";
+  {const a=akkuOf(G()), el=$("#st-batt"); el.textContent=a?(a.laedt?"⚡":"")+a.prozent+" %":"–"; el.className="batt"+(a&&a.laedt?" charge":a&&a.prozent<=15?" low":"");}
   $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?"DC · VPN":"DC"):"";
   if(!dc&&!hat("normal")&&hat("dc")){dc=true;document.getElementById("phone").classList.add("dc");}
   const v=$("#view"); let h;
   if(!hat(G())) h=gesperrt();
+  else if(leer(G())) h=`<div class="call"><div class="lab">Akku leer</div><h2 style="font-size:22px">${dc?"Das DC-Handy":"Dein Handy"} ist aus.</h2><div class="due">Steck es ein, um es zu laden.</div><button class="switch" onclick="laden()">Ladekabel anstecken</button></div>`;
   else if(live.anruf&&live.anruf.status==="klingelt"&&(live.anruf.geraet||"normal")===G()) h=eingehend();
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
@@ -383,6 +396,7 @@ async function startLive(){
   db.doc("status/gelesen").onSnapshot(s=>{if(!gelWriting){live.gel={...(s.exists?s.data():{}),...live.gel};}render()},fail);
   db.doc("status/zeit").onSnapshot(s=>{live.zeit=s.exists?s.data():null;render()},fail);
   db.doc("status/anruf").onSnapshot(s=>{live.anruf=s.exists?s.data():null;render()},fail);
+  db.doc("status/akku").onSnapshot(s=>{live.akku=s.exists?s.data():null;render()},fail);
   db.doc("status/besitz").onSnapshot(s=>{live.besitz=s.exists?s.data():{};render()},fail);
   render();
 }
