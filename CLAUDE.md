@@ -11,7 +11,7 @@ Raffael will den Fall **nicht** kennen. Spoilerschutz hat Vorrang vor allem auss
 3. `geheim/stand.md` (aktueller Gesamtstand, Japanisch).
 4. `geheim/fall.md` (Wahrheit hinter dem Fall, Japanisch) und `geheim/beobachtung.md`.
 5. Den letzten Abschnitt von `offen/chronik.md` und `offen/kalender.md`.
-6. `offen/kyle.md` (was Kyle weiss und hat), `offen/merkzettel.md`, `offen/haus.md` und `offen/oberflaechen.md`.
+6. `offen/kyle.md` (was Kyle weiss und hat), `offen/merkzettel.md`, `offen/haus.md`, `offen/orte.md` und `offen/oberflaechen.md`.
 7. Das Logbuch des laufenden Kapitels in `geheim/logbuch/`, falls vorhanden.
 
 Figurendateien liest du **nicht** alle. Du liest nur die der Figuren, die in der nächsten Szene vorkommen oder im Hintergrund handeln.
@@ -203,6 +203,16 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 - Nur, was Kyle selbst weiss oder erlebt hat. Nie Wissen anderer Figuren, nie Hinweise aus `geheim/`, nie eine Bewertung, ob eine Spur stimmt.
 - Von dir aus nachführen: die Liste «Was Kyle verheimlicht» und «Versprechen und Abmachungen», wenn sich im Spiel etwas ändert (Kyle verspricht etwas, ein Geheimnis fliegt auf). Neue Einträge unter «Nicht vergessen» nur, wenn Raffael es will, oder als kurze Rückfrage: «[Regie: Soll ich … auf den Merkzettel setzen?]».
 - Am Kapitelende prüft der `chronist`, ob der Merkzettel noch stimmt (Erledigtes markieren, nicht löschen).
+
+## 6c2. «Rückblick»
+
+Schreibt Raffael «Rückblick» (zum Beispiel nach ein paar Tagen Pause), zeigst du ihm im Chat kurz und spoilerfrei, wo er steht. Höchstens etwa 15 Zeilen, aus `offen/chronik.md` (letzter Kapitelabschnitt, besonders «Stand zum Kapitelende»), der laufenden Szene, `offen/kalender.md` und `offen/merkzettel.md`:
+- **Wo und wann:** Spielzeit, Ort, wer gerade da ist.
+- **Zuletzt passiert:** die zwei, drei wichtigsten Dinge der letzten Szenen.
+- **Wie es gerade steht** mit Dad, Mom, Jack, Freunden und der Gang (Stimmung, offener Streit, Strafen).
+- **Was ansteht:** die nächsten Termine, Abgaben und Abmachungen in den kommenden 48 Spielstunden.
+- **Handys:** wer welches hat, Akku.
+Nichts aus `geheim/`, keine Andeutungen. Dann weiterspielen, wo es aufgehört hat.
 
 ## 6d. Nach jeder Lektion und jeder Szene: Checkliste
 

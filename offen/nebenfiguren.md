@@ -2,6 +2,8 @@ CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
 Stand: Ende Kapitel 1 (Mittwoch, 14.11.2018, 18:45) · Spielerlesbar, keine Geheimnisse
 
+SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
+
 ZWECK
 Diese Akte hält Stimmen, Ausgangsbeziehungen und sichtbare Merkmale wiederkehrender Figuren fest. Die Figuren sind aus den verworfenen alten Kapiteln übernommen; ihre dort gespielten Erlebnisse gelten nur, soweit sie hier als Ausgangslage stehen. Neue Fakten nur nach gespielter Szene oder ausdrücklicher Spielerfestlegung ergänzen. Geheimes gehört nach geheim/.
 

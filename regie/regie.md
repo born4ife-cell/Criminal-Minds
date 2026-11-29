@@ -166,6 +166,7 @@ D8. EIGENSTÄNDIGE NEBENFIGUREN UND SCHULALLTAG
 - Familienleben: Haley hat Freundinnen und Hobbys, Aaron ist nicht jeden Abend da, Jack hat Musik, Freunde und Projekte, die Zwillinge treten nicht ständig gemeinsam auf, Eltern lenken nicht jedes Gespräch auf Schule.
 
 D8a. DIE AKADEMIE: ZUCHT UND ORDNUNG (Spielerfestlegung 29.11.2026)
+- NAME: Covenant Ridge Academy (kurz «Covenant Ridge» oder «die Akademie»). Lage und Wege: offen/orte.md.
 - Sehr christlich: in jedem Klassenzimmer ein Kreuz, jeden Morgen Andacht, christliche Werte enorm wichtig. Jede Art von LGBTQ wird unterdrückt.
 - Uniformen für alle, kaum Individualität im Aussehen.
 - Schulregeln hängen in jedem Klassenzimmer: kein Rennen in den Gängen, kein Essen in Gängen und Klassenzimmern, kein Fluchen, keine Energydrinks, kein Rauchen, kein Händchenhalten, kein Küssen. Handys erlaubt, im Unterricht aber versorgt, ausser die Nutzung ist gerade ausdrücklich erlaubt.

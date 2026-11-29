@@ -34,7 +34,7 @@ SCHULREGIE: Die Akademie ist zugleich pädagogisch modern und gesellschaftlich s
 
 CRIMINAL MINDS – VERBINDLICHE PRIVATSCHULE V6 (SPIELERLESBAR)
 
-FIKTIVE SCHULE: Eine kleine, elitäre, christlich geprägte Tagesschul-/Internatsakademie in erreichbarer Fahrdistanz zum Wohnort der Hotchners in Nordvirginia. Keine Behauptung, dass sie eine echte Serieninstitution oder real existierende Schule ist. Der Name ist noch NICHT festgelegt; die Spielleitung kann für die Geschichte einen konsistenten Namen wählen und anschliessend im Kapitelprotokoll festhalten.
+FIKTIVE SCHULE: Eine kleine, elitäre, christlich geprägte Tagesschul-/Internatsakademie in erreichbarer Fahrdistanz zum Wohnort der Hotchners in Nordvirginia. Keine Behauptung, dass sie eine echte Serieninstitution oder real existierende Schule ist. Der Name ist festgelegt: COVENANT RIDGE ACADEMY (Spielerfestlegung 29.11.2026). Früher hiess es hier: die Spielleitung kann für die Geschichte einen konsistenten Namen wählen und anschliessend im Kapitelprotokoll festhalten.
 
 STUFEN: Durchgehend Kindergarten bis US-High-School-Abschluss (K–12); KEIN regulärer Universitätsabschluss. Rund 90 % wohnen im Internat; ca. 10 % fahren als Tagesschüler hin und zurück. Die Familie Hotchner gehört aufgrund Haleys Beruf und einer Schulgebührenvergünstigung zur Tagesschüler-Minderheit. Die anderen Familien sind im Vergleich oft sehr reich, aber nicht pauschal herzlos.
 
