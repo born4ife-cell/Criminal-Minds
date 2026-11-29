@@ -1,0 +1,821 @@
+{
+ "_hinweis": "Nur was auf Kyles Handys sichtbar ist. Deutsch, exakt. Geführt vom Agent 'handy'.",
+ "jetzt": {
+  "datum": "2018-11-13",
+  "uhrzeit": "22:30",
+  "wochentag": "Dienstag",
+  "akku": 64
+ },
+ "kontakte": [
+  {
+   "id": "mom",
+   "name": "Mom",
+   "bild": "haley.png"
+  },
+  {
+   "id": "dad",
+   "name": "Dad",
+   "bild": "aaron.png"
+  },
+  {
+   "id": "jack",
+   "name": "Jack",
+   "bild": "jack.png"
+  },
+  {
+   "id": "familie",
+   "name": "Familie",
+   "bild": "familie-hotchner.webp"
+  },
+  {
+   "id": "sophie",
+   "name": "Sophie",
+   "bild": "sophie.webp"
+  },
+  {
+   "id": "natalie",
+   "name": "Natalie",
+   "bild": "natalie.webp"
+  },
+  {
+   "id": "tyler",
+   "name": "Tyler",
+   "bild": "tyler.png"
+  },
+  {
+   "id": "david",
+   "name": "David",
+   "bild": "david.webp"
+  },
+  {
+   "id": "yannick",
+   "name": "Yannick",
+   "bild": "yannick.webp"
+  },
+  {
+   "id": "morgan",
+   "name": "Derek",
+   "bild": "morgan.png"
+  },
+  {
+   "id": "garcia",
+   "name": "Penelope",
+   "bild": "garcia.png"
+  },
+  {
+   "id": "reid",
+   "name": "Spencer",
+   "bild": "reid.png"
+  },
+  {
+   "id": "jessica",
+   "name": "Tante Jess",
+   "bild": "jessica.png"
+  },
+  {
+   "id": "sean",
+   "name": "Onkel Sean",
+   "bild": ""
+  }
+ ],
+ "chats": [],
+ "mails": [],
+ "kalender": [
+  {
+   "datum": "2018-11-12",
+   "von": "07:55",
+   "bis": "08:15",
+   "titel": "Morgenandacht",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "08:20",
+   "bis": "09:20",
+   "titel": "Mathematik",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "09:30",
+   "bis": "10:20",
+   "titel": "Französisch (Laurent)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "09:30",
+   "bis": "10:20",
+   "titel": "Französisch Fortgeschrittene",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "10:30",
+   "bis": "11:20",
+   "titel": "Geschichte (Mitchell)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "10:30",
+   "bis": "11:20",
+   "titel": "Geschichte",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "11:30",
+   "bis": "12:20",
+   "titel": "Informatik",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "11:30",
+   "bis": "12:20",
+   "titel": "Literaturwerkstatt",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "13:00",
+   "bis": "14:00",
+   "titel": "Englisch (Parker)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "13:00",
+   "bis": "14:00",
+   "titel": "Musiktheorie",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "14:10",
+   "bis": "15:00",
+   "titel": "Religion und Ethik",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "15:10",
+   "bis": "16:00",
+   "titel": "Kung-Fu (Henderson)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-12",
+   "von": "15:10",
+   "bis": "16:00",
+   "titel": "Cello Einzelunterricht",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "07:55",
+   "bis": "08:15",
+   "titel": "Morgenandacht",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "08:20",
+   "bis": "08:55",
+   "titel": "Lernzeit",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "09:00",
+   "bis": "09:50",
+   "titel": "Englisch (Parker)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "09:00",
+   "bis": "09:50",
+   "titel": "Literatur und Textanalyse",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "10:00",
+   "bis": "10:40",
+   "titel": "Basketball (Henderson)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "10:00",
+   "bis": "10:40",
+   "titel": "Basketball",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "10:50",
+   "bis": "11:30",
+   "titel": "Physik (Sullivan)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "10:50",
+   "bis": "11:30",
+   "titel": "Physik",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "11:40",
+   "bis": "12:20",
+   "titel": "Französisch (Laurent)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "11:40",
+   "bis": "12:20",
+   "titel": "Französisch Fortgeschrittene",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "13:00",
+   "bis": "16:00",
+   "titel": "Bouldern Anti-Gravity (Reyes)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-13",
+   "von": "13:00",
+   "bis": "16:00",
+   "titel": "Bouldern",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "07:55",
+   "bis": "08:15",
+   "titel": "Morgenandacht",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "08:20",
+   "bis": "09:20",
+   "titel": "Mathematik",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "09:30",
+   "bis": "10:15",
+   "titel": "Lernbegleitung (Simon)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "09:30",
+   "bis": "10:15",
+   "titel": "Lernzeit",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "10:15",
+   "bis": "11:15",
+   "titel": "Chemie",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "11:25",
+   "bis": "12:20",
+   "titel": "Englisch (Parker)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "11:25",
+   "bis": "12:20",
+   "titel": "Englisch",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "13:00",
+   "bis": "13:50",
+   "titel": "Geschichte Projekt (Mitchell)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "13:00",
+   "bis": "13:50",
+   "titel": "Musikgeschichte Projekt",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "14:00",
+   "bis": "15:00",
+   "titel": "Physik Labor MotorLab (Sullivan)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "14:00",
+   "bis": "15:00",
+   "titel": "Orchesterprobe",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "15:10",
+   "bis": "16:00",
+   "titel": "Informatik Projektzeit",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "15:10",
+   "bis": "16:00",
+   "titel": "Informatik Musikprojekt",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "07:55",
+   "bis": "08:15",
+   "titel": "Morgenandacht",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "08:20",
+   "bis": "09:20",
+   "titel": "Biologie",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "09:30",
+   "bis": "10:20",
+   "titel": "Französisch (Laurent)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "09:30",
+   "bis": "10:20",
+   "titel": "Französisch Fortgeschrittene",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "10:30",
+   "bis": "11:20",
+   "titel": "Mathematik",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "11:30",
+   "bis": "12:20",
+   "titel": "Politik und Gesellschaft",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "13:00",
+   "bis": "14:00",
+   "titel": "Physik (Sullivan)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "13:00",
+   "bis": "14:00",
+   "titel": "Physik",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "14:10",
+   "bis": "15:20",
+   "titel": "Projektarbeit",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "14:10",
+   "bis": "15:20",
+   "titel": "Literaturprojekt",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "15:30",
+   "bis": "16:00",
+   "titel": "Lernzeit",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "15:30",
+   "bis": "16:00",
+   "titel": "Schach",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "07:55",
+   "bis": "08:15",
+   "titel": "Morgenandacht",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "08:20",
+   "bis": "09:20",
+   "titel": "Englisch und Literatur (Parker)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "08:20",
+   "bis": "09:20",
+   "titel": "Englisch und Literatur",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "09:30",
+   "bis": "10:20",
+   "titel": "Französisch (Laurent)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "09:30",
+   "bis": "10:20",
+   "titel": "Französisch Fortgeschrittene",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "10:30",
+   "bis": "11:20",
+   "titel": "Chemie / Biologie",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "11:30",
+   "bis": "12:20",
+   "titel": "Mathematik",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "13:00",
+   "bis": "14:00",
+   "titel": "Soziales Gemeinschaftsprojekt",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "14:10",
+   "bis": "15:00",
+   "titel": "Kung-Fu (Henderson)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "14:10",
+   "bis": "15:00",
+   "titel": "Badminton",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "15:10",
+   "bis": "16:00",
+   "titel": "Lernjournal und Wochenabschluss",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-17",
+   "von": "09:00",
+   "bis": "10:20",
+   "titel": "Behavioral Psychology & Criminology",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-17",
+   "von": "09:00",
+   "bis": "10:20",
+   "titel": "Music, Composition & Performance",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-17",
+   "von": "10:35",
+   "bis": "12:00",
+   "titel": "Behavioral Psychology & Criminology",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-17",
+   "von": "10:35",
+   "bis": "12:00",
+   "titel": "Music, Composition & Performance",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "07:25",
+   "bis": "",
+   "titel": "Abfahrt zur Schule mit Mom",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "18:00",
+   "bis": "",
+   "titel": "Abendessen (Dad?)",
+   "wer": "eltern"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "13:00",
+   "bis": "16:00",
+   "titel": "Zeit für mich",
+   "wer": "eltern"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "15:20",
+   "bis": "",
+   "titel": "Quartett-Vorspiel, Mrs Gardner, Musiksaal",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "15:30",
+   "bis": "16:00",
+   "titel": "Probesitzung Förderprogramm, Bennett (Einladung)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "20:00",
+   "bis": "21:15",
+   "titel": "Yoga",
+   "wer": "eltern"
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "",
+   "bis": "16:00",
+   "titel": "Anmeldeformular Förderprogramm abgeben (Unterschrift!)",
+   "wer": "kyle",
+   "wichtig": true
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "14:10",
+   "bis": "",
+   "titel": "Kung-Fu: PÜNKTLICH (letzte Warnung)",
+   "wer": "kyle",
+   "wichtig": true
+  },
+  {
+   "datum": "2018-11-16",
+   "von": "19:45",
+   "bis": "",
+   "titel": "Jam-Session mit Ethan und Maya, Keller",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-18",
+   "von": "08:00",
+   "bis": "09:30",
+   "titel": "Gottesdienst, danach Gemeindebrunch",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-21",
+   "von": "",
+   "bis": "12:00",
+   "titel": "Letzter Schultag vor Thanksgiving",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-22",
+   "von": "15:00",
+   "bis": "",
+   "titel": "Thanksgiving-Essen",
+   "wer": "gemeinsam"
+  }
+ ],
+ "hausaufgaben": [
+  {
+   "fach": "Biologie",
+   "aufgabe": "Begriffstest Zellatmung (Lernkarten Kap. 6)",
+   "faellig": "2018-11-15 08:20",
+   "erledigt": false
+  },
+  {
+   "fach": "Französisch",
+   "aufgabe": "Subjonctif présent (20 Sätze) + Text 120 Wörter «Le transport public dans ma ville»",
+   "faellig": "2018-11-15 09:30",
+   "erledigt": false
+  },
+  {
+   "fach": "Mathematik",
+   "aufgabe": "Exponentialfunktionen, S. 112, Nr. 4–11",
+   "faellig": "2018-11-15 10:30",
+   "erledigt": false
+  },
+  {
+   "fach": "Chemie",
+   "aufgabe": "Laborprotokoll pH-Indikatoren (Versuch 07.11.)",
+   "faellig": "2018-11-16 10:30",
+   "erledigt": false
+  },
+  {
+   "fach": "Englisch",
+   "aufgabe": "Partnerarbeit mit Natalie, Gentrifizierung, 400 Wörter eigener Anteil",
+   "faellig": "2018-11-16 08:20",
+   "erledigt": false
+  },
+  {
+   "fach": "Förderprogramm",
+   "aufgabe": "Anmeldeformular mit Elternunterschrift",
+   "faellig": "2018-11-16 16:00",
+   "erledigt": false
+  },
+  {
+   "fach": "Geschichte",
+   "aufgabe": "NACHHOLEN: Quellenanalyse Monroe-Doktrin (1 Seite)",
+   "faellig": "2018-11-19 10:30",
+   "erledigt": false
+  },
+  {
+   "fach": "Physik",
+   "aufgabe": "MotorLab-Messreihe 2 auswerten (mit Sophie)",
+   "faellig": "2018-11-20 10:50",
+   "erledigt": false
+  },
+  {
+   "fach": "Lernjournal",
+   "aufgabe": "Wochenreflexion",
+   "faellig": "2018-11-16 15:10",
+   "erledigt": false
+  },
+  {
+   "fach": "Samstagsmodul",
+   "aufgabe": "Themenvorschlag Semesterarbeit",
+   "faellig": "2018-11-30 23:59",
+   "erledigt": false
+  }
+ ],
+ "lernjournal": [
+  {
+   "datum": "2018-11-12",
+   "fach": "Geschichte",
+   "lehrkraft": "Mr Mitchell",
+   "text": "Kyle störte die Stunde mit einer politischen Grundsatzdiskussion. Quellenanalyse nicht abgegeben. Neue Frist 19.11.",
+   "gelesen": {
+    "mom": true,
+    "dad": true
+   }
+  },
+  {
+   "datum": "2018-11-12",
+   "fach": "Kung-Fu",
+   "lehrkraft": "Mr Henderson",
+   "text": "Technisch stark, hilft Jüngeren. 4 Minuten zu spät.",
+   "gelesen": {
+    "mom": true,
+    "dad": true
+   }
+  },
+  {
+   "datum": "2018-11-13",
+   "fach": "Sport",
+   "lehrkraft": "Mr Henderson",
+   "text": "Heute 5 Minuten zu spät. Dritte Verspätung diesen Monat (7/4/5 Min.). Schriftliche Warnung: Bei der nächsten Verspätung in dieser Woche erfolgt eine Disziplinarmeldung an die Schulleitung und ein Elterngespräch.",
+   "gelesen": {
+    "mom": true,
+    "dad": true
+   }
+  },
+  {
+   "datum": "2018-11-13",
+   "fach": "Physik",
+   "lehrkraft": "Mr Sullivan",
+   "text": "Sehr gute Weiterentwicklung der MotorLab-Auswertung mit Sophie. Präzise, kreativ, ausgezeichnete Zusammenarbeit.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2018-11-13",
+   "fach": "Französisch",
+   "lehrkraft": "Madame Laurent",
+   "text": "Verweigerte die Dialogübung mit Ulrich Weber. Respektloser Ton gegenüber der Lehrperson. Arbeitshaltung ungenügend.",
+   "gelesen": {
+    "mom": true,
+    "dad": true
+   }
+  },
+  {
+   "datum": "2018-11-13",
+   "fach": "Klettern",
+   "lehrkraft": "Coach Reyes",
+   "text": "Als Einziger im Team die violette Route (6C+) geschafft. Starke Problemlösung, hat Natalie bei der Routenplanung geholfen.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  }
+ ],
+ "konto": {
+  "karte": "Visa Zusatzkarte ••• 4417",
+  "stand": 61.17,
+  "buchungen": []
+ },
+ "anrufe": [],
+ "benachrichtigungen": [],
+ "dc": {
+  "kontakte": [
+   {
+    "id": "harley",
+    "name": "Harley",
+    "bild": "harley.png"
+   },
+   {
+    "id": "joker",
+    "name": "Joker",
+    "bild": "joker.png"
+   },
+   {
+    "id": "naomi",
+    "name": "Naomi",
+    "bild": "naomi.png"
+   },
+   {
+    "id": "tom",
+    "name": "Tom",
+    "bild": "tom.png"
+   }
+  ],
+  "chats": []
+ },
+ "mensa": {
+  "datum": "2018-11-13",
+  "gerichte": [
+   {
+    "name": "Double Cheeseburger",
+    "beilage": "mit Pommes frites",
+    "preis": 7.5
+   },
+   {
+    "name": "Crispy Chicken Wrap",
+    "beilage": "mit Potato Wedges",
+    "preis": 6.9
+   },
+   {
+    "name": "Penne al Pomodoro",
+    "beilage": "mit Parmesan",
+    "preis": 5.8
+   }
+  ],
+  "extras": [
+   {
+    "name": "Coca-Cola",
+    "preis": 1.8
+   },
+   {
+    "name": "Eistee",
+    "preis": 1.8
+   },
+   {
+    "name": "Schokoladenmuffin",
+    "preis": 2.2
+   },
+   {
+    "name": "Brownie",
+    "preis": 2.5
+   }
+  ]
+ },
+ "anruf_laeuft": null
+}

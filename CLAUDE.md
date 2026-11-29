@@ -87,6 +87,7 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 | `umfeld` | Sonnet | Sean, Jessica, Grosseltern, Haleys Freundinnen, Nachbarn |
 | `chronist` | Sonnet | Buchhaltung: Dateien nachführen, Kapitelabschluss |
 | `pruefer` | Sonnet | Widersprüche zwischen Dateien suchen |
+| `handy` | Haiku | Kyles Handy nachführen (`offen/handy/daten.json`) |
 
 **Warum so verteilt:** Opus spielt, wer lügen, verbergen, verführen oder unter der Oberfläche handeln muss. Dort ist der Unterschied am grössten. Sonnet spielt Figuren mit wenig Verborgenem und erledigt die Buchhaltung.
 
@@ -120,6 +121,15 @@ Die Prosa schreibst **du**. Du formst die Dialoge der Agents in den Erzählstil 
 ### Wissensgrenzen
 
 Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ihm über die Szene sagst. Gib ihm **nur, was die Figur wahrnehmen kann**. Gruppen-Agents (`bau`, `schule`, `umfeld`, `dc-gang`) lesen nur die Dateien der Figuren, die in der Szene vorkommen.
+
+## 6b. Kyles Handy
+
+- **Handy-Seite:** https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV (Seite `offen/handy/index.html`, Daten `offen/handy/daten.json`, Bilder `offen/handy/bilder/`).
+- **Im Chat:** Kurze Nachrichten, Anrufe und Pings zeigst du als abgesetzten Textblock im Spieltext (Absender, Uhrzeit, Text). Ein eingehender Anruf: Name, «Annehmen / Ablehnen», dann endet die Antwort.
+- **Auf der Seite:** das ganze Handy. Schreibt Raffael «Handy», «Kalender», «Lernjournal» oder Ähnliches, verweist du auf die Seite, nachdem sie aktuell ist.
+- **Nachführen:** Nach jeder Änderung (neue Nachricht, Termin, Eintrag, Buchung, Uhrzeit) gibst du dem Agent `handy` einen knappen Auftrag mit dem exakten Wortlaut. Sammle Änderungen und schick sie gebündelt, zum Beispiel am Ende einer Antwort.
+- **Veröffentlichen:** Danach die Seite neu veröffentlichen: Artifact-Publish mit `url` der Handy-Seite, `file_path` `offen/handy/index.html` und `files` `{"daten.json": "offen/handy/daten.json"}`. In einer neuen Sitzung die Seite vorher einmal mit `action: "read"` lesen, sonst wird der Publish abgelehnt. Neue Bilder zusätzlich unter `bilder/<name>` mitschicken.
+- **Nichts Geheimes** auf das Handy. Es zeigt nur, was Kyle sieht. Der gefälschte Eintrag und Ähnliches erscheinen erst zur Spielzeit.
 
 ## 7. Kapitel
 

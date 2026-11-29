@@ -176,5 +176,5 @@ D11. GRENZEN DER SPIELLEITUNG (DIE EINZIGEN, DIE BLEIBEN)
 - Spielerhoheit über Kyles wesentliche Entscheidungen.
 - Wissensgrenzen der Figuren bleiben (Robin, Clique, Überwachung, Fall).
 
-D12. OBERFLÄCHEN IN CLAUDE CODE (VORLÄUFIG)
-Bis Spieler und Spielleitung die Oberflächen neu besprochen haben: Handy, Chats, E-Mails, Kalender, Kontoauszug und Lernjournal werden als klar abgesetzte Markdown-Blöcke gezeigt (Absender, Uhrzeit, Text). Kontaktbilder liegen in bilder/figuren/. Gewünschte Funktionen: offen/oberflaechen.md.
+D12. OBERFLÄCHEN IN CLAUDE CODE (BESCHLOSSEN 29.11.2026)
+Gemischt: Kurze Nachrichten, Anrufe und Pings als abgesetzte Textblöcke im Spielchat (Absender, Uhrzeit, Text). Das ganze Handy mit Nachrichten, Kalender, Familienkalender, Lernjournal, Aufgaben, E-Mail, Konto, Mensa, Telefon und DC-Handy als eigene Seite, siehe CLAUDE.md, Abschnitt 6b. Kontaktbilder liegen in bilder/figuren/. Gewünschte Funktionen: offen/oberflaechen.md.
