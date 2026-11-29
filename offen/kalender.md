@@ -146,3 +146,9 @@ Di 13.11., Französisch, Madame Laurent: «Verweigerte die Dialogübung mit Ulri
 Di 13.11., Klettern, Coach Reyes: «Als Einziger im Team die violette Route (6C+) geschafft. Starke Problemlösung, hat Natalie bei der Routenplanung geholfen.»
 Di 13.11., 19:12, Mitteilung Mr Bennett an beide Eltern: Einladung Informatik-Förderprogramm (E-Mail an die Eltern; Haley hat Kyle beim Abendessen davon erzählt).
 Lesebestätigungen: Haley alle gelesen. Aaron: Laurent, Henderson, Mitchell gelesen (unterwegs); Sullivan und Reyes ungelesen.
+
+====================================================================
+7. LERNJOURNAL – EINTRÄGE SEIT SPIELBEGINN (exakt, laufend nachführen)
+====================================================================
+Mi 14.11., 09:21, Mathematik, Mrs Okafor: «Aktive Mitarbeit. Löste Aufgabe 5 (exponentielles Wachstum) an der Tafel korrekt und zügig, auch mit Funktionsansatz. Vorzeichenfehler bei Nr. 7, mit Hilfe korrigiert. Ton beim Melden etwas vorlaut. Nr. 8–11 als Hausaufgabe bis Do 15.11.»
+
