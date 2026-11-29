@@ -159,7 +159,7 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 - **Wenn Raffael «📱» schreibt (oder bei jedem Zug, wenn das Handy im Spiel ist):**
   1. `nachrichten` mit `status == "neu"` und `von == "ich"` abfragen, dazu `anrufe` mit `status == "waehlt"` und `status/anruf`.
   2. Die Figuren antworten lassen (Agent oder du selbst, wie üblich). Antworten als neue Dokumente in `nachrichten` (`status: "zugestellt"`, `ts` grösser als Kyles Nachricht), alles mit `batch`.
-  3. Kyles Nachrichten auf `status: "zugestellt"` setzen, auf `gelesen: true`, sobald die Figur sie gelesen hat (blaue Haken). Eine Figur muss nicht sofort lesen oder antworten.
+  3. Kyles Nachrichten korrigieren: Tippfehler, Spracheingabefehler, Gross-/Kleinschreibung (Raffael hat Legasthenie und schreibt klein; Kyle schreibt korrekt, locker im Ton). Den korrigierten Text in `text` schreiben, das Original in `original` aufbewahren. Ausnahme: Raffael hat gesagt, Kyle schreibe etwas absichtlich falsch. Dann Kyles Nachrichten auf `status: "zugestellt"` setzen, auf `gelesen: true`, sobald die Figur sie gelesen hat (blaue Haken). Eine Figur muss nicht sofort lesen oder antworten.
   4. Anrufe: Status setzen. Das Gespräch selbst läuft schriftlich im Spielchat.
   5. Im Spielchat kurz erzählen, was passiert, ohne die Nachrichten zu wiederholen, ausser die Szene braucht es.
 - **Gelesen auswerten:** `status/gelesen` zeigt, ob Kyle eine Nachricht gesehen hat. Figuren dürfen darauf reagieren, wenn der Messenger Lesebestätigungen zeigt.

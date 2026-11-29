@@ -12,6 +12,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - ADHS (Diagnose mit 7 oder 8). Nimmt an Schultagen morgens Methylphenidat, freiwillig, weil es ihm hilft. Vergisst es aber regelmässig. Am Wochenende nichts.
 - Glaubt nicht an Gott, lehnt die Kirche ab. Einmal den Gottesdienst geschwänzt: einer der schlimmsten Ärger überhaupt, Mom stand ganz auf Dads Seite.
 - Französisch: schlägt jedes Wort nach, hasst es, braucht ewig.
+- IQ nachweislich 126.
 - Stark in Informatik, Mathematik, Technik, Analytik und Sport. Französisch ist seine grosse Schwäche.
 - Hobbys: Klettern (Team Anti-Gravity), Kung-Fu, Gaming (Counter-Strike und andere Shooter), Programmieren, Skateboard.
 - Kein Auto, kein Führerschein. Fahrrad und mehrere Skateboards.
