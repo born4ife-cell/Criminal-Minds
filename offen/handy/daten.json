@@ -1851,6 +1851,11 @@
     "id": "gang",
     "name": "Gotham After Dark",
     "bild": ""
+   },
+   {
+    "id": "markt",
+    "name": "Markt-Nachrichten",
+    "bild": ""
    }
   ],
   "chats": [
@@ -2292,7 +2297,146 @@
    "aktiv": true,
    "server": "Reykjavík"
   },
-  "anrufe": []
+  "anrufe": [],
+  "wallet": {
+   "name": "Wallet",
+   "adresse": "bc1q…7xk2",
+   "start_btc": 0.0031,
+   "guthaben_btc": 0.0495,
+   "kurs_usd": {
+    "2018-10-01": 6600,
+    "2018-11-01": 6340,
+    "2018-11-13": 6350,
+    "2018-11-14": 5740,
+    "2018-11-15": 5650,
+    "2018-11-16": 5580,
+    "2018-11-19": 4900,
+    "2018-11-20": 4450,
+    "2018-11-22": 4400,
+    "2018-11-25": 3900,
+    "2018-11-30": 4000
+   },
+   "transaktionen": [
+    {
+     "datum": "2018-10-03",
+     "uhrzeit": "21:14",
+     "typ": "Verkauf",
+     "text": "Bonus-Bot (Kasino), Lizenz",
+     "gegen": "käufer: b4nkroll",
+     "btc": 0.012
+    },
+    {
+     "datum": "2018-10-09",
+     "uhrzeit": "23:40",
+     "typ": "Verkauf",
+     "text": "Quoten-Scanner, 1 Monat",
+     "gegen": "käufer: odd_job",
+     "btc": 0.006
+    },
+    {
+     "datum": "2018-10-15",
+     "uhrzeit": "22:05",
+     "typ": "Verkauf",
+     "text": "Sandbox Pay-to-win, Lizenz",
+     "gegen": "käufer: tapz",
+     "btc": 0.004
+    },
+    {
+     "datum": "2018-10-20",
+     "uhrzeit": "20:31",
+     "typ": "Verkauf",
+     "text": "Bonus-Bot (Kasino), Lizenz",
+     "gegen": "käufer: lucky_nope",
+     "btc": 0.012
+    },
+    {
+     "datum": "2018-10-28",
+     "uhrzeit": "19:12",
+     "typ": "Verkauf",
+     "text": "Sandbox Pay-to-win, Lizenz",
+     "gegen": "käufer: m1ka",
+     "btc": 0.004
+    },
+    {
+     "datum": "2018-11-01",
+     "uhrzeit": "00:05",
+     "typ": "Ausgabe",
+     "text": "Prepaid-SIM aufgeladen (Gutschein)",
+     "gegen": "",
+     "btc": -0.0035
+    },
+    {
+     "datum": "2018-11-01",
+     "uhrzeit": "00:10",
+     "typ": "Ausgabe",
+     "text": "VPN, 1 Monat",
+     "gegen": "",
+     "btc": -0.0012
+    },
+    {
+     "datum": "2018-11-05",
+     "uhrzeit": "18:44",
+     "typ": "Ausgabe",
+     "text": "Cloud (Shenzhen), 1 Monat",
+     "gegen": "",
+     "btc": -0.0021
+    },
+    {
+     "datum": "2018-11-07",
+     "uhrzeit": "22:17",
+     "typ": "Verkauf",
+     "text": "Quoten-Scanner, 1 Monat",
+     "gegen": "käufer: odd_job",
+     "btc": 0.006
+    },
+    {
+     "datum": "2018-11-09",
+     "uhrzeit": "21:58",
+     "typ": "Verkauf",
+     "text": "Bonus-Bot (Kasino), Lizenz",
+     "gegen": "käufer: greyhound77",
+     "btc": 0.012
+    },
+    {
+     "datum": "2018-11-11",
+     "uhrzeit": "23:03",
+     "typ": "Gebühr",
+     "text": "Marktgebühr Driftwood (5 %)",
+     "gegen": "",
+     "btc": -0.0028
+    }
+   ]
+  },
+  "markt": {
+   "plattform": "Driftwood · Markt",
+   "verkaeufer": "HouseEdge",
+   "bewertung": 4.8,
+   "bewertungen": 14,
+   "angebote": [
+    {
+     "produkt": "Bonus-Bot (Kasino)",
+     "beschreibung": "Holt Willkommensboni und Freispiele automatisch ab und spielt sie mit möglichst wenig Verlust durch.",
+     "preis_btc": 0.012,
+     "verkauft": 6,
+     "aktiv": true
+    },
+    {
+     "produkt": "Quoten-Scanner",
+     "beschreibung": "Vergleicht laufend Quoten vieler Wettbüros und zeigt sichere Kombinationen. Abo pro Monat.",
+     "preis_btc": 0.006,
+     "verkauft": 5,
+     "aktiv": true
+    },
+    {
+     "produkt": "Sandbox Pay-to-win",
+     "beschreibung": "Lässt ausgewählte Handyspiele glauben, gekaufte Gegenstände seien bezahlt.",
+     "preis_btc": 0.004,
+     "verkauft": 4,
+     "aktiv": true
+    }
+   ],
+   "regeln": "Keine Multiplayer-Cheats. Keine Sonderanfragen gegen Privatpersonen."
+  }
  },
  "stundenplan": {
   "Montag": [

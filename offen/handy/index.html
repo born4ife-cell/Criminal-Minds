@@ -110,7 +110,7 @@ td.r{text-align:right}
 <script>
 const $=s=>document.querySelector(s);
 let D=null, dc=false, DB=null;
-const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,lj:[],netz:{},sperre:{},modus:{},daten:{},ok:false,warn:""};
+const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,lj:[],netz:{},sperre:{},modus:{},daten:{},btc:[],ok:false,warn:""};
 const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -162,6 +162,8 @@ function home(){
     ["tor","Tor","#5a3f8f","◎",0],
     ["werkzeuge","Werkzeuge","#2f4a3a","›_",0],
     ["cloud","Cloud","#2f5470","☁",0],
+    ["wallet","Wallet","#8a6d1f","₿",0],
+    ["markt","Markt","#2f6a5a","⌂",0],
     ["einstellungen","Einstellungen","#55606a","⚙",0],
   ]:[
     ["chats","Nachrichten","#13836a","✉",unreadAll],
@@ -341,6 +343,22 @@ function tor(){
   const T=D.dc.tor||{lesezeichen:[],verlauf:[]};
   return bar("Tor-Browser")+`<div class="scroll"><div class="dayh">Lesezeichen</div>${T.lesezeichen.map(l=>`<div class="ev" style="--c:var(--accent)"><span>${esc(l)}</span></div>`).join("")}<div class="dayh">Verlauf</div>${T.verlauf.map(v=>`<div class="ev" style="--c:var(--line)"><span class="tm">${esc(v.datum)}</span><span>${esc(v.titel)}</span></div>`).join("")}</div>`;
 }
+function kursAm(datum){const k=(D.dc.wallet&&D.dc.wallet.kurs_usd)||{};let best=null;for(const d of Object.keys(k).sort()){if(d<=datum)best=k[d];}return best;}
+function btcAlle(){const w=D.dc.wallet||{transaktionen:[]};return w.transaktionen.concat(live.btc).sort((a,b)=>(a.datum+a.uhrzeit).localeCompare(b.datum+b.uhrzeit));}
+function btcStand(){const w=D.dc.wallet||{start_btc:0};return Math.round((w.start_btc+btcAlle().reduce((n,t)=>n+Number(t.btc||0),0))*10000)/10000;}
+function wallet(){
+  const j=jetzt(),kurs=kursAm(j.datum),b=btcStand(),T=btcAlle().slice().reverse();
+  return bar("Wallet",(D.dc.wallet&&D.dc.wallet.adresse)||"")+`<div class="scroll"><div class="card"><div class="top"><span>Guthaben</span><span>BTC</span></div><div class="money">${b.toFixed(4)}</div><div class="due">${kurs?`≈ ${(b*kurs).toFixed(2)} USD · Kurs ${kurs.toLocaleString("de-CH")} USD`:""}</div></div>
+  ${T.length?`<table>${T.map(t=>`<tr><td>${esc(t.datum.slice(8,10)+"."+t.datum.slice(5,7)+".")} ${esc(t.uhrzeit)}<br><span style="color:var(--muted)">${esc(t.typ)} · ${esc(t.text)}${t.gegen?" · "+esc(t.gegen):""}</span></td><td class="r" style="color:${t.btc<0?"var(--fg)":"var(--accent)"}">${t.btc<0?"−":"+"}${Math.abs(t.btc).toFixed(4)}</td></tr>`).join("")}</table>`:`<div class="empty">Keine Transaktionen.</div>`}</div>`;
+}
+function markt(){
+  const m=D.dc.markt; if(!m) return bar("Markt")+`<div class="empty">Kein Shop.</div>`;
+  const kurs=kursAm(jetzt().datum);
+  const extra=p=>live.btc.filter(t=>t.typ==="Verkauf"&&String(t.text).startsWith(p)).length;
+  return bar(m.plattform,"Verkäufer: "+m.verkaeufer)+`<div class="scroll"><div class="card"><div class="top"><span>Bewertung</span><span>${esc(m.bewertungen)} Bewertungen</span></div><div class="ttl">★ ${esc(m.bewertung)}</div><div class="due">${esc(m.regeln||"")}</div></div>
+  ${m.angebote.map(a=>`<div class="card"><div class="top"><span>${a.aktiv?"aktiv":"pausiert"}</span><span>${a.verkauft+extra(a.produkt)} verkauft</span></div><div class="ttl">${esc(a.produkt)}</div><div>${esc(a.beschreibung)}</div><div class="due" style="margin-top:6px">${a.preis_btc.toFixed(4)} BTC${kurs?` ≈ ${(a.preis_btc*kurs).toFixed(2)} USD`:""}</div></div>`).join("")}
+  <button class="switch" onclick="go('chat-markt')">Nachrichten von Käufern</button></div>`;
+}
 function werkzeuge(){return bar("Werkzeuge")+`<div class="scroll"><div class="grid">${(D.dc.werkzeuge||[]).map(w=>`<div class="app" style="cursor:default"><i style="background:var(--panel2);font-size:15px">${esc(w.slice(0,2))}</i>${esc(w)}</div>`).join("")}</div></div>`;}
 function cloud(){
   const c=D.dc.cloud||{}, v=D.dc.vpn||{};
@@ -414,7 +432,7 @@ function render(){
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
   else if(route.startsWith("waehlt-")) h=waehlt(route.slice(7));
-  else h=({chats,kontakte:kontakteView,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe,foren,briefkasten,tor,werkzeuge,cloud,einstellungen}[route]||home)();
+  else h=({chats,kontakte:kontakteView,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe,foren,briefkasten,tor,werkzeuge,cloud,einstellungen,wallet,markt}[route]||home)();
   v.innerHTML=h;
   document.querySelectorAll("textarea[id]").forEach(t=>{if(drafts[t.id])t.value=drafts[t.id];t.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();t.form.requestSubmit();}});});
   if(actId){const n=document.getElementById(actId);if(n){n.focus();try{n.setSelectionRange(sel,sel)}catch(e){}}}
@@ -434,6 +452,7 @@ async function startLive(){
   db.doc("status/anruf").onSnapshot(s=>{live.anruf=s.exists?s.data():null;render()},fail);
   db.collection("lernjournal").onSnapshot(s=>{live.lj=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
   db.doc("status/akku").onSnapshot(s=>{live.akku=s.exists?s.data():null;render()},fail);
+  db.collection("btc").onSnapshot(s=>{live.btc=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
   db.doc("status/netz").onSnapshot(s=>{live.netz=s.exists?s.data():{};render()},fail);
   db.doc("status/sperre").onSnapshot(s=>{live.sperre=s.exists?s.data():{};render()},fail);
   db.doc("status/modus").onSnapshot(s=>{live.modus=s.exists?s.data():{};render()},fail);
