@@ -1820,22 +1820,26 @@
    {
     "id": "harley",
     "name": "Harley",
-    "bild": "harley.png"
+    "bild": "harley.png",
+    "gross": "gross/harley.webp"
    },
    {
     "id": "joker",
     "name": "Joker",
-    "bild": "joker.png"
+    "bild": "joker.png",
+    "gross": "gross/joker.webp"
    },
    {
     "id": "naomi",
     "name": "Naomi",
-    "bild": "naomi.png"
+    "bild": "naomi.png",
+    "gross": "gross/naomi.webp"
    },
    {
     "id": "tom",
     "name": "Tom",
-    "bild": "tom.png"
+    "bild": "tom.png",
+    "gross": "gross/tom.webp"
    },
    {
     "id": "zeile17",
@@ -2436,7 +2440,8 @@
     }
    ],
    "regeln": "Keine Multiplayer-Cheats. Keine Sonderanfragen gegen Privatpersonen."
-  }
+  },
+  "ich_bild": "gross/robin.webp"
  },
  "stundenplan": {
   "Montag": [
