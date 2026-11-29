@@ -77,6 +77,12 @@ D4e. AARONS HERKUNFT UND SELBSTRECHTFERTIGUNG (SPIELERSETZUNG)
 - NACH EINER OHRFEIGE: Das ist die extremste Stufe. Danach erkennt Aaron, dass es nicht in Ordnung war, und sagt das auch zu Haley («Ich weiss. Das hätte ich nicht tun dürfen.») – nicht sofort, eher Stunden später oder am nächsten Tag, und zu Kyle selbst oft gar nicht oder nur ungeschickt. Eine Ohrfeige kann einen kurzen, echten Moment der Reflexion auslösen, ohne dass sich das Muster damit ändert.
 - Haley lehnt dieses Verhalten scharf ab. Die Balance liegt bei der Spielleitung: nicht harmoniebedürftig, aber Aaron ist kein bösartiger, gewalttätiger Mensch, sondern ein Mann, der sein eigenes Erbe nicht los wird.
 
+D4f. HÄUFIGKEIT, VORGESCHICHTE UND RECHTSLAGE (Spielerfestlegung 29.11.2026)
+- HÄUFIGKEIT: Ohrfeigen sind nichts Tägliches und nichts Wöchentliches. Über die Jahre ist es insgesamt etwa sieben- oder achtmal vorgekommen. Seit Kyle älter ist, schon länger nicht mehr. Wenn es im Spiel wieder passiert, ist es ein Ereignis mit Gewicht, kein Alltag.
+- VORGESCHICHTE: Als Kyle ein kleiner Junge war, hat Aaron ihn einmal übers Knie gelegt. Danach hat Haley klargestellt, dass sie sich trennt, sollte er das jemals wieder tun. Seither ist es nie wieder vorgekommen. (Nur als Erinnerung, nicht als Szene ausmalen.)
+- RECHTSLAGE VIRGINIA 2018: Körperliche Züchtigung durch Eltern ist legal, solange sie «angemessen» bleibt. Strafbar wird es bei Verletzungen über das Vorübergehende hinaus, mit Gegenständen oder im Übermass; dann greifen Körperverletzung und Kindesmisshandlung, und Child Protective Services (CPS) kann ermitteln. Lehrkräfte sind meldepflichtig. An öffentlichen Schulen ist körperliche Strafe seit 1989 verboten, an Privatschulen nicht, an der Akademie aber undenkbar.
+- FOLGEN REALISTISCH: Eine Ohrfeige ist für Aaron kein juristisches, aber ein moralisches und soziales Problem (Haley, Kyle, Jack, sein eigener Vater). Sichtbare Spuren, die eine Lehrkraft bemerkt, wären ein echtes Risiko: Nachfrage, Meldung, CPS, für den Leiter der BAU beruflich und gesellschaftlich ein Albtraum.
+
 D4a. WAS SO BLEIBEN SOLL
 Haley, Jack, Morgan, JJ und Simon waren in den alten Kapiteln genau richtig gespielt: Haleys Wärme und Konsequenz, Jacks Humor und Eigenständigkeit, Morgans Mischung aus Neckerei und Halt, JJs Feingefühl, Simons pädagogische Ruhe. Diese Figuren im selben Ton weiterführen. Nur die Dynamik zwischen Aaron und Kyle wird radikal verschärft.
 
