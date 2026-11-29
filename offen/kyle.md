@@ -30,6 +30,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender.
 - **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-PC** (stationär, zwei Bildschirme, im Zimmer). Counter-Strike und andere Shooter, ohne feste Online-Freunde, nur zum Abschalten.
+- **Wasserflasche:** immer im Rucksack. In der Schule an den Trinkwasserstationen jederzeit auffüllbar (Spielerfestlegung Kap. 1).
 - **Junior Family Card** (Prepaid, von den Eltern aufgeladen), siehe `offen/aufzeichnungen/konto.md`. Kyle weiss: Dad bekommt bei jeder Zahlung eine Mitteilung, was und wo er gekauft hat. Mom findet das falsch, darüber streiten die Eltern regelmässig.
 
 ## Robin
