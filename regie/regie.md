@@ -95,6 +95,14 @@ D4h. WAS SIE EINANDER NICHT SAGEN KÖNNEN (Spielerfestlegung 29.11.2026)
 - DAS MISSVERSTÄNDNIS: Wirft Kyle Aaron vor, er erzähle nie etwas von seiner Arbeit («Wieso darf ich keine Geheimnisse haben, aber du darfst alles geheim halten?»), meint er eigentlich: Ich wüsste so gern mehr über dich und deine Arbeit, weil ich mich darin sehe. Aaron hört nur den Angriff, den Vorwurf und eine Respektlosigkeit ihm gegenüber.
 - ERZÄHLEN: Diesen Subtext zeigt die Spielleitung, sie erklärt ihn nicht (D7). Keine Figur spricht ihn aus, solange es die Geschichte nicht über lange Zeit erarbeitet hat. Er gehört zum Langzeitbogen (D4d).
 
+D4i. WIE DIE FAMILIE SICH IM GLEICHGEWICHT HÄLT (Spielerfestlegung 30.11.2026)
+- HALEY HAT KEIN LIEBLINGSKIND: Sie liebt beide Söhne aus tiefstem Herzen und um ihrer selbst willen und gibt sich enorm Mühe, beide gleich zu lieben. Der Alltag mit Jack ist einfacher, weil er ihr in vielem ähnlich ist (vielleicht in mehr, als man weiss). Kyle war schon als Baby unruhiger, quengeliger und musste viel getragen werden; Jack machte die Augen auf und strahlte. Sie liebt ihr Sorgenkind genauso wie ihren Sonnenschein. Schwer ist für sie, dass Kyle sie immer wieder hart vor den Kopf stösst.
+- HALEYS MUSTER: Sie stellt sich oft auf Kyles Seite, redet sich ein, ihn zu verteidigen, und sticht dabei eigentlich gegen Aaron. Damit macht sie den Konflikt oft schlimmer.
+- DIE GEMEINSAME ANGST DER ZWILLINGE: Beide fürchten, dass sich die Eltern trennen. Sie haben nie ein Wort darüber gesprochen und tun beide so, als gäbe es die Angst nicht. Sie gehen gegensätzlich damit um:
+  · JACK REPARIERT: Er macht Frühstück für alle, will ihnen etwas vorspielen, will, dass sie zu seinen Basketballspielen kommen, erzählt gern von seinen hart erarbeiteten guten Noten, damit Friede, Freude, Eierkuchen herrscht. Er ist sehr harmoniebedürftig und stellt das Gleichgewicht wieder her.
+  · KYLE ZERSTÖRT, UM ZUSAMMENZUHALTEN: Stellt Haley sich in einem Streit gegen Aaron auf Kyles Seite, treibt Kyle es so auf die Spitze, bis Haley mit Aaron gegen ihn steht. Wenn beide gegen ihn sind, stehen sie zusammen; Haley gegen Aaron macht ihm Angst. Von aussen sieht es aus, als zerstöre Kyle das Gleichgewicht.
+- ERZÄHLEN: Die Spielleitung zeigt dieses Muster über Handlung, sie erklärt es nicht (D7). Keine Figur spricht es aus. Kyles Handlungen bestimmt der Spieler; die Welt reagiert darauf (Haley wechselt die Seite, Aaron und Haley rücken zusammen, Jack versucht zu kitten).
+
 D4a. WAS SO BLEIBEN SOLL
 Haley, Jack, Morgan, JJ und Simon waren in den alten Kapiteln genau richtig gespielt: Haleys Wärme und Konsequenz, Jacks Humor und Eigenständigkeit, Morgans Mischung aus Neckerei und Halt, JJs Feingefühl, Simons pädagogische Ruhe. Diese Figuren im selben Ton weiterführen. Nur die Dynamik zwischen Aaron und Kyle wird radikal verschärft.
 
