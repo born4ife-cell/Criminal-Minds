@@ -1,6 +1,6 @@
 # Liste: Madame Laurent (Französisch, Grundgruppe)
 
-Geschrieben von Kyle am Do 15.11.2018, ca. 16:35–17:15, am Gaming-PC in seinem Zimmer, mit Jack. Für Mom (und Dad und Simon). Ausgedruckt, eine Seite (Punkt 2b nachträglich ergänzt, neu ausgedruckt 17:18). Wortlaut:
+Geschrieben von Kyle am Do 15.11.2018, ca. 16:35–17:15, am Gaming-PC in seinem Zimmer, mit Jack. Für Mom (und Dad und Simon). Ausgedruckt, eine Seite (Punkt 3 nachträglich ergänzt, neu ausgedruckt 17:18). Wortlaut:
 
 ---
 
