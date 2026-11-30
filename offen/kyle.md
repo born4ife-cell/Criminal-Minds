@@ -47,6 +47,13 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 ## Laurent
 - Laurent unterrichtet Kyle seit Spätsommer 2017 und stellt ihn seither bloss. Sie ist Ulrichs Tante. Locker vierzig Vorfälle. Kyle hat es den Eltern nie gesagt, auch Mom am 15.11. nicht, aus Stolz: Er wollte es allein regeln und kein Papasöhnchen sein. Laurent wollte den beliebten Französischkurs für Begabte, den jetzt Mom gibt; seither hat sie Kyle auf dem Kieker. Jack weiss alles, hat vieles selbst gesehen und Kyle immer wieder gedrängt, es den Eltern zu sagen.
 
+## Ulrich
+- Seit Herbst 2016: Ulrichs Clique sperrte den Siebtklässler Noah Fisher im Geräteraum ein und verbreitete ein Video davon. Kyle holte Noah raus, schlug Ulrich am nächsten Morgen vor allen ins Gesicht und wurde drei Tage suspendiert; Ulrich kam davon, Dad glaubte der Schule. Noah verliess die Akademie. Seitdem hasst Kyle Ulrich.
+
+## Jack und Dads Zorn
+- Kyle will ausdrücklich, dass Jack sich raushält, wenn er mit Dad streitet: «Halt dich raus, misch dich nicht ein, hau ab.» Manchmal schreibt er Jack vorher: «Hier kracht's gleich, bleib oben» oder «Du weisst von nichts.» Steht Jack nicht für ihn ein, nimmt Kyle ihm das nie übel. Er hat ein schlechtes Gewissen, weil Jack unter dem Streit zwischen ihm und Dad leidet; wenn Kyle je versucht, keinen Streit mit Dad zu haben, dann nur Jack zuliebe.
+- Beispiel (Frühling 2018): Aus dem Geldfach der Eltern fehlten zehn Dollar; Jack hatte sie genommen. Dad ging sofort auf Kyle los («Du warst das, gib's zu, lüg mich nicht an»). Kyle sagte: «Ja, war ich. Wollte mir was kaufen. Na und?» und schrieb Jack danach: «Hab gesagt, ich hab das Geld genommen. Nur dass du Bescheid weisst.»
+
 ## Robin
 - **Schul-Robin:** der anonyme Helfer, der für andere Regeln bricht.
 - **Cliquen-Robin:** der «gefallene Robin» in der DC-Gang bei Harley und Joker. Sie kennen nur Robin, nicht Kyle Hotchner.
