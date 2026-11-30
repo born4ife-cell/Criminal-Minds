@@ -1,2935 +1,3186 @@
 {
- "_hinweis": "Nur was auf Kyles Handys sichtbar ist. Deutsch, exakt. Geführt vom Agent 'handy'.",
- "jetzt": {
-  "datum": "2018-11-15",
-  "uhrzeit": "18:58",
-  "wochentag": "Donnerstag",
-  "akku": 2
- },
- "kontakte": [
-  {
-   "id": "mom",
-   "name": "Mom",
-   "bild": "haley.png"
+  "_hinweis": "Nur was auf Kyles Handys sichtbar ist. Deutsch, exakt. Geführt vom Agent 'handy'.",
+  "jetzt": {
+    "datum": "2018-11-15",
+    "uhrzeit": "22:23",
+    "wochentag": "Donnerstag",
+    "akku": 2
   },
-  {
-   "id": "dad",
-   "name": "Dad",
-   "bild": "aaron.png",
-   "gross": "gross/aaron.webp"
-  },
-  {
-   "id": "jack",
-   "name": "Jack",
-   "bild": "jack.png",
-   "gross": "gross/jack.webp"
-  },
-  {
-   "id": "familie",
-   "name": "Familie",
-   "bild": "familie-hotchner.webp"
-  },
-  {
-   "id": "sophie",
-   "name": "Sophie",
-   "bild": "sophie.webp",
-   "gross": "gross/sophie.webp"
-  },
-  {
-   "id": "natalie",
-   "name": "Natalie",
-   "bild": "natalie.webp",
-   "gross": "gross/natalie.webp"
-  },
-  {
-   "id": "tyler",
-   "name": "Tyler",
-   "bild": "tyler.png",
-   "gross": "gross/tyler.webp"
-  },
-  {
-   "id": "david",
-   "name": "David",
-   "bild": "david.webp",
-   "gross": "gross/david.webp"
-  },
-  {
-   "id": "yannick",
-   "name": "Yannick",
-   "bild": "yannick.webp",
-   "gross": "gross/yannick.webp"
-  },
-  {
-   "id": "morgan",
-   "name": "Derek",
-   "bild": "morgan.png",
-   "gross": "gross/morgan.webp"
-  },
-  {
-   "id": "garcia",
-   "name": "Penelope",
-   "bild": "garcia.png",
-   "gross": "gross/garcia.webp"
-  },
-  {
-   "id": "reid",
-   "name": "Spencer",
-   "bild": "reid.png",
-   "gross": "gross/reid.webp"
-  },
-  {
-   "id": "jessica",
-   "name": "Tante Jess",
-   "bild": "jessica.png",
-   "gross": "gross/jessica.webp"
-  },
-  {
-   "id": "sean",
-   "name": "Miyagi",
-   "bild": "",
-   "loeschen_min": 480
-  },
-  {
-   "id": "serverraum",
-   "name": "Serverraum",
-   "bild": ""
-  },
-  {
-   "id": "jj",
-   "name": "JJ",
-   "bild": "",
-   "gross": "gross/jj.webp"
-  },
-  {
-   "id": "prentiss",
-   "name": "Emily",
-   "bild": "",
-   "gross": "gross/prentiss.webp"
-  },
-  {
-   "id": "rossi",
-   "name": "Dave Rossi",
-   "bild": "",
-   "gross": "gross/rossi.webp"
-  }
- ],
- "chats": [
-  {
-   "mit": "familie",
-   "titel": "Familie",
-   "gruppe": true,
-   "nachrichten": [
-    {
-     "von": "mom",
-     "datum": "2018-11-08",
-     "uhrzeit": "17:42",
-     "text": "Freitag Abendessen 18:30. Jack kocht. Anwesenheitspflicht 😊",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-08",
-     "uhrzeit": "17:43",
-     "text": "Es gibt Risotto. Wer zu spät kommt, kriegt den Rand.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-08",
-     "uhrzeit": "17:50",
-     "text": "Risotto hat keinen Rand.",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-08",
-     "uhrzeit": "17:50",
-     "text": "Bei mir schon.",
-     "gelesen": true
-    },
-    {
-     "von": "dad",
-     "datum": "2018-11-11",
-     "uhrzeit": "09:12",
-     "text": "Muss los. Neuer Fall. Wartet nicht mit dem Essen.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-11",
-     "uhrzeit": "09:13",
-     "text": "Ok. Pass auf dich auf.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-12",
-     "uhrzeit": "07:10",
-     "text": "Jungs, heute Abend seid ihr allein. Pizza im Tiefkühler, Gemüse ist auch im Kühlschrank, ich weiss, dass ihr es seht. Dad und ich gehen essen.",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-12",
-     "uhrzeit": "07:11",
-     "text": "Viel Spass euch 💐",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-12",
-     "uhrzeit": "20:41",
-     "text": "Planänderung. Ich bin in 20 Minuten zu Hause.",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-12",
-     "uhrzeit": "20:42",
-     "text": "Alles ok?",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-12",
-     "uhrzeit": "20:44",
-     "text": "Ja. Lasst mir ein Stück Pizza übrig.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-13",
-     "uhrzeit": "16:02",
-     "text": "Hole euch beide um 16:15 beim Kletterraum ab.",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-13",
-     "uhrzeit": "16:02",
-     "text": "👍",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "mom",
-   "nachrichten": [
-    {
-     "von": "mom",
-     "datum": "2018-11-12",
-     "uhrzeit": "07:58",
-     "text": "Und denk dran: Kung-Fu ist heute um 15:10, nicht 15:20.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-12",
-     "uhrzeit": "16:31",
-     "text": "Mr Henderson hat 4 Minuten eingetragen. Kyle.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-12",
-     "uhrzeit": "16:40",
-     "text": "Ich musste noch meine Sachen aus dem Spind holen.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-12",
-     "uhrzeit": "16:41",
-     "text": "Dann holst du sie vorher. Wir reden heute Abend.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-13",
-     "uhrzeit": "15:58",
-     "text": "Violette Route! Coach Reyes hat es eingetragen. Ich bin so stolz auf dich ❤️",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-13",
-     "uhrzeit": "16:01",
-     "text": "War nicht so schwer.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-13",
-     "uhrzeit": "16:01",
-     "text": "Doch. War es.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-14",
-     "uhrzeit": "16:34",
-     "text": "Dad hat mich angerufen. Ich weiss, dass du das nicht gesagt und nicht geschrieben hast. Ich sitz bis sechs in der Konferenz, Dad holt euch. Wir reden heute Abend, alle zusammen. Hab dich lieb.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-14",
-     "uhrzeit": "16:36",
-     "text": "Natürlich hab ich das nicht geschrieben. So was würde ich niemals sagen, erst recht nicht ihr. Und ausserdem hab ich gar keinen Zugriff aufs Lernjournal, wie sollte ich da was eintragen? Aber dass er denkt, ich wär das gewesen oder hätte das der alten Schabracke erzählt, macht mich wütend.",
-     "gelesen": true
-    },
-    {
-     "von": "mom",
-     "datum": "2018-11-14",
-     "uhrzeit": "16:41",
-     "text": "Er denkt das nicht, Schatz. Er hat mir selbst gesagt, dass du's nicht warst. Und sie heisst Madame Laurent, auch wenn du wütend bist. Bis heute Abend. ❤️",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "dad",
-   "nachrichten": [
-    {
-     "von": "dad",
-     "datum": "2018-11-02",
-     "uhrzeit": "18:20",
-     "text": "Bin um 19 Uhr da. Mülltonne steht noch an der Strasse.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-02",
-     "uhrzeit": "18:35",
-     "text": "Erledigt.",
-     "gelesen": true
-    },
-    {
-     "von": "dad",
-     "datum": "2018-11-06",
-     "uhrzeit": "21:04",
-     "text": "Mom sagt, du hast den Mathetest zurück. Wie?",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-06",
-     "uhrzeit": "21:30",
-     "text": "A-",
-     "gelesen": true
-    },
-    {
-     "von": "dad",
-     "datum": "2018-11-06",
-     "uhrzeit": "21:31",
-     "text": "Gut.",
-     "gelesen": true
-    },
-    {
-     "von": "dad",
-     "datum": "2018-11-13",
-     "uhrzeit": "15:12",
-     "text": "Henderson. Dritte Verspätung diesen Monat. Und Laurent. Wir reden, wenn ich zu Hause bin.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:32",
-     "text": "Arbeitest du an dem Fall mit Madison? Wir kennen jemanden, der sie kennt. Müssen wir auf unsere Freunde aufpassen, Dad?",
-     "gelesen": true
-    },
-    {
-     "von": "dad",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:35",
-     "text": "Ich rede nicht über laufende Ermittlungen. Das weisst du.",
-     "gelesen": true
-    },
-    {
-     "von": "dad",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:35",
-     "text": "Wer kennt sie? Vollständiger Name, und woher.",
-     "gelesen": true
-    },
-    {
-     "von": "dad",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:36",
-     "text": "Bis auf Weiteres geht keiner von euch allein irgendwohin. Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00.",
-     "gelesen": true
-    },
-    {
-     "von": "dad",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:36",
-     "text": "Und Kyle: Du spielst nicht Detektiv. Nicht im Internet, nicht in der Schule, nirgends.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:37",
-     "text": "Wenn du nicht über deine Fälle redest, kann ich ja auch nicht mit dir über deine Fälle reden, über die du nicht mit mir redest. Ich kenne keinen, der jemanden kennt. Handyzeit ist vorbei, ist nach 22 Uhr. Bis irgendwann.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "jack",
-   "nachrichten": [
-    {
-     "von": "jack",
-     "datum": "2018-11-09",
-     "uhrzeit": "07:21",
-     "text": "Du hast mein Ladekabel.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-09",
-     "uhrzeit": "07:24",
-     "text": "Beweis es.",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-09",
-     "uhrzeit": "07:24",
-     "text": "Es hat einen Aufkleber mit meinem Namen drauf, Kyle.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-09",
-     "uhrzeit": "07:25",
-     "text": "Du bist so ein Streber, dass du dein Ladekabel beschriftest.",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-09",
-     "uhrzeit": "07:25",
-     "text": "Und trotzdem ist es bei dir.",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-12",
-     "uhrzeit": "13:10",
-     "text": "Laurent hat in der Gesamtklasse gefragt, ob du «immer so» bist. Ich hab gesagt, nur dienstags bis sonntags.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-12",
-     "uhrzeit": "13:14",
-     "text": "Verräter.",
-     "gelesen": true
-    },
-    {
-     "von": "jack",
-     "datum": "2018-11-13",
-     "uhrzeit": "21:52",
-     "text": "Wenn ich den zweiten Satz noch einmal spiele, hörst du dann bitte auf, gegen deinen Boxsack zu hauen? Man hört es bis in den Keller.",
-     "gelesen": false
-    }
-   ]
-  },
-  {
-   "mit": "serverraum",
-   "titel": "Serverraum",
-   "gruppe": true,
-   "nachrichten": [
-    {
-     "von": "tyler",
-     "datum": "2018-11-10",
-     "uhrzeit": "14:03",
-     "text": "Wer Schokomilch will, muss mir ein Kompliment machen.",
-     "gelesen": true
-    },
-    {
-     "von": "david",
-     "datum": "2018-11-10",
-     "uhrzeit": "14:05",
-     "text": "Deine Hoodies haben eine konsequente Farbpalette.",
-     "gelesen": true
-    },
-    {
-     "von": "tyler",
-     "datum": "2018-11-10",
-     "uhrzeit": "14:05",
-     "text": "Akzeptiert.",
-     "gelesen": true
-    },
-    {
-     "von": "natalie",
-     "datum": "2018-11-10",
-     "uhrzeit": "14:10",
-     "text": "Das war kein Kompliment, das war eine Feststellung.",
-     "gelesen": true
-    },
-    {
-     "von": "yannick",
-     "datum": "2018-11-12",
-     "uhrzeit": "12:41",
-     "text": "Hat jemand gesehen, dass Ulrich in Französisch wieder so getan hat, als würde er Kyle helfen wollen? Ich hab gesehen, dass er dabei gegrinst hat. Also nicht gegrinst, eher so mit dem linken Mundwinkel. Das ist statistisch ein Grinsen.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-12",
-     "uhrzeit": "12:45",
-     "text": "Er hat gefragt, ob ich «sprachlich gefördert» werde.",
-     "gelesen": true
-    },
-    {
-     "von": "sophie",
-     "datum": "2018-11-12",
-     "uhrzeit": "12:46",
-     "text": "Ignorier ihn. Er will genau das.",
-     "gelesen": true
-    },
-    {
-     "von": "tyler",
-     "datum": "2018-11-13",
-     "uhrzeit": "15:40",
-     "text": "VIOLETT. KYLE HAT VIOLETT GESCHAFFT.",
-     "gelesen": true
-    },
-    {
-     "von": "natalie",
-     "datum": "2018-11-13",
-     "uhrzeit": "15:41",
-     "text": "Er hat mir dabei noch die Route erklärt. Während er drin hing. Unerträglich.",
-     "gelesen": true
-    },
-    {
-     "von": "tyler",
-     "datum": "2018-11-13",
-     "uhrzeit": "19:55",
-     "text": "Ich hab Bauchweh vom Internatsessen. Wenn ich sterbe, kriegt Kyle meine Schokomilch-Schulden.",
-     "gelesen": true
-    },
-    {
-     "von": "david",
-     "datum": "2018-11-13",
-     "uhrzeit": "20:02",
-     "text": "Du hast keine Schulden. Du hast ein Geschäftsmodell.",
-     "gelesen": true
-    },
-    {
-     "von": "sophie",
-     "datum": "2018-11-13",
-     "uhrzeit": "21:15",
-     "text": "Kyle, ich hab die Daten von Messreihe 1 in den Ordner gelegt. Bei 40 % Last springen die Werte komisch.",
-     "gelesen": true
-    },
-    {
-     "von": "yannick",
-     "datum": "2018-11-13",
-     "uhrzeit": "21:17",
-     "text": "Komisch wie? Periodisch? Ich kann mir das morgen anschauen, ich liebe komische Werte.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:40",
-     "text": "Jungs, es wär möglich, dass mein alter Herr das Handy konfisziert. Liegt also nicht an euch, wenn ich nicht mehr antworte.",
-     "gelesen": false
-    },
-    {
-     "von": "david",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:44",
-     "text": "F. Halt durch, Soldat. Wir sprechen an der Andacht.",
-     "gelesen": true
-    },
-    {
-     "von": "yannick",
-     "datum": "2018-11-13",
-     "uhrzeit": "22:47",
-     "text": "Was hast du angestellt? Und nein, das ist kein Grund, dass wir den Tabs-gegen-Leerzeichen-Streit vertagen. Leerzeichen.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-14",
-     "uhrzeit": "07:46",
-     "text": "Du meinst wohl, wir sprechen *während* der Andacht, mein Freund. Und keine Sorge: Wegen Tabs und Leerzeichen hab ich schon Ideen, die euch beide sehr glücklich machen werden. Ich erzähl sie euch nach der Andacht.",
-     "gelesen": true
-    },
-    {
-     "von": "yannick",
-     "datum": "2018-11-14",
-     "uhrzeit": "07:47",
-     "text": "Es gibt keine Idee, die Tabs rechtfertigt.",
-     "gelesen": true
-    },
-    {
-     "von": "david",
-     "datum": "2018-11-14",
-     "uhrzeit": "07:47",
-     "text": "👀 Ich steh neben Tyler. Er hat Schokomilch. Vor der Andacht. Wir werden alle sterben.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "sophie",
-   "nachrichten": [
-    {
-     "von": "sophie",
-     "datum": "2018-11-07",
-     "uhrzeit": "19:20",
-     "text": "Hast du die Kalibrierung angepasst oder war das Zufall, dass es heute geklappt hat?",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-07",
-     "uhrzeit": "19:31",
-     "text": "Angepasst. Offset war falsch.",
-     "gelesen": true
-    },
-    {
-     "von": "sophie",
-     "datum": "2018-11-07",
-     "uhrzeit": "19:32",
-     "text": "Kannst du mir morgen zeigen, wo? Ich will es verstehen, nicht nur abnicken.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-07",
-     "uhrzeit": "19:33",
-     "text": "Klar.",
-     "gelesen": true
-    },
-    {
-     "von": "sophie",
-     "datum": "2018-11-11",
-     "uhrzeit": "16:12",
-     "text": "Ich hab die Oberfläche umgebaut. Die Knöpfe sind jetzt da, wo ein Mensch sie suchen würde.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-11",
-     "uhrzeit": "16:20",
-     "text": "Respektlos gegenüber meinem Design.",
-     "gelesen": true
-    },
-    {
-     "von": "sophie",
-     "datum": "2018-11-11",
-     "uhrzeit": "16:20",
-     "text": "Dein Design war ein grauer Kasten mit dem Wort START.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "natalie",
-   "nachrichten": [
-    {
-     "von": "natalie",
-     "datum": "2018-11-12",
-     "uhrzeit": "18:05",
-     "text": "Gentrifizierung: Ich schreib die Einleitung und den Teil über Mieten. Du nimmst Schulen und Verkehr?",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-12",
-     "uhrzeit": "18:30",
-     "text": "Ok.",
-     "gelesen": true
-    },
-    {
-     "von": "natalie",
-     "datum": "2018-11-12",
-     "uhrzeit": "18:31",
-     "text": "400 Wörter, Kyle. Nicht 120 und ein Diagramm.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-12",
-     "uhrzeit": "18:32",
-     "text": "Das Diagramm wäre gut gewesen.",
-     "gelesen": true
-    },
-    {
-     "von": "natalie",
-     "datum": "2018-11-12",
-     "uhrzeit": "18:32",
-     "text": "Freitag 08:20. Ich mein es ernst.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "tyler",
-   "nachrichten": [
-    {
-     "von": "tyler",
-     "datum": "2018-11-05",
-     "uhrzeit": "22:14",
-     "text": "bro. wenn henderson fragt, ich hab knieschmerzen",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-05",
-     "uhrzeit": "22:15",
-     "text": "Hast du Knieschmerzen?",
-     "gelesen": true
-    },
-    {
-     "von": "tyler",
-     "datum": "2018-11-05",
-     "uhrzeit": "22:15",
-     "text": "ab morgen ja",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "david",
-   "nachrichten": [
-    {
-     "von": "david",
-     "datum": "2018-11-09",
-     "uhrzeit": "16:40",
-     "text": "Bennett hat heute im Programm gesagt, er schaut sich «ein paar externe Arbeiten» an. Ich sag nur.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-09",
-     "uhrzeit": "16:52",
-     "text": "Was soll das heissen?",
-     "gelesen": true
-    },
-    {
-     "von": "david",
-     "datum": "2018-11-09",
-     "uhrzeit": "16:53",
-     "text": "Weiss ich nicht. Ich hab nur gesagt, dass ich es sag.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "yannick",
-   "nachrichten": [
-    {
-     "von": "yannick",
-     "datum": "2018-11-04",
-     "uhrzeit": "20:10",
-     "text": "Ich hab dein Sortierproblem von Freitag nochmal angeschaut. Wenn du die Liste vorher nach dem zweiten Schlüssel ordnest, sparst du dir den ganzen zweiten Durchlauf. Das ist eigentlich wunderschön.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-04",
-     "uhrzeit": "20:30",
-     "text": "Du bist wunderschön.",
-     "gelesen": true
-    },
-    {
-     "von": "yannick",
-     "datum": "2018-11-04",
-     "uhrzeit": "20:30",
-     "text": "Danke. Das hat mir noch nie jemand gesagt. Wegen eines Algorithmus.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "morgan",
-   "nachrichten": [
-    {
-     "von": "morgan",
-     "datum": "2018-11-03",
-     "uhrzeit": "11:02",
-     "text": "Revanche? Du hast letztes Mal nur gewonnen, weil ich dich hab gewinnen lassen.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-03",
-     "uhrzeit": "11:05",
-     "text": "Du hast keuchend auf dem Boden gelegen.",
-     "gelesen": true
-    },
-    {
-     "von": "morgan",
-     "datum": "2018-11-03",
-     "uhrzeit": "11:05",
-     "text": "Taktisch. Samstag in zwei Wochen?",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-03",
-     "uhrzeit": "11:06",
-     "text": "Deal.",
-     "gelesen": true
-    },
-    {
-     "von": "morgan",
-     "datum": "2018-11-12",
-     "uhrzeit": "22:48",
-     "text": "Sorry, Kleiner. Samstag wird nichts. Arbeit. Ich mach's wieder gut.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "garcia",
-   "nachrichten": [
-    {
-     "von": "ich",
-     "datum": "2018-11-01",
-     "uhrzeit": "17:22",
-     "text": "Hallo, du Sonne des FBI. Kennst du eine gute Bibliothek für Messdaten in Python?",
-     "gelesen": true
-    },
-    {
-     "von": "garcia",
-     "datum": "2018-11-01",
-     "uhrzeit": "17:24",
-     "text": "KYLE!!! 🌈💖 Mein Lieblingsprogrammierer! Natürlich kenne ich eine. Ich kenne alle. Ich schick dir drei, und du sagst mir, welche dir am besten gefällt, damit ich recht haben kann.",
-     "gelesen": true
-    },
-    {
-     "von": "garcia",
-     "datum": "2018-11-01",
-     "uhrzeit": "17:30",
-     "text": "Und kommentier deinen Code. Für mich. Für die Welt.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-01",
-     "uhrzeit": "17:31",
-     "text": "Code, der sich erklären muss, ist schlechter Code.",
-     "gelesen": true
-    },
-    {
-     "von": "garcia",
-     "datum": "2018-11-01",
-     "uhrzeit": "17:31",
-     "text": "Das sagen alle, bevor sie ihren eigenen Code nach drei Monaten lesen. 💅",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "reid",
-   "nachrichten": [
-    {
-     "von": "reid",
-     "datum": "2018-11-08",
-     "uhrzeit": "21:05",
-     "text": "Jack sagt, du hältst Wahrscheinlichkeitsrechnung für «Glücksspiel mit Ausreden». Das ist erstaunlich nah an der Wahrheit, aber unvollständig. Wenn du willst, zeig ich dir am Wochenende, warum.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-08",
-     "uhrzeit": "21:40",
-     "text": "Vielleicht.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "jessica",
-   "nachrichten": [
-    {
-     "von": "jessica",
-     "datum": "2018-11-10",
-     "uhrzeit": "10:15",
-     "text": "Thanksgiving: Ich bring den Kartoffelstock mit. Sag deinem Bruder, er soll nicht wieder versuchen, ihn «zu verbessern».",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2018-11-10",
-     "uhrzeit": "10:30",
-     "text": "Er hat letztes Jahr Rosmarin reingetan.",
-     "gelesen": true
-    },
-    {
-     "von": "jessica",
-     "datum": "2018-11-10",
-     "uhrzeit": "10:31",
-     "text": "Ich weiss. Ich hab es nicht vergessen.",
-     "gelesen": true
-    }
-   ]
-  },
-  {
-   "mit": "sean",
-   "nachrichten": []
-  }
- ],
- "mails": [],
- "kalender": [
-  {
-   "datum": "2018-11-12",
-   "von": "07:55",
-   "bis": "08:15",
-   "titel": "Morgenandacht",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "08:20",
-   "bis": "09:20",
-   "titel": "Mathematik",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "09:30",
-   "bis": "10:20",
-   "titel": "Französisch Kultur und Literatur, Gesamtklasse (Laurent)",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "10:30",
-   "bis": "11:20",
-   "titel": "Geschichte (Mitchell)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "10:30",
-   "bis": "11:20",
-   "titel": "Geschichte",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "11:30",
-   "bis": "12:20",
-   "titel": "Informatik",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "11:30",
-   "bis": "12:20",
-   "titel": "Debattieren und Rhetorik",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "13:00",
-   "bis": "14:00",
-   "titel": "Englisch (Parker)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "13:00",
-   "bis": "14:00",
-   "titel": "Recht und Ethik",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "14:10",
-   "bis": "15:00",
-   "titel": "Religion und Ethik",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "15:10",
-   "bis": "16:00",
-   "titel": "Kung-Fu (Henderson)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-12",
-   "von": "15:10",
-   "bis": "16:00",
-   "titel": "Cello Einzelunterricht",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "07:55",
-   "bis": "08:15",
-   "titel": "Morgenandacht",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "08:20",
-   "bis": "08:55",
-   "titel": "Lernzeit",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "09:00",
-   "bis": "09:50",
-   "titel": "Englisch (Parker)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "09:00",
-   "bis": "09:50",
-   "titel": "Literatur und Textanalyse",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "10:00",
-   "bis": "10:40",
-   "titel": "Basketball (Henderson)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "10:00",
-   "bis": "10:40",
-   "titel": "Basketball",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "10:50",
-   "bis": "11:30",
-   "titel": "Physik (Sullivan)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "10:50",
-   "bis": "11:30",
-   "titel": "Physik",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "11:40",
-   "bis": "12:20",
-   "titel": "Französisch (Laurent)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "11:40",
-   "bis": "12:20",
-   "titel": "Französisch Fortgeschrittene",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "13:00",
-   "bis": "16:00",
-   "titel": "Bouldern Anti-Gravity (Reyes)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-13",
-   "von": "13:00",
-   "bis": "16:00",
-   "titel": "Bouldern",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "07:25",
-   "bis": "",
-   "titel": "Abfahrt zur Schule mit Mom",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "07:55",
-   "bis": "08:15",
-   "titel": "Morgenandacht",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "08:20",
-   "bis": "09:20",
-   "titel": "Mathematik",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "09:30",
-   "bis": "10:15",
-   "titel": "Lernbegleitung (Simon)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "09:30",
-   "bis": "10:15",
-   "titel": "Lernzeit",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "10:15",
-   "bis": "11:15",
-   "titel": "Chemie",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "11:25",
-   "bis": "12:20",
-   "titel": "Englisch (Parker)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "11:25",
-   "bis": "12:20",
-   "titel": "Englisch",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "13:00",
-   "bis": "13:50",
-   "titel": "Geschichte Projekt (Mitchell)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "13:00",
-   "bis": "13:50",
-   "titel": "Recht und Ethik – Projektarbeit",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "14:00",
-   "bis": "15:00",
-   "titel": "Physik Labor MotorLab (Sullivan)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "14:00",
-   "bis": "15:00",
-   "titel": "Orchester (Wahlfach)",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "15:10",
-   "bis": "16:00",
-   "titel": "Informatik Projektzeit",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "15:10",
-   "bis": "16:00",
-   "titel": "Lernzeit",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "16:00",
-   "bis": "",
-   "titel": "Jungs: Heimweg zusammen mit dem Bus",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "16:15",
-   "bis": "18:00",
-   "titel": "Lehrerkonferenz",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "18:00",
-   "bis": "",
-   "titel": "Abendessen (Dad?)",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "07:55",
-   "bis": "08:15",
-   "titel": "Morgenandacht",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "08:20",
-   "bis": "09:20",
-   "titel": "Biologie",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "09:30",
-   "bis": "10:20",
-   "titel": "Französisch (Laurent)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "09:30",
-   "bis": "10:20",
-   "titel": "Französisch Fortgeschrittene",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "10:30",
-   "bis": "11:20",
-   "titel": "Mathematik",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "11:30",
-   "bis": "12:20",
-   "titel": "Politik und Gesellschaft",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "13:00",
-   "bis": "14:00",
-   "titel": "Physik (Sullivan)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "13:00",
-   "bis": "14:00",
-   "titel": "Physik",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "13:00",
-   "bis": "16:00",
-   "titel": "Zeit für mich",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "14:10",
-   "bis": "15:20",
-   "titel": "Projektarbeit",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "14:10",
-   "bis": "15:20",
-   "titel": "Mock Trial (Schulgericht)",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "15:20",
-   "bis": "",
-   "titel": "Quartett-Vorspiel, Mrs Gardner, Musiksaal",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "15:30",
-   "bis": "16:00",
-   "titel": "Basketball – Wurftraining (fiel wegen Vorspiel aus)",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "15:30",
-   "bis": "16:00",
-   "titel": "Probesitzung Förderprogramm, Bennett (Einladung)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "16:00",
-   "bis": "",
-   "titel": "Mom holt Kyle und Jack am Haupteingang ab",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "20:00",
-   "bis": "21:15",
-   "titel": "Yoga",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "07:55",
-   "bis": "08:15",
-   "titel": "Morgenandacht",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "08:20",
-   "bis": "09:20",
-   "titel": "Englisch und Literatur (Parker)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "08:20",
-   "bis": "09:20",
-   "titel": "Englisch und Literatur",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "09:30",
-   "bis": "10:20",
-   "titel": "Französisch (Laurent)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "09:30",
-   "bis": "10:20",
-   "titel": "Französisch Fortgeschrittene",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "10:30",
-   "bis": "11:20",
-   "titel": "Chemie / Biologie",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "11:30",
-   "bis": "12:20",
-   "titel": "Mathematik",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "13:00",
-   "bis": "14:00",
-   "titel": "Soziales Gemeinschaftsprojekt",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "14:10",
-   "bis": "15:00",
-   "titel": "Kung-Fu (Henderson)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "14:10",
-   "bis": "15:00",
-   "titel": "Badminton",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "14:10",
-   "bis": "",
-   "titel": "Kung-Fu: PÜNKTLICH (letzte Warnung)",
-   "wer": "kyle",
-   "wichtig": true
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "15:10",
-   "bis": "16:00",
-   "titel": "Lernjournal und Wochenabschluss",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-16",
-   "von": "19:45",
-   "bis": "",
-   "titel": "Jam-Session mit Ethan und Maya, Keller",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-17",
-   "von": "09:00",
-   "bis": "10:20",
-   "titel": "Behavioral Psychology & Criminology",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-17",
-   "von": "09:00",
-   "bis": "10:20",
-   "titel": "Law, Ethics & Society",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-17",
-   "von": "10:35",
-   "bis": "12:00",
-   "titel": "Behavioral Psychology & Criminology",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-17",
-   "von": "10:35",
-   "bis": "12:00",
-   "titel": "Law, Ethics & Society",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-18",
-   "von": "08:00",
-   "bis": "09:30",
-   "titel": "Gottesdienst, danach Gemeindebrunch",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-19",
-   "von": "16:15",
-   "bis": "17:45",
-   "titel": "Basketball – Teamtraining",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-20",
-   "von": "08:20",
-   "bis": "08:55",
-   "titel": "Informatik-Förderprogramm (Bennett), Start",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-21",
-   "von": "",
-   "bis": "12:00",
-   "titel": "Letzter Schultag vor Thanksgiving",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-21",
-   "von": "16:15",
-   "bis": "17:45",
-   "titel": "Basketball – Teamtraining",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-22",
-   "von": "15:00",
-   "bis": "",
-   "titel": "Thanksgiving-Essen",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2019-01-09",
-   "von": "",
-   "bis": "",
-   "titel": "Geburtstag Kyle und Jack (17) 🎂",
-   "wer": "gemeinsam"
-  }
- ],
- "hausaufgaben": [
-  {
-   "fach": "Biologie",
-   "aufgabe": "Begriffstest Zellatmung (Lernkarten Kap. 6)",
-   "faellig": "2018-11-15 08:20",
-   "erledigt": true
-  },
-  {
-   "fach": "Chemie",
-   "aufgabe": "Laborprotokoll pH-Indikatoren (Versuch 07.11.)",
-   "stand": "Auswertung, Tabelle, Fehlerquellen und Fazit fertig, noch durchlesen und hochladen",
-   "faellig": "2018-11-16 10:30",
-   "erledigt": false
-  },
-  {
-   "fach": "Englisch",
-   "aufgabe": "Partnerarbeit mit Natalie, Gentrifizierung, 400 Wörter eigener Anteil",
-   "stand": "Rohfassung Gegenargumente (ca. 200 Wörter), Schluss fehlt",
-   "faellig": "2018-11-16 08:20",
-   "erledigt": false
-  },
-  {
-   "fach": "Förderprogramm",
-   "aufgabe": "Anmeldeformular mit Elternunterschrift",
-   "faellig": "2018-11-16 16:00",
-   "erledigt": true
-  },
-  {
-   "fach": "Mathematik (Okafor)",
-   "aufgabe": "Logarithmen, S. 118, Nr. 1–6",
-   "faellig": "2018-11-19 08:20",
-   "erledigt": false
-  },
-  {
-   "fach": "Geschichte",
-   "aufgabe": "NACHHOLEN: Quellenanalyse Monroe-Doktrin (1 Seite)",
-   "faellig": "2018-11-19 10:30",
-   "erledigt": false
-  },
-  {
-   "fach": "Physik",
-   "aufgabe": "MotorLab-Messreihe 2 auswerten (mit Sophie)",
-   "faellig": "2018-11-20 10:50",
-   "erledigt": false
-  },
-  {
-   "fach": "Lernjournal",
-   "aufgabe": "Wochenreflexion",
-   "faellig": "2018-11-16 15:10",
-   "erledigt": false
-  },
-  {
-   "fach": "Samstagsmodul",
-   "aufgabe": "Themenvorschlag Semesterarbeit",
-   "faellig": "2018-11-30 23:59",
-   "erledigt": false
-  }
- ],
- "lernjournal": [
-  {
-   "datum": "2018-11-12",
-   "fach": "Geschichte",
-   "lehrkraft": "Mr Mitchell",
-   "text": "Kyle störte die Stunde mit einer politischen Grundsatzdiskussion. Quellenanalyse nicht abgegeben. Neue Frist 19.11.",
-   "gelesen": {
-    "mom": true,
-    "dad": true
-   }
-  },
-  {
-   "datum": "2018-11-12",
-   "fach": "Kung-Fu",
-   "lehrkraft": "Mr Henderson",
-   "text": "Technisch stark, hilft Jüngeren. 4 Minuten zu spät.",
-   "gelesen": {
-    "mom": true,
-    "dad": true
-   }
-  },
-  {
-   "datum": "2018-11-13",
-   "fach": "Sport",
-   "lehrkraft": "Mr Henderson",
-   "text": "Heute 5 Minuten zu spät. Dritte Verspätung diesen Monat (7/4/5 Min.). Schriftliche Warnung: Bei der nächsten Verspätung in dieser Woche erfolgt eine Disziplinarmeldung an die Schulleitung und ein Elterngespräch.",
-   "gelesen": {
-    "mom": true,
-    "dad": true
-   }
-  },
-  {
-   "datum": "2018-11-13",
-   "fach": "Physik",
-   "lehrkraft": "Mr Sullivan",
-   "text": "Sehr gute Weiterentwicklung der MotorLab-Auswertung mit Sophie. Präzise, kreativ, ausgezeichnete Zusammenarbeit.",
-   "gelesen": {
-    "mom": true,
-    "dad": false
-   }
-  },
-  {
-   "datum": "2018-11-13",
-   "fach": "Französisch",
-   "lehrkraft": "Madame Laurent",
-   "text": "Verweigerte die Dialogübung mit Ulrich Weber. Respektloser Ton gegenüber der Lehrperson. Arbeitshaltung ungenügend.",
-   "gelesen": {
-    "mom": true,
-    "dad": true
-   }
-  },
-  {
-   "datum": "2018-11-13",
-   "fach": "Klettern",
-   "lehrkraft": "Coach Reyes",
-   "text": "Als Einziger im Team die violette Route (6C+) geschafft. Starke Problemlösung, hat Natalie bei der Routenplanung geholfen.",
-   "gelesen": {
-    "mom": true,
-    "dad": false
-   }
-  },
-  {
-   "datum": "2018-11-14",
-   "uhrzeit": "09:21",
-   "fach": "Mathematik",
-   "lehrkraft": "Mrs Okafor",
-   "text": "Aktive Mitarbeit. Löste Aufgabe 5 (exponentielles Wachstum) an der Tafel korrekt und zügig, auch mit Funktionsansatz. Vorzeichenfehler bei Nr. 7, mit Hilfe korrigiert. Ton beim Melden etwas vorlaut. Nr. 8–11 als Hausaufgabe bis Do 15.11.",
-   "gelesen": {
-    "dad": false,
-    "mom": true
-   }
-  },
-  {
-   "datum": "2018-11-14",
-   "uhrzeit": "10:14",
-   "fach": "Lernbegleitung",
-   "lehrkraft": "Simon",
-   "text": "Kyle hat selbstständig an Französisch gearbeitet: Arbeitsblatt Subjonctif (20 Sätze) fertig, Text «Le transport public» begonnen (ca. 50 Wörter). Hat trotz Müdigkeit konzentriert durchgezogen. Wochenplanung kurz besprochen: Kung-Fu Fr 14:10 pünktlich, Formular Förderprogramm bis Fr, Mitchell bis Mo.",
-   "gelesen": {
-    "dad": false,
-    "mom": true
-   }
-  },
-  {
-   "datum": "2018-11-14",
-   "uhrzeit": "11:15",
-   "fach": "Chemie",
-   "lehrkraft": "Mr Castellano",
-   "text": "Säure-Base-Titration im Labor mit Natalie. Sauber gearbeitet, Schutzbrille musste einmal erinnert werden. Erinnerung: Laborprotokoll pH-Indikatoren (Versuch 07.11.) fällig Fr 16.11.",
-   "gelesen": {
-    "dad": false,
-    "mom": true
-   }
-  },
-  {
-   "datum": "2018-11-14",
-   "uhrzeit": "12:20",
-   "fach": "Englisch",
-   "lehrkraft": "Mrs Parker",
-   "text": "Arbeitszeit für die Partnerarbeit Gentrifizierung. Natalie hat Gliederung und Quellen vorbereitet, Kyles Anteil ist noch weitgehend offen. Gute Gegenargumente in der Diskussion, beim Schreiben wenig Fokus. Abgabe Fr 16.11., 08:20.",
-   "gelesen": {
-    "dad": false,
-    "mom": false
-   }
-  },
-  {
-   "datum": "2018-11-14",
-   "uhrzeit": "13:50",
-   "fach": "Geschichte",
-   "lehrkraft": "Mr Mitchell",
-   "text": "30 Sekunden zu spät. Bildanalyse «American Progress» (Gast) mit Tyler. Kyle vertrat eine kritische Lesart, diesmal sachlich und höflich vorgetragen. Die Stellungnahme verfehlte die Aufgabenstellung teilweise. Erinnerung: Quellenanalyse Monroe-Doktrin bis Mo 19.11.",
-   "gelesen": {
-    "dad": false,
-    "mom": false
-   }
-  },
-  {
-   "datum": "2018-11-14",
-   "uhrzeit": "15:00",
-   "fach": "Physik",
-   "lehrkraft": "Mr Sullivan",
-   "text": "Hervorragende Laborstunde. Kyle und Sophie haben am neuen Motor die Messreihe 2 vollständig aufgenommen. Als der Drehzahlmesser ausfiel, hat Kyle die Drehzahl über die Zeitlupenkamera des Handys und eine Markierung auf der Welle bestimmt und die Werte gegen die Stromaufnahme geprüft. Ungewöhnlicher, aber sauber begründeter Ansatz, der über die Aufgabe hinausgeht. Vorbildliche Zusammenarbeit, klare Aufgabenteilung. Weiter so.",
-   "gelesen": {
-    "dad": false,
-    "mom": true
-   }
-  },
-  {
-   "datum": "2018-11-14",
-   "uhrzeit": "15:58",
-   "fach": "Französisch",
-   "lehrkraft": "Mme Laurent",
-   "text": "Kyle hat heute im Unterricht erklärt, er werde nicht mehr nach Hause kommen, wenn sein Vater ihn noch einmal vor der Familie blossstellt. Ich bitte die Eltern, das ernst zu nehmen. Er meint es so.",
-   "gelesen": {
-    "dad": true,
-    "mom": true
-   }
-  },
-  {
-   "datum": "2018-11-14",
-   "uhrzeit": "16:00",
-   "fach": "Informatik",
-   "lehrkraft": "Mr Bennett",
-   "text": "Ausgezeichnete Projektzeit. Kyle hat seine spontane Bildauswertung aus dem Physiklabor in ein sauberes, wiederverwendbares Modul umgebaut, mit Tests und einer Fehlergrenze für hohe Drehzahlen. Klares Ziel, klares Ergebnis, gute Dokumentation. Hat David bei einem Fehler geholfen, ohne ihm die Lösung abzunehmen. Genau die Arbeitsweise, die ich mir im Förderprogramm wünsche.",
-   "gelesen": {
-    "dad": false,
-    "mom": true
-   }
-  }
- ],
- "konto": {
-  "karte": "Junior Family Card ••• 4417",
-  "stand": 49.27,
-  "buchungen": [
-   {
-    "datum": "2018-11-01",
-    "uhrzeit": "07:00",
-    "ort": "Taschengeld November (Eltern)",
-    "betrag": 50.0
-   },
-   {
-    "datum": "2018-11-01",
-    "uhrzeit": "07:01",
-    "ort": "Bus-Monatskarte Schüler, November",
-    "betrag": -19.99
-   },
-   {
-    "datum": "2018-11-01",
-    "uhrzeit": "12:31",
-    "ort": "Mensa Akademie",
-    "betrag": -6.9
-   },
-   {
-    "datum": "2018-11-02",
-    "uhrzeit": "12:28",
-    "ort": "Mensa Akademie",
-    "betrag": -5.8
-   },
-   {
-    "datum": "2018-11-05",
-    "uhrzeit": "12:35",
-    "ort": "Mensa Akademie",
-    "betrag": -7.5
-   },
-   {
-    "datum": "2018-11-06",
-    "uhrzeit": "12:30",
-    "ort": "Mensa Akademie",
-    "betrag": -5.8
-   },
-   {
-    "datum": "2018-11-07",
-    "uhrzeit": "12:33",
-    "ort": "Mensa Akademie",
-    "betrag": -6.9
-   },
-   {
-    "datum": "2018-11-07",
-    "uhrzeit": "19:40",
-    "ort": "Belohnung Mathetest A- (Mom)",
-    "betrag": 15.0
-   },
-   {
-    "datum": "2018-11-08",
-    "uhrzeit": "12:40",
-    "ort": "Mensa Akademie",
-    "betrag": -7.5
-   },
-   {
-    "datum": "2018-11-09",
-    "uhrzeit": "12:29",
-    "ort": "Mensa Akademie",
-    "betrag": -5.8
-   },
-   {
-    "datum": "2018-11-10",
-    "uhrzeit": "16:05",
-    "ort": "Steam Guthaben, online",
-    "betrag": -10.0
-   },
-   {
-    "datum": "2018-11-12",
-    "uhrzeit": "12:34",
-    "ort": "Mensa Akademie",
-    "betrag": -6.9
-   },
-   {
-    "datum": "2018-11-13",
-    "uhrzeit": "12:31",
-    "ort": "Mensa Akademie",
-    "betrag": -7.5
-   },
-   {
-    "datum": "2018-11-14",
-    "uhrzeit": "07:51",
-    "ort": "Cafeteria Akademie (Blaubeermuffin)",
-    "betrag": -2.4
-   },
-   {
-    "datum": "2018-11-14",
-    "uhrzeit": "12:29",
-    "ort": "Mensa Akademie",
-    "betrag": -6.9
-   },
-   {
-    "datum": "2018-11-14",
-    "uhrzeit": "12:59",
-    "ort": "Mensa Akademie (Karottenmuffin)",
-    "betrag": -2.6
-   }
-  ]
- },
- "anrufe": [
-  {
-   "mit": "mom",
-   "datum": "2018-11-12",
-   "uhrzeit": "16:35",
-   "richtung": "ein",
-   "verpasst": false,
-   "dauer": "1:48"
-  },
-  {
-   "mit": "dad",
-   "datum": "2018-11-11",
-   "uhrzeit": "20:10",
-   "richtung": "ein",
-   "verpasst": true,
-   "gesehen": true
-  },
-  {
-   "mit": "morgan",
-   "datum": "2018-11-03",
-   "uhrzeit": "11:10",
-   "richtung": "aus",
-   "verpasst": false,
-   "dauer": "4:02"
-  },
-  {
-   "mit": "sean",
-   "datum": "2018-10-24",
-   "uhrzeit": "23:24",
-   "richtung": "aus",
-   "verpasst": false,
-   "dauer": "21:37"
-  },
-  {
-   "mit": "dad",
-   "datum": "2018-11-13",
-   "uhrzeit": "22:38",
-   "richtung": "ein",
-   "verpasst": false,
-   "dauer": "2:00"
-  },
-  {
-   "mit": "dad",
-   "datum": "2018-11-13",
-   "uhrzeit": "22:41",
-   "richtung": "ein",
-   "verpasst": true
-  },
-  {
-   "mit": "dad",
-   "datum": "2018-11-14",
-   "uhrzeit": "16:00",
-   "richtung": "ein",
-   "verpasst": false,
-   "dauer": "2:41"
-  }
- ],
- "benachrichtigungen": [
-  {
-   "app": "Lernjournal",
-   "uhrzeit": "16:00",
-   "text": "Neuer Eintrag: Informatik-Förderprogramm, Mr Bennett"
-  },
-  {
-   "app": "Kalender",
-   "uhrzeit": "18:30",
-   "text": "Heute 19:00: Abendessen"
-  }
- ],
- "dc": {
   "kontakte": [
-   {
-    "id": "harley",
-    "name": "Harley",
-    "bild": "harley.png",
-    "gross": "gross/harley.webp"
-   },
-   {
-    "id": "joker",
-    "name": "Joker",
-    "bild": "joker.png",
-    "gross": "gross/joker.webp"
-   },
-   {
-    "id": "naomi",
-    "name": "Naomi",
-    "bild": "naomi.png",
-    "gross": "gross/naomi.webp"
-   },
-   {
-    "id": "tom",
-    "name": "Tom",
-    "bild": "tom.png",
-    "gross": "gross/tom.webp"
-   },
-   {
-    "id": "zeile17",
-    "name": "Zeile17",
-    "bild": ""
-   },
-   {
-    "id": "m0rrigan",
-    "name": "m0rrigan",
-    "bild": ""
-   },
-   {
-    "id": "gang",
-    "name": "Gotham After Dark",
-    "bild": ""
-   },
-   {
-    "id": "markt",
-    "name": "Markt-Nachrichten",
-    "bild": ""
-   }
+    {
+      "id": "mom",
+      "name": "Mom",
+      "bild": "haley.png"
+    },
+    {
+      "id": "dad",
+      "name": "Dad",
+      "bild": "aaron.png",
+      "gross": "gross/aaron.webp"
+    },
+    {
+      "id": "jack",
+      "name": "Jack",
+      "bild": "jack.png",
+      "gross": "gross/jack.webp"
+    },
+    {
+      "id": "familie",
+      "name": "Familie",
+      "bild": "familie-hotchner.webp"
+    },
+    {
+      "id": "sophie",
+      "name": "Sophie",
+      "bild": "sophie.webp",
+      "gross": "gross/sophie.webp"
+    },
+    {
+      "id": "natalie",
+      "name": "Natalie",
+      "bild": "natalie.webp",
+      "gross": "gross/natalie.webp"
+    },
+    {
+      "id": "tyler",
+      "name": "Tyler",
+      "bild": "tyler.png",
+      "gross": "gross/tyler.webp"
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "bild": "david.webp",
+      "gross": "gross/david.webp"
+    },
+    {
+      "id": "yannick",
+      "name": "Yannick",
+      "bild": "yannick.webp",
+      "gross": "gross/yannick.webp"
+    },
+    {
+      "id": "morgan",
+      "name": "Derek",
+      "bild": "morgan.png",
+      "gross": "gross/morgan.webp"
+    },
+    {
+      "id": "garcia",
+      "name": "Penelope",
+      "bild": "garcia.png",
+      "gross": "gross/garcia.webp"
+    },
+    {
+      "id": "reid",
+      "name": "Spencer",
+      "bild": "reid.png",
+      "gross": "gross/reid.webp"
+    },
+    {
+      "id": "jessica",
+      "name": "Tante Jess",
+      "bild": "jessica.png",
+      "gross": "gross/jessica.webp"
+    },
+    {
+      "id": "sean",
+      "name": "Miyagi",
+      "bild": "",
+      "loeschen_min": 480
+    },
+    {
+      "id": "serverraum",
+      "name": "Serverraum",
+      "bild": ""
+    },
+    {
+      "id": "jj",
+      "name": "JJ",
+      "bild": "",
+      "gross": "gross/jj.webp"
+    },
+    {
+      "id": "prentiss",
+      "name": "Emily",
+      "bild": "",
+      "gross": "gross/prentiss.webp"
+    },
+    {
+      "id": "rossi",
+      "name": "Dave Rossi",
+      "bild": "",
+      "gross": "gross/rossi.webp"
+    }
   ],
   "chats": [
-   {
-    "mit": "harley",
-    "nachrichten": [
-     {
-      "von": "harley",
-      "datum": "2018-11-03",
-      "uhrzeit": "23:58",
-      "text": "Unser kleiner Vogel ist heute über das Dach vom Wasserturm, als hätte er Flügel. Joker ist immer noch beleidigt. 🃏💔",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-04",
-      "uhrzeit": "00:03",
-      "text": "Er war zwei Sekunden langsamer.",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-04",
-      "uhrzeit": "00:03",
-      "text": "Sag ihm das nicht. Er zählt Sekunden wie andere Leute Geld.",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-10",
-      "uhrzeit": "18:40",
-      "text": "Diese Woche wird's ruhig bei uns. Geschäftliches. Langweilig, wichtig, du weisst schon. Ich meld mich, Vögelchen. 💋",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-10",
-      "uhrzeit": "18:45",
-      "text": "Ok.",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:31",
-      "text": "Na sieh mal einer an, wer da nicht schlafen kann. Mein Mister J hat mir geflüstert, unser kleiner gefallener Vogel langweilt sich zu Tode. Das geht ja gar nicht.",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:32",
-      "text": "Freitag. Abends. Du, wir, ein Ort, an dem seit Jahren niemand mehr das Licht angemacht hat. Halb zehn, ungefähr. Wo genau, kriegst du Freitagnachmittag. Vorher nicht, also frag gar nicht erst, Süsser.",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:34",
-      "text": "Und « was immer ihr geplant habt », hm? Ich hab's gehört. Ich nehm dich beim Wort, Robin. Zieh Schuhe an, mit denen du klettern kannst, und bring den Mut mit, den du Mister J am Wasserturm geklaut hast. Und jetzt ab ins Bett, bevor der Herr Anwalt dich erwischt.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:35",
-      "text": "Das klingt super, endlich mal wieder was für meinen Dopaminhaushalt. Ich verlass mich auf euch.\nGute Nacht!",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:36",
-      "text": "Dopamin bekommst du, Vögelchen. Eimerweise. Schlaf schön. 💋",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-14",
-      "uhrzeit": "18:47",
-      "text": "Lebenszeichen, kleiner gefallener Vogel. Noch zwei Nächte. Ich hoffe, du machst Liegestütze und keine Hausaufgaben.",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-14",
-      "uhrzeit": "18:48",
-      "text": "Und nein, ich sag dir nicht, wo. Frag gar nicht erst. J. schläft hier im Stehen ein und lässt grüssen. Glaub ich. Er hat gegrunzt.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:29",
-      "text": "Ich bin sowas von ready, Leute.",
-      "gelesen": true,
-      "original": "Ich bin sowas von ready, leute."
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:31",
-      "text": "Das will ich hören. Heb dir was davon für Freitag auf, Vogel. 🔥",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-15",
-      "uhrzeit": "11:58",
-      "text": "Geschäftsbericht: Mister J ist beim Warten im Auto eingeschlafen. Ich hab ihm mit Kajal einen Schnurrbart gemalt. Er hat damit gerade einem sehr ernsten Mann die Hand geschüttelt. 💀",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-15",
-      "uhrzeit": "11:59",
-      "text": "Sag ihm nichts. Er hat's noch nicht gemerkt.",
-      "gelesen": true
-     }
-    ]
-   },
-   {
-    "mit": "joker",
-    "nachrichten": [
-     {
-      "von": "joker",
-      "datum": "2018-11-04",
-      "uhrzeit": "00:20",
-      "text": "2 Sekunden. Ich hatte die schlechtere Linie.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-04",
-      "uhrzeit": "00:21",
-      "text": "Du hattest die Linie, die du gewählt hast.",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-04",
-      "uhrzeit": "00:21",
-      "text": "Haha. Frech. Gefällt mir. Nächstes Mal such ich dir die Linie aus, Kleiner.",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-04",
-      "uhrzeit": "00:23",
-      "text": "Und danke, dass du Naomi heimgebracht hast. Harley sagt danke. Ich sag auch danke. Sag's keinem.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-13",
-      "uhrzeit": "22:56",
-      "text": "Hast du heute oder morgen noch was vor? Ich könnte etwas Action gebrauchen.",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-13",
-      "uhrzeit": "22:58",
-      "text": "Robin. Kurz vor elf an einem Dienstag, und du willst Action. Ich bin stolz auf dich, Kleiner. Weiss der Herr Anwalt, dass sein Sohn nachts so redet?",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-13",
-      "uhrzeit": "22:59",
-      "text": "Heute und morgen geht bei uns nicht. Geschäftliches, Harley hat's dir ja geschrieben. Langweiliger Kram, viel Rumsitzen, Leute, die ich nicht leiden kann.",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:01",
-      "text": "Aber halt dir den Freitag frei. Mehr sag ich nicht, sonst reisst mir die Chefin den Kopf ab.",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:01",
-      "text": "Und trainier inzwischen. Zwei Sekunden am Wasserturm, das war kein Vorsprung, das war Glück. Ich will meine Revanche.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:02",
-      "text": "Freitag klingt perfekt, bin dabei, was immer ihr geplant habt. Der Alte weiss 'nen Scheiss, und das ist auch gut so.",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:04",
-      "text": "« Was immer ihr geplant habt. » Robin, sowas sagt man nicht zu Leuten wie uns, das schreiben wir uns auf. Gefällt mir trotzdem. Der Alte soll ruhig weiter Akten lesen. Gute Nacht, gefallener Vogel. Freitag gehört dir.",
-      "gelesen": true
-     }
-    ]
-   },
-   {
-    "mit": "gang",
-    "titel": "Gotham After Dark",
-    "gruppe": true,
-    "nachrichten": [
-     {
-      "von": "harley",
-      "datum": "2018-11-03",
-      "uhrzeit": "20:15",
-      "text": "Wasserturm, 22 Uhr. Wer nicht kommt, ist ein Stadtrat.",
-      "gelesen": true
-     },
-     {
-      "von": "tom",
-      "datum": "2018-11-03",
-      "uhrzeit": "20:20",
-      "text": "bin da",
-      "gelesen": true
-     },
-     {
-      "von": "naomi",
-      "datum": "2018-11-03",
-      "uhrzeit": "20:31",
-      "text": "Ich komm, aber ich klettere nicht auf den Turm. Ich halte die Lampe.",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-03",
-      "uhrzeit": "20:32",
-      "text": "Robin hält auch immer die Lampe. Robin ist unser nüchterner Leuchtturm. 🔦",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-03",
-      "uhrzeit": "20:35",
-      "text": "Robin klettert schneller als du.",
-      "gelesen": true
-     },
-     {
-      "von": "joker",
-      "datum": "2018-11-03",
-      "uhrzeit": "20:35",
-      "text": "WIR WERDEN SEHEN",
-      "gelesen": true
-     },
-     {
-      "von": "naomi",
-      "datum": "2018-11-04",
-      "uhrzeit": "01:12",
-      "text": "Bin zu Hause. Danke R.",
-      "gelesen": true
-     }
-    ]
-   },
-   {
-    "mit": "zeile17",
-    "nachrichten": [
-     {
-      "von": "ich",
-      "datum": "2018-11-08",
-      "uhrzeit": "22:10",
-      "text": "Frage: gelöschte Fotos aus einem Gruppenchat-Backup wiederherstellen. Nicht meins. Jemand will nur seine eigenen Bilder zurück.",
-      "gelesen": true
-     },
-     {
-      "von": "zeile17",
-      "datum": "2018-11-08",
-      "uhrzeit": "22:31",
-      "text": "Wofür brauchst du das?",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-08",
-      "uhrzeit": "22:33",
-      "text": "Hab ich gesagt.",
-      "gelesen": true
-     },
-     {
-      "von": "zeile17",
-      "datum": "2018-11-08",
-      "uhrzeit": "22:40",
-      "text": "Du hast gesagt, was. Nicht wofür. Egal. Kommt drauf an, wo das Backup liegt. Lokal: gute Chancen. Cloud: vergiss es ohne Zugang. Schick mir nichts, was mit Namen zu tun hat.",
-      "gelesen": true
-     }
-    ]
-   },
-   {
-    "mit": "m0rrigan",
-    "nachrichten": [
-     {
-      "von": "m0rrigan",
-      "datum": "2018-10-22",
-      "uhrzeit": "02:14",
-      "text": "Du bist drin. relay//null. Zwei Wochen nichts posten, nur lesen. Den Leuten hier fällt einiges auf.",
-      "gelesen": true,
-      "original": "you're in. relay//null. don't post for two weeks, just read. people here notice things."
-     },
-     {
-      "von": "ich",
-      "datum": "2018-10-22",
-      "uhrzeit": "02:20",
-      "text": "Danke.",
-      "gelesen": true,
-      "original": "thanks"
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-10-22",
-      "uhrzeit": "02:21",
-      "text": "Kein Gefallen. Du hast das Rätsel gelöst. Aber ich schau mir an, was du fragst.",
-      "gelesen": true,
-      "original": "not a favor. you solved the puzzle. but i'll be watching what you ask."
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-13",
-      "uhrzeit": "23:26",
-      "text": "Wegen dem Thread zu den Schülerdaten: Standen in den Inseraten Schulnamen? Konkret private K-12-Schulen in Virginia. Ich kauf nicht, ich verkauf nicht. Ich will nur wissen, ob meine eigenen Sachen da draussen sind.",
-      "gelesen": true,
-      "original": "re: student data thread. did any of those listings name schools? VA private K-12 specifically. not buying, not selling. just want to know if my own stuff is out there."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "14:52",
-      "text": "Keine Schulnamen. Stehen nie drin. Die Inserate nennen Region, Schulart und Klassenstufen. So was wie «VA/MD, privat, K-12, ca. 40 Familien». Wer die zusammenstellt, weiss, dass ein Name den Preis drückt und Ärger bringt.\n\nDie Sache mit der «einen Schule, bestimmten Familien», die nullbyte erwähnt hat: zweimal gehört, kann für keins von beiden geradestehen. Kann Rauschen sein.\n\nJetzt ich. «Meine eigenen Sachen» von jemandem, der private K-12 sagt. Also bist du Schüler. Oder jemand, der einem nahesteht. Welche Schule, und warum glaubst du, dass es deine ist? Musst du nicht beantworten. Aber wenn ich mich umschauen soll, brauch ich mehr als einen Bundesstaat.",
-      "gelesen": true,
-      "original": "no school names. never are. listings say region + type + grades. \"VA/MD, private, K-12, ~40 families\" kind of thing. whoever builds those knows a name drops the price and raises the heat.\n\nthe \"one school, specific families\" thing nullbyte mentioned — heard it twice, can't vouch for either. could be noise.\n\nnow my turn. \"my own stuff\" from a kid who says K-12 private. so you're a student. or someone close to one. which school, and why do you think it's yours? you don't have to answer. but if you want me to look, i need more than a state."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "14:53",
-      "text": "Und r0b1n: Wenn es um eine einzelne Person geht, sag das. Dann frag ich nach anderen Dingen herum.",
-      "gelesen": true,
-      "original": "and r0b1n — if this is about one person, say so. that changes what i'd ask around for."
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-14",
-      "uhrzeit": "16:07",
-      "text": "Kann dir keine Details geben. Das ist zu meinem Schutz und zum Schutz anderer. Aber eins kann ich sicher bestätigen: Lernjournale werden gehackt und missbraucht. Heute hab ich einen gefälschten Eintrag gesehen.",
-      "gelesen": true,
-      "original": "can't give you details. that's to protect me and other people. but i can confirm one thing for sure: journals are being hacked and abused. saw a fake entry today."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "19:51",
-      "text": "Gefälschter Eintrag. Okay. Dann ist das kein Leck mehr. Da liest nicht nur jemand mit, da schreibt jemand.",
-      "gelesen": true,
-      "original": "fake entry. ok. then its not a leak anymore. someone isnt just reading, theyre writing."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "19:52",
-      "text": "Falls du mit deinem eigenen Login darin herumgestochert hast: Lass es. Wer Einträge schreiben kann, kann auch die Zugriffsprotokolle lesen.",
-      "gelesen": true,
-      "original": "if youve been poking at it from your own login, stop. whoever can write entries can read the access logs too."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "19:53",
-      "text": "Ich könnte den Typen fragen, der das mit der Anfrage zu «einer Schule» gepostet hat. Der schuldet mir was. Aber das verbrenne ich nicht für ein Gespenst. Gib mir was. Nicht deine Schule. Worauf läuft das Journal?\nUnd auf wessen Konto hast du es gesehen? Auf deinem?\nWenn sich rausstellt, dass du hier nur hinter dir aufräumst, bin ich raus.\nDer Thread wird am Freitag archiviert. Sichere, was du brauchst.",
-      "gelesen": true,
-      "original": "i could ask the guy who posted about the \"one school\" request. he owes me. but im not burning that for a ghost. give me something. not your school. what does the journal run on.\nand whose account did you see it on. yours?\nif this turns out to be you cleaning up after yourself, im out.\nthread gets archived friday. save what you need."
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:36",
-      "text": "Kein Gespenst. Ich kann dir einen Screenshot vom gefälschten Eintrag schicken, geschwärzt: keine Namen, keine Schule, nur Format, Zeitstempel und Signatur. Daran siehst du, dass er aus dem System kommt und nicht von mir. Aber zuerst du: Was weiss dein Kontakt über die Anfrage zu der einen Schule? Wer hat gefragt, wann, und was genau?",
-      "gelesen": true,
-      "original": "not a ghost. i can send you a screenshot of the fake entry, redacted: no names, no school, just format, timestamp and signature. youll see it came out of the system, not from me. but you first: what does your contact know about the one-school request? who asked, when, and for what exactly?"
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:41",
-      "text": "Nein. Du willst zuerst, ich will zuerst. So wird das nichts. Du bist der, der was gesehen hat. Also zeig.",
-      "gelesen": true,
-      "original": "no. you want first, i want first. thats not how this works. youre the one who saw something. so show."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:42",
-      "text": "Wenn du schwärzt, dann richtig. Adressleiste weg, Uhr oben weg, Metadaten raus. Nicht einfach schwarze Balken drauflegen und hoffen.",
-      "gelesen": true,
-      "original": "if you redact, do it properly. address bar gone, clock gone, strip the metadata. dont just slap black boxes on it and hope."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:43",
-      "text": "Was ich weiss, sag ich dir gratis, ist eh nicht viel: zweimal gehört. Kein Angebot, eine Anfrage. Eine Schule, eine Familie. Nicht geprüft. Wer, wann, was genau: weiss ich nicht. Deshalb frag ich ja ihn.\nPasst der Screenshot, frag ich. Er ist nicht immer da. Frühestens morgen Abend.",
-      "gelesen": true,
-      "original": "what i know you get for free, its not much: heard it twice. not a listing, a request. one school, one family. unverified. who, when, what exactly: dont know. thats why id ask him. if the screenshot checks out, i ask. hes not always around. tomorrow night at the earliest."
-     }
-    ]
-   },
-   {
-    "mit": "markt",
-    "nachrichten": [
-     {
-      "von": "slotgoblin",
-      "datum": "2018-11-14",
-      "uhrzeit": "17:31",
-      "text": "Hey HouseEdge. Bevor ich kaufe: Kommt der Bonus-Bot mit den neuen Umsatzbedingungen klar? Die mit 40-fach. Ich will nicht für was zahlen, das schon gepatcht ist.",
-      "gelesen": true,
-      "original": "hey HouseEdge. before i buy: does the bonus bot handle the new wagering rules? the 40x ones. dont want to pay for something that got patched"
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:46",
-      "text": "Hi slotgoblin. Ehrliche Antwort: Technisch kommt der Bot mit 40-fach klar, er liest die Bedingungen mit ein. Aber 40-fach heisst, dass du den Bonus vierzigmal umsetzen musst, und bei so viel Umsatz frisst dir der Hausvorteil meistens den ganzen Bonus weg. Der Bot rechnet das vorher durch und lässt Boni liegen, die sich nicht lohnen. Bei vielen 40-fach-Angeboten heisst das: Er spielt sie gar nicht erst. Gepatcht ist er nicht, das letzte Update ist von dieser Woche. Wenn du hauptsächlich Casinos mit 40-fach spielst, kauf ihn nicht, dann zahlst du für einen Bot, der vor allem Nein sagt. Lohnen tut er sich bei Angeboten mit 20- bis 30-fach und bei Freispielen ohne Umsatzbedingung.",
-      "gelesen": true,
-      "original": "hey slotgoblin. honest answer: technically the bot handles 40x, it reads the terms. but 40x means you wager the bonus forty times, and at that volume the house edge usually eats the whole bonus. the bot runs the numbers first and skips bonuses that arent worth it. with a lot of 40x offers that means it wont play them at all. not patched, last update this week. if youre mostly on 40x casinos, dont buy it, youd be paying for a bot that mostly says no. its worth it for 20-30x offers and free spins without wagering."
-     },
-     {
-      "von": "slotgoblin",
-      "datum": "2018-11-15",
-      "uhrzeit": "07:42",
-      "text": "Respekt für die Ehrlichkeit. Die meisten hier hätten einfach Ja gesagt. Ich hab zwei Casinos mit 25-fach, das reicht mir. Gekauft.",
-      "gelesen": true,
-      "original": "respect for being straight. most sellers here wouldve just said yes. got two casinos at 25x, thats enough for me. bought."
-     }
-    ]
-   }
-  ],
-  "foren": [
-   {
-    "name": "Driftwood",
-    "bereich": "Keller (deutschsprachig)",
-    "nick": "r0b1n",
-    "threads": [
-     {
-      "titel": "VPN-Leaks auf Android erkennen",
-      "antworten": 41,
-      "letzte": "13.11., 20:12"
-     },
-     {
-      "titel": "Warum eure Schul-WLANs euch hassen (Erfahrungsthread)",
-      "antworten": 118,
-      "letzte": "13.11., 18:55"
-     },
-     {
-      "titel": "Bitcoin für Anfänger, die nicht auffallen wollen",
-      "antworten": 66,
-      "letzte": "12.11., 23:40"
-     },
-     {
-      "titel": "r0b1n: Backup-Wiederherstellung, Frage (beantwortet)",
-      "antworten": 3,
-      "letzte": "08.11., 22:58",
-      "eigen": true
-     }
-    ]
-   },
-   {
-    "name": "relay//null",
-    "bereich": "nur auf Einladung",
-    "nick": "r0b1n",
-    "threads": [
-     {
-      "titel": "[nur lesen] Neue: die Regeln",
-      "antworten": 0,
-      "letzte": "angeheftet",
-      "original": "[read only] newcomers: the rules"
-     },
-     {
-      "titel": "Campus-Netze sind ein Witz (und genau das ist das Problem)",
-      "antworten": 27,
-      "letzte": "13.11., 21:30",
-      "original": "campus networks are a joke (and that's the problem)"
-     },
-     {
-      "titel": "Wer verkauft «Schülerdaten», und an wen?",
-      "antworten": 9,
-      "letzte": "11.11., 03:17",
-      "original": "who is selling 'student data' and to whom"
-     }
-    ]
-   }
-  ],
-  "briefkasten": [
-   {
-    "datum": "2018-10-30",
-    "uhrzeit": "21:12",
-    "text": "Hi Robin, danke für letztes Mal. Ich hab bestanden. Ich sag es keinem. Versprochen.",
-    "status": "erledigt"
-   },
-   {
-    "datum": "2018-11-10",
-    "uhrzeit": "23:47",
-    "text": "Hallo Robin. Ich weiss nicht, ob das hier echt ist. Jemand aus der 9. hat ein Foto von mir in einen Gruppenchat gestellt, das ich nicht wollte. Es ist nichts Schlimmes, aber alle lachen. Kannst du es da rausholen? Bitte. Ich kann sonst niemandem fragen.",
-    "status": "erledigt"
-   },
-   {
-    "datum": "2018-11-13",
-    "uhrzeit": "22:54",
-    "text": "Antwort von Robin: Hi. Ich könnte es aus dem Chat holen, aber das bringt nichts mehr. Das Foto ist längst auf zu vielen Handys, Screenshots inklusive. Wenn es verschwindet, fängt das Gerede nur wieder von vorn an. Am besten: ignorieren. Nicht reagieren, nicht drauf eingehen. Dann vergessen die Idioten es schneller, als du denkst. – R.",
-    "status": "erledigt"
-   }
-  ],
-  "tor": {
-   "lesezeichen": [
-    "Driftwood (.onion)",
-    "relay//null (.onion)",
-    "Nachrichten-Spiegel (.onion)"
-   ],
-   "verlauf": [
     {
-     "datum": "13.11., 23:38",
-     "titel": "Pastebin-Spiegel: Liste Bundesbehörde 2016"
+      "mit": "familie",
+      "titel": "Familie",
+      "gruppe": true,
+      "nachrichten": [
+        {
+          "von": "mom",
+          "datum": "2018-11-08",
+          "uhrzeit": "17:42",
+          "text": "Freitag Abendessen 18:30. Jack kocht. Anwesenheitspflicht 😊",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-08",
+          "uhrzeit": "17:43",
+          "text": "Es gibt Risotto. Wer zu spät kommt, kriegt den Rand.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-08",
+          "uhrzeit": "17:50",
+          "text": "Risotto hat keinen Rand.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-08",
+          "uhrzeit": "17:50",
+          "text": "Bei mir schon.",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-11",
+          "uhrzeit": "09:12",
+          "text": "Muss los. Neuer Fall. Wartet nicht mit dem Essen.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-11",
+          "uhrzeit": "09:13",
+          "text": "Ok. Pass auf dich auf.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-12",
+          "uhrzeit": "07:10",
+          "text": "Jungs, heute Abend seid ihr allein. Pizza im Tiefkühler, Gemüse ist auch im Kühlschrank, ich weiss, dass ihr es seht. Dad und ich gehen essen.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-12",
+          "uhrzeit": "07:11",
+          "text": "Viel Spass euch 💐",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-12",
+          "uhrzeit": "20:41",
+          "text": "Planänderung. Ich bin in 20 Minuten zu Hause.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-12",
+          "uhrzeit": "20:42",
+          "text": "Alles ok?",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-12",
+          "uhrzeit": "20:44",
+          "text": "Ja. Lasst mir ein Stück Pizza übrig.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-13",
+          "uhrzeit": "16:02",
+          "text": "Hole euch beide um 16:15 beim Kletterraum ab.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-13",
+          "uhrzeit": "16:02",
+          "text": "👍",
+          "gelesen": true
+        }
+      ]
     },
     {
-     "datum": "13.11., 23:32",
-     "titel": "Suche: Aaron Hotchner BAU"
+      "mit": "mom",
+      "nachrichten": [
+        {
+          "von": "mom",
+          "datum": "2018-11-12",
+          "uhrzeit": "07:58",
+          "text": "Und denk dran: Kung-Fu ist heute um 15:10, nicht 15:20.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-12",
+          "uhrzeit": "16:31",
+          "text": "Mr Henderson hat 4 Minuten eingetragen. Kyle.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-12",
+          "uhrzeit": "16:40",
+          "text": "Ich musste noch meine Sachen aus dem Spind holen.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-12",
+          "uhrzeit": "16:41",
+          "text": "Dann holst du sie vorher. Wir reden heute Abend.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-13",
+          "uhrzeit": "15:58",
+          "text": "Violette Route! Coach Reyes hat es eingetragen. Ich bin so stolz auf dich ❤️",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-13",
+          "uhrzeit": "16:01",
+          "text": "War nicht so schwer.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-13",
+          "uhrzeit": "16:01",
+          "text": "Doch. War es.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-14",
+          "uhrzeit": "16:34",
+          "text": "Dad hat mich angerufen. Ich weiss, dass du das nicht gesagt und nicht geschrieben hast. Ich sitz bis sechs in der Konferenz, Dad holt euch. Wir reden heute Abend, alle zusammen. Hab dich lieb.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-14",
+          "uhrzeit": "16:36",
+          "text": "Natürlich hab ich das nicht geschrieben. So was würde ich niemals sagen, erst recht nicht ihr. Und ausserdem hab ich gar keinen Zugriff aufs Lernjournal, wie sollte ich da was eintragen? Aber dass er denkt, ich wär das gewesen oder hätte das der alten Schabracke erzählt, macht mich wütend.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-14",
+          "uhrzeit": "16:41",
+          "text": "Er denkt das nicht, Schatz. Er hat mir selbst gesagt, dass du's nicht warst. Und sie heisst Madame Laurent, auch wenn du wütend bist. Bis heute Abend. ❤️",
+          "gelesen": true
+        }
+      ]
     },
     {
-     "datum": "13.11., 23:20",
-     "titel": "Suche: CampusLog / K-12 records Virginia"
+      "mit": "dad",
+      "nachrichten": [
+        {
+          "von": "dad",
+          "datum": "2018-11-02",
+          "uhrzeit": "18:20",
+          "text": "Bin um 19 Uhr da. Mülltonne steht noch an der Strasse.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-02",
+          "uhrzeit": "18:35",
+          "text": "Erledigt.",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-06",
+          "uhrzeit": "21:04",
+          "text": "Mom sagt, du hast den Mathetest zurück. Wie?",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-06",
+          "uhrzeit": "21:30",
+          "text": "A-",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-06",
+          "uhrzeit": "21:31",
+          "text": "Gut.",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-13",
+          "uhrzeit": "15:12",
+          "text": "Henderson. Dritte Verspätung diesen Monat. Und Laurent. Wir reden, wenn ich zu Hause bin.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:32",
+          "text": "Arbeitest du an dem Fall mit Madison? Wir kennen jemanden, der sie kennt. Müssen wir auf unsere Freunde aufpassen, Dad?",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:35",
+          "text": "Ich rede nicht über laufende Ermittlungen. Das weisst du.",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:35",
+          "text": "Wer kennt sie? Vollständiger Name, und woher.",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:36",
+          "text": "Bis auf Weiteres geht keiner von euch allein irgendwohin. Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00.",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:36",
+          "text": "Und Kyle: Du spielst nicht Detektiv. Nicht im Internet, nicht in der Schule, nirgends.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:37",
+          "text": "Wenn du nicht über deine Fälle redest, kann ich ja auch nicht mit dir über deine Fälle reden, über die du nicht mit mir redest. Ich kenne keinen, der jemanden kennt. Handyzeit ist vorbei, ist nach 22 Uhr. Bis irgendwann.",
+          "gelesen": true
+        }
+      ]
     },
     {
-     "datum": "13.11., 23:08",
-     "titel": "CampusLog Login (Akademie)"
+      "mit": "jack",
+      "nachrichten": [
+        {
+          "von": "jack",
+          "datum": "2018-11-09",
+          "uhrzeit": "07:21",
+          "text": "Du hast mein Ladekabel.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-09",
+          "uhrzeit": "07:24",
+          "text": "Beweis es.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-09",
+          "uhrzeit": "07:24",
+          "text": "Es hat einen Aufkleber mit meinem Namen drauf, Kyle.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-09",
+          "uhrzeit": "07:25",
+          "text": "Du bist so ein Streber, dass du dein Ladekabel beschriftest.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-09",
+          "uhrzeit": "07:25",
+          "text": "Und trotzdem ist es bei dir.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-12",
+          "uhrzeit": "13:10",
+          "text": "Laurent hat in der Gesamtklasse gefragt, ob du «immer so» bist. Ich hab gesagt, nur dienstags bis sonntags.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-12",
+          "uhrzeit": "13:14",
+          "text": "Verräter.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-13",
+          "uhrzeit": "21:52",
+          "text": "Wenn ich den zweiten Satz noch einmal spiele, hörst du dann bitte auf, gegen deinen Boxsack zu hauen? Man hört es bis in den Keller.",
+          "gelesen": false
+        }
+      ]
     },
     {
-     "datum": "13.11., 23:06",
-     "titel": "relay//null: who is selling 'student data' and to whom"
+      "mit": "serverraum",
+      "titel": "Serverraum",
+      "gruppe": true,
+      "nachrichten": [
+        {
+          "von": "tyler",
+          "datum": "2018-11-10",
+          "uhrzeit": "14:03",
+          "text": "Wer Schokomilch will, muss mir ein Kompliment machen.",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-10",
+          "uhrzeit": "14:05",
+          "text": "Deine Hoodies haben eine konsequente Farbpalette.",
+          "gelesen": true
+        },
+        {
+          "von": "tyler",
+          "datum": "2018-11-10",
+          "uhrzeit": "14:05",
+          "text": "Akzeptiert.",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-10",
+          "uhrzeit": "14:10",
+          "text": "Das war kein Kompliment, das war eine Feststellung.",
+          "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-12",
+          "uhrzeit": "12:41",
+          "text": "Hat jemand gesehen, dass Ulrich in Französisch wieder so getan hat, als würde er Kyle helfen wollen? Ich hab gesehen, dass er dabei gegrinst hat. Also nicht gegrinst, eher so mit dem linken Mundwinkel. Das ist statistisch ein Grinsen.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-12",
+          "uhrzeit": "12:45",
+          "text": "Er hat gefragt, ob ich «sprachlich gefördert» werde.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-12",
+          "uhrzeit": "12:46",
+          "text": "Ignorier ihn. Er will genau das.",
+          "gelesen": true
+        },
+        {
+          "von": "tyler",
+          "datum": "2018-11-13",
+          "uhrzeit": "15:40",
+          "text": "VIOLETT. KYLE HAT VIOLETT GESCHAFFT.",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-13",
+          "uhrzeit": "15:41",
+          "text": "Er hat mir dabei noch die Route erklärt. Während er drin hing. Unerträglich.",
+          "gelesen": true
+        },
+        {
+          "von": "tyler",
+          "datum": "2018-11-13",
+          "uhrzeit": "19:55",
+          "text": "Ich hab Bauchweh vom Internatsessen. Wenn ich sterbe, kriegt Kyle meine Schokomilch-Schulden.",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-13",
+          "uhrzeit": "20:02",
+          "text": "Du hast keine Schulden. Du hast ein Geschäftsmodell.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-13",
+          "uhrzeit": "21:15",
+          "text": "Kyle, ich hab die Daten von Messreihe 1 in den Ordner gelegt. Bei 40 % Last springen die Werte komisch.",
+          "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-13",
+          "uhrzeit": "21:17",
+          "text": "Komisch wie? Periodisch? Ich kann mir das morgen anschauen, ich liebe komische Werte.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:40",
+          "text": "Jungs, es wär möglich, dass mein alter Herr das Handy konfisziert. Liegt also nicht an euch, wenn ich nicht mehr antworte.",
+          "gelesen": false
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:44",
+          "text": "F. Halt durch, Soldat. Wir sprechen an der Andacht.",
+          "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-13",
+          "uhrzeit": "22:47",
+          "text": "Was hast du angestellt? Und nein, das ist kein Grund, dass wir den Tabs-gegen-Leerzeichen-Streit vertagen. Leerzeichen.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-14",
+          "uhrzeit": "07:46",
+          "text": "Du meinst wohl, wir sprechen *während* der Andacht, mein Freund. Und keine Sorge: Wegen Tabs und Leerzeichen hab ich schon Ideen, die euch beide sehr glücklich machen werden. Ich erzähl sie euch nach der Andacht.",
+          "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-14",
+          "uhrzeit": "07:47",
+          "text": "Es gibt keine Idee, die Tabs rechtfertigt.",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-14",
+          "uhrzeit": "07:47",
+          "text": "👀 Ich steh neben Tyler. Er hat Schokomilch. Vor der Andacht. Wir werden alle sterben.",
+          "gelesen": true
+        }
+      ]
     },
     {
-     "datum": "13.11., 22:58",
-     "titel": "Suche: Madison Keen Alexandria"
+      "mit": "sophie",
+      "nachrichten": [
+        {
+          "von": "sophie",
+          "datum": "2018-11-07",
+          "uhrzeit": "19:20",
+          "text": "Hast du die Kalibrierung angepasst oder war das Zufall, dass es heute geklappt hat?",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-07",
+          "uhrzeit": "19:31",
+          "text": "Angepasst. Offset war falsch.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-07",
+          "uhrzeit": "19:32",
+          "text": "Kannst du mir morgen zeigen, wo? Ich will es verstehen, nicht nur abnicken.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-07",
+          "uhrzeit": "19:33",
+          "text": "Klar.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-11",
+          "uhrzeit": "16:12",
+          "text": "Ich hab die Oberfläche umgebaut. Die Knöpfe sind jetzt da, wo ein Mensch sie suchen würde.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-11",
+          "uhrzeit": "16:20",
+          "text": "Respektlos gegenüber meinem Design.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-11",
+          "uhrzeit": "16:20",
+          "text": "Dein Design war ein grauer Kasten mit dem Wort START.",
+          "gelesen": true
+        }
+      ]
     },
     {
-     "datum": "13.11., 21:20",
-     "titel": "relay//null: campus networks are a joke"
+      "mit": "natalie",
+      "nachrichten": [
+        {
+          "von": "natalie",
+          "datum": "2018-11-12",
+          "uhrzeit": "18:05",
+          "text": "Gentrifizierung: Ich schreib die Einleitung und den Teil über Mieten. Du nimmst Schulen und Verkehr?",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-12",
+          "uhrzeit": "18:30",
+          "text": "Ok.",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-12",
+          "uhrzeit": "18:31",
+          "text": "400 Wörter, Kyle. Nicht 120 und ein Diagramm.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-12",
+          "uhrzeit": "18:32",
+          "text": "Das Diagramm wäre gut gewesen.",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-12",
+          "uhrzeit": "18:32",
+          "text": "Freitag 08:20. Ich mein es ernst.",
+          "gelesen": true
+        }
+      ]
     },
     {
-     "datum": "12.11., 23:41",
-     "titel": "Driftwood: Bitcoin für Anfänger, die nicht auffallen wollen"
+      "mit": "tyler",
+      "nachrichten": [
+        {
+          "von": "tyler",
+          "datum": "2018-11-05",
+          "uhrzeit": "22:14",
+          "text": "bro. wenn henderson fragt, ich hab knieschmerzen",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-05",
+          "uhrzeit": "22:15",
+          "text": "Hast du Knieschmerzen?",
+          "gelesen": true
+        },
+        {
+          "von": "tyler",
+          "datum": "2018-11-05",
+          "uhrzeit": "22:15",
+          "text": "ab morgen ja",
+          "gelesen": true
+        }
+      ]
     },
     {
-     "datum": "10.11., 23:58",
-     "titel": "Suche: Gruppenchat Bild entfernen Meldung"
+      "mit": "david",
+      "nachrichten": [
+        {
+          "von": "david",
+          "datum": "2018-11-09",
+          "uhrzeit": "16:40",
+          "text": "Bennett hat heute im Programm gesagt, er schaut sich «ein paar externe Arbeiten» an. Ich sag nur.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-09",
+          "uhrzeit": "16:52",
+          "text": "Was soll das heissen?",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-09",
+          "uhrzeit": "16:53",
+          "text": "Weiss ich nicht. Ich hab nur gesagt, dass ich es sag.",
+          "gelesen": true
+        }
+      ]
+    },
+    {
+      "mit": "yannick",
+      "nachrichten": [
+        {
+          "von": "yannick",
+          "datum": "2018-11-04",
+          "uhrzeit": "20:10",
+          "text": "Ich hab dein Sortierproblem von Freitag nochmal angeschaut. Wenn du die Liste vorher nach dem zweiten Schlüssel ordnest, sparst du dir den ganzen zweiten Durchlauf. Das ist eigentlich wunderschön.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-04",
+          "uhrzeit": "20:30",
+          "text": "Du bist wunderschön.",
+          "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-04",
+          "uhrzeit": "20:30",
+          "text": "Danke. Das hat mir noch nie jemand gesagt. Wegen eines Algorithmus.",
+          "gelesen": true
+        }
+      ]
+    },
+    {
+      "mit": "morgan",
+      "nachrichten": [
+        {
+          "von": "morgan",
+          "datum": "2018-11-03",
+          "uhrzeit": "11:02",
+          "text": "Revanche? Du hast letztes Mal nur gewonnen, weil ich dich hab gewinnen lassen.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-03",
+          "uhrzeit": "11:05",
+          "text": "Du hast keuchend auf dem Boden gelegen.",
+          "gelesen": true
+        },
+        {
+          "von": "morgan",
+          "datum": "2018-11-03",
+          "uhrzeit": "11:05",
+          "text": "Taktisch. Samstag in zwei Wochen?",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-03",
+          "uhrzeit": "11:06",
+          "text": "Deal.",
+          "gelesen": true
+        },
+        {
+          "von": "morgan",
+          "datum": "2018-11-12",
+          "uhrzeit": "22:48",
+          "text": "Sorry, Kleiner. Samstag wird nichts. Arbeit. Ich mach's wieder gut.",
+          "gelesen": true
+        }
+      ]
+    },
+    {
+      "mit": "garcia",
+      "nachrichten": [
+        {
+          "von": "ich",
+          "datum": "2018-11-01",
+          "uhrzeit": "17:22",
+          "text": "Hallo, du Sonne des FBI. Kennst du eine gute Bibliothek für Messdaten in Python?",
+          "gelesen": true
+        },
+        {
+          "von": "garcia",
+          "datum": "2018-11-01",
+          "uhrzeit": "17:24",
+          "text": "KYLE!!! 🌈💖 Mein Lieblingsprogrammierer! Natürlich kenne ich eine. Ich kenne alle. Ich schick dir drei, und du sagst mir, welche dir am besten gefällt, damit ich recht haben kann.",
+          "gelesen": true
+        },
+        {
+          "von": "garcia",
+          "datum": "2018-11-01",
+          "uhrzeit": "17:30",
+          "text": "Und kommentier deinen Code. Für mich. Für die Welt.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-01",
+          "uhrzeit": "17:31",
+          "text": "Code, der sich erklären muss, ist schlechter Code.",
+          "gelesen": true
+        },
+        {
+          "von": "garcia",
+          "datum": "2018-11-01",
+          "uhrzeit": "17:31",
+          "text": "Das sagen alle, bevor sie ihren eigenen Code nach drei Monaten lesen. 💅",
+          "gelesen": true
+        }
+      ]
+    },
+    {
+      "mit": "reid",
+      "nachrichten": [
+        {
+          "von": "reid",
+          "datum": "2018-11-08",
+          "uhrzeit": "21:05",
+          "text": "Jack sagt, du hältst Wahrscheinlichkeitsrechnung für «Glücksspiel mit Ausreden». Das ist erstaunlich nah an der Wahrheit, aber unvollständig. Wenn du willst, zeig ich dir am Wochenende, warum.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-08",
+          "uhrzeit": "21:40",
+          "text": "Vielleicht.",
+          "gelesen": true
+        }
+      ]
+    },
+    {
+      "mit": "jessica",
+      "nachrichten": [
+        {
+          "von": "jessica",
+          "datum": "2018-11-10",
+          "uhrzeit": "10:15",
+          "text": "Thanksgiving: Ich bring den Kartoffelstock mit. Sag deinem Bruder, er soll nicht wieder versuchen, ihn «zu verbessern».",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-10",
+          "uhrzeit": "10:30",
+          "text": "Er hat letztes Jahr Rosmarin reingetan.",
+          "gelesen": true
+        },
+        {
+          "von": "jessica",
+          "datum": "2018-11-10",
+          "uhrzeit": "10:31",
+          "text": "Ich weiss. Ich hab es nicht vergessen.",
+          "gelesen": true
+        }
+      ]
+    },
+    {
+      "mit": "sean",
+      "nachrichten": []
     }
-   ]
-  },
-  "werkzeuge": [
-   "Terminal",
-   "Netzwerkscanner",
-   "Paketmitschnitt",
-   "Passwortprüfer",
-   "Verschlüsselte Notizen",
-   "Tor-Browser",
-   "VPN",
-   "Cloud-Client"
   ],
-  "cloud": {
-   "anbieter": "Chinesische Cloud (Shenzhen)",
-   "bezahlt_bis": "2018-12-05",
-   "zahlung": "Bitcoin, monatlich",
-   "speicher": "38 % belegt"
-  },
-  "vpn": {
-   "aktiv": true,
-   "server": "Reykjavík"
-  },
-  "anrufe": [],
-  "wallet": {
-   "name": "Wallet",
-   "adresse": "bc1q…7xk2",
-   "start_btc": 0.0031,
-   "guthaben_btc": 0.0495,
-   "kurs_usd": {
-    "2018-10-01": 6600,
-    "2018-11-01": 6340,
-    "2018-11-13": 6350,
-    "2018-11-14": 5740,
-    "2018-11-15": 5650,
-    "2018-11-16": 5580,
-    "2018-11-19": 4900,
-    "2018-11-20": 4450,
-    "2018-11-22": 4400,
-    "2018-11-25": 3900,
-    "2018-11-30": 4000
-   },
-   "transaktionen": [
+  "mails": [],
+  "kalender": [
     {
-     "datum": "2018-10-03",
-     "uhrzeit": "21:14",
-     "typ": "Verkauf",
-     "text": "Bonus-Bot (Kasino), Lizenz",
-     "gegen": "käufer: b4nkroll",
-     "btc": 0.012
+      "datum": "2018-11-12",
+      "von": "07:55",
+      "bis": "08:15",
+      "titel": "Morgenandacht",
+      "wer": "gemeinsam"
     },
     {
-     "datum": "2018-10-09",
-     "uhrzeit": "23:40",
-     "typ": "Verkauf",
-     "text": "Quoten-Scanner, 1 Monat",
-     "gegen": "käufer: odd_job",
-     "btc": 0.006
+      "datum": "2018-11-12",
+      "von": "08:20",
+      "bis": "09:20",
+      "titel": "Mathematik",
+      "wer": "gemeinsam"
     },
     {
-     "datum": "2018-10-15",
-     "uhrzeit": "22:05",
-     "typ": "Verkauf",
-     "text": "Sandbox Pay-to-win, Lizenz",
-     "gegen": "käufer: tapz",
-     "btc": 0.004
+      "datum": "2018-11-12",
+      "von": "09:30",
+      "bis": "10:20",
+      "titel": "Französisch Kultur und Literatur, Gesamtklasse (Laurent)",
+      "wer": "gemeinsam"
     },
     {
-     "datum": "2018-10-20",
-     "uhrzeit": "20:31",
-     "typ": "Verkauf",
-     "text": "Bonus-Bot (Kasino), Lizenz",
-     "gegen": "käufer: lucky_nope",
-     "btc": 0.012
+      "datum": "2018-11-12",
+      "von": "10:30",
+      "bis": "11:20",
+      "titel": "Geschichte (Mitchell)",
+      "wer": "kyle"
     },
     {
-     "datum": "2018-10-28",
-     "uhrzeit": "19:12",
-     "typ": "Verkauf",
-     "text": "Sandbox Pay-to-win, Lizenz",
-     "gegen": "käufer: m1ka",
-     "btc": 0.004
+      "datum": "2018-11-12",
+      "von": "10:30",
+      "bis": "11:20",
+      "titel": "Geschichte",
+      "wer": "jack"
     },
     {
-     "datum": "2018-11-01",
-     "uhrzeit": "00:05",
-     "typ": "Ausgabe",
-     "text": "Prepaid-SIM aufgeladen (Gutschein)",
-     "gegen": "",
-     "btc": -0.0035
+      "datum": "2018-11-12",
+      "von": "11:30",
+      "bis": "12:20",
+      "titel": "Informatik",
+      "wer": "kyle"
     },
     {
-     "datum": "2018-11-01",
-     "uhrzeit": "00:10",
-     "typ": "Ausgabe",
-     "text": "VPN, 1 Monat",
-     "gegen": "",
-     "btc": -0.0012
+      "datum": "2018-11-12",
+      "von": "11:30",
+      "bis": "12:20",
+      "titel": "Debattieren und Rhetorik",
+      "wer": "jack"
     },
     {
-     "datum": "2018-11-05",
-     "uhrzeit": "18:44",
-     "typ": "Ausgabe",
-     "text": "Cloud (Shenzhen), 1 Monat",
-     "gegen": "",
-     "btc": -0.0021
+      "datum": "2018-11-12",
+      "von": "13:00",
+      "bis": "14:00",
+      "titel": "Englisch (Parker)",
+      "wer": "kyle"
     },
     {
-     "datum": "2018-11-07",
-     "uhrzeit": "22:17",
-     "typ": "Verkauf",
-     "text": "Quoten-Scanner, 1 Monat",
-     "gegen": "käufer: odd_job",
-     "btc": 0.006
+      "datum": "2018-11-12",
+      "von": "13:00",
+      "bis": "14:00",
+      "titel": "Recht und Ethik",
+      "wer": "jack"
     },
     {
-     "datum": "2018-11-09",
-     "uhrzeit": "21:58",
-     "typ": "Verkauf",
-     "text": "Bonus-Bot (Kasino), Lizenz",
-     "gegen": "käufer: greyhound77",
-     "btc": 0.012
+      "datum": "2018-11-12",
+      "von": "14:10",
+      "bis": "15:00",
+      "titel": "Religion und Ethik",
+      "wer": "gemeinsam"
     },
     {
-     "datum": "2018-11-11",
-     "uhrzeit": "23:03",
-     "typ": "Gebühr",
-     "text": "Marktgebühr Driftwood (5 %)",
-     "gegen": "",
-     "btc": -0.0028
+      "datum": "2018-11-12",
+      "von": "15:10",
+      "bis": "16:00",
+      "titel": "Kung-Fu (Henderson)",
+      "wer": "kyle"
     },
     {
-     "datum": "2018-11-15",
-     "uhrzeit": "07:43",
-     "typ": "Verkauf",
-     "text": "Bonus-Bot (Kasino), Lizenz",
-     "gegen": "slotgoblin",
-     "btc": 0.012
+      "datum": "2018-11-12",
+      "von": "15:10",
+      "bis": "16:00",
+      "titel": "Cello Einzelunterricht",
+      "wer": "jack"
     },
     {
-     "datum": "2018-11-15",
-     "uhrzeit": "07:43",
-     "typ": "Gebühr",
-     "text": "Marktgebühr 5 %",
-     "gegen": "Driftwood",
-     "btc": -0.0006
+      "datum": "2018-11-13",
+      "von": "07:55",
+      "bis": "08:15",
+      "titel": "Morgenandacht",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "08:20",
+      "bis": "08:55",
+      "titel": "Lernzeit",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "09:00",
+      "bis": "09:50",
+      "titel": "Englisch (Parker)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "09:00",
+      "bis": "09:50",
+      "titel": "Literatur und Textanalyse",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "10:00",
+      "bis": "10:40",
+      "titel": "Basketball (Henderson)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "10:00",
+      "bis": "10:40",
+      "titel": "Basketball",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "10:50",
+      "bis": "11:30",
+      "titel": "Physik (Sullivan)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "10:50",
+      "bis": "11:30",
+      "titel": "Physik",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "11:40",
+      "bis": "12:20",
+      "titel": "Französisch (Laurent)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "11:40",
+      "bis": "12:20",
+      "titel": "Französisch Fortgeschrittene",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "13:00",
+      "bis": "16:00",
+      "titel": "Bouldern Anti-Gravity (Reyes)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-13",
+      "von": "13:00",
+      "bis": "16:00",
+      "titel": "Bouldern",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "07:25",
+      "bis": "",
+      "titel": "Abfahrt zur Schule mit Mom",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "07:55",
+      "bis": "08:15",
+      "titel": "Morgenandacht",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "08:20",
+      "bis": "09:20",
+      "titel": "Mathematik",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "09:30",
+      "bis": "10:15",
+      "titel": "Lernbegleitung (Simon)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "09:30",
+      "bis": "10:15",
+      "titel": "Lernzeit",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "10:15",
+      "bis": "11:15",
+      "titel": "Chemie",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "11:25",
+      "bis": "12:20",
+      "titel": "Englisch (Parker)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "11:25",
+      "bis": "12:20",
+      "titel": "Englisch",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "13:00",
+      "bis": "13:50",
+      "titel": "Geschichte Projekt (Mitchell)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "13:00",
+      "bis": "13:50",
+      "titel": "Recht und Ethik – Projektarbeit",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "14:00",
+      "bis": "15:00",
+      "titel": "Physik Labor MotorLab (Sullivan)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "14:00",
+      "bis": "15:00",
+      "titel": "Orchester (Wahlfach)",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "15:10",
+      "bis": "16:00",
+      "titel": "Informatik Projektzeit",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "15:10",
+      "bis": "16:00",
+      "titel": "Lernzeit",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "16:00",
+      "bis": "",
+      "titel": "Jungs: Heimweg zusammen mit dem Bus",
+      "wer": "eltern"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "16:15",
+      "bis": "18:00",
+      "titel": "Lehrerkonferenz",
+      "wer": "eltern"
+    },
+    {
+      "datum": "2018-11-14",
+      "von": "18:00",
+      "bis": "",
+      "titel": "Abendessen (Dad?)",
+      "wer": "eltern"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "07:55",
+      "bis": "08:15",
+      "titel": "Morgenandacht",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "08:20",
+      "bis": "09:20",
+      "titel": "Biologie",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "09:30",
+      "bis": "10:20",
+      "titel": "Französisch (Laurent)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "09:30",
+      "bis": "10:20",
+      "titel": "Französisch Fortgeschrittene",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "10:30",
+      "bis": "11:20",
+      "titel": "Mathematik",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "11:30",
+      "bis": "12:20",
+      "titel": "Politik und Gesellschaft",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "13:00",
+      "bis": "14:00",
+      "titel": "Physik (Sullivan)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "13:00",
+      "bis": "14:00",
+      "titel": "Physik",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "13:00",
+      "bis": "16:00",
+      "titel": "Zeit für mich",
+      "wer": "eltern"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "14:10",
+      "bis": "15:20",
+      "titel": "Projektarbeit",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "14:10",
+      "bis": "15:20",
+      "titel": "Mock Trial (Schulgericht)",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "15:20",
+      "bis": "",
+      "titel": "Quartett-Vorspiel, Mrs Gardner, Musiksaal",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "15:30",
+      "bis": "16:00",
+      "titel": "Basketball – Wurftraining (fiel wegen Vorspiel aus)",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "15:30",
+      "bis": "16:00",
+      "titel": "Probesitzung Förderprogramm, Bennett (Einladung)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "16:00",
+      "bis": "",
+      "titel": "Mom holt Kyle und Jack am Haupteingang ab",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-15",
+      "von": "20:00",
+      "bis": "21:15",
+      "titel": "Yoga",
+      "wer": "eltern"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "07:55",
+      "bis": "08:15",
+      "titel": "Morgenandacht",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "08:20",
+      "bis": "09:20",
+      "titel": "Englisch und Literatur (Parker)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "08:20",
+      "bis": "09:20",
+      "titel": "Englisch und Literatur",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "09:30",
+      "bis": "10:20",
+      "titel": "Französisch (Laurent)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "09:30",
+      "bis": "10:20",
+      "titel": "Französisch Fortgeschrittene",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "10:30",
+      "bis": "11:20",
+      "titel": "Chemie / Biologie",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "11:30",
+      "bis": "12:20",
+      "titel": "Mathematik",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "13:00",
+      "bis": "14:00",
+      "titel": "Soziales Gemeinschaftsprojekt",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "14:10",
+      "bis": "15:00",
+      "titel": "Kung-Fu (Henderson)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "14:10",
+      "bis": "15:00",
+      "titel": "Badminton",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "14:10",
+      "bis": "",
+      "titel": "Kung-Fu: PÜNKTLICH (letzte Warnung)",
+      "wer": "kyle",
+      "wichtig": true
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "15:10",
+      "bis": "16:00",
+      "titel": "Lernjournal und Wochenabschluss",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-16",
+      "von": "19:45",
+      "bis": "",
+      "titel": "Jam-Session mit Ethan und Maya, Keller",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-17",
+      "von": "09:00",
+      "bis": "10:20",
+      "titel": "Behavioral Psychology & Criminology",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-17",
+      "von": "09:00",
+      "bis": "10:20",
+      "titel": "Law, Ethics & Society",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-17",
+      "von": "10:35",
+      "bis": "12:00",
+      "titel": "Behavioral Psychology & Criminology",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-17",
+      "von": "10:35",
+      "bis": "12:00",
+      "titel": "Law, Ethics & Society",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-18",
+      "von": "08:00",
+      "bis": "09:30",
+      "titel": "Gottesdienst, danach Gemeindebrunch",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-19",
+      "von": "16:15",
+      "bis": "17:45",
+      "titel": "Basketball – Teamtraining",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-20",
+      "von": "08:20",
+      "bis": "08:55",
+      "titel": "Informatik-Förderprogramm (Bennett), Start",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2018-11-21",
+      "von": "",
+      "bis": "12:00",
+      "titel": "Letzter Schultag vor Thanksgiving",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-21",
+      "von": "16:15",
+      "bis": "17:45",
+      "titel": "Basketball – Teamtraining",
+      "wer": "jack"
+    },
+    {
+      "datum": "2018-11-22",
+      "von": "15:00",
+      "bis": "",
+      "titel": "Thanksgiving-Essen",
+      "wer": "gemeinsam"
+    },
+    {
+      "datum": "2019-01-09",
+      "von": "",
+      "bis": "",
+      "titel": "Geburtstag Kyle und Jack (17) 🎂",
+      "wer": "gemeinsam"
     }
-   ]
-  },
-  "markt": {
-   "plattform": "Driftwood · Markt",
-   "verkaeufer": "HouseEdge",
-   "bewertung": 4.8,
-   "bewertungen": 14,
-   "angebote": [
+  ],
+  "hausaufgaben": [
     {
-     "produkt": "Bonus-Bot (Kasino)",
-     "beschreibung": "Holt Willkommensboni und Freispiele automatisch ab und spielt sie mit möglichst wenig Verlust durch.",
-     "preis_btc": 0.012,
-     "verkauft": 6,
-     "aktiv": true
+      "fach": "Biologie",
+      "aufgabe": "Begriffstest Zellatmung (Lernkarten Kap. 6)",
+      "faellig": "2018-11-15 08:20",
+      "erledigt": true
     },
     {
-     "produkt": "Quoten-Scanner",
-     "beschreibung": "Vergleicht laufend Quoten vieler Wettbüros und zeigt sichere Kombinationen. Abo pro Monat.",
-     "preis_btc": 0.006,
-     "verkauft": 5,
-     "aktiv": true
+      "fach": "Chemie",
+      "aufgabe": "Laborprotokoll pH-Indikatoren (Versuch 07.11.)",
+      "stand": "abgegeben Do 15.11., 21:48",
+      "faellig": "2018-11-16 10:30",
+      "erledigt": true
     },
     {
-     "produkt": "Sandbox Pay-to-win",
-     "beschreibung": "Lässt ausgewählte Handyspiele glauben, gekaufte Gegenstände seien bezahlt.",
-     "preis_btc": 0.004,
-     "verkauft": 4,
-     "aktiv": true
+      "fach": "Englisch",
+      "aufgabe": "Partnerarbeit mit Natalie, Gentrifizierung, 400 Wörter eigener Anteil",
+      "stand": "abgegeben Do 15.11., 21:57",
+      "faellig": "2018-11-16 08:20",
+      "erledigt": true
+    },
+    {
+      "fach": "Förderprogramm",
+      "aufgabe": "Anmeldeformular mit Elternunterschrift",
+      "faellig": "2018-11-16 16:00",
+      "erledigt": true
+    },
+    {
+      "fach": "Mathematik (Okafor)",
+      "aufgabe": "Logarithmen, S. 118, Nr. 1–6",
+      "faellig": "2018-11-19 08:20",
+      "erledigt": false
+    },
+    {
+      "fach": "Geschichte",
+      "aufgabe": "NACHHOLEN: Quellenanalyse Monroe-Doktrin (1 Seite)",
+      "faellig": "2018-11-19 10:30",
+      "erledigt": false
+    },
+    {
+      "fach": "Physik",
+      "aufgabe": "MotorLab-Messreihe 2 auswerten (mit Sophie)",
+      "faellig": "2018-11-20 10:50",
+      "erledigt": false
+    },
+    {
+      "fach": "Lernjournal",
+      "aufgabe": "Wochenreflexion",
+      "stand": "angefangen (halb fertig)",
+      "faellig": "2018-11-16 15:10",
+      "erledigt": false
+    },
+    {
+      "fach": "Samstagsmodul",
+      "aufgabe": "Themenvorschlag Semesterarbeit",
+      "faellig": "2018-11-30 23:59",
+      "erledigt": false
     }
-   ],
-   "regeln": "Keine Multiplayer-Cheats. Keine Sonderanfragen gegen Privatpersonen."
+  ],
+  "lernjournal": [
+    {
+      "datum": "2018-11-12",
+      "fach": "Geschichte",
+      "lehrkraft": "Mr Mitchell",
+      "text": "Kyle störte die Stunde mit einer politischen Grundsatzdiskussion. Quellenanalyse nicht abgegeben. Neue Frist 19.11.",
+      "gelesen": {
+        "mom": true,
+        "dad": true
+      }
+    },
+    {
+      "datum": "2018-11-12",
+      "fach": "Kung-Fu",
+      "lehrkraft": "Mr Henderson",
+      "text": "Technisch stark, hilft Jüngeren. 4 Minuten zu spät.",
+      "gelesen": {
+        "mom": true,
+        "dad": true
+      }
+    },
+    {
+      "datum": "2018-11-13",
+      "fach": "Sport",
+      "lehrkraft": "Mr Henderson",
+      "text": "Heute 5 Minuten zu spät. Dritte Verspätung diesen Monat (7/4/5 Min.). Schriftliche Warnung: Bei der nächsten Verspätung in dieser Woche erfolgt eine Disziplinarmeldung an die Schulleitung und ein Elterngespräch.",
+      "gelesen": {
+        "mom": true,
+        "dad": true
+      }
+    },
+    {
+      "datum": "2018-11-13",
+      "fach": "Physik",
+      "lehrkraft": "Mr Sullivan",
+      "text": "Sehr gute Weiterentwicklung der MotorLab-Auswertung mit Sophie. Präzise, kreativ, ausgezeichnete Zusammenarbeit.",
+      "gelesen": {
+        "mom": true,
+        "dad": false
+      }
+    },
+    {
+      "datum": "2018-11-13",
+      "fach": "Französisch",
+      "lehrkraft": "Madame Laurent",
+      "text": "Verweigerte die Dialogübung mit Ulrich Weber. Respektloser Ton gegenüber der Lehrperson. Arbeitshaltung ungenügend.",
+      "gelesen": {
+        "mom": true,
+        "dad": true
+      }
+    },
+    {
+      "datum": "2018-11-13",
+      "fach": "Klettern",
+      "lehrkraft": "Coach Reyes",
+      "text": "Als Einziger im Team die violette Route (6C+) geschafft. Starke Problemlösung, hat Natalie bei der Routenplanung geholfen.",
+      "gelesen": {
+        "mom": true,
+        "dad": false
+      }
+    },
+    {
+      "datum": "2018-11-14",
+      "uhrzeit": "09:21",
+      "fach": "Mathematik",
+      "lehrkraft": "Mrs Okafor",
+      "text": "Aktive Mitarbeit. Löste Aufgabe 5 (exponentielles Wachstum) an der Tafel korrekt und zügig, auch mit Funktionsansatz. Vorzeichenfehler bei Nr. 7, mit Hilfe korrigiert. Ton beim Melden etwas vorlaut. Nr. 8–11 als Hausaufgabe bis Do 15.11.",
+      "gelesen": {
+        "dad": false,
+        "mom": true
+      }
+    },
+    {
+      "datum": "2018-11-14",
+      "uhrzeit": "10:14",
+      "fach": "Lernbegleitung",
+      "lehrkraft": "Simon",
+      "text": "Kyle hat selbstständig an Französisch gearbeitet: Arbeitsblatt Subjonctif (20 Sätze) fertig, Text «Le transport public» begonnen (ca. 50 Wörter). Hat trotz Müdigkeit konzentriert durchgezogen. Wochenplanung kurz besprochen: Kung-Fu Fr 14:10 pünktlich, Formular Förderprogramm bis Fr, Mitchell bis Mo.",
+      "gelesen": {
+        "dad": false,
+        "mom": true
+      }
+    },
+    {
+      "datum": "2018-11-14",
+      "uhrzeit": "11:15",
+      "fach": "Chemie",
+      "lehrkraft": "Mr Castellano",
+      "text": "Säure-Base-Titration im Labor mit Natalie. Sauber gearbeitet, Schutzbrille musste einmal erinnert werden. Erinnerung: Laborprotokoll pH-Indikatoren (Versuch 07.11.) fällig Fr 16.11.",
+      "gelesen": {
+        "dad": false,
+        "mom": true
+      }
+    },
+    {
+      "datum": "2018-11-14",
+      "uhrzeit": "12:20",
+      "fach": "Englisch",
+      "lehrkraft": "Mrs Parker",
+      "text": "Arbeitszeit für die Partnerarbeit Gentrifizierung. Natalie hat Gliederung und Quellen vorbereitet, Kyles Anteil ist noch weitgehend offen. Gute Gegenargumente in der Diskussion, beim Schreiben wenig Fokus. Abgabe Fr 16.11., 08:20.",
+      "gelesen": {
+        "dad": false,
+        "mom": false
+      }
+    },
+    {
+      "datum": "2018-11-14",
+      "uhrzeit": "13:50",
+      "fach": "Geschichte",
+      "lehrkraft": "Mr Mitchell",
+      "text": "30 Sekunden zu spät. Bildanalyse «American Progress» (Gast) mit Tyler. Kyle vertrat eine kritische Lesart, diesmal sachlich und höflich vorgetragen. Die Stellungnahme verfehlte die Aufgabenstellung teilweise. Erinnerung: Quellenanalyse Monroe-Doktrin bis Mo 19.11.",
+      "gelesen": {
+        "dad": false,
+        "mom": false
+      }
+    },
+    {
+      "datum": "2018-11-14",
+      "uhrzeit": "15:00",
+      "fach": "Physik",
+      "lehrkraft": "Mr Sullivan",
+      "text": "Hervorragende Laborstunde. Kyle und Sophie haben am neuen Motor die Messreihe 2 vollständig aufgenommen. Als der Drehzahlmesser ausfiel, hat Kyle die Drehzahl über die Zeitlupenkamera des Handys und eine Markierung auf der Welle bestimmt und die Werte gegen die Stromaufnahme geprüft. Ungewöhnlicher, aber sauber begründeter Ansatz, der über die Aufgabe hinausgeht. Vorbildliche Zusammenarbeit, klare Aufgabenteilung. Weiter so.",
+      "gelesen": {
+        "dad": false,
+        "mom": true
+      }
+    },
+    {
+      "datum": "2018-11-14",
+      "uhrzeit": "15:58",
+      "fach": "Französisch",
+      "lehrkraft": "Mme Laurent",
+      "text": "Kyle hat heute im Unterricht erklärt, er werde nicht mehr nach Hause kommen, wenn sein Vater ihn noch einmal vor der Familie blossstellt. Ich bitte die Eltern, das ernst zu nehmen. Er meint es so.",
+      "gelesen": {
+        "dad": true,
+        "mom": true
+      }
+    },
+    {
+      "datum": "2018-11-14",
+      "uhrzeit": "16:00",
+      "fach": "Informatik",
+      "lehrkraft": "Mr Bennett",
+      "text": "Ausgezeichnete Projektzeit. Kyle hat seine spontane Bildauswertung aus dem Physiklabor in ein sauberes, wiederverwendbares Modul umgebaut, mit Tests und einer Fehlergrenze für hohe Drehzahlen. Klares Ziel, klares Ergebnis, gute Dokumentation. Hat David bei einem Fehler geholfen, ohne ihm die Lösung abzunehmen. Genau die Arbeitsweise, die ich mir im Förderprogramm wünsche.",
+      "gelesen": {
+        "dad": false,
+        "mom": true
+      }
+    }
+  ],
+  "konto": {
+    "karte": "Junior Family Card ••• 4417",
+    "stand": 49.27,
+    "buchungen": [
+      {
+        "datum": "2018-11-01",
+        "uhrzeit": "07:00",
+        "ort": "Taschengeld November (Eltern)",
+        "betrag": 50.0
+      },
+      {
+        "datum": "2018-11-01",
+        "uhrzeit": "07:01",
+        "ort": "Bus-Monatskarte Schüler, November",
+        "betrag": -19.99
+      },
+      {
+        "datum": "2018-11-01",
+        "uhrzeit": "12:31",
+        "ort": "Mensa Akademie",
+        "betrag": -6.9
+      },
+      {
+        "datum": "2018-11-02",
+        "uhrzeit": "12:28",
+        "ort": "Mensa Akademie",
+        "betrag": -5.8
+      },
+      {
+        "datum": "2018-11-05",
+        "uhrzeit": "12:35",
+        "ort": "Mensa Akademie",
+        "betrag": -7.5
+      },
+      {
+        "datum": "2018-11-06",
+        "uhrzeit": "12:30",
+        "ort": "Mensa Akademie",
+        "betrag": -5.8
+      },
+      {
+        "datum": "2018-11-07",
+        "uhrzeit": "12:33",
+        "ort": "Mensa Akademie",
+        "betrag": -6.9
+      },
+      {
+        "datum": "2018-11-07",
+        "uhrzeit": "19:40",
+        "ort": "Belohnung Mathetest A- (Mom)",
+        "betrag": 15.0
+      },
+      {
+        "datum": "2018-11-08",
+        "uhrzeit": "12:40",
+        "ort": "Mensa Akademie",
+        "betrag": -7.5
+      },
+      {
+        "datum": "2018-11-09",
+        "uhrzeit": "12:29",
+        "ort": "Mensa Akademie",
+        "betrag": -5.8
+      },
+      {
+        "datum": "2018-11-10",
+        "uhrzeit": "16:05",
+        "ort": "Steam Guthaben, online",
+        "betrag": -10.0
+      },
+      {
+        "datum": "2018-11-12",
+        "uhrzeit": "12:34",
+        "ort": "Mensa Akademie",
+        "betrag": -6.9
+      },
+      {
+        "datum": "2018-11-13",
+        "uhrzeit": "12:31",
+        "ort": "Mensa Akademie",
+        "betrag": -7.5
+      },
+      {
+        "datum": "2018-11-14",
+        "uhrzeit": "07:51",
+        "ort": "Cafeteria Akademie (Blaubeermuffin)",
+        "betrag": -2.4
+      },
+      {
+        "datum": "2018-11-14",
+        "uhrzeit": "12:29",
+        "ort": "Mensa Akademie",
+        "betrag": -6.9
+      },
+      {
+        "datum": "2018-11-14",
+        "uhrzeit": "12:59",
+        "ort": "Mensa Akademie (Karottenmuffin)",
+        "betrag": -2.6
+      }
+    ]
   },
-  "ich_bild": "gross/robin.webp"
- },
- "stundenplan": {
-  "Montag": [
-   [
-    "07:55",
-    "08:15",
-    "Morgenandacht"
-   ],
-   [
-    "08:20",
-    "09:20",
-    "Mathematik"
-   ],
-   [
-    "09:30",
-    "10:20",
-    "Französisch Kultur und Literatur, Gesamtklasse (Laurent, mit Jack)"
-   ],
-   [
-    "10:30",
-    "11:20",
-    "Geschichte (Mitchell)"
-   ],
-   [
-    "11:30",
-    "12:20",
-    "Informatik"
-   ],
-   [
-    "12:20",
-    "13:00",
-    "Mittagspause"
-   ],
-   [
-    "13:00",
-    "14:00",
-    "Englisch (Parker)"
-   ],
-   [
-    "14:10",
-    "15:00",
-    "Religion und Ethik"
-   ],
-   [
-    "15:10",
-    "16:00",
-    "Kung-Fu (Henderson)"
-   ]
+  "anrufe": [
+    {
+      "mit": "mom",
+      "datum": "2018-11-12",
+      "uhrzeit": "16:35",
+      "richtung": "ein",
+      "verpasst": false,
+      "dauer": "1:48"
+    },
+    {
+      "mit": "dad",
+      "datum": "2018-11-11",
+      "uhrzeit": "20:10",
+      "richtung": "ein",
+      "verpasst": true,
+      "gesehen": true
+    },
+    {
+      "mit": "morgan",
+      "datum": "2018-11-03",
+      "uhrzeit": "11:10",
+      "richtung": "aus",
+      "verpasst": false,
+      "dauer": "4:02"
+    },
+    {
+      "mit": "sean",
+      "datum": "2018-10-24",
+      "uhrzeit": "23:24",
+      "richtung": "aus",
+      "verpasst": false,
+      "dauer": "21:37"
+    },
+    {
+      "mit": "dad",
+      "datum": "2018-11-13",
+      "uhrzeit": "22:38",
+      "richtung": "ein",
+      "verpasst": false,
+      "dauer": "2:00"
+    },
+    {
+      "mit": "dad",
+      "datum": "2018-11-13",
+      "uhrzeit": "22:41",
+      "richtung": "ein",
+      "verpasst": true
+    },
+    {
+      "mit": "dad",
+      "datum": "2018-11-14",
+      "uhrzeit": "16:00",
+      "richtung": "ein",
+      "verpasst": false,
+      "dauer": "2:41"
+    }
   ],
-  "Dienstag": [
-   [
-    "07:55",
-    "08:15",
-    "Morgenandacht"
-   ],
-   [
-    "08:20",
-    "08:55",
-    "Förderprogramm (Bennett) / bis Aufnahme Lernzeit"
-   ],
-   [
-    "09:00",
-    "09:50",
-    "Englisch (Parker)"
-   ],
-   [
-    "10:00",
-    "10:40",
-    "Basketball (Henderson)"
-   ],
-   [
-    "10:50",
-    "11:30",
-    "Physik (Sullivan)"
-   ],
-   [
-    "11:40",
-    "12:20",
-    "Französisch Grundgruppe (Laurent)"
-   ],
-   [
-    "12:20",
-    "13:00",
-    "Mittagspause"
-   ],
-   [
-    "13:00",
-    "16:00",
-    "Bouldern, Team Anti-Gravity (Coach Reyes)"
-   ]
+  "benachrichtigungen": [
+    {
+      "app": "Lernjournal",
+      "uhrzeit": "16:00",
+      "text": "Neuer Eintrag: Informatik-Förderprogramm, Mr Bennett"
+    },
+    {
+      "app": "Kalender",
+      "uhrzeit": "18:30",
+      "text": "Heute 19:00: Abendessen"
+    }
   ],
-  "Mittwoch": [
-   [
-    "07:55",
-    "08:15",
-    "Morgenandacht"
-   ],
-   [
-    "08:20",
-    "09:20",
-    "Mathematik"
-   ],
-   [
-    "09:30",
-    "10:15",
-    "Lernbegleitung / freie Lernzeit (Simon)"
-   ],
-   [
-    "10:15",
-    "11:15",
-    "Chemie"
-   ],
-   [
-    "11:25",
-    "12:20",
-    "Englisch (Parker)"
-   ],
-   [
-    "12:20",
-    "13:00",
-    "Mittagspause"
-   ],
-   [
-    "13:00",
-    "13:50",
-    "Geschichte Projektarbeit (Mitchell)"
-   ],
-   [
-    "14:00",
-    "15:00",
-    "Physik Labor, MotorLab mit Sophie (Sullivan)"
-   ],
-   [
-    "15:10",
-    "16:00",
-    "Informatik Projektzeit"
-   ]
-  ],
-  "Donnerstag": [
-   [
-    "07:55",
-    "08:15",
-    "Morgenandacht"
-   ],
-   [
-    "08:20",
-    "09:20",
-    "Biologie"
-   ],
-   [
-    "09:30",
-    "10:20",
-    "Französisch Grundgruppe (Laurent)"
-   ],
-   [
-    "10:30",
-    "11:20",
-    "Mathematik"
-   ],
-   [
-    "11:30",
-    "12:20",
-    "Politik und Gesellschaft"
-   ],
-   [
-    "12:20",
-    "13:00",
-    "Mittagspause"
-   ],
-   [
-    "13:00",
-    "14:00",
-    "Physik (Sullivan)"
-   ],
-   [
-    "14:10",
-    "15:20",
-    "Individuelle Projektarbeit"
-   ],
-   [
-    "15:30",
-    "16:00",
-    "Förderprogramm (Bennett) / Probesitzung 15.11."
-   ]
-  ],
-  "Freitag": [
-   [
-    "07:55",
-    "08:15",
-    "Morgenandacht"
-   ],
-   [
-    "08:20",
-    "09:20",
-    "Englisch und Literatur (Parker)"
-   ],
-   [
-    "09:30",
-    "10:20",
-    "Französisch Grundgruppe (Laurent)"
-   ],
-   [
-    "10:30",
-    "11:20",
-    "Chemie / Biologie"
-   ],
-   [
-    "11:30",
-    "12:20",
-    "Mathematik"
-   ],
-   [
-    "12:20",
-    "13:00",
-    "Mittagspause"
-   ],
-   [
-    "13:00",
-    "14:00",
-    "Soziales Gemeinschaftsprojekt"
-   ],
-   [
-    "14:10",
-    "15:00",
-    "Kung-Fu (Henderson)"
-   ],
-   [
-    "15:10",
-    "16:00",
-    "Lernjournal und Wochenabschluss"
-   ]
-  ],
-  "Samstag": [
-   [
-    "09:00",
-    "10:20",
-    "Behavioral Psychology & Criminology: Theorie (mit Natalie und Tyler)"
-   ],
-   [
-    "10:35",
-    "12:00",
-    "Behavioral Psychology & Criminology: Fallbesprechung"
-   ]
-  ]
- },
- "projekte": [
-  {
-   "name": "MotorLab",
-   "fach": "Physik · Mr Sullivan",
-   "mit": "Sophie",
-   "stand": "Messreihe 2 am 14.11. am neuen Motor vollständig aufgenommen (Drehzahl per Zeitlupenvideo). Auswertung offen.",
-   "naechstes": "Auswertung Messreihe 2 bis Di 20.11., 10:50"
+  "dc": {
+    "kontakte": [
+      {
+        "id": "harley",
+        "name": "Harley",
+        "bild": "harley.png",
+        "gross": "gross/harley.webp"
+      },
+      {
+        "id": "joker",
+        "name": "Joker",
+        "bild": "joker.png",
+        "gross": "gross/joker.webp"
+      },
+      {
+        "id": "naomi",
+        "name": "Naomi",
+        "bild": "naomi.png",
+        "gross": "gross/naomi.webp"
+      },
+      {
+        "id": "tom",
+        "name": "Tom",
+        "bild": "tom.png",
+        "gross": "gross/tom.webp"
+      },
+      {
+        "id": "zeile17",
+        "name": "Zeile17",
+        "bild": ""
+      },
+      {
+        "id": "m0rrigan",
+        "name": "m0rrigan",
+        "bild": ""
+      },
+      {
+        "id": "gang",
+        "name": "Gotham After Dark",
+        "bild": ""
+      },
+      {
+        "id": "markt",
+        "name": "Markt-Nachrichten",
+        "bild": ""
+      }
+    ],
+    "chats": [
+      {
+        "mit": "harley",
+        "nachrichten": [
+          {
+            "von": "harley",
+            "datum": "2018-11-03",
+            "uhrzeit": "23:58",
+            "text": "Unser kleiner Vogel ist heute über das Dach vom Wasserturm, als hätte er Flügel. Joker ist immer noch beleidigt. 🃏💔",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-04",
+            "uhrzeit": "00:03",
+            "text": "Er war zwei Sekunden langsamer.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-04",
+            "uhrzeit": "00:03",
+            "text": "Sag ihm das nicht. Er zählt Sekunden wie andere Leute Geld.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-10",
+            "uhrzeit": "18:40",
+            "text": "Diese Woche wird's ruhig bei uns. Geschäftliches. Langweilig, wichtig, du weisst schon. Ich meld mich, Vögelchen. 💋",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-10",
+            "uhrzeit": "18:45",
+            "text": "Ok.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:31",
+            "text": "Na sieh mal einer an, wer da nicht schlafen kann. Mein Mister J hat mir geflüstert, unser kleiner gefallener Vogel langweilt sich zu Tode. Das geht ja gar nicht.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:32",
+            "text": "Freitag. Abends. Du, wir, ein Ort, an dem seit Jahren niemand mehr das Licht angemacht hat. Halb zehn, ungefähr. Wo genau, kriegst du Freitagnachmittag. Vorher nicht, also frag gar nicht erst, Süsser.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:34",
+            "text": "Und « was immer ihr geplant habt », hm? Ich hab's gehört. Ich nehm dich beim Wort, Robin. Zieh Schuhe an, mit denen du klettern kannst, und bring den Mut mit, den du Mister J am Wasserturm geklaut hast. Und jetzt ab ins Bett, bevor der Herr Anwalt dich erwischt.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:35",
+            "text": "Das klingt super, endlich mal wieder was für meinen Dopaminhaushalt. Ich verlass mich auf euch.\nGute Nacht!",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:36",
+            "text": "Dopamin bekommst du, Vögelchen. Eimerweise. Schlaf schön. 💋",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-14",
+            "uhrzeit": "18:47",
+            "text": "Lebenszeichen, kleiner gefallener Vogel. Noch zwei Nächte. Ich hoffe, du machst Liegestütze und keine Hausaufgaben.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-14",
+            "uhrzeit": "18:48",
+            "text": "Und nein, ich sag dir nicht, wo. Frag gar nicht erst. J. schläft hier im Stehen ein und lässt grüssen. Glaub ich. Er hat gegrunzt.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-14",
+            "uhrzeit": "20:29",
+            "text": "Ich bin sowas von ready, Leute.",
+            "gelesen": true,
+            "original": "Ich bin sowas von ready, leute."
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-14",
+            "uhrzeit": "20:31",
+            "text": "Das will ich hören. Heb dir was davon für Freitag auf, Vogel. 🔥",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-15",
+            "uhrzeit": "11:58",
+            "text": "Geschäftsbericht: Mister J ist beim Warten im Auto eingeschlafen. Ich hab ihm mit Kajal einen Schnurrbart gemalt. Er hat damit gerade einem sehr ernsten Mann die Hand geschüttelt. 💀",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-15",
+            "uhrzeit": "11:59",
+            "text": "Sag ihm nichts. Er hat's noch nicht gemerkt.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-15",
+            "uhrzeit": "19:22",
+            "text": "Er hat's gefunden 🥲 Er redet nicht mehr mit mir. Er sitzt im Auto und schrubbt mit Spucke.\nVogel? Lebst du? Du warst den ganzen Tag still.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-15",
+            "uhrzeit": "19:23",
+            "text": "Morgen nicht zu viel essen. Du wirst leicht sein wollen. 🎈",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:08",
+            "text": "Wo fliegen wir hin?",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:11",
+            "text": "Ahhh, er lebt! 🐦\nWohin? Hoch. Mehr kriegst du heute nicht.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:12",
+            "text": "Morgen Nachmittag sag ich's dir. Bis dahin: Schuhe mit Grip, nichts Weites, nichts, was flattert.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:19",
+            "text": "Er hat gerade gefragt, ob er noch Reste am Kinn hat. Hat er. Ich sag's ihm nicht. 🤫",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-15",
+            "uhrzeit": "21:02",
+            "text": "Schlaf gut, Vogel. Morgen brauch ich dich wach. 🖤",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "joker",
+        "nachrichten": [
+          {
+            "von": "joker",
+            "datum": "2018-11-04",
+            "uhrzeit": "00:20",
+            "text": "2 Sekunden. Ich hatte die schlechtere Linie.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-04",
+            "uhrzeit": "00:21",
+            "text": "Du hattest die Linie, die du gewählt hast.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-04",
+            "uhrzeit": "00:21",
+            "text": "Haha. Frech. Gefällt mir. Nächstes Mal such ich dir die Linie aus, Kleiner.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-04",
+            "uhrzeit": "00:23",
+            "text": "Und danke, dass du Naomi heimgebracht hast. Harley sagt danke. Ich sag auch danke. Sag's keinem.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-13",
+            "uhrzeit": "22:56",
+            "text": "Hast du heute oder morgen noch was vor? Ich könnte etwas Action gebrauchen.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-13",
+            "uhrzeit": "22:58",
+            "text": "Robin. Kurz vor elf an einem Dienstag, und du willst Action. Ich bin stolz auf dich, Kleiner. Weiss der Herr Anwalt, dass sein Sohn nachts so redet?",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-13",
+            "uhrzeit": "22:59",
+            "text": "Heute und morgen geht bei uns nicht. Geschäftliches, Harley hat's dir ja geschrieben. Langweiliger Kram, viel Rumsitzen, Leute, die ich nicht leiden kann.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:01",
+            "text": "Aber halt dir den Freitag frei. Mehr sag ich nicht, sonst reisst mir die Chefin den Kopf ab.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:01",
+            "text": "Und trainier inzwischen. Zwei Sekunden am Wasserturm, das war kein Vorsprung, das war Glück. Ich will meine Revanche.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:02",
+            "text": "Freitag klingt perfekt, bin dabei, was immer ihr geplant habt. Der Alte weiss 'nen Scheiss, und das ist auch gut so.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:04",
+            "text": "« Was immer ihr geplant habt. » Robin, sowas sagt man nicht zu Leuten wie uns, das schreiben wir uns auf. Gefällt mir trotzdem. Der Alte soll ruhig weiter Akten lesen. Gute Nacht, gefallener Vogel. Freitag gehört dir.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-15",
+            "uhrzeit": "19:14",
+            "text": "ICH HAB'S GERADE IM RÜCKSPIEGEL GESEHEN.\nVier Stunden. Vier Stunden lauf ich so rum.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-15",
+            "uhrzeit": "19:15",
+            "text": "Der Typ hat mir die Hand geschüttelt und mir dabei die ganze Zeit in die Augen geschaut. Jetzt weiss ich, warum.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-15",
+            "uhrzeit": "19:15",
+            "text": "Sie hat's dir erzählt, oder. Sag's einfach.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:08",
+            "text": "Wovon redest du, Bro?",
+            "gelesen": true,
+            "original": "Wovon redest du bro?"
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:14",
+            "text": "«Wovon redest du, Bro» 🙄\nDu hast «Bro» geschrieben. Du schreibst nie «Bro». Du lügst schlecht, Vogel.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:15",
+            "text": "Ich seh, wie du gerade grinst. Ich seh's von hier.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:31",
+            "text": "Morgen gehört das Dach mir. Nur damit du's weisst. Revanche für den Turm.",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "gang",
+        "titel": "Gotham After Dark",
+        "gruppe": true,
+        "nachrichten": [
+          {
+            "von": "harley",
+            "datum": "2018-11-03",
+            "uhrzeit": "20:15",
+            "text": "Wasserturm, 22 Uhr. Wer nicht kommt, ist ein Stadtrat.",
+            "gelesen": true
+          },
+          {
+            "von": "tom",
+            "datum": "2018-11-03",
+            "uhrzeit": "20:20",
+            "text": "bin da",
+            "gelesen": true
+          },
+          {
+            "von": "naomi",
+            "datum": "2018-11-03",
+            "uhrzeit": "20:31",
+            "text": "Ich komm, aber ich klettere nicht auf den Turm. Ich halte die Lampe.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-03",
+            "uhrzeit": "20:32",
+            "text": "Robin hält auch immer die Lampe. Robin ist unser nüchterner Leuchtturm. 🔦",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-03",
+            "uhrzeit": "20:35",
+            "text": "Robin klettert schneller als du.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-03",
+            "uhrzeit": "20:35",
+            "text": "WIR WERDEN SEHEN",
+            "gelesen": true
+          },
+          {
+            "von": "naomi",
+            "datum": "2018-11-04",
+            "uhrzeit": "01:12",
+            "text": "Bin zu Hause. Danke R.",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "zeile17",
+        "nachrichten": [
+          {
+            "von": "ich",
+            "datum": "2018-11-08",
+            "uhrzeit": "22:10",
+            "text": "Frage: gelöschte Fotos aus einem Gruppenchat-Backup wiederherstellen. Nicht meins. Jemand will nur seine eigenen Bilder zurück.",
+            "gelesen": true
+          },
+          {
+            "von": "zeile17",
+            "datum": "2018-11-08",
+            "uhrzeit": "22:31",
+            "text": "Wofür brauchst du das?",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-08",
+            "uhrzeit": "22:33",
+            "text": "Hab ich gesagt.",
+            "gelesen": true
+          },
+          {
+            "von": "zeile17",
+            "datum": "2018-11-08",
+            "uhrzeit": "22:40",
+            "text": "Du hast gesagt, was. Nicht wofür. Egal. Kommt drauf an, wo das Backup liegt. Lokal: gute Chancen. Cloud: vergiss es ohne Zugang. Schick mir nichts, was mit Namen zu tun hat.",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "m0rrigan",
+        "nachrichten": [
+          {
+            "von": "m0rrigan",
+            "datum": "2018-10-22",
+            "uhrzeit": "02:14",
+            "text": "Du bist drin. relay//null. Zwei Wochen nichts posten, nur lesen. Den Leuten hier fällt einiges auf.",
+            "gelesen": true,
+            "original": "you're in. relay//null. don't post for two weeks, just read. people here notice things."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-10-22",
+            "uhrzeit": "02:20",
+            "text": "Danke.",
+            "gelesen": true,
+            "original": "thanks"
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-10-22",
+            "uhrzeit": "02:21",
+            "text": "Kein Gefallen. Du hast das Rätsel gelöst. Aber ich schau mir an, was du fragst.",
+            "gelesen": true,
+            "original": "not a favor. you solved the puzzle. but i'll be watching what you ask."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-13",
+            "uhrzeit": "23:26",
+            "text": "Wegen dem Thread zu den Schülerdaten: Standen in den Inseraten Schulnamen? Konkret private K-12-Schulen in Virginia. Ich kauf nicht, ich verkauf nicht. Ich will nur wissen, ob meine eigenen Sachen da draussen sind.",
+            "gelesen": true,
+            "original": "re: student data thread. did any of those listings name schools? VA private K-12 specifically. not buying, not selling. just want to know if my own stuff is out there."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-14",
+            "uhrzeit": "14:52",
+            "text": "Keine Schulnamen. Stehen nie drin. Die Inserate nennen Region, Schulart und Klassenstufen. So was wie «VA/MD, privat, K-12, ca. 40 Familien». Wer die zusammenstellt, weiss, dass ein Name den Preis drückt und Ärger bringt.\n\nDie Sache mit der «einen Schule, bestimmten Familien», die nullbyte erwähnt hat: zweimal gehört, kann für keins von beiden geradestehen. Kann Rauschen sein.\n\nJetzt ich. «Meine eigenen Sachen» von jemandem, der private K-12 sagt. Also bist du Schüler. Oder jemand, der einem nahesteht. Welche Schule, und warum glaubst du, dass es deine ist? Musst du nicht beantworten. Aber wenn ich mich umschauen soll, brauch ich mehr als einen Bundesstaat.",
+            "gelesen": true,
+            "original": "no school names. never are. listings say region + type + grades. \"VA/MD, private, K-12, ~40 families\" kind of thing. whoever builds those knows a name drops the price and raises the heat.\n\nthe \"one school, specific families\" thing nullbyte mentioned — heard it twice, can't vouch for either. could be noise.\n\nnow my turn. \"my own stuff\" from a kid who says K-12 private. so you're a student. or someone close to one. which school, and why do you think it's yours? you don't have to answer. but if you want me to look, i need more than a state."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-14",
+            "uhrzeit": "14:53",
+            "text": "Und r0b1n: Wenn es um eine einzelne Person geht, sag das. Dann frag ich nach anderen Dingen herum.",
+            "gelesen": true,
+            "original": "and r0b1n — if this is about one person, say so. that changes what i'd ask around for."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-14",
+            "uhrzeit": "16:07",
+            "text": "Kann dir keine Details geben. Das ist zu meinem Schutz und zum Schutz anderer. Aber eins kann ich sicher bestätigen: Lernjournale werden gehackt und missbraucht. Heute hab ich einen gefälschten Eintrag gesehen.",
+            "gelesen": true,
+            "original": "can't give you details. that's to protect me and other people. but i can confirm one thing for sure: journals are being hacked and abused. saw a fake entry today."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-14",
+            "uhrzeit": "19:51",
+            "text": "Gefälschter Eintrag. Okay. Dann ist das kein Leck mehr. Da liest nicht nur jemand mit, da schreibt jemand.",
+            "gelesen": true,
+            "original": "fake entry. ok. then its not a leak anymore. someone isnt just reading, theyre writing."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-14",
+            "uhrzeit": "19:52",
+            "text": "Falls du mit deinem eigenen Login darin herumgestochert hast: Lass es. Wer Einträge schreiben kann, kann auch die Zugriffsprotokolle lesen.",
+            "gelesen": true,
+            "original": "if youve been poking at it from your own login, stop. whoever can write entries can read the access logs too."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-14",
+            "uhrzeit": "19:53",
+            "text": "Ich könnte den Typen fragen, der das mit der Anfrage zu «einer Schule» gepostet hat. Der schuldet mir was. Aber das verbrenne ich nicht für ein Gespenst. Gib mir was. Nicht deine Schule. Worauf läuft das Journal?\nUnd auf wessen Konto hast du es gesehen? Auf deinem?\nWenn sich rausstellt, dass du hier nur hinter dir aufräumst, bin ich raus.\nDer Thread wird am Freitag archiviert. Sichere, was du brauchst.",
+            "gelesen": true,
+            "original": "i could ask the guy who posted about the \"one school\" request. he owes me. but im not burning that for a ghost. give me something. not your school. what does the journal run on.\nand whose account did you see it on. yours?\nif this turns out to be you cleaning up after yourself, im out.\nthread gets archived friday. save what you need."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-14",
+            "uhrzeit": "20:36",
+            "text": "Kein Gespenst. Ich kann dir einen Screenshot vom gefälschten Eintrag schicken, geschwärzt: keine Namen, keine Schule, nur Format, Zeitstempel und Signatur. Daran siehst du, dass er aus dem System kommt und nicht von mir. Aber zuerst du: Was weiss dein Kontakt über die Anfrage zu der einen Schule? Wer hat gefragt, wann, und was genau?",
+            "gelesen": true,
+            "original": "not a ghost. i can send you a screenshot of the fake entry, redacted: no names, no school, just format, timestamp and signature. youll see it came out of the system, not from me. but you first: what does your contact know about the one-school request? who asked, when, and for what exactly?"
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-14",
+            "uhrzeit": "20:41",
+            "text": "Nein. Du willst zuerst, ich will zuerst. So wird das nichts. Du bist der, der was gesehen hat. Also zeig.",
+            "gelesen": true,
+            "original": "no. you want first, i want first. thats not how this works. youre the one who saw something. so show."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-14",
+            "uhrzeit": "20:42",
+            "text": "Wenn du schwärzt, dann richtig. Adressleiste weg, Uhr oben weg, Metadaten raus. Nicht einfach schwarze Balken drauflegen und hoffen.",
+            "gelesen": true,
+            "original": "if you redact, do it properly. address bar gone, clock gone, strip the metadata. dont just slap black boxes on it and hope."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-14",
+            "uhrzeit": "20:43",
+            "text": "Was ich weiss, sag ich dir gratis, ist eh nicht viel: zweimal gehört. Kein Angebot, eine Anfrage. Eine Schule, eine Familie. Nicht geprüft. Wer, wann, was genau: weiss ich nicht. Deshalb frag ich ja ihn.\nPasst der Screenshot, frag ich. Er ist nicht immer da. Frühestens morgen Abend.",
+            "gelesen": true,
+            "original": "what i know you get for free, its not much: heard it twice. not a listing, a request. one school, one family. unverified. who, when, what exactly: dont know. thats why id ask him. if the screenshot checks out, i ask. hes not always around. tomorrow night at the earliest."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "19:51",
+            "text": "kein screenshot, also hab ich niemanden gefragt.\nder thread geht morgen ins archiv. wenn du davon was behalten willst, dann heute.\nich frag nicht nochmal.",
+            "gelesen": true,
+            "original": "no screenshot, so i didn't ask anyone.\nthread gets archived tomorrow. if you want to keep anything from it, do it today.\nnot asking again."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:10",
+            "text": "📷 Bild: Screenshot Lernjournal-Eintrag (Mi 14.11., 15:58, Französisch), Schule, Name, Uhr, Signatur und Adressleiste geschwärzt, ohne Metadaten",
+            "gelesen": true
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:27",
+            "text": "Okay. Sauber geschwärzt. Besser als die meisten.",
+            "gelesen": true,
+            "original": "ok. clean redaction. better than most."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:28",
+            "text": "Aber du hast Signatur gesagt, und ich krieg einen schwarzen Balken. Und nichts hier zeigt, dass es gefälscht ist. Da schreibt eine Lehrkraft an Eltern. Kann genauso gut echt sein. Was daran ist falsch: die Worte, die Zeit oder wer unterschrieben hat?",
+            "gelesen": true,
+            "original": "but you said signature and i get a black bar. and nothing in this shows its fake. its a teacher writing to parents. could be real. whats fake in it. the words, the time, or who signed it?"
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:29",
+            "text": "Mittwoch 15:58. Du hast mir Mittwoch um 16:07 geschrieben. Neun Minuten. Niemand stolpert in neun Minuten über den Journaleintrag von irgendwem. Das wurde jemandem aufs Handy geschickt. Also bist das du oder jemand von deinen Leuten. Ich frag nicht, wer.",
+            "gelesen": true,
+            "original": "15:58 wednesday. you wrote me 16:07 wednesday. nine minutes. nobody stumbles on someone elses journal entry in nine minutes. that got pushed to someone. so this is you or yours. not asking which."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:31",
+            "text": "Ich glaub, ich weiss, worauf das läuft. Sag ich hier nicht. Das Gerücht war: eine Schule, eine Familie. Hier geht's um eine Familie. Nur deshalb mach ich das: Ich frag ihn heute Nacht, wenn er online ist. Eine Frage, wer hat angefragt und wann. Mehr geb ich dafür nicht aus. Ist er nicht da, Freitag. Sicher den Thread, bevor er weg ist.",
+            "gelesen": true,
+            "original": "i think i know what this runs on. not saying it here. the rumor was one school, one family. this is about one family. thats the only reason im doing this: ill ask him tonight if hes on. one question, who asked and when. thats all im spending. if hes not around, friday. save the thread before its gone."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:32",
+            "text": "Und falls das mit dem Nicht-mehr-nach-Hause-Kommen nicht der gefälschte Teil ist: Das ist kein Problem für ein Forum.",
+            "gelesen": true,
+            "original": "and if the not going home part isnt the fake part, thats not a forum problem."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:36",
+            "text": "Alle drei sind falsch. Die Lehrerin, deren Name drunter steht, hat das nicht geschrieben, sie streitet es selbst ab. Der Schüler hatte an dem Tag das Fach gar nicht auf dem Stundenplan. Und den Satz hat nie jemand gesagt, nirgends.",
+            "gelesen": true,
+            "original": "All three. The teacher whose name is on it didn't write it, she denies it herself. The student didn't even have that subject that day. And nobody ever said that sentence, anywhere."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:37",
+            "text": "Die Signatur ist anders abgekürzt, als sie es sonst macht. Schwarz ist sie, weil man am Kürzel den Namen erkennt.",
+            "gelesen": true,
+            "original": "The signature is abbreviated differently from how she always does it. It's black because the initials give away the name."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:38",
+            "text": "Die Schule prüft die Logs, braucht dafür aber die Firma hinter der Plattform. Dauert Tage. Ich hab keine Lust zu warten.",
+            "gelesen": true,
+            "original": "The school is checking the logs but needs the company behind the platform for that. Takes days. I'm not keen on waiting."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:39",
+            "text": "Es geht um meine Familie. Das mit dem Nicht-nach-Hause-Kommen ist erfunden. Keine Sorge.",
+            "gelesen": true,
+            "original": "It's about my family. The not-coming-home part is made up. Don't worry."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:40",
+            "text": "Deine eine Frage reicht: wer und wann. Wenn's geht: ob jemand eine bestimmte Familie genannt hat oder nur die Schule. Den Thread hab ich gesichert.",
+            "gelesen": true,
+            "original": "Your one question is enough: who and when. If you can: whether someone named a specific family or just the school. Saved the thread."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:44",
+            "text": "Okay. Keine Lektion an dem Tag, das ist was, das man prüfen kann. Damit bist du kein Gespenst mehr.",
+            "gelesen": true,
+            "original": "ok. no class that day is something you can check. that makes you not a ghost."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:45",
+            "text": "Wer auch immer das war, kennt das Kürzel nicht, aber Name, Fach und den Familienkram. Also kein Zufallstreffer aus einem Datensatz. Jemand wollte, dass genau dieser Satz bei genau diesen Eltern landet.",
+            "gelesen": true,
+            "original": "whoever did it didnt know the initials but knew the name, the subject and the family stuff. so not a random hit from a dump. someone wanted that exact sentence in front of those exact parents."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:46",
+            "text": "Zweitens: Du hast mir gerade gesagt, dass es deine Familie ist. Mach das nicht so leicht. Nicht bei mir, bei niemandem hier.",
+            "gelesen": true,
+            "original": "two: you just told me its your family. dont give that away so easy. not to me, not to anyone here."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:46",
+            "text": "Zwei Sachen. Erstens: Fass die Plattform nicht an, solange die Firma Logs zieht. Du landest sonst genau in den Logs, die sie gerade lesen, und dann bist du die Geschichte.",
+            "gelesen": true,
+            "original": "two things. one: dont touch the platform while the vendor pulls logs. youd end up in exactly the logs theyre reading and then youre the story."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:48",
+            "text": "Benannt oder nur die Schule, das ist dieselbe Frage. Zählt als eine. Hab ihm geschrieben. Noch keine Antwort. Ich melde mich, wenn ich was hab. Kann heute Nacht sein, kann Freitag sein. Nicht nachhaken.",
+            "gelesen": true,
+            "original": "named or just the school is the same question. counts as one. messaged him. no answer yet. ill tell you when i have something. could be tonight, could be friday. dont ping me about it."
+          },
+          {
+            "von": "m0rrigan",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:49",
+            "text": "Gut, dass du den Thread hast.",
+            "gelesen": true,
+            "original": "good that you saved the thread."
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:52",
+            "text": "Verstanden. Ich fass nichts an. Danke.",
+            "gelesen": true,
+            "original": "Got it. Won't touch it. Thanks."
+          }
+        ]
+      },
+      {
+        "mit": "markt",
+        "nachrichten": [
+          {
+            "von": "slotgoblin",
+            "datum": "2018-11-14",
+            "uhrzeit": "17:31",
+            "text": "Hey HouseEdge. Bevor ich kaufe: Kommt der Bonus-Bot mit den neuen Umsatzbedingungen klar? Die mit 40-fach. Ich will nicht für was zahlen, das schon gepatcht ist.",
+            "gelesen": true,
+            "original": "hey HouseEdge. before i buy: does the bonus bot handle the new wagering rules? the 40x ones. dont want to pay for something that got patched"
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-14",
+            "uhrzeit": "20:46",
+            "text": "Hi slotgoblin. Ehrliche Antwort: Technisch kommt der Bot mit 40-fach klar, er liest die Bedingungen mit ein. Aber 40-fach heisst, dass du den Bonus vierzigmal umsetzen musst, und bei so viel Umsatz frisst dir der Hausvorteil meistens den ganzen Bonus weg. Der Bot rechnet das vorher durch und lässt Boni liegen, die sich nicht lohnen. Bei vielen 40-fach-Angeboten heisst das: Er spielt sie gar nicht erst. Gepatcht ist er nicht, das letzte Update ist von dieser Woche. Wenn du hauptsächlich Casinos mit 40-fach spielst, kauf ihn nicht, dann zahlst du für einen Bot, der vor allem Nein sagt. Lohnen tut er sich bei Angeboten mit 20- bis 30-fach und bei Freispielen ohne Umsatzbedingung.",
+            "gelesen": true,
+            "original": "hey slotgoblin. honest answer: technically the bot handles 40x, it reads the terms. but 40x means you wager the bonus forty times, and at that volume the house edge usually eats the whole bonus. the bot runs the numbers first and skips bonuses that arent worth it. with a lot of 40x offers that means it wont play them at all. not patched, last update this week. if youre mostly on 40x casinos, dont buy it, youd be paying for a bot that mostly says no. its worth it for 20-30x offers and free spins without wagering."
+          },
+          {
+            "von": "slotgoblin",
+            "datum": "2018-11-15",
+            "uhrzeit": "07:42",
+            "text": "Respekt für die Ehrlichkeit. Die meisten hier hätten einfach Ja gesagt. Ich hab zwei Casinos mit 25-fach, das reicht mir. Gekauft.",
+            "gelesen": true,
+            "original": "respect for being straight. most sellers here wouldve just said yes. got two casinos at 25x, thats enough for me. bought."
+          }
+        ]
+      }
+    ],
+    "foren": [
+      {
+        "name": "Driftwood",
+        "bereich": "Keller (deutschsprachig)",
+        "nick": "r0b1n",
+        "threads": [
+          {
+            "titel": "VPN-Leaks auf Android erkennen",
+            "antworten": 41,
+            "letzte": "13.11., 20:12"
+          },
+          {
+            "titel": "Warum eure Schul-WLANs euch hassen (Erfahrungsthread)",
+            "antworten": 118,
+            "letzte": "13.11., 18:55"
+          },
+          {
+            "titel": "Bitcoin für Anfänger, die nicht auffallen wollen",
+            "antworten": 66,
+            "letzte": "12.11., 23:40"
+          },
+          {
+            "titel": "r0b1n: Backup-Wiederherstellung, Frage (beantwortet)",
+            "antworten": 3,
+            "letzte": "08.11., 22:58",
+            "eigen": true
+          }
+        ]
+      },
+      {
+        "name": "relay//null",
+        "bereich": "nur auf Einladung",
+        "nick": "r0b1n",
+        "threads": [
+          {
+            "titel": "[nur lesen] Neue: die Regeln",
+            "antworten": 0,
+            "letzte": "angeheftet",
+            "original": "[read only] newcomers: the rules"
+          },
+          {
+            "titel": "Campus-Netze sind ein Witz (und genau das ist das Problem)",
+            "antworten": 27,
+            "letzte": "13.11., 21:30",
+            "original": "campus networks are a joke (and that's the problem)"
+          },
+          {
+            "titel": "Wer verkauft «Schülerdaten», und an wen?",
+            "antworten": 9,
+            "letzte": "11.11., 03:17",
+            "original": "who is selling 'student data' and to whom"
+          }
+        ]
+      }
+    ],
+    "briefkasten": [
+      {
+        "datum": "2018-10-30",
+        "uhrzeit": "21:12",
+        "text": "Hi Robin, danke für letztes Mal. Ich hab bestanden. Ich sag es keinem. Versprochen.",
+        "status": "erledigt"
+      },
+      {
+        "datum": "2018-11-10",
+        "uhrzeit": "23:47",
+        "text": "Hallo Robin. Ich weiss nicht, ob das hier echt ist. Jemand aus der 9. hat ein Foto von mir in einen Gruppenchat gestellt, das ich nicht wollte. Es ist nichts Schlimmes, aber alle lachen. Kannst du es da rausholen? Bitte. Ich kann sonst niemandem fragen.",
+        "status": "erledigt"
+      },
+      {
+        "datum": "2018-11-13",
+        "uhrzeit": "22:54",
+        "text": "Antwort von Robin: Hi. Ich könnte es aus dem Chat holen, aber das bringt nichts mehr. Das Foto ist längst auf zu vielen Handys, Screenshots inklusive. Wenn es verschwindet, fängt das Gerede nur wieder von vorn an. Am besten: ignorieren. Nicht reagieren, nicht drauf eingehen. Dann vergessen die Idioten es schneller, als du denkst. – R.",
+        "status": "erledigt"
+      }
+    ],
+    "tor": {
+      "lesezeichen": [
+        "Driftwood (.onion)",
+        "relay//null (.onion)",
+        "Nachrichten-Spiegel (.onion)"
+      ],
+      "verlauf": [
+        {
+          "datum": "13.11., 23:38",
+          "titel": "Pastebin-Spiegel: Liste Bundesbehörde 2016"
+        },
+        {
+          "datum": "13.11., 23:32",
+          "titel": "Suche: Aaron Hotchner BAU"
+        },
+        {
+          "datum": "13.11., 23:20",
+          "titel": "Suche: CampusLog / K-12 records Virginia"
+        },
+        {
+          "datum": "13.11., 23:08",
+          "titel": "CampusLog Login (Akademie)"
+        },
+        {
+          "datum": "13.11., 23:06",
+          "titel": "relay//null: who is selling 'student data' and to whom"
+        },
+        {
+          "datum": "13.11., 22:58",
+          "titel": "Suche: Madison Keen Alexandria"
+        },
+        {
+          "datum": "13.11., 21:20",
+          "titel": "relay//null: campus networks are a joke"
+        },
+        {
+          "datum": "12.11., 23:41",
+          "titel": "Driftwood: Bitcoin für Anfänger, die nicht auffallen wollen"
+        },
+        {
+          "datum": "10.11., 23:58",
+          "titel": "Suche: Gruppenchat Bild entfernen Meldung"
+        }
+      ]
+    },
+    "werkzeuge": [
+      "Terminal",
+      "Netzwerkscanner",
+      "Paketmitschnitt",
+      "Passwortprüfer",
+      "Verschlüsselte Notizen",
+      "Tor-Browser",
+      "VPN",
+      "Cloud-Client"
+    ],
+    "cloud": {
+      "anbieter": "Chinesische Cloud (Shenzhen)",
+      "bezahlt_bis": "2018-12-05",
+      "zahlung": "Bitcoin, monatlich",
+      "speicher": "38 % belegt"
+    },
+    "vpn": {
+      "aktiv": true,
+      "server": "Reykjavík"
+    },
+    "anrufe": [],
+    "wallet": {
+      "name": "Wallet",
+      "adresse": "bc1q…7xk2",
+      "start_btc": 0.0031,
+      "guthaben_btc": 0.0495,
+      "kurs_usd": {
+        "2018-10-01": 6600,
+        "2018-11-01": 6340,
+        "2018-11-13": 6350,
+        "2018-11-14": 5740,
+        "2018-11-15": 5650,
+        "2018-11-16": 5580,
+        "2018-11-19": 4900,
+        "2018-11-20": 4450,
+        "2018-11-22": 4400,
+        "2018-11-25": 3900,
+        "2018-11-30": 4000
+      },
+      "transaktionen": [
+        {
+          "datum": "2018-10-03",
+          "uhrzeit": "21:14",
+          "typ": "Verkauf",
+          "text": "Bonus-Bot (Kasino), Lizenz",
+          "gegen": "käufer: b4nkroll",
+          "btc": 0.012
+        },
+        {
+          "datum": "2018-10-09",
+          "uhrzeit": "23:40",
+          "typ": "Verkauf",
+          "text": "Quoten-Scanner, 1 Monat",
+          "gegen": "käufer: odd_job",
+          "btc": 0.006
+        },
+        {
+          "datum": "2018-10-15",
+          "uhrzeit": "22:05",
+          "typ": "Verkauf",
+          "text": "Sandbox Pay-to-win, Lizenz",
+          "gegen": "käufer: tapz",
+          "btc": 0.004
+        },
+        {
+          "datum": "2018-10-20",
+          "uhrzeit": "20:31",
+          "typ": "Verkauf",
+          "text": "Bonus-Bot (Kasino), Lizenz",
+          "gegen": "käufer: lucky_nope",
+          "btc": 0.012
+        },
+        {
+          "datum": "2018-10-28",
+          "uhrzeit": "19:12",
+          "typ": "Verkauf",
+          "text": "Sandbox Pay-to-win, Lizenz",
+          "gegen": "käufer: m1ka",
+          "btc": 0.004
+        },
+        {
+          "datum": "2018-11-01",
+          "uhrzeit": "00:05",
+          "typ": "Ausgabe",
+          "text": "Prepaid-SIM aufgeladen (Gutschein)",
+          "gegen": "",
+          "btc": -0.0035
+        },
+        {
+          "datum": "2018-11-01",
+          "uhrzeit": "00:10",
+          "typ": "Ausgabe",
+          "text": "VPN, 1 Monat",
+          "gegen": "",
+          "btc": -0.0012
+        },
+        {
+          "datum": "2018-11-05",
+          "uhrzeit": "18:44",
+          "typ": "Ausgabe",
+          "text": "Cloud (Shenzhen), 1 Monat",
+          "gegen": "",
+          "btc": -0.0021
+        },
+        {
+          "datum": "2018-11-07",
+          "uhrzeit": "22:17",
+          "typ": "Verkauf",
+          "text": "Quoten-Scanner, 1 Monat",
+          "gegen": "käufer: odd_job",
+          "btc": 0.006
+        },
+        {
+          "datum": "2018-11-09",
+          "uhrzeit": "21:58",
+          "typ": "Verkauf",
+          "text": "Bonus-Bot (Kasino), Lizenz",
+          "gegen": "käufer: greyhound77",
+          "btc": 0.012
+        },
+        {
+          "datum": "2018-11-11",
+          "uhrzeit": "23:03",
+          "typ": "Gebühr",
+          "text": "Marktgebühr Driftwood (5 %)",
+          "gegen": "",
+          "btc": -0.0028
+        },
+        {
+          "datum": "2018-11-15",
+          "uhrzeit": "07:43",
+          "typ": "Verkauf",
+          "text": "Bonus-Bot (Kasino), Lizenz",
+          "gegen": "slotgoblin",
+          "btc": 0.012
+        },
+        {
+          "datum": "2018-11-15",
+          "uhrzeit": "07:43",
+          "typ": "Gebühr",
+          "text": "Marktgebühr 5 %",
+          "gegen": "Driftwood",
+          "btc": -0.0006
+        }
+      ]
+    },
+    "markt": {
+      "plattform": "Driftwood · Markt",
+      "verkaeufer": "HouseEdge",
+      "bewertung": 4.8,
+      "bewertungen": 14,
+      "angebote": [
+        {
+          "produkt": "Bonus-Bot (Kasino)",
+          "beschreibung": "Holt Willkommensboni und Freispiele automatisch ab und spielt sie mit möglichst wenig Verlust durch.",
+          "preis_btc": 0.012,
+          "verkauft": 6,
+          "aktiv": true
+        },
+        {
+          "produkt": "Quoten-Scanner",
+          "beschreibung": "Vergleicht laufend Quoten vieler Wettbüros und zeigt sichere Kombinationen. Abo pro Monat.",
+          "preis_btc": 0.006,
+          "verkauft": 5,
+          "aktiv": true
+        },
+        {
+          "produkt": "Sandbox Pay-to-win",
+          "beschreibung": "Lässt ausgewählte Handyspiele glauben, gekaufte Gegenstände seien bezahlt.",
+          "preis_btc": 0.004,
+          "verkauft": 4,
+          "aktiv": true
+        }
+      ],
+      "regeln": "Keine Multiplayer-Cheats. Keine Sonderanfragen gegen Privatpersonen."
+    },
+    "ich_bild": "gross/robin.webp"
   },
-  {
-   "name": "Gentrifizierung",
-   "fach": "Englisch · Mrs Parker",
-   "mit": "Natalie",
-   "stand": "Partnerarbeit, gemeinsame Stellungnahme.",
-   "naechstes": "Eigener Anteil 400 Wörter · fällig Fr 16.11., 08:20"
+  "stundenplan": {
+    "Montag": [
+      [
+        "07:55",
+        "08:15",
+        "Morgenandacht"
+      ],
+      [
+        "08:20",
+        "09:20",
+        "Mathematik"
+      ],
+      [
+        "09:30",
+        "10:20",
+        "Französisch Kultur und Literatur, Gesamtklasse (Laurent, mit Jack)"
+      ],
+      [
+        "10:30",
+        "11:20",
+        "Geschichte (Mitchell)"
+      ],
+      [
+        "11:30",
+        "12:20",
+        "Informatik"
+      ],
+      [
+        "12:20",
+        "13:00",
+        "Mittagspause"
+      ],
+      [
+        "13:00",
+        "14:00",
+        "Englisch (Parker)"
+      ],
+      [
+        "14:10",
+        "15:00",
+        "Religion und Ethik"
+      ],
+      [
+        "15:10",
+        "16:00",
+        "Kung-Fu (Henderson)"
+      ]
+    ],
+    "Dienstag": [
+      [
+        "07:55",
+        "08:15",
+        "Morgenandacht"
+      ],
+      [
+        "08:20",
+        "08:55",
+        "Förderprogramm (Bennett) / bis Aufnahme Lernzeit"
+      ],
+      [
+        "09:00",
+        "09:50",
+        "Englisch (Parker)"
+      ],
+      [
+        "10:00",
+        "10:40",
+        "Basketball (Henderson)"
+      ],
+      [
+        "10:50",
+        "11:30",
+        "Physik (Sullivan)"
+      ],
+      [
+        "11:40",
+        "12:20",
+        "Französisch Grundgruppe (Laurent)"
+      ],
+      [
+        "12:20",
+        "13:00",
+        "Mittagspause"
+      ],
+      [
+        "13:00",
+        "16:00",
+        "Bouldern, Team Anti-Gravity (Coach Reyes)"
+      ]
+    ],
+    "Mittwoch": [
+      [
+        "07:55",
+        "08:15",
+        "Morgenandacht"
+      ],
+      [
+        "08:20",
+        "09:20",
+        "Mathematik"
+      ],
+      [
+        "09:30",
+        "10:15",
+        "Lernbegleitung / freie Lernzeit (Simon)"
+      ],
+      [
+        "10:15",
+        "11:15",
+        "Chemie"
+      ],
+      [
+        "11:25",
+        "12:20",
+        "Englisch (Parker)"
+      ],
+      [
+        "12:20",
+        "13:00",
+        "Mittagspause"
+      ],
+      [
+        "13:00",
+        "13:50",
+        "Geschichte Projektarbeit (Mitchell)"
+      ],
+      [
+        "14:00",
+        "15:00",
+        "Physik Labor, MotorLab mit Sophie (Sullivan)"
+      ],
+      [
+        "15:10",
+        "16:00",
+        "Informatik Projektzeit"
+      ]
+    ],
+    "Donnerstag": [
+      [
+        "07:55",
+        "08:15",
+        "Morgenandacht"
+      ],
+      [
+        "08:20",
+        "09:20",
+        "Biologie"
+      ],
+      [
+        "09:30",
+        "10:20",
+        "Französisch Grundgruppe (Laurent)"
+      ],
+      [
+        "10:30",
+        "11:20",
+        "Mathematik"
+      ],
+      [
+        "11:30",
+        "12:20",
+        "Politik und Gesellschaft"
+      ],
+      [
+        "12:20",
+        "13:00",
+        "Mittagspause"
+      ],
+      [
+        "13:00",
+        "14:00",
+        "Physik (Sullivan)"
+      ],
+      [
+        "14:10",
+        "15:20",
+        "Individuelle Projektarbeit"
+      ],
+      [
+        "15:30",
+        "16:00",
+        "Förderprogramm (Bennett) / Probesitzung 15.11."
+      ]
+    ],
+    "Freitag": [
+      [
+        "07:55",
+        "08:15",
+        "Morgenandacht"
+      ],
+      [
+        "08:20",
+        "09:20",
+        "Englisch und Literatur (Parker)"
+      ],
+      [
+        "09:30",
+        "10:20",
+        "Französisch Grundgruppe (Laurent)"
+      ],
+      [
+        "10:30",
+        "11:20",
+        "Chemie / Biologie"
+      ],
+      [
+        "11:30",
+        "12:20",
+        "Mathematik"
+      ],
+      [
+        "12:20",
+        "13:00",
+        "Mittagspause"
+      ],
+      [
+        "13:00",
+        "14:00",
+        "Soziales Gemeinschaftsprojekt"
+      ],
+      [
+        "14:10",
+        "15:00",
+        "Kung-Fu (Henderson)"
+      ],
+      [
+        "15:10",
+        "16:00",
+        "Lernjournal und Wochenabschluss"
+      ]
+    ],
+    "Samstag": [
+      [
+        "09:00",
+        "10:20",
+        "Behavioral Psychology & Criminology: Theorie (mit Natalie und Tyler)"
+      ],
+      [
+        "10:35",
+        "12:00",
+        "Behavioral Psychology & Criminology: Fallbesprechung"
+      ]
+    ]
   },
-  {
-   "name": "Semesterarbeit",
-   "fach": "Samstagsmodul Behavioral Psychology & Criminology",
-   "mit": "",
-   "stand": "Noch kein Thema.",
-   "naechstes": "Themenvorschlag · fällig Fr 30.11."
-  },
-  {
-   "name": "Informatik-Förderprogramm",
-   "fach": "Mr Bennett",
-   "mit": "",
-   "stand": "Eingeladen (einer von sechs Plätzen).",
-   "naechstes": "Probesitzung Do 15.11., 15:30 · Anmeldeformular mit Elternunterschrift bis Fr 16.11., 16:00"
+  "projekte": [
+    {
+      "name": "MotorLab",
+      "fach": "Physik · Mr Sullivan",
+      "mit": "Sophie",
+      "stand": "Messreihe 2 am 14.11. am neuen Motor vollständig aufgenommen (Drehzahl per Zeitlupenvideo). Auswertung offen.",
+      "naechstes": "Auswertung Messreihe 2 bis Di 20.11., 10:50"
+    },
+    {
+      "name": "Gentrifizierung",
+      "fach": "Englisch · Mrs Parker",
+      "mit": "Natalie",
+      "stand": "Partnerarbeit, gemeinsame Stellungnahme.",
+      "naechstes": "Eigener Anteil 400 Wörter · fällig Fr 16.11., 08:20"
+    },
+    {
+      "name": "Semesterarbeit",
+      "fach": "Samstagsmodul Behavioral Psychology & Criminology",
+      "mit": "",
+      "stand": "Noch kein Thema.",
+      "naechstes": "Themenvorschlag · fällig Fr 30.11."
+    },
+    {
+      "name": "Informatik-Förderprogramm",
+      "fach": "Mr Bennett",
+      "mit": "",
+      "stand": "Eingeladen (einer von sechs Plätzen).",
+      "naechstes": "Probesitzung Do 15.11., 15:30 · Anmeldeformular mit Elternunterschrift bis Fr 16.11., 16:00"
+    }
+  ],
+  "hintergrund": "hintergrund-kyle.webp",
+  "ich_bild": "gross/kyle.webp",
+  "laptop": {
+    "_hinweis": "Schul-Laptop (Schulgerät, verwaltet von der Schul-IT). Dokumente und Schul-Mail hier nachführen; Stundenplan, Kalender, Aufgaben, Projekte und Lernjournal kommen aus denselben Daten wie im Handy.",
+    "adresse": "kyle.hotchner@students.covenantridge.org",
+    "dokumente": [
+      {
+        "name": "Französisch – Aufsatz (Subjonctif)",
+        "fach": "Französisch",
+        "stand": "fertig",
+        "geaendert": "Mi 14.11."
+      },
+      {
+        "name": "Französisch – Arbeitsblatt Subjonctif",
+        "fach": "Französisch",
+        "stand": "fertig (Lernbegleitung mit Simon)",
+        "geaendert": "Mi 14.11."
+      },
+      {
+        "name": "Chemie – Laborprotokoll pH-Indikatoren",
+        "fach": "Chemie",
+        "stand": "Entwurf, ca. 95 % (Tabelle, Vergleich, Fehlerquellen, Fazit), nur noch durchlesen",
+        "geaendert": "Do 15.11., 18:25"
+      },
+      {
+        "name": "Englisch – Gentrifizierung (mit Natalie)",
+        "fach": "Englisch",
+        "stand": "Entwurf",
+        "geaendert": "Mi 14.11., 19:55",
+        "geteilt": "Natalie"
+      },
+      {
+        "name": "MotorLab – Messreihe 2",
+        "fach": "Physik",
+        "stand": "Tabelle und erste Grafik fertig, Fehlerbetrachtung und Text offen",
+        "geaendert": "Do 15.11., 15:20",
+        "geteilt": "Sophie"
+      },
+      {
+        "name": "Mathematik – Aufgaben 8–11",
+        "fach": "Mathematik",
+        "stand": "fertig",
+        "geaendert": "Mi 14.11."
+      }
+    ],
+    "mails": []
   }
- ],
- "hintergrund": "hintergrund-kyle.webp",
- "ich_bild": "gross/kyle.webp",
- "laptop": {
-  "_hinweis": "Schul-Laptop (Schulgerät, verwaltet von der Schul-IT). Dokumente und Schul-Mail hier nachführen; Stundenplan, Kalender, Aufgaben, Projekte und Lernjournal kommen aus denselben Daten wie im Handy.",
-  "adresse": "kyle.hotchner@students.covenantridge.org",
-  "dokumente": [
-   {
-    "name": "Französisch – Aufsatz (Subjonctif)",
-    "fach": "Französisch",
-    "stand": "fertig",
-    "geaendert": "Mi 14.11."
-   },
-   {
-    "name": "Französisch – Arbeitsblatt Subjonctif",
-    "fach": "Französisch",
-    "stand": "fertig (Lernbegleitung mit Simon)",
-    "geaendert": "Mi 14.11."
-   },
-   {
-    "name": "Chemie – Laborprotokoll pH-Indikatoren",
-    "fach": "Chemie",
-    "stand": "Entwurf, ca. 95 % (Tabelle, Vergleich, Fehlerquellen, Fazit), nur noch durchlesen",
-    "geaendert": "Do 15.11., 18:25"
-   },
-   {
-    "name": "Englisch – Gentrifizierung (mit Natalie)",
-    "fach": "Englisch",
-    "stand": "Entwurf",
-    "geaendert": "Mi 14.11., 19:55",
-    "geteilt": "Natalie"
-   },
-   {
-    "name": "MotorLab – Messreihe 2",
-    "fach": "Physik",
-    "stand": "Tabelle und erste Grafik fertig, Fehlerbetrachtung und Text offen",
-    "geaendert": "Do 15.11., 15:20",
-    "geteilt": "Sophie"
-   },
-   {
-    "name": "Mathematik – Aufgaben 8–11",
-    "fach": "Mathematik",
-    "stand": "fertig",
-    "geaendert": "Mi 14.11."
-   }
-  ],
-  "mails": []
- }
 }
