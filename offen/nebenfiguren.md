@@ -153,7 +153,7 @@ KAPITEL 2 (14.–15.11.2018), was Kyle erlebt hat
 - MR BENNETT: Do 15:21 nahm das unterschriebene Formular von Kyle entgegen (Kyles Entscheidung); Probesitzung gut; Start Di 20.11., 08:20.
 - MRS OKAFOR: Do Mathe, Kyle 15 Minuten später (Simon entschuldigte), Logarithmen, S. 118, Nr. 1–6 bis Mo 19.11.
 - SOPHIE: Do Physik: hat von der «Quarantäne» gehört, neckte leise, gab Kyle eine kleine Zeichnung auf einer Minz-Verpackung; mit ihr Auswertungsplan Messreihe 2.
-- JACK: erste Cellostimme im Quartett (Mrs Gardner, Do 15:20); half Kyle bei der Liste zu Laurent und bestätigte die Vorfälle.
+- JACK: erste Cellostimme im Quartett (Mrs Gardner, Do 15:20). Drängt Kyle seit anderthalb Jahren, den Eltern von Laurent zu erzählen; Kyle verbietet es ihm.
 - MRS PARKER: beaufsichtigte Do die Projektarbeit in der Bibliothek (Kyle blieb im Raum).
 - REBECCA MARSH: siehe oben.
 

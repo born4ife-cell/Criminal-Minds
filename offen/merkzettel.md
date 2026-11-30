@@ -33,17 +33,15 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 ## Versprechen und Abmachungen
 
-- **Mit Jack (Mi 14.11., 16:11, Versprechen):** Jack sagt Dad nicht sofort, was Kyle ihm anvertraut. Bedingungen: Ist jemand in Gefahr, schweigt er nicht, sagt es Kyle aber vorher ins Gesicht. Fragt Dad ihn direkt, lügt er nicht.
-- **Mit Jack (Mi 14.11., 16:14, Datenverkäufe):** Kyle hat Jack von den Datenverkäufen erzählt (ohne Quelle). Kyle verspricht: Wenn Dad die Infos nicht hat und sie dringend braucht, legt er alles offen. Jack: heute Abend reden sie noch mal. Bedingungen: Kyle trifft den Forumskontakt nirgends in echt. Wird es konkret (zeigt jemand auf sie), sagt Jack es Dad, mit Vorwarnung.
+- **Mit Jack (seit anderthalb Jahren):** Jack sagt Mom und Dad nichts über Madame Laurent. Kyle: «Wag es ja nicht. Das ist meine Sache.»
 - **Mit Jack (Mi 14.11., morgens):** Maya bleibt draussen. Kyle lügt Dad nicht mehr an. Den Namen gibt Jack selbst, wenn nötig. (erledigt Mi 07:00: Jack hat Maya, nur den Vornamen, genannt; Dad will sich vor einem Kontakt melden und braucht den Nachnamen.)
 - **Jack an Kyle (Mi 14.11., 20:28):** Jack trifft niemanden Fremdes. Kommt bei ihm eine schlimmere Nachricht als heute, sagt er es Kyle zuerst. Mayas Nachnamen hat er Dad noch nicht geschickt; er will Maya vorher Bescheid sagen. Am Do (Vorspiel-Tag) ging das nicht mehr, verschoben auf Fr vor der Probe.
-- **Kyle an Jack (Mi 14.11., 20:26):** Kyle sagt, es gebe nichts Neues (kein Kontakt, kein Treffen, nichts Gefährlicheres), er könne ohne Handy aber auch nicht nachschauen.
 - **Dads Regeln seit Di 13.11.:** Keiner geht allein irgendwohin, Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00. Kyle hält sich komplett aus dem Fall raus. Gelten weiter. Dazu seit Mi 16:49: Dad behält Kyles Handy und Powerbank, Dad fährt Do früh.
 - **Dads Strafe (Do 15.11., 10:42, nach dem Abgang aus Französisch):** Ab sofort jede Pause und jede Freistunde bei Simon oder dort, wo ein Erwachsener Kyle sieht. Das Wochenende ist gestrichen. Das Handy bleibt bei Dad, bis er etwas anderes sagt. Heute Abend soll Kyle genau sagen, wo er war.
 - **Simon (Do 15.11.):** Er setzt diese Woche ein Gespräch Kyle, Madame Laurent und Simon an. Er will von Kyle ein, zwei konkrete Beispiele zu Ulrich.
-- **Mom (Do 15.11., 12:34):** Kyle schreibt heute Abend die drei Vorfälle mit Madame Laurent auf, mit ungefährem Datum und nüchtern. (erledigt Do 17:20: Liste mit acht Punkten, Wortlaut `offen/aufzeichnungen/liste-laurent-2018-11-15.md`; Mom hat sie und bringt sie am Fr zu Simon.) Mom und Dad bringen das zu Simon, der setzt sich mit Laurent zusammen (offen).
+- **Mom (Do 15.11., 12:34):** Kyle soll bis heute Abend aufschreiben, was mit Madame Laurent los ist. Kyle hat abgelehnt («Da gibt's nichts aufzuschreiben»). Es gibt keine Liste.
 - **Mom (Do 15.11., 12:34/12:48):** Heute Abend, nach dem Essen, reden Dad, Mom und Kyle alles auf den Tisch (auch Dads Telefonat vom Mittwoch und das Handy). Mom fragt Dad nach seiner Angst und danach, warum er Kyle so behandelt.
-- **Mom (Do 15.11., 12:39):** Kommt der Drang wieder, sich zu schlagen oder etwas anzutun: Simon oder Mom aus dem Unterricht holen, jederzeit, nicht allein draussen sein.
+- **Mom (Do 15.11., 12:39):** Wird der Druck zu gross: Simon oder Mom aus dem Unterricht holen, jederzeit, nicht allein draussen sein.
 - **Dad (Do 15.11., 10:42):** Kyle soll heute Abend genau sagen, wo er um 10:05–10:25 war (bisher nur «frische Luft»).
 - **Mom:** Im Auto (Mi 07:25) will sie «ganz» hören, worum es ging. (erledigt Mi 07:45)
 - **Mom:** Kyle soll Dad ein Dankeschön schreiben (wegen des Handys am Morgen). Offen, Kyle hat jetzt kein Handy.

@@ -95,7 +95,6 @@ DO 15.11. (erledigt)
 - 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner · erste Cellostimme · erledigt
 - 15:22 Kyle gab das Bennett-Formular ab; 15:30–16:00 Probesitzung Informatik-Förderprogramm · erledigt
 - 16:02 Heimweg mit Mom (Haupteingang; Rebecca Marsh abgesagt) · erledigt
-- 16:35–17:15 Liste zu Madame Laurent (Kyle und Jack) · erledigt, liegt bei Mom für Simon
 - 19:00 Abendessen, danach Gespräch zu viert (Dad, Mom, Kyle, Jack) · steht an (Beginn nach Ende Kap. 2)
 - 20:00–21:15 Mom: Yoga (grau; heute Abend vermutlich nicht, Familiengespräch geht vor) · offen
 
@@ -108,7 +107,7 @@ STRAFE UND AUFLAGEN (Dad, Do 15.11., 10:42; gelten bis auf Weiteres)
 
 FR 16.11.
 - 08:20 Kyle: Englisch (Parker), Stellungnahme Gentrifizierung abgeben (blau, rot markiert)
-- 09:30 Französisch (Laurent), Grundgruppe. Liste zu Laurent geht über Mom morgen an Simon; Simon setzt diese Woche ein Gespräch Kyle, Laurent, Simon an (Termin offen)
+- 09:30 Französisch (Laurent), Grundgruppe. Simon setzt diese Woche ein Gespräch Kyle, Laurent, Simon an (Termin offen)
 - 10:30 Kyle: Chemie, Laborprotokoll pH-Indikatoren abgeben (Castellano; blau, rot markiert)
 - 14:10 Kyle: Kung-Fu bei Henderson. WARNUNG: nächste Verspätung diese Woche = Disziplinarmeldung + Elterngespräch (blau, rot markiert). Pausen und Freistunden bei Simon.
 - bis 16:00 Anmeldeformular Förderprogramm: abgegeben (erledigt Do 15:22)
