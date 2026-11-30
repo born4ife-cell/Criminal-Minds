@@ -6,27 +6,28 @@ Bilder: `bilder/orte/kueche-wohnzimmer.png`, `bilder/orte/zimmer-kyle.png`, `bil
 ## Grundriss
 
 **Erdgeschoss**
-- **Haustür** mit kleinem Flur, Garderobe. Gegenüber führt die **Treppe** nach oben.
-- **Aarons Arbeitszimmer** gleich links neben der Haustür, abschliessbar. Hier stand früher Omamas Vase.
+- **Haustür** mit kleinem Eingangsflur und Garderobe. Gegenüber führt die **Treppe** nach oben. Vom Eingangsflur geht eine Tür direkt in die **Doppelgarage** (Aarons und Haleys Autos, Fahrräder, Kyles Skateboards an der Wand).
 - **Wohnzimmer** mit Kamin, Sofa, Haleys Kintsugi-Stücken; geht offen über in **Küche mit Kücheninsel und Essbereich**. Terrassentür vom Essbereich in den Garten.
-- **Waschküche** hinter der Küche, von dort die Tür in die **Doppelgarage** (Aarons und Haleys Autos, Fahrräder, Kyles Skateboards an der Wand).
-- **Gäste-WC** unter der Treppe.
+- **Aarons Arbeitszimmer** neben dem Wohnzimmer, abschliessbar. Hier stand früher Omamas Vase.
+- **Gäste-WC** neben der Küche, nur mit Klo und Lavabo.
 
 **Obergeschoss**
 - Der Flur oben liegt direkt über dem Eingang. **Kyles Zimmer** ist das erste rechts an der Treppe, über der Garage: Er hört, wenn das Garagentor aufgeht und wenn die Haustür piept. Daneben **Jacks Zimmer** (teilt eine Wand mit Kyles Zimmer; Jack hört den Boxsack).
-- **Gegenüber von Kyles Zimmer das Badezimmer der Jungen** mit Badewanne, Dusche, Doppellavabo und Klo. Zähne putzen die Jungen immer hier oben (Spielerfestlegung Kap. 2); nachts geht Kyle dafür nur über den Flur, nicht die Treppe hinunter.
-- Am anderen Ende des Flurs das **Elternschlafzimmer** mit eigenem Bad. Von dort hört man aus Kyles Zimmer nur Lautes (Schreien, Türenknallen).
+- **Gegenüber von Kyles Zimmer das Familienbad** mit Badewanne, Dusche, Doppellavabo und Klo, das einzige Bad im Haus (alle vier teilen es). Zähne putzen die Jungen immer hier oben (Spielerfestlegung Kap. 2); nachts geht Kyle dafür nur über den Flur, nicht die Treppe hinunter.
+- Am anderen Ende des Flurs das grosse **Elternschlafzimmer** (ohne eigenes Bad). Von dort hört man aus Kyles Zimmer nur Lautes (Schreien, Türenknallen).
 - **Gästezimmer** neben dem Elternschlafzimmer (Jessica, Sean oder Haleys Mutter, wenn sie übernachten).
 - Im Flurdecke die Klappe zum **Dachboden**: Dort schliesst Aaron eingezogene Sachen ein (Skateboards, Gaming-Zubehör). Abschliessbar.
 
+Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
+
 **Keller**
 - **Jacks schallgedämmter Musik- und Schlagzeugraum**.
-- Daneben der **Wirtschaftsraum**: Vorräte (Lebensmittel, Getränke, Waschmittel), Schachteln und alles, was gelagert wird.
+- Daneben der **Hauswirtschaftsraum**: Waschmaschine und Tumbler, Vorräte (Lebensmittel, Getränke, Waschmittel), Schachteln und alles, was gelagert wird.
 - Heizung und Technik der Alarmanlage.
 - Kaum Handyempfang, aber WLAN.
 
 **Wege und Geräusche**
-- Hinaus kommt man nur durch Türen (Haustür, Terrassentür, Garage), jedes Öffnen wird protokolliert. Der leiseste Weg nachts: Treppe, Küche, Waschküche, Garage.
+- Hinaus kommt man nur durch Türen (Haustür, Terrassentür, Garage), jedes Öffnen wird protokolliert. Der leiseste Weg nachts: Treppe, Eingangsflur, Garage.
 - Die Treppe knarrt auf der dritten Stufe von oben.
 - Von der Küche aus hört man, wer die Treppe herunterkommt.
 
