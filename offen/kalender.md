@@ -141,8 +141,8 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Französisch (Laurent): Test Subjonctif présent et vocabulaire (Unité 4), geschrieben Fr 09.11., zurück Do 15.11.: 15/30 Punkte, 50 %, F (Schweizer Note 3.5). Kommentar: «Insuffisant. Les bases du subjonctif ne sont pas acquises. Travail personnel nettement insuffisant.»
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 erledigt (4–7 im Unterricht, 8–10 mittags, 11 um 16:39) · Mi 14.11.
-[ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · Mi 14.11. abends Durchführung und Beobachtung grob; Do 15.11. Auswertung, Tabelle, Vergleich, Fehlerquellen und Fazit fertig (ca. 95 %, noch durchlesen, hochladen) · fällig Fr 16.11., 10:30
-[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil: Mi Abend Rohfassung der Gegenargumente (ca. 200 Wörter, holprig) geschrieben, Schluss fehlt; Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
+[x] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · hochgeladen Do 15.11., 21:48 · fällig Fr 16.11., 10:30
+[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil: Do 15.11. abends vier Gegenargumente und Schluss geschrieben (ca. 390 Wörter, ca. 90 %); Quelle zum Mieterschutz fehlt (Natalie); Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
