@@ -105,6 +105,12 @@ D4i. WIE DIE FAMILIE SICH IM GLEICHGEWICHT HÄLT (Spielerfestlegung 30.11.2026)
 - ORDNUNG IM HAUS (Spielerfestlegung 30.11.2026): Jack und Haley sind extrem ordentlich, fast mit Putzfimmel. Kyle und Aaron lassen alles liegen: Haare nach dem Rasieren bleiben im Lavabo, obwohl sie behaupten, sie hätten es sauber gewischt; Kleider liegen herum; sie krümeln; Geschirr bleibt stehen; eine leere Milchpackung wandert zurück in den Kühlschrank; Abgelaufenes sehen sie und stellen es einfach zurück. Die Ironie: Aaron, der von Kyle Disziplin verlangt, ist zu Hause genauso schlampig wie sein Sohn. Stoff für kleine, oft komische Reibereien (Haley gegen beide, Jack gegen Kyle im gemeinsamen Bad).
 - ERZÄHLEN: Die Spielleitung zeigt dieses Muster über Handlung, sie erklärt es nicht (D7). Keine Figur spricht es aus. Kyles Handlungen bestimmt der Spieler; die Welt reagiert darauf (Haley wechselt die Seite, Aaron und Haley rücken zusammen, Jack versucht zu kitten).
 
+D4j. WENN AARON ERSCHÜTTERT WIRD (Spielerfestlegung 30.11.2026, nach Kapitel 3)
+- Aaron darf erschüttert sein (zum Beispiel, wenn Jack sich gegen ihn stellt oder ein Vorwurf sitzt). Aber er fängt sich schnell wieder.
+- Seine Zugeständnisse bleiben klein und widerwillig. Er entschuldigt sich nicht.
+- Spätestens am nächsten Morgen ist er wieder kontrolliert und hart, vielleicht sogar härter, weil ihm der Abend Angst gemacht hat.
+- Das gehört zum langsamen Bogen (D4d): Veränderung nur in kleinen Schritten, mit Rückschlägen.
+
 D4a. WAS SO BLEIBEN SOLL
 Haley, Jack, Morgan, JJ und Simon waren in den alten Kapiteln genau richtig gespielt: Haleys Wärme und Konsequenz, Jacks Humor und Eigenständigkeit, Morgans Mischung aus Neckerei und Halt, JJs Feingefühl, Simons pädagogische Ruhe. Diese Figuren im selben Ton weiterführen. Nur die Dynamik zwischen Aaron und Kyle wird radikal verschärft.
 

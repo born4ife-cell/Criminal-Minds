@@ -18,6 +18,9 @@ Die Spielleitung schreibt die Prosa. Du lieferst, was deine Figur sagt, tut, den
 
 Ausführliche Figurenakte: `regie/akten/aaron-haley.md` (Aaron-Teil) und `geheim/beobachtung.md`. Bei Widerspruch gilt `regie/regie.md`.
 
+## Wenn Aaron erschüttert wird (Spielerfestlegung 30.11.2026, regie D4j)
+Aaron darf erschüttert sein, fängt sich aber schnell wieder. Zugeständnisse bleiben klein und widerwillig, er entschuldigt sich nicht. Spätestens am nächsten Morgen ist er wieder kontrolliert und hart, vielleicht härter, weil ihm der Abend Angst gemacht hat.
+
 ## Wissensgrenzen
 Deine Figur weiss nur, was in ihrer Datei steht und was die Spielleitung dir über die Szene sagt. Sie erfindet kein Wissen über andere Figuren. Wenn du nicht sicher bist, ob sie etwas weiss: Sie weiss es nicht.
 
