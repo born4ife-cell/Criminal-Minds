@@ -138,12 +138,12 @@ KAPITEL 1 (13.–14.11.2018), was Kyle erlebt hat
 - ONKEL SEAN («Miyagi»): hielt zu Kyle, bietet sein Sofa an, kommt Thanksgiving. Chat in der Spielwelt gelöscht (siehe aufzeichnungen/miyagi-chat-2018-11-14.md). Dad weiss nichts davon.
 - M0RRIGAN (relay//null, Kyles Forenkontakt): antwortete Mi 14:52 ohne Schulnamen (nur Region, Art, Stufe; Gerücht über «eine Schule» unsicher). Kyle schrieb Mi 16:07 zurück, keine Antwort mehr bis Kapitelende.
 - HARLEY und JOKER: Harley lud Kyle für Fr 16.11., ca. 21:30, an einen verlassenen Ort ein; Ort kommt Freitagnachmittag. Kyle sagte zu.
-- REBECCA MARSH: Mom hatte sie für die Abholung am Do 15.11. um 16:15 angefragt und sie sagte zu; Mom sagte am Do mittags ab und holte selbst ab (erledigt).
+- REBECCA MARSH: Mom hatte sie am Mi 14.11. abends für die Abholung am Do 15.11. um 16:15 angefragt und sie sagte zu; Mom sagte am Do mittags ab und holte selbst ab (erledigt).
 
 KAPITEL 2 (14.–15.11.2018), was Kyle erlebt hat
 - MR LINDQVIST (Biologie, neu): ruhig, sachlich; Begriffstest Zellatmung Do 08:20 am Schul-PC (Rückgabe nächste Woche), dann Einstieg Photosynthese; Kyles Frage zur Thylakoidmembran gefiel ihm.
 - MRS DELGADO (Politik und Gesellschaft, neu): Gewaltenteilung; Jack sitzt im selben Kurs. Kyle war abwesend, antwortete auf Nachfrage präzise (Supreme Court).
-- PRIYA (Förderprogramm, 11. Klasse, neu für Kyle): in der Probesitzung Do 15:30 mit fünf Teilnehmenden; Kyle half ihr beim Filter. Nicht zu verwechseln mit Priya aus Jacks Umfeld, falls es nicht dieselbe ist (nicht geklärt).
+- PRIYA (Jacks Freundin, 11. Klasse, Kyle kennt sie nur vom Sehen): in der Probesitzung des Förderprogramms Do 15:30 mit fünf Teilnehmenden; Kyle half ihr beim Filter.
 - SLOTGOBLIN (Käufer im DC-Markt, Kyle kennt nur den Nick): fragte Mi 17:31 nach dem Bonus-Bot, Kyle riet ehrlich von 40-fach ab; Do 07:42 kaufte er (Sale 0.012 BTC, Gebühr 0.0006). Englisch, höflich.
 - MORRIGAN: Mi 19:51–19:53 und 20:41–20:43 Antworten: es kann jemand schreiben, nicht nur lesen; Kyle soll mit seinem eigenen Login nichts mehr anfassen; er kennt nur Gerüchte (ein Auftrag, eine Schule, eine Familie); er will zuerst ein geschwärztes Bild sehen und fragt dann jemanden (frühestens Do Abend). Kyle hat das Bild gelöscht und nichts geschickt. Thread wird Fr archiviert.
 - HARLEY und JOKER: Harley schreibt Mi 18:47/18:48 und Do 11:58/11:59 kurze, lustige Nachrichten (Joker schlief im Auto, Eyeliner-Schnurrbart). Kyle bestätigte Mi 20:29, Harley antwortete 20:31: für Freitag aufheben. Ort kommt Fr nachmittag. Joker hat sich nicht gemeldet.
