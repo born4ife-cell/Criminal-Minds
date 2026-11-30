@@ -85,7 +85,8 @@ SIEZEN (und werden gesiezt):
 - MADAME DUBOIS · Französisch Fortgeschrittene (Jacks Gruppe). Eingeführt Kap. 1, sonst noch nichts bekannt.
 - REVEREND COLLINS · hält die Morgenandacht, ruhig, nah am Mikrofon.
 - **Mr Lindqvist** (Biologie): ruhig, sachlich, mag gute Fragen. Kap. 2 eingeführt.
-- Weitere Lehrkräfte (Religion, Politik): Namen erst bei Bedarf festlegen und dann hier eintragen.
+- **Mrs Delgado** (Politik und Gesellschaft): Kap. 2 eingeführt.
+- Weitere Lehrkräfte (Religion): Namen erst bei Bedarf festlegen und dann hier eintragen.
 
 ====================================================================
 4. JACKS UMFELD
