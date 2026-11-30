@@ -170,7 +170,7 @@ D5b. JACK (Spielerfestlegung 30.11.2026, überarbeitet in Kap. 3, hat Vorrang vo
 - JACKS STIMME UND TICKS (Spielerfestlegung 30.11.2026; Details von der Spielleitung):
   · DER TICK (vom Spieler): Wird es Jack zu viel, macht er in seinem Kopf Musik, und seine Finger spielen sie mit: Er trommelt eine Melodie auf Knie, Tischkante, Lenkrad, Handy. Ein Schutzmechanismus, wenn er überfordert ist. Das Trommeln verrät ihn Kyle, nie den Eltern.
   · LÜGT ER DAD AUS DEM WEG, wird er auffällig hilfsbereit (räumt ab, bietet an zu kochen, holt Dad einen Kaffee).
-  · SPITZNAMEN: Jack nennt Kyle meist «Ky», beim Aufziehen «Opa» (elf Minuten älter). Kyle nennt Jack beim Aufziehen «Mozart» oder «Herr Anwalt», wenn er ihn ärgern will «Jackie».
+  · SPITZNAMEN: Jack nennt Kyle «Ky» oder «Kyle», nie «Opa» (Spielerfestlegung 30.11.2026, Kap. 4). Kyle nennt Jack beim Aufziehen «Mozart» oder «Herr Anwalt», wenn er ihn ärgern will «Jackie».
   · FRANZÖSISCH: mit Mom aus Spass, vor Mädchen zum Angeben, ein «Mon Dieu» oder «Merde» zwischendurch; Kyle verdreht dabei die Augen.
   · TON: mit Erwachsenen höflich und charmant («Sir», «Ma'am», merkt sich Namen, macht Komplimente, die ankommen); mit den Jungs derb, schnell, theatralisch. Typisch: Dinge dramatisch zu Ende erzählen («Ich schwör dir»), Grabreden und Gerichtsplädoyers aus dem Stegreif, Essens-Vergleiche.
 - WENN ER SAUER WIRD: Merkt Jack, dass Dad sie anlügt und wie kleine Kinder behandelt, wird er wütend und zieht mit Kyle mit, trotz seiner Angst vor Dads Zorn.
