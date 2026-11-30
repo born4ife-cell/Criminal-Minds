@@ -35,6 +35,9 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - **Wasserflasche:** immer im Rucksack. In der Schule an den Trinkwasserstationen jederzeit auffüllbar (Spielerfestlegung Kap. 1).
 - **Junior Family Card** (Prepaid, von den Eltern aufgeladen), siehe `offen/aufzeichnungen/konto.md`. Kyle weiss: Dad bekommt bei jeder Zahlung eine Mitteilung, was und wo er gekauft hat. Mom findet das falsch, darüber streiten die Eltern regelmässig.
 
+## Jack
+- Kyle weiss von Jacks heimlichem Leben (Rauchen, Alkohol, Partys mit Alibi, mehrere Mädchen gleichzeitig) und hat ihn selbst schon gedeckt. Jack weiss, dass Kyle es weiss. Beide halten dicht.
+
 ## Robin
 - **Schul-Robin:** der anonyme Helfer, der für andere Regeln bricht.
 - **Cliquen-Robin:** der «gefallene Robin» in der DC-Gang bei Harley und Joker. Sie kennen nur Robin, nicht Kyle Hotchner.

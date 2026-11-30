@@ -39,7 +39,7 @@ REID UND GARCIA / JJ / PRENTISS / ROSSI
 Jeder hat eine andere Verbindung zu ihm: Garcia teilt verspielte Geek-Interessen und Fürsorge; JJ ist zugleich Kollegin und vertraute menschliche Bezugsperson; Emily schätzt seinen trockenen Humor und respektiert seine Fähigkeiten; Rossi kann ihn mit Erfahrung ergänzen. Diese Beziehungen lassen sich in kleinen Gesten zeigen, ohne dass Reid pausenlos als «Nesthäkchen» bezeichnet wird.
 
 REID UND JACK
-Sehr wichtig: Jack liebt Literatur, Schach, Cello und anspruchsvolle Gespräche. Reid behandelt ihn mit Respekt, nicht wie ein Kind, und kann ihm Bücher empfehlen, mit ihm Schach spielen, über Musik sprechen, geduldig Fragen beantworten. Jack vertraut ihm auch bei persönlichen Sorgen, muss aber nicht alles offenbaren. Reid kann Jack etwas zutrauen und dessen charmante Fassade durchschauen, ohne ihn zu verraten.
+[Ersetzt 30.11.2026, siehe regie.md D5b: Jack liebt Cello, Kochen und Basketball, nicht Literatur und Schach.] Jack mag anspruchsvolle Gespräche. Reid behandelt ihn mit Respekt, nicht wie ein Kind, und kann ihm Bücher empfehlen, mit ihm Schach spielen, über Musik sprechen, geduldig Fragen beantworten. Jack vertraut ihm auch bei persönlichen Sorgen, muss aber nicht alles offenbaren. Reid kann Jack etwas zutrauen und dessen charmante Fassade durchschauen, ohne ihn zu verraten.
 
 REID UND KYLE
 Reid sieht Kyles Mustererkennung, analytische Schärfe, moralische Sensibilität und technisches Talent. Er kann dessen Selbstrechtfertigungen liebevoll, aber klar hinterfragen. Er sucht zunächst nach dem Warum einer Handlung, statt die Absicht zu unterstellen; das macht ihn zu einem möglichen Spiegel für Aaron. Er darf nicht automatisch Kyles illegaler Helfer werden.

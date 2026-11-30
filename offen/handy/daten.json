@@ -1058,6 +1058,13 @@
   },
   {
    "datum": "2018-11-14",
+   "von": "07:25",
+   "bis": "",
+   "titel": "Abfahrt zur Schule mit Mom",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-14",
    "von": "07:55",
    "bis": "08:15",
    "titel": "Morgenandacht",
@@ -1148,6 +1155,27 @@
    "wer": "jack"
   },
   {
+   "datum": "2018-11-14",
+   "von": "16:00",
+   "bis": "",
+   "titel": "Jungs: Heimweg zusammen mit dem Bus",
+   "wer": "eltern"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "16:15",
+   "bis": "18:00",
+   "titel": "Lehrerkonferenz",
+   "wer": "eltern"
+  },
+  {
+   "datum": "2018-11-14",
+   "von": "18:00",
+   "bis": "",
+   "titel": "Abendessen (Dad?)",
+   "wer": "eltern"
+  },
+  {
    "datum": "2018-11-15",
    "von": "07:55",
    "bis": "08:15",
@@ -1205,6 +1233,13 @@
   },
   {
    "datum": "2018-11-15",
+   "von": "13:00",
+   "bis": "16:00",
+   "titel": "Zeit für mich",
+   "wer": "eltern"
+  },
+  {
+   "datum": "2018-11-15",
    "von": "14:10",
    "bis": "15:20",
    "titel": "Projektarbeit",
@@ -1219,10 +1254,38 @@
   },
   {
    "datum": "2018-11-15",
+   "von": "15:20",
+   "bis": "",
+   "titel": "Quartett-Vorspiel, Mrs Gardner, Musiksaal",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-15",
    "von": "15:30",
    "bis": "16:00",
-   "titel": "Schach",
+   "titel": "Basketball – Wurftraining (fiel wegen Vorspiel aus)",
    "wer": "jack"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "15:30",
+   "bis": "16:00",
+   "titel": "Probesitzung Förderprogramm, Bennett (Einladung)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "16:00",
+   "bis": "",
+   "titel": "Mom holt Kyle und Jack am Haupteingang ab",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-15",
+   "von": "20:00",
+   "bis": "21:15",
+   "titel": "Yoga",
+   "wer": "eltern"
   },
   {
    "datum": "2018-11-16",
@@ -1296,83 +1359,6 @@
   },
   {
    "datum": "2018-11-16",
-   "von": "15:10",
-   "bis": "16:00",
-   "titel": "Lernjournal und Wochenabschluss",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-17",
-   "von": "09:00",
-   "bis": "10:20",
-   "titel": "Behavioral Psychology & Criminology",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-17",
-   "von": "09:00",
-   "bis": "10:20",
-   "titel": "Music, Composition & Performance",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-17",
-   "von": "10:35",
-   "bis": "12:00",
-   "titel": "Behavioral Psychology & Criminology",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-17",
-   "von": "10:35",
-   "bis": "12:00",
-   "titel": "Music, Composition & Performance",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "07:25",
-   "bis": "",
-   "titel": "Abfahrt zur Schule mit Mom",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "18:00",
-   "bis": "",
-   "titel": "Abendessen (Dad?)",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "13:00",
-   "bis": "16:00",
-   "titel": "Zeit für mich",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "15:20",
-   "bis": "",
-   "titel": "Quartett-Vorspiel, Mrs Gardner, Musiksaal",
-   "wer": "jack"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "15:30",
-   "bis": "16:00",
-   "titel": "Probesitzung Förderprogramm, Bennett (Einladung)",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "20:00",
-   "bis": "21:15",
-   "titel": "Yoga",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-16",
    "von": "14:10",
    "bis": "",
    "titel": "Kung-Fu: PÜNKTLICH (letzte Warnung)",
@@ -1381,9 +1367,44 @@
   },
   {
    "datum": "2018-11-16",
+   "von": "15:10",
+   "bis": "16:00",
+   "titel": "Lernjournal und Wochenabschluss",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-16",
    "von": "19:45",
    "bis": "",
    "titel": "Jam-Session mit Ethan und Maya, Keller",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-17",
+   "von": "09:00",
+   "bis": "10:20",
+   "titel": "Behavioral Psychology & Criminology",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-17",
+   "von": "09:00",
+   "bis": "10:20",
+   "titel": "Music, Composition & Performance",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-17",
+   "von": "10:35",
+   "bis": "12:00",
+   "titel": "Behavioral Psychology & Criminology",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2018-11-17",
+   "von": "10:35",
+   "bis": "12:00",
+   "titel": "Music, Composition & Performance",
    "wer": "jack"
   },
   {
@@ -1394,11 +1415,32 @@
    "wer": "gemeinsam"
   },
   {
+   "datum": "2018-11-19",
+   "von": "16:15",
+   "bis": "17:45",
+   "titel": "Basketball – Teamtraining",
+   "wer": "jack"
+  },
+  {
+   "datum": "2018-11-20",
+   "von": "08:20",
+   "bis": "08:55",
+   "titel": "Informatik-Förderprogramm (Bennett), Start",
+   "wer": "kyle"
+  },
+  {
    "datum": "2018-11-21",
    "von": "",
    "bis": "12:00",
    "titel": "Letzter Schultag vor Thanksgiving",
    "wer": "gemeinsam"
+  },
+  {
+   "datum": "2018-11-21",
+   "von": "16:15",
+   "bis": "17:45",
+   "titel": "Basketball – Teamtraining",
+   "wer": "jack"
   },
   {
    "datum": "2018-11-22",
@@ -1413,34 +1455,6 @@
    "bis": "",
    "titel": "Geburtstag Kyle und Jack (17) 🎂",
    "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-15",
-   "von": "16:00",
-   "bis": "",
-   "titel": "Mom holt Kyle und Jack am Haupteingang ab",
-   "wer": "gemeinsam"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "16:00",
-   "bis": "",
-   "titel": "Jungs: Heimweg zusammen mit dem Bus",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-14",
-   "von": "16:15",
-   "bis": "18:00",
-   "titel": "Lehrerkonferenz",
-   "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-20",
-   "von": "08:20",
-   "bis": "08:55",
-   "titel": "Informatik-Förderprogramm (Bennett), Start",
-   "wer": "kyle"
   }
  ],
  "hausaufgaben": [

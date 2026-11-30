@@ -53,8 +53,8 @@ Bilder: `bilder/orte/kueche-wohnzimmer.png`, `bilder/orte/zimmer-kyle.png`, `bil
 - Fenster nur kippbar (siehe oben).
 
 **Jacks Zimmer** (`zimmer-jack.png`)
-- Hell und warm, viele Pflanzen. Zwei volle Bücherregale, ein Globus.
-- Ein Ohrensessel mit Decke, daneben ein kleiner Tisch mit Schachbrett (Partien mit Reid).
+- Hell und warm, viele Pflanzen. Ein Regal mit Kochbüchern, Noten und Basketball-Pokalen, in der Ecke ein Basketball (Bücherwand, Globus und Schachbrett auf dem Bild gelten nicht, wie die Kette bei Kyle).
+- Ein Ohrensessel mit Decke.
 - Digitalpiano unter dem Fenster, der Cellokasten in der Ecke, mehrere Cellobögen an einer Wandleiste, ein Notenständer, ein E-Schlagzeug mit Kopfhörern (das grosse Schlagzeug steht im Keller).
 - Musikposters an der Wand (ein Cellist, Konzertfotos).
 - Ordentlicher Schreibtisch mit Laptop und Notizbuch. Sein Zimmer ist immer aufgeräumt.

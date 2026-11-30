@@ -95,7 +95,7 @@ SIEZEN (und werden gesiezt):
 - MAYA · Bratsche, Jacks Freundin aus dem Ensemble, Jam-Sessions.
 - MASON · Basketball, Jacks Teamkollege.
 - PRIYA · Mitschülerin, sitzt oft an Jacks Tisch.
-- SPENCER REID · Schachfreund und Vertrauter Jacks .
+- SPENCER REID · erwachsener Vertrauter Jacks.
 Jack ist an der Akademie sehr beliebt, Kyles Freunde mögen ihn auch.
 
 ====================================================================

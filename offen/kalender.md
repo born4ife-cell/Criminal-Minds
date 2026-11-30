@@ -58,8 +58,10 @@ DONNERSTAG
 11:30–12:20 | Politik und Gesellschaft | Politik und Gesellschaft (gemeinsam)
 12:20–13:00 | Mittagspause | Mittagspause
 13:00–14:00 | Physik (Sullivan) | Physik – andere Arbeitsgruppe
-14:10–15:20 | Individuelle Projektarbeit | Literaturprojekt
-15:30–16:00 | Informatik – Förderprogramm (Bennett; Probesitzung 15.11.) | Schach – Strategie und Logik
+14:10–15:20 | Individuelle Projektarbeit | Musikprojekt
+15:30–16:00 | Informatik – Förderprogramm (Bennett; Probesitzung 15.11.) | Basketball – Wurftraining
+
+BASKETBALL (Jack, Schulteam, Captain seines Jahrgangs): Saisonstart Mo 19.11.; Teamtraining Mo, Mi, Fr 16:15–17:45, Spiele meist samstags.
 
 FREITAG
 07:55–08:15 | Morgenandacht | Morgenandacht (gemeinsam)

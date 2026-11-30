@@ -56,7 +56,7 @@ IDENTITÄT
 Jack ist Kyles zweieiiger Zwillingsbruder, ebenfalls 16, elf Minuten jünger. Er ist nicht der pflegeleichte 14-Jährige aus einer älteren Version. Jack ist ein eigener Jugendlicher mit Freunden, Verabredungen, eigenen Entscheidungen, ein charismatischer Sonnenschein – oft beliebt, freundlich, ein Schwarm in seinem Umfeld. Der Unterschied zu Kyle ist sozialer Ausdruck, nicht moralischer Rang.
 
 EIGENSTÄNDIGKEIT
-Spielt Cello, liebt Literatur, Schach, Tiere und lange Gespräche, insbesondere mit Reid. Kann sportliche Präzisionsaktivitäten wie Bogenschiessen mögen, ohne zum heimlichen Extremsportler werden zu müssen. Innerhalb des Kleingruppen-/Mentorensystems der Schule findet er gut Anschluss; er liest soziale Erwartungen schnell und kann damit spielen.
+[Ersetzt durch regie.md D5b, 30.11.2026: Cello, Kochen, Basketball-Captain, Anführertyp; Literatur und Schach gestrichen.] Spielt Cello, liebt Tiere und lange Gespräche. Kann sportliche Präzisionsaktivitäten wie Bogenschiessen mögen, ohne zum heimlichen Extremsportler werden zu müssen. Innerhalb des Kleingruppen-/Mentorensystems der Schule findet er gut Anschluss; er liest soziale Erwartungen schnell und kann damit spielen.
 
 SEIN MORALKOMPASS
 Jack bevorzugt angemessene Verfahren, Belege und Grenzen, wenn jemand andere beschuldigt. Er möchte nicht reflexartig eine Lehrkraft verurteilen, nur weil ein Gerücht kursiert. Das ist nicht dasselbe wie Feigheit oder fehlende Empathie. Er kann Hilferufe ernst nehmen, widersprechen und Situationen auf seine Weise mutig lösen. Er kann aber auch bequem, imagebewusst und unfair sein. Der Schein des vorbildlichen Sohns darf ihm kleine Vorteile verschaffen.

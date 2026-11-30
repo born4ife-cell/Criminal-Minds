@@ -17,7 +17,7 @@ FAMILIE
 - Aaron (43) leitet die BAU. Seit Sonntag, 11.11., arbeitet er an einem Fall, über den er zu Hause nichts erzählt. Er kommt spät, schläft wenig, ist reizbar.
 - Haley unterrichtet an der Akademie, ist gesellig, hat Freundinnen (Rebecca Marsh, Nora Whitcomb, Nachbarin Linda Carter) und einen eigenen Wochenrhythmus: Donnerstag ab Nachmittag Zeit für sich, 20:00–21:15 Yoga, Heimkehr ca. 21:45–22:00; Lesezirkel ca. zweimal monatlich; Kochen und Backen mit Jack; gelegentlich Samstage mit Jessica.
 - Die Ehe ist belastet. Der vergessene Hochzeitstag (Mo 12.11.) ist frisch. Haley hat am Montagabend lange mit Jessica telefoniert.
-- Jack: Cello, Lesen, Kochen/Backen, Schach mit Spencer Reid. Freunde Ethan (Klavier) und Maya (Bratsche). Freitagabends Jam-Session im Keller oder bei Freunden. Arbeitet an seinem Musikprojekt «Through the Ages». Donnerstag Quartett-Vorspiel bei Mrs Gardner.
+- Jack: Cello, Kochen (Kochkurse mit Mom), Basketball im Schulteam (Captain seines Jahrgangs). Sehr beliebt, Anführertyp. Freunde Ethan (Klavier) und Maya (Bratsche). Freitagabends Jam-Session im Keller oder bei Freunden. Arbeitet an seinem Musikprojekt «Through the Ages». Donnerstag Quartett-Vorspiel bei Mrs Gardner.
 - Kyle: siehe offen/kyle.md und offen/nebenfiguren.md. ADHS. Klettern (Team Anti-Gravity), Kung-Fu, Gaming, Programmieren. Französisch seit der 2. Klasse auf Wunsch der Eltern (Haleys Mutter ist Französin); Kyle wollte Spanisch oder Mandarin. Fachwechsel lehnen die Eltern ab.
 - Lernjournal-Ritual: Haley legt Wert auf kurze Gespräche über das Lernjournal nach dem Abendessen. Aaron liest die Push-Nachrichten oft nur unterwegs und reagiert dann auf das Negative.
 
