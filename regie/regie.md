@@ -244,6 +244,7 @@ D8a. DIE AKADEMIE: ZUCHT UND ORDNUNG (Spielerfestlegung 29.11.2026)
 - SPRACHE IM TEXT: Gespräche sind auf Deutsch, Anreden und manche Ausdrücke bleiben englisch gemischt (Dad, Mom, Coach, Mr, Mrs usw.).
 
 D8b. GLAUBE UND HALEYS FASSADE (Spielerfestlegung 29.11.2026)
+- JACK UND DER GLAUBE (Spielerfestlegung 30.11.2026): Jack glaubt so wenig an Gott wie Kyle. Kirche, Kirchenchor und Gemeindebrunch sind für ihn eine Bühne, auf der er glänzt. Kyle weiss das; die Eltern nicht. Kyle zeigt seine Ablehnung offen, Jack spielt mit.
 - HALEY (Spielerfestlegung 30.11.2026): charmant, witzig, zuverlässig und sehr beliebt; Jack hat das von ihr. An ihrer früheren Förderschule in einem Problemviertel wurde sie als beste Lehrerin ausgezeichnet.
 - Kyle glaubt nicht an Gott und lehnt die Kirche als Institution stark ab. Das Sonntagsritual ist ihm zuwider.
 - Er ist einmal vor dem Gottesdienst abgehauen und war nicht da. Das gab einen der schlimmsten Ärger, den er je mit beiden Eltern hatte: Haley schützte ihn überhaupt nicht, sondern stand zu 100 % auf Aarons Seite. Beim Kirche-Schwänzen hört für Haley der Spass auf. Das will Kyle eher nicht noch einmal.

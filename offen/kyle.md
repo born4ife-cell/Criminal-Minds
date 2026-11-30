@@ -10,7 +10,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Zwillingsbruder von Jack. Eltern Aaron (43, leitet die BAU) und Haley (unterrichtet an der Akademie).
 - Wohnt extern: 1847 Willow Creek Drive, Stafford, Virginia 22554.
 - ADHS (Diagnose mit 7 oder 8). Nimmt an Schultagen morgens Methylphenidat, freiwillig, weil es ihm hilft. Vergisst es aber regelmässig. Am Wochenende nichts.
-- Glaubt nicht an Gott, lehnt die Kirche ab. Einmal den Gottesdienst geschwänzt: einer der schlimmsten Ärger überhaupt, Mom stand ganz auf Dads Seite.
+- Glaubt nicht an Gott, lehnt die Kirche ab. Jack glaubt genauso wenig, spielt aber mit; für ihn ist die Kirche eine Bühne. Die Eltern wissen das nicht. Einmal den Gottesdienst geschwänzt: einer der schlimmsten Ärger überhaupt, Mom stand ganz auf Dads Seite.
 - Französisch: schlägt jedes Wort nach, hasst es, braucht ewig.
 - IQ nachweislich 126 (gemessen als Kind, wie bei Jack: 121). Running Gag: Kyle zieht Jack regelmässig mit den fünf Punkten auf. Dad betont dann gern, der IQ allein sei nicht ausschlaggebend, wenn man seine kognitiven Ressourcen nicht sinnvoll einsetze. Für Dad gilt: Ohne Disziplin, Struktur und Moral ist ein hoher IQ brandgefährlich.
 - Stark in Informatik, Mathematik, Technik, Analytik und Sport. Französisch ist seine grosse Schwäche.
