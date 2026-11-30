@@ -92,7 +92,9 @@ SIEZEN (und werden gesiezt):
 4. JACKS UMFELD
 ====================================================================
 - ETHAN · Klavier, Jacks Freund, Jam-Sessions.
-- MAYA · Bratsche, Jacks Freundin aus dem Ensemble, Jam-Sessions.
+- MAYA · Bratsche, Jacks Freundin aus dem Ensemble, Jam-Sessions. Die erste, in die Jack wirklich verliebt ist; Kyle merkt es. Alle warnen sie vor Jack, sie glaubt an ihn.
+- SIENNA COLE · 12. Klasse, Cheerleaderin, Jacks Partybegleitung; glaubt, sie seien so gut wie zusammen.
+- LILY PARK · 11. Klasse, Chemie-Ass, hilft Jack bei Chemie; er stellt ihr ein Date in Aussicht.
 - MASON · Basketball, Jacks Teamkollege.
 - PRIYA · Mitschülerin, sitzt oft an Jacks Tisch.
 - SPENCER REID · erwachsener Vertrauter Jacks.
