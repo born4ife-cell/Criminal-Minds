@@ -44,5 +44,6 @@
 - 09:30 フランス語（ローラン）。ローランは朝の面談後、カイルが偽造したと疑ったまま授業へ。
 - 09:30 フランス語開始。ローランは冷たく形式的。宿題（作文・接続法）を回収、カイルに小声で「作文は今日きちんと読む。授業後に少し残れ、皆の前ではなく」。授業中はカイルを当てるのを後回し。ウルリッヒは空気を楽しんでいる。
 - 09:52 黒板の接続法：カイルは fais→fasses を直す、arrive はそのまま（理由を説明できず、「当てずっぽう」とローラン）。10:00 会話練習、火曜と同じくウルリッヒとペア（「今度は話しなさい」）。ウルリッヒの小声の挑発（父の車、携帯、「割引の子」、FBIのパパ）。カイルは最低限話し、一度だけ「Ferme-la, Ulrich」と言い返す。ローランが聞き、記録すると言う。ウルリッヒは「元気か聞いただけ」。
-- 10:20 学習日誌（ローラン、上記、署名は通常どおり「Madame」）。両親にプッシュ。GM：アーロンはクワンティコで10:22に読む（否定的なのですぐ開く）。ヘイリーは休み時間10:25頃。
-- 10:21 授業後、ローランが二人きりで「今週、あなたは私の名前で学習日誌に何か書きましたか」と直球で聞く。
+- 訂正（プレイヤーの場面切り替え）：10:20以降の授業後の話は無効。10:05頃、ローランの「記録する、火曜も忘れていない、続けて」の直後、カイルは無言でリュックを取り、許可なく教室を出た。ローランが二度呼び止める（「座りなさい、今すぐ」「このドアを許可なく出たら…」）。カイルは止まらない。
+- 画面外：10:06 ローランが内線で事務室へ、事務室→副校長。偽の記入とは別件として記録を依頼。授業は続行。カイルは一人で廊下（アーロンの規則違反：人のいる所にいろ、一人で行動するな）。
+- 予定：10:20 学習日誌（ローラン）正確な文面：「Kyle hat die Hausaufgaben fristgerecht abgegeben und war pünktlich. Im Unterricht war seine Beteiligung minimal, in der Gesprächsübung wurde er im Ton unangemessen (Wortwahl gegenüber seinem Partner). Ich habe einen Vermerk angekündigt. Daraufhin verliess er gegen 10:05 ohne Erlaubnis den Unterricht, trotz zweimaliger Aufforderung zu bleiben. Das Sekretariat und die Schulleitung wurden informiert. Ich bitte um ein Gespräch mit den Eltern.」 アーロンは10:22頃クワンティコで読む、ヘイリーは10:25頃。副校長／事務室も両親に連絡する可能性。
