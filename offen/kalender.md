@@ -87,13 +87,12 @@ MI 14.11. (erledigt)
 
 DO 15.11.
 - Morgens: Dad fährt Kyle und Jack zur Schule (Dad trägt das; Kyles Handy und Powerbank bleiben bei Dad)
-- Heimweg: Mom will Rebecca Marsh noch fragen. Sonst Bus, beide zusammen, nach Ankunft zu Hause bei Mom/Dad melden. Kyle und Jack dürfen nicht allein irgendwohin.
+- 16:15 Heimweg: Rebecca Marsh holt Kyle und Jack am Haupteingang ab (Mom hat Mi Abend gefragt, Rebecca hat zugesagt). Bis dahin im Schulhaus bei Leuten. Kyle und Jack dürfen nicht allein irgendwohin.
 - 08:20 Kyle: Biologie-Begriffstest Zellatmung (Lernkarten Kap. 6)
 - 13:00–16:00 Mom: frei (Eintrag «Zeit für mich»)
 - 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner, Musiksaal (grün)
 - 15:30 Kyle: Probesitzung Informatik-Förderprogramm, Bennett, Informatiklabor (blau, «Einladung», nur wenn Kyle zusagt)
 - 20:00–21:15 Mom: Yoga (grau)
-- Mom will Rebecca noch fragen (Stand Mi 18:45 noch nicht gefragt).
 
 FR 16.11.
 - bis 16:00 Kyle: Anmeldeformular Förderprogramm mit Elternunterschrift bei Bennett abgeben (blau, rot markiert)
