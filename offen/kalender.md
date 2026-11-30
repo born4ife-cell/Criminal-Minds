@@ -21,7 +21,7 @@ Zeit | Kyle | Jack
 MONTAG
 07:55–08:15 | Morgenandacht | Morgenandacht (gemeinsam)
 08:20–09:20 | Mathematik | Mathematik (gemeinsam)
-09:30–10:20 | Französisch – Gesamtklasse (Laurent) | Französisch – Gesamtklasse (Laurent, gemeinsam)
+09:30–10:20 | Französisch – Gesamtklasse: Kultur und Literatur (Laurent) | Französisch – Gesamtklasse: Kultur und Literatur (Laurent, gemeinsam)
 10:30–11:20 | Geschichte (Mitchell) | Geschichte (gemeinsam)
 11:30–12:20 | Informatik | Debattieren und Rhetorik
 12:20–13:00 | Mittagspause | Mittagspause
