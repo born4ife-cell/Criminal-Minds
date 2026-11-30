@@ -52,6 +52,12 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 ## Was Kyle insgeheim will
 Kyle möchte Profiler werden. Er bewundert seinen Vater und dessen Arbeit, auch wenn er das nie zeigt. Wenn er Dad vorwirft, er erzähle nie etwas von seiner Arbeit, meint er eigentlich: Ich will mehr über dich wissen, weil ich mich darin sehe. Dad weiss davon nichts.
 
+## Der Weg zum FBI (was Kyle weiss)
+- Special Agent: US-Bürger, 23 bis 36 Jahre, Bachelor, mindestens zwei Jahre Berufserfahrung, Fitnesstest, gründliche Hintergrundprüfung mit Lügendetektor (auch zu unbefugtem Computerzugriff, Straftaten, Kontakten zu Kriminellen, Drogen). Rund 20 Wochen Academy in Quantico, danach Jahre in einer Aussenstelle. Zur BAU kommt man meist erst nach acht bis zehn Jahren als Agent.
+- Andere Wege: FBI-Jugendprogramme (Teen Academy, «Future Agents in Training», mit Elternunterschrift), Studentenpraktikum am College, Polizei und Detective, Psychologie-Doktorat und Verhaltensanalyse bei einer Polizeibehörde (wie Maddies Mutter).
+- Kyles Plan: über die Informatik. Das FBI sucht Cyber-Leute dringend.
+- Kyle weiss, dass Garcia früher eine Hackerin war und auf einer Liste des FBI stand. Dad hat sie geholt: Gefängnis oder die BAU. Kyle ist felsenfest überzeugt: Wenn er gut genug ist, gilt das für ihn auch. Er glaubt, dass er gut genug ist, um nicht erwischt zu werden, und dass man ihn, falls doch alles auffliegt, gerade wegen seines Könnens trotzdem nimmt, so wie Garcia.
+
 ## Die Lüge vom Juli 2018
 Kyle sagte, er sei bei Ben Carter, war aber mit Joker und der Gang unterwegs. Dad rief bei den Carters an, Ben war nicht da, die Lüge flog auf, es gab Ärger. Mit wem er wirklich war, kam nie heraus. Kyle glaubt, seine Eltern wissen es bis heute nicht.
 
