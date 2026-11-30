@@ -40,7 +40,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Mom (Do 15.11., 12:34):** Kyle schreibt heute Abend die drei Vorfälle mit Madame Laurent auf, mit ungefährem Datum und nüchtern: den vorgelesenen Test (vor ca. zwei Wochen), seine Fehler an der Tafel (letzte Woche) und die Tafel heute. Mom und Dad bringen das zu Simon, der setzt sich mit Laurent zusammen.
 - **Mom:** Im Auto (Mi 07:25) will sie «ganz» hören, worum es ging. (erledigt Mi 07:45)
 - **Mom:** Kyle soll Dad ein Dankeschön schreiben (wegen des Handys am Morgen). Offen, Kyle hat jetzt kein Handy.
-- **Mom:** Bennett-Formular hat sie Mi Abend unterschrieben, es liegt unten; Kyle soll es Do abgeben (Frist Fr 16:00). Do 15:30 Probesitzung.
+- **Mom:** Bennett-Formular unterschrieben, Kyle hat es Do 15:22 bei Mr Bennett abgegeben (erledigt). Probesitzung besucht, Start im Förderprogramm Di 20.11., 08:20.
 - **Mom (Mi 21:04):** Tür heute Nacht offen lassen, nur angelehnt.
 - **Do 15.11.:** Heimweg: Mom holt Kyle und Jack um 16:00 am Haupteingang ab (statt Mrs Marsh). Bio-Test 08:20 (geschrieben).
 - **Harley und Joker:** Kyle hat für Freitag, 16.11., ca. 21:30, zugesagt («bin dabei, was immer ihr geplant habt»). Den Ort schickt Harley am Freitagnachmittag (auf das DC-Handy).

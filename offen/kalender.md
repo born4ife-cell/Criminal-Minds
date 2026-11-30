@@ -123,7 +123,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 erledigt (4–7 im Unterricht, 8–10 mittags, 11 um 16:39) · Mi 14.11.
 [ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · begonnen Mi 14.11. (Titel, Ziel, Material); Mi Abend Durchführung und Beobachtungen notdürftig skizziert, Auswertung fehlt · fällig Fr 16.11., 10:30
 [ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil: Mi Abend Rohfassung der Gegenargumente (ca. 200 Wörter, holprig) geschrieben, Schluss fehlt; Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
-[ ] Förderprogramm: Anmeldeformular mit Elternunterschrift (Mom unterschreibt Mi Abend) · fällig Fr 16.11., 16:00 · Probesitzung Do 15.11., 15:30
+[x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig, Fehlerbetrachtung und Text fehlen) · fällig Di 20.11., 10:50
@@ -169,3 +169,4 @@ Do 15.11., 11:20, Mathematik, Mrs Okafor: «Kam 15 Minuten nach Beginn (entschul
 Do 15.11., 12:20, Politik und Gesellschaft, Mrs Delgado: «Thema Gewaltenteilung. Kyle wirkte abwesend und hat kaum mitgeschrieben. Auf direkte Nachfrage gab er eine präzise Antwort zur Rolle des Supreme Court bei der Kontrolle der Exekutive.»
 Do 15.11., 14:00, Physik, Mr Sullivan: «Theorieblock Induktion. Kyle war ruhig und konzentriert, meldete sich wenig, löste die Rechenaufgaben zum Generatorprinzip aber korrekt. Mit Sophie den Auswertungsplan für Messreihe 2 aufgestellt (Abgabe Di 20.11.).»
 Do 15.11., 15:20, Individuelle Projektarbeit, Mrs Parker: «Kyle hat in der Bibliothek still und ausdauernd an der Auswertung seiner MotorLab-Messreihe gearbeitet (Tabellen und erste Grafik). Arbeitete selbstständig, verliess den Raum nicht.»
+Do 15.11., 16:00, Informatik – Förderprogramm (Probesitzung), Mr Bennett: «Anmeldeformular mit Elternunterschrift abgegeben, danke. In der Probesitzung (fünf Teilnehmende) sollte ein fehlerhafter Sensor-Datenstrom bereinigt werden. Kyle fand als Erster die Ursache (Zeitstempel doppelt gezählt), erklärte sie knapp und half danach Priya beim Filter. Willkommen im Programm. Start: Di 20.11., 08:20.»
