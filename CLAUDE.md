@@ -102,7 +102,7 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 | `haley` | Opus | Haley Hotchner |
 | `gegenseite` | Opus | Die Gegenseite im Fall (siehe `geheim/fall.md`) |
 | `dc-gang` | Opus | Harley, Joker und die übrige Gang, Hacker-Kontakte |
-| `jack` | Sonnet | Jack Hotchner |
+| `jack` | Opus | Jack Hotchner |
 | `bau` | Sonnet | Morgan, Reid, Garcia, JJ, Prentiss, Rossi und weitere FBI-Leute |
 | `schule` | Sonnet | Freunde, Lehrkräfte, Ulrich und seine Clique, Mitschüler |
 | `umfeld` | Sonnet | Sean, Jessica, Grosseltern, Haleys Freundinnen, Nachbarn |

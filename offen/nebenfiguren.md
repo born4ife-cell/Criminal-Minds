@@ -156,3 +156,10 @@ KAPITEL 2 (14.–15.11.2018), was Kyle erlebt hat
 - JACK: erste Cellostimme im Quartett (Mrs Gardner, Do 15:20); half Kyle bei der Liste zu Laurent und bestätigte die Vorfälle.
 - MRS PARKER: beaufsichtigte Do die Projektarbeit in der Bibliothek (Kyle blieb im Raum).
 - REBECCA MARSH: siehe oben.
+
+## Jack, wie Kyle ihn kennt (Spielerfestlegung 30.11.2026)
+- Sunnyboy, beliebt, ein kleiner Anführer; seine Freunde tun fast alles für ihn und decken ihn.
+- Kein Kind von Traurigkeit: trinkt und raucht regelmässig, hat schon gekifft, war auf Partys, während er zu Hause sagte, er sei bei einem Freund.
+- Diverse Freundinnen, auch aus Berechnung (eine hat ihm die Hausaufgaben gemacht), einmal eine Freundin und Affären nebenher. Maya ist nicht die erste.
+- Zu Hause ist er der Mustersohn: Er umgarnt Mom und Dad, mit Dad anders als mit Mom, und die Eltern merken nichts. Kyle kann so nicht sein.
+- Vor den Eltern halten die Brüder zusammen. Untereinander kann Jacks Art Streit geben.
