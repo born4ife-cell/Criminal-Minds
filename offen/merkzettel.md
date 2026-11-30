@@ -19,7 +19,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 ## Was Kyle verheimlicht (und vor wem)
 
-- Robin, das DC-Handy, die Foren, die Hacker-Kontakte: vor allen.
+- Robin, das DC-Handy, die Foren, die Hacker-Kontakte: vor allen. (Do 15.11., ca. 19:57: Jack weiss jetzt, dass im Internet Schülerdaten aus Virginia-Journals verkauft werden und jemand gezielt danach sucht. Woher Kyle das weiss, hat er ihm nicht gesagt.)
 - Harley, Joker und die DC-Gang: vor der Familie und den Freunden.
 - Die Lüge vom Juli (angeblich bei Ben Carter): Kyle glaubt, niemand weiss, wo er wirklich war.
 - Onkel Sean («Miyagi»): vor Dad. Der Chat löscht sich nach 8 Stunden von selbst; Kyle hat ihn am Mi 17:09 zusätzlich von Hand gelöscht.
@@ -32,6 +32,10 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 (noch leer)
 
 ## Versprechen und Abmachungen
+
+- **Jack (Do 15.11., abends):** Jack hat das Laurent-Versprechen gebrochen und den Eltern alles erzählt. Kyle nimmt es ihm nicht übel. Jack: «Nicht ohne mich», wenn Kyle rausfinden will, was läuft. Jack fragt Maya morgen früh nach Maddie. Kyle soll es Jack sagen, wenn's brenzlig wird.
+- **Dad (Do 15.11., 19:44):** Kyle geht nicht mehr in Laurents Unterricht, bis Dad mit der Schulleitung gesprochen hat (Fr 07:30 Anruf). Keine Stunde neben Ulrich. Das Dach: nie wieder. Wenn es zu viel wird: zu Simon oder Dad anrufen.
+- **Mom (Do 15.11., 19:49):** Französisch lernen Kyle und Mom zusammen am Küchentisch.
 
 - **Mit Jack (seit anderthalb Jahren):** Jack sagt Mom und Dad nichts über Madame Laurent. Kyle: «Wag es ja nicht. Das ist meine Sache.»
 - **Mit Jack (Mi 14.11., morgens):** Maya bleibt draussen. Kyle lügt Dad nicht mehr an. Den Namen gibt Jack selbst, wenn nötig. (erledigt Mi 07:00: Jack hat Maya, nur den Vornamen, genannt; Dad will sich vor einem Kontakt melden und braucht den Nachnamen.)
