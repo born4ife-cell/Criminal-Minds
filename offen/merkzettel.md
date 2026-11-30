@@ -23,7 +23,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - Harley, Joker und die DC-Gang: vor der Familie und den Freunden.
 - Die Lüge vom Juli (angeblich bei Ben Carter): Kyle glaubt, niemand weiss, wo er wirklich war.
 - Onkel Sean («Miyagi»): vor Dad. Der Chat löscht sich nach 8 Stunden von selbst; Kyle hat ihn am Mi 17:09 zusätzlich von Hand gelöscht.
-- Do 15.11., 10:05–10:25: wo er wirklich war (Dach des Geräteschuppens hinter der Kletterhalle, mit dem DC-Handy): vor Dad und Mom (sie wissen nur «frische Luft», allein).
+- Do 15.11., 10:05–10:25: dass er dort das DC-Handy benutzt hat: vor allen. (Den Ort, das Dach des Geräteschuppens, hat Kyle Dad und Mom am Do 15.11., 19:29 gesagt. Dad: nie wieder dort hinauf.)
 - Das Foto des gefälschten Eintrags und die Bearbeitung am DC-Handy (Mi 20:48–20:55): vor allen (gelöscht, nichts verschickt).
 - Die Nacht vom 13./14.11.: Recherche auf dem DC-Handy (Maddie, CampusLog, Familie/BAU) und die Zusage an Harley und Joker für Freitag: vor allen.
 
