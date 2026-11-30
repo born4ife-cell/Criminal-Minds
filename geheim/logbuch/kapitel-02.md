@@ -47,3 +47,7 @@
 - 訂正（プレイヤーの場面切り替え）：10:20以降の授業後の話は無効。10:05頃、ローランの「記録する、火曜も忘れていない、続けて」の直後、カイルは無言でリュックを取り、許可なく教室を出た。ローランが二度呼び止める（「座りなさい、今すぐ」「このドアを許可なく出たら…」）。カイルは止まらない。
 - 画面外：10:06 ローランが内線で事務室へ、事務室→副校長。偽の記入とは別件として記録を依頼。授業は続行。カイルは一人で廊下（アーロンの規則違反：人のいる所にいろ、一人で行動するな）。
 - 予定：10:20 学習日誌（ローラン）正確な文面：「Kyle hat die Hausaufgaben fristgerecht abgegeben und war pünktlich. Im Unterricht war seine Beteiligung minimal, in der Gesprächsübung wurde er im Ton unangemessen (Wortwahl gegenüber seinem Partner). Ich habe einen Vermerk angekündigt. Daraufhin verliess er gegen 10:05 ohne Erlaubnis den Unterricht, trotz zweimaliger Aufforderung zu bleiben. Das Sekretariat und die Schulleitung wurden informiert. Ich bitte um ein Gespräch mit den Eltern.」 アーロンは10:22頃クワンティコで読む、ヘイリーは10:25頃。副校長／事務室も両親に連絡する可能性。
+- 10:06–10:11 カイルは本館の運動棟側の通用口から外へ（通用口の外カメラに10:07の姿が残る、警備は今は見ていない）。クライミングホールの裏、古い用具小屋の平屋根へ雨樋と窓枠を伝って登る。換気装置の陰で下から見えない。森が見える。新しい場所（orte.md に追加）。
+- 10:12 DC携帯の電源を入れる（50%、3本、モバイル）。届いたもの：07:42 スロットゴブリン（正直さに感謝、25倍の二つで十分、購入）、07:43 ビットコイン売上0.012、手数料0.0006。ハーレイ、ジョーカー、モリガンからは新着なし。
+- 10:12 DC-Ping（偽装通知「Wetter · Aktualisiert」）がカイルの通常携帯に1回。携帯はアーロンの上着の内ポケット（クワンティコ、バイブ）。アーロンは振動に気づき、ロック画面を一瞥：天気アプリの更新通知。今は気に留めない（ただし時刻は記憶に残る種）。
+- 10:10頃 事務室がカイルを探し始める（サイモンに連絡、校内を見る）。10:14 副校長がヘイリー（授業中）にメモで知らせる予定、10:16頃アーロンに電話予定。アーロンはカイルの位置を携帯で追えない（携帯は自分が持っている）。

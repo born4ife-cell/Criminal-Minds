@@ -29,7 +29,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
   - Aktiv in zwei Foren: **Driftwood** (internationales Forum, Kyle liest vor allem im deutschsprachigen Bereich «Keller» mit) und **relay//null** (englischsprachig, kleiner, misstrauischer, nur auf Einladung). Dort heisst er nicht Robin, sondern **r0b1n**.
   - Onkel Sean ist auf dem Handy als «Miyagi» gespeichert (Tarnung vor Aaron). Der Chat mit ihm löscht sich nach 8 Stunden von selbst.
   - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle eingeladen, neugierig, schnell misstrauisch, englisch).
-- **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender.
+- **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender. Er sieht aus wie eine Meldung der Wetter-App: «Wetter · Aktualisiert».
 - **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-PC** (stationär, zwei Bildschirme, im Zimmer). Counter-Strike und andere Shooter, ohne feste Online-Freunde, nur zum Abschalten.
 - **Wasserflasche:** immer im Rucksack. In der Schule an den Trinkwasserstationen jederzeit auffüllbar (Spielerfestlegung Kap. 1).
