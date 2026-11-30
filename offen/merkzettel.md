@@ -37,6 +37,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Dads Regeln seit Di 13.11.:** Keiner geht allein irgendwohin, Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00. Kyle hält sich komplett aus dem Fall raus. Gelten weiter. Dazu seit Mi 16:49: Dad behält Kyles Handy und Powerbank, Dad fährt Do früh.
 - **Dads Strafe (Do 15.11., 10:42, nach dem Abgang aus Französisch):** Ab sofort jede Pause und jede Freistunde bei Simon oder dort, wo ein Erwachsener Kyle sieht. Das Wochenende ist gestrichen. Das Handy bleibt bei Dad, bis er etwas anderes sagt. Heute Abend soll Kyle genau sagen, wo er war.
 - **Simon (Do 15.11.):** Er setzt diese Woche ein Gespräch Kyle, Madame Laurent und Simon an. Er will von Kyle ein, zwei konkrete Beispiele zu Ulrich.
+- **Mom (Do 15.11., 12:34):** Kyle schreibt heute Abend die drei Vorfälle mit Madame Laurent auf, mit ungefährem Datum und nüchtern: den vorgelesenen Test (vor ca. zwei Wochen), seine Fehler an der Tafel (letzte Woche) und die Tafel heute. Mom und Dad bringen das zu Simon, der setzt sich mit Laurent zusammen.
 - **Mom:** Im Auto (Mi 07:25) will sie «ganz» hören, worum es ging. (erledigt Mi 07:45)
 - **Mom:** Kyle soll Dad ein Dankeschön schreiben (wegen des Handys am Morgen). Offen, Kyle hat jetzt kein Handy.
 - **Mom:** Bennett-Formular hat sie Mi Abend unterschrieben, es liegt unten; Kyle soll es Do abgeben (Frist Fr 16:00). Do 15:30 Probesitzung.
