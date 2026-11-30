@@ -14,7 +14,7 @@ Bilder: `bilder/orte/kueche-wohnzimmer.png`, `bilder/orte/zimmer-kyle.png`, `bil
 
 **Obergeschoss**
 - Der Flur oben liegt direkt über dem Eingang. **Kyles Zimmer** ist das erste rechts an der Treppe, über der Garage: Er hört, wenn das Garagentor aufgeht und wenn die Haustür piept. Daneben **Jacks Zimmer** (teilt eine Wand mit Kyles Zimmer; Jack hört den Boxsack).
-- **Gegenüber von Kyles Zimmer das Badezimmer der Jungen** mit Badewanne, Dusche, Doppellavabo und Klo.
+- **Gegenüber von Kyles Zimmer das Badezimmer der Jungen** mit Badewanne, Dusche, Doppellavabo und Klo. Zähne putzen die Jungen immer hier oben (Spielerfestlegung Kap. 2); nachts geht Kyle dafür nur über den Flur, nicht die Treppe hinunter.
 - Am anderen Ende des Flurs das **Elternschlafzimmer** mit eigenem Bad. Von dort hört man aus Kyles Zimmer nur Lautes (Schreien, Türenknallen).
 - **Gästezimmer** neben dem Elternschlafzimmer (Jessica, Sean oder Haleys Mutter, wenn sie übernachten).
 - Im Flurdecke die Klappe zum **Dachboden**: Dort schliesst Aaron eingezogene Sachen ein (Skateboards, Gaming-Zubehör). Abschliessbar.
