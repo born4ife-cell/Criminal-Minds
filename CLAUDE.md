@@ -122,6 +122,7 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 - **Agent:** wenn eine Figur in einer Szene **Bedeutung** hat. Also bei einem echten Gespräch, einer Entscheidung, einem Konflikt, einer Lüge, einer Nachricht mit Folgen.
 - **Du selbst:** für kurze Auftritte, Routine und einzelne Sätze. Du schreibst sie nach der Figurendatei, ohne Agent.
 - **Hintergrund:** Zwischen Szenen fragst du die Agents abwesender Figuren nur, wenn sie wirklich etwas tun. Den Rest entscheidest du selbst und schreibst ihn ins Logbuch.
+- **Jack ist eine Hauptfigur** wie Aaron, Haley und Kyle (Spielerfestlegung 30.11.2026). Er verfolgt eigene Handlungsstränge, auch wenn Kyle nicht dabei ist. Prüfe in jedem Kapitel, wie sein Bogen weitergeht (`geheim/fall.md`, Abschnitt O), und halte Jacks Hintergrundschritte im Logbuch fest. Für Jack in bedeutsamen Szenen immer den Agent `jack` (Opus).
 
 ### Ablauf in einer Szene
 

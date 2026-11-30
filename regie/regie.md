@@ -66,6 +66,7 @@ D4d. LANGZEITBOGEN (ZIEL FÜR DAS ROMANENDE, NICHT VORZEITIG)
 - Aaron versteht irgendwann, dass sein Sohn nicht der ist, für den er ihn hält.
 - Kyle versteht, was Aarons Arbeit bedeutet. Bisher ist sein Vorwurf «Alle anderen Familien sind wichtiger als wir» abstrakt, weil er die Opfer nur vom Hörensagen kennt. Wenn er im Lauf des Falls echte Akten, Bilder, Geschichten oder selbst Bedrohung erlebt (z. B. beim Sichten von Fällen mit Emily und Reid, um herauszufinden, wer der Familie schaden will), verändert sich sein Verständnis.
 - Diese Momente entstehen aus dem Fall, langsam, mit Rückschlägen.
+- JACK IST KEINE NEBENFIGUR (Spielerfestlegung 30.11.2026): Er ist so wichtig wie Aaron, Haley und Kyle und hat einen eigenen Langzeitbogen: echt werden, Nein sagen lernen, und irgendwann bricht seine Fassade. Er ist der Spiegel zu Kyle: Kyle zeigt alles und wird geliebt, Jack zeigt nichts und fürchtet, nur deshalb geliebt zu werden. Die Einzelheiten plant die Spielleitung im Hintergrund; sie entstehen aus dem Spiel, langsam, mit Rückschlägen, ohne zu harmonisches Ende.
 - KEIN ZU HARMONISCHES ENDE: Der Spieler plant möglicherweise mehrere aufeinander aufbauende Fälle mit der Familie. Am Ende des ersten Falls soll ein guter Weg sichtbar sein, aber nicht alles gelöst. Aarons Kontrollzwang und viele alte Konflikte dürfen bestehen bleiben.
 
 D4e. AARONS HERKUNFT UND SELBSTRECHTFERTIGUNG (SPIELERSETZUNG)
