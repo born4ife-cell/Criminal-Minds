@@ -4,7 +4,7 @@
   "datum": "2018-11-15",
   "uhrzeit": "18:58",
   "wochentag": "Donnerstag",
-  "akku": 27
+  "akku": 2
  },
  "kontakte": [
   {
@@ -1373,14 +1373,6 @@
   },
   {
    "datum": "2018-11-16",
-   "von": "",
-   "bis": "16:00",
-   "titel": "Anmeldeformular Förderprogramm abgeben (Unterschrift!)",
-   "wer": "kyle",
-   "wichtig": true
-  },
-  {
-   "datum": "2018-11-16",
    "von": "14:10",
    "bis": "",
    "titel": "Kung-Fu: PÜNKTLICH (letzte Warnung)",
@@ -1424,9 +1416,9 @@
   },
   {
    "datum": "2018-11-15",
-   "von": "16:15",
+   "von": "16:00",
    "bis": "",
-   "titel": "Rebecca Marsh holt Kyle und Jack am Haupteingang ab",
+   "titel": "Mom holt Kyle und Jack am Haupteingang ab",
    "wer": "gemeinsam"
   },
   {
@@ -1442,6 +1434,13 @@
    "bis": "18:00",
    "titel": "Lehrerkonferenz",
    "wer": "eltern"
+  },
+  {
+   "datum": "2018-11-20",
+   "von": "08:20",
+   "bis": "08:55",
+   "titel": "Informatik-Förderprogramm (Bennett), Start",
+   "wer": "kyle"
   }
  ],
  "hausaufgaben": [
@@ -1453,8 +1452,8 @@
   },
   {
    "fach": "Chemie",
-   "aufgabe": "Laborprotokoll pH-Indikatoren (Versuch 07.11.) – begonnen: Titel, Ziel, Material; Durchführung und Auswertung fehlen",
-   "stand": "Durchführung, Beobachtungen, erster Teil der Auswertung; Vergleich, Tabelle, Fehlerquellen fehlen",
+   "aufgabe": "Laborprotokoll pH-Indikatoren (Versuch 07.11.)",
+   "stand": "Auswertung, Tabelle, Fehlerquellen und Fazit fertig, noch durchlesen und hochladen",
    "faellig": "2018-11-16 10:30",
    "erledigt": false
   },
@@ -1469,7 +1468,7 @@
    "fach": "Förderprogramm",
    "aufgabe": "Anmeldeformular mit Elternunterschrift",
    "faellig": "2018-11-16 16:00",
-   "erledigt": false
+   "erledigt": true
   },
   {
    "fach": "Mathematik (Okafor)",
@@ -1815,12 +1814,12 @@
   {
    "app": "Lernjournal",
    "uhrzeit": "16:00",
-   "text": "Neuer Eintrag: Informatik, Mr Bennett"
+   "text": "Neuer Eintrag: Informatik-Förderprogramm, Mr Bennett"
   },
   {
-   "app": "Nachrichten",
-   "uhrzeit": "16:41",
-   "text": "Mom"
+   "app": "Kalender",
+   "uhrzeit": "18:30",
+   "text": "Heute 19:00: Abendessen"
   }
  ],
  "dc": {
@@ -2215,9 +2214,9 @@
       "von": "ich",
       "datum": "2018-11-14",
       "uhrzeit": "16:07",
-      "text": "Kann dir keine Details geben. Das ist zu meinem Schutz und zum Schutz anderer. Aber eins kann ich sicher bestätigen: Lernjournale werden gehackt und missbraucht.",
-      "gelesen": false,
-      "original": "can't give you details. that's to protect me and other people. but i can confirm one thing for sure: journals are being hacked and abused."
+      "text": "Kann dir keine Details geben. Das ist zu meinem Schutz und zum Schutz anderer. Aber eins kann ich sicher bestätigen: Lernjournale werden gehackt und missbraucht. Heute hab ich einen gefälschten Eintrag gesehen.",
+      "gelesen": true,
+      "original": "can't give you details. that's to protect me and other people. but i can confirm one thing for sure: journals are being hacked and abused. saw a fake entry today."
      },
      {
       "von": "m0rrigan",
