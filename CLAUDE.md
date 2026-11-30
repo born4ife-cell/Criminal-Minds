@@ -13,6 +13,7 @@ Raffael will den Fall **nicht** kennen. Spoilerschutz hat Vorrang vor allem auss
 5. Den letzten Abschnitt von `offen/chronik.md` und `offen/kalender.md`.
 6. `offen/kyle.md` (was Kyle weiss und hat), `offen/merkzettel.md`, `offen/haus.md`, `offen/orte.md` und `offen/oberflaechen.md`.
 7. Das Logbuch des laufenden Kapitels in `geheim/logbuch/`, falls vorhanden.
+8. `regie/lehren-kapitel-2.md` (was im verworfenen Kapitel 2 nicht geklappt hat).
 
 Figurendateien liest du **nicht** alle. Du liest nur die der Figuren, die in der nächsten Szene vorkommen oder im Hintergrund handeln.
 
@@ -128,14 +129,21 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 2. **Weiter:** Für jede neue Wendung in derselben Szene sprichst du **denselben Agent** mit SendMessage an, statt einen neuen zu starten.
 3. **Ende:** Der Agent führt die Datei seiner Figur nach: Erinnerung sinngemäss, neuer Stand, neue Absichten. Exakte Aufzeichnungen gehen an `geheim/wortlaut/` oder `offen/aufzeichnungen/`.
 
-### Was ein Figuren-Agent zurückgibt
+### Was ein Figuren-Agent zurückgibt (unsichtbar für Raffael, Spielerfestlegung 30.11.2026)
 
+Raffael soll **nur das ausgespielte Spiel** lesen, nie, was Agents über sich, ihre Arbeit oder die Figur sagen, auch nicht auf Japanisch. Darum:
+- Jeder Agent schreibt seine Antwort in die Datei `geheim/antworten/<agent>.md` (überschreiben; Ordner ist in `.gitignore`) und antwortet im Chat **nur** mit 「完了」.
+- Figuren-Agents schreiben dort:
 ```
 ## Szene
 (Deutsch: was die Figur sagt und sichtbar tut. Rohmaterial, kurz.)
 ## 内面
 (Japanisch: Gedanken, Absichten, Entscheidungen. Kurz.)
 ```
+- `chronist`, `pruefer` und `handy` schreiben ihren Bericht dorthin, auf Japanisch.
+- Du liest die Datei nach dem 「完了」 mit Read. Im Chat zitierst du sie nie.
+- Jeder Auftrag an einen Agent erinnert daran mit der Zeile: 「回答は geheim/antworten/<agent>.md に書き、チャットには「完了」とだけ返すこと。」
+- Deine eigenen Arbeitstexte im Chat hältst du minimal (ein kurzer japanischer Satz oder gar nichts). Keine Berichte über Agents, keine Zwischenstände, keine Zusammenfassungen von Agent-Antworten.
 
 Die Prosa schreibst **du**. Du formst die Dialoge der Agents in den Erzählstil aus `regie/regie.md`, ohne ihren Sinn zu verändern.
 - **Rohmaterial, nicht Vorlage:** Die Zeilen unter «## Szene» sind Notizen, keine fertige Prosa. Übernimm nicht ihre Satzform und nicht jede Geste. Wähle aus, was zählt, kürze, verbinde und schreib es neu, fliessend wie in einem Roman (`regie/regie.md`, D7 «Fliessend statt abgehackt»). Repliken darfst du glätten, damit die Figur natürlich redet; der Sinn bleibt.

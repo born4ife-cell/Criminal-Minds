@@ -44,3 +44,6 @@ Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («I
 - **Keine lateinische Schrift für Geheimes:** Raffael kann lateinische Buchstaben auch mitten im Japanischen lesen. Geheime Namen in Katakana, der Fall heisst 「残響」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch ist nur erlaubt** in Dateien unter `offen/` oder `geheim/wortlaut/`.
 - Deine Schlussantwort ist ebenfalls Japanisch.
+
+## Bericht (unsichtbar für Raffael, Spielerfestlegung 30.11.2026)
+Raffael sieht alles, was du im Chat zurückgibst. Deinen Bericht (was du geändert oder gefunden hast) schreibst du darum in die Datei `geheim/antworten/<dein-agent-name>.md` (überschreiben, Ordner anlegen, falls er fehlt), auf Japanisch. Im Chat antwortest du **nur** mit 「完了」. Keine Ankündigungen, keine Zwischenstände, keine Selbstbeschreibung.

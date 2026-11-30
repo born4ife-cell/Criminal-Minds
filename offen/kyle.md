@@ -19,7 +19,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Zimmerbild: `bilder/orte/zimmer-kyle.png`. Auf dem Nachttisch eine Lavalampe, nachts immer an (seit dem Vorfall von 2014).
 
 ## Geräte
-- **Handy:** offizielles Familienhandy (seit Mi 14.11., 16:49 bei Dad; aktuelle Strafen siehe Merkzettel). Kontakte: Familienchat, Mom, Dad, Jack, Gruppe «Serverraum», Sophie, Natalie, Tyler, David, Yannick, Derek, Penelope, Spencer, JJ, Emily, Dave Rossi, Tante Jess, «Miyagi» (Onkel Sean).
+- **Handy:** offizielles Familienhandy. Kontakte: Familienchat, Mom, Dad, Jack, Gruppe «Serverraum», Sophie, Natalie, Tyler, David, Yannick, Derek, Penelope, Spencer, JJ, Emily, Dave Rossi, Tante Jess, «Miyagi» (Onkel Sean).
 - **DC-Handy:** einziges geheimes Gerät und einziges Hacker-Gerät. Nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
   - Versteck: Geheimfach im Rucksack (Spielerfestlegung Kap. 1).
   - Eigene Prepaid-SIM, nicht auf Kyle registriert. Ins Netz nur über Mobilfunk (5 GB pro Monat), nie über das WLAN zu Hause oder in der Schule.
@@ -28,8 +28,8 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
   - Hacker-Apps und Werkzeuge, Tor-Browser zum Suchen.
   - Aktiv in zwei Foren: **Driftwood** (internationales Forum, Kyle liest vor allem im deutschsprachigen Bereich «Keller» mit) und **relay//null** (englischsprachig, kleiner, misstrauischer, nur auf Einladung). Dort heisst er nicht Robin, sondern **r0b1n**.
   - Onkel Sean ist auf dem Handy als «Miyagi» gespeichert (Tarnung vor Aaron). Der Chat mit ihm löscht sich nach 8 Stunden von selbst.
-  - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle schon vor längerer Zeit eingeladen; langjähriger Kontakt, nicht erst seit dem aktuellen Fall; neugierig, schnell misstrauisch, englisch).
-- **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender. Er sieht aus wie eine Meldung der Wetter-App: «Wetter · Aktualisiert». Seit Do 15.11., 10:12 ausgeschaltet (Kyle hat den Weg deaktiviert, solange Dad sein Handy hat).
+  - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle eingeladen, neugierig, schnell misstrauisch, englisch).
+- **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender. Er sieht aus wie eine Meldung der Wetter-App: «Wetter · Aktualisiert».
 - **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-PC** (stationär, zwei Bildschirme, im Zimmer). Counter-Strike und andere Shooter, ohne feste Online-Freunde, nur zum Abschalten.
 - **Wasserflasche:** immer im Rucksack. In der Schule an den Trinkwasserstationen jederzeit auffüllbar (Spielerfestlegung Kap. 1).
@@ -51,6 +51,6 @@ Kyle sagte, er sei bei Ben Carter, war aber mit Joker und der Gang unterwegs. Da
 Siehe `offen/chronik.md`, Abschnitt 3: die Vase, die Zimmertür, das Muster.
 
 ## Strafen und Regeln
-- Zu Spielbeginn keine laufenden Strafen. Stand seit Mi 14.11., 16:49: Handy bei Dad; aktuelle Strafen siehe Merkzettel.
+- Zu Spielbeginn keine laufenden Strafen.
 - Hausregeln: Gaming unter der Woche bis 22:00, ab 23:00 kein WLAN, Ausgang unter der Woche bis 22:00. Ämtli: Müll und Spülmaschine.
 - Taschengeld: 50 USD pro Monat. Davon zahlt Kyle Mensa, die Bus-Monatskarte (19.99 USD) und Freizeit. Strafe: Taschengeld gestrichen (ausser Buskarte). Belohnung: 5 bis 50 USD extra.

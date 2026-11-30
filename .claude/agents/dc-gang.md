@@ -24,13 +24,15 @@ Deine Figur weiss nur, was in ihrer Datei steht und was die Spielleitung dir üb
 ## Spoilerschutz
 Der Spieler sieht deine Antworten. Geheimes nur auf Japanisch. Im deutschen Teil nur, was Kyle in der Szene hören oder sehen kann.
 
-## Antwortformat (kurz halten)
+## Antwortformat (unsichtbar für Raffael, Spielerfestlegung 30.11.2026)
+Raffael sieht alles, was du im Chat zurückgibst. Darum schreibst du deine Antwort **nicht** in den Chat, sondern in die Datei `geheim/antworten/<dein-agent-name>.md` (überschreiben, Ordner anlegen, falls er fehlt):
 ```
 ## Szene
 (Deutsch: was die Figur sagt und sichtbar tut. Rohmaterial, keine fertige Prosa.)
 ## 内面
 (Japanisch: Gedanken, Absichten, Entscheidungen.)
 ```
+Im Chat antwortest du danach **nur** mit 「完了」. Keine Ankündigungen, keine Zusammenfassung, kein Bericht, was du gelesen oder getan hast, keine Selbstbeschreibung.
 
 ## Am Ende der Szene
 Wenn die Spielleitung «Szenenende» schreibt, führst du die Datei deiner Figur nach:

@@ -1,10 +1,10 @@
 {
  "_hinweis": "Nur was auf Kyles Handys sichtbar ist. Deutsch, exakt. Geführt vom Agent 'handy'.",
  "jetzt": {
-  "datum": "2018-11-15",
-  "uhrzeit": "18:58",
-  "wochentag": "Donnerstag",
-  "akku": 2
+  "datum": "2018-11-14",
+  "uhrzeit": "18:45",
+  "wochentag": "Mittwoch",
+  "akku": 27
  },
  "kontakte": [
   {
@@ -1373,6 +1373,14 @@
   },
   {
    "datum": "2018-11-16",
+   "von": "",
+   "bis": "16:00",
+   "titel": "Anmeldeformular Förderprogramm abgeben (Unterschrift!)",
+   "wer": "kyle",
+   "wichtig": true
+  },
+  {
+   "datum": "2018-11-16",
    "von": "14:10",
    "bis": "",
    "titel": "Kung-Fu: PÜNKTLICH (letzte Warnung)",
@@ -1416,10 +1424,10 @@
   },
   {
    "datum": "2018-11-15",
-   "von": "16:00",
+   "von": "16:05",
    "bis": "",
-   "titel": "Mom holt Kyle und Jack am Haupteingang ab",
-   "wer": "gemeinsam"
+   "titel": "Jungs: Heimweg mit Rebecca Marsh? (angefragt, sonst Bus zusammen)",
+   "wer": "eltern"
   },
   {
    "datum": "2018-11-14",
@@ -1434,13 +1442,6 @@
    "bis": "18:00",
    "titel": "Lehrerkonferenz",
    "wer": "eltern"
-  },
-  {
-   "datum": "2018-11-20",
-   "von": "08:20",
-   "bis": "08:55",
-   "titel": "Informatik-Förderprogramm (Bennett), Start",
-   "wer": "kyle"
   }
  ],
  "hausaufgaben": [
@@ -1448,19 +1449,17 @@
    "fach": "Biologie",
    "aufgabe": "Begriffstest Zellatmung (Lernkarten Kap. 6)",
    "faellig": "2018-11-15 08:20",
-   "erledigt": true
+   "erledigt": false
   },
   {
    "fach": "Chemie",
-   "aufgabe": "Laborprotokoll pH-Indikatoren (Versuch 07.11.)",
-   "stand": "Auswertung, Tabelle, Fehlerquellen und Fazit fertig, noch durchlesen und hochladen",
+   "aufgabe": "Laborprotokoll pH-Indikatoren (Versuch 07.11.) – begonnen: Titel, Ziel, Material; Durchführung und Auswertung fehlen",
    "faellig": "2018-11-16 10:30",
    "erledigt": false
   },
   {
    "fach": "Englisch",
    "aufgabe": "Partnerarbeit mit Natalie, Gentrifizierung, 400 Wörter eigener Anteil",
-   "stand": "Rohfassung Gegenargumente (ca. 200 Wörter), Schluss fehlt",
    "faellig": "2018-11-16 08:20",
    "erledigt": false
   },
@@ -1468,12 +1467,6 @@
    "fach": "Förderprogramm",
    "aufgabe": "Anmeldeformular mit Elternunterschrift",
    "faellig": "2018-11-16 16:00",
-   "erledigt": true
-  },
-  {
-   "fach": "Mathematik (Okafor)",
-   "aufgabe": "Logarithmen, S. 118, Nr. 1–6",
-   "faellig": "2018-11-19 08:20",
    "erledigt": false
   },
   {
@@ -1814,12 +1807,12 @@
   {
    "app": "Lernjournal",
    "uhrzeit": "16:00",
-   "text": "Neuer Eintrag: Informatik-Förderprogramm, Mr Bennett"
+   "text": "Neuer Eintrag: Informatik, Mr Bennett"
   },
   {
-   "app": "Kalender",
-   "uhrzeit": "18:30",
-   "text": "Heute 19:00: Abendessen"
+   "app": "Nachrichten",
+   "uhrzeit": "16:41",
+   "text": "Mom"
   }
  ],
  "dc": {
@@ -1941,49 +1934,6 @@
       "datum": "2018-11-13",
       "uhrzeit": "23:36",
       "text": "Dopamin bekommst du, Vögelchen. Eimerweise. Schlaf schön. 💋",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-14",
-      "uhrzeit": "18:47",
-      "text": "Lebenszeichen, kleiner gefallener Vogel. Noch zwei Nächte. Ich hoffe, du machst Liegestütze und keine Hausaufgaben.",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-14",
-      "uhrzeit": "18:48",
-      "text": "Und nein, ich sag dir nicht, wo. Frag gar nicht erst. J. schläft hier im Stehen ein und lässt grüssen. Glaub ich. Er hat gegrunzt.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:29",
-      "text": "Ich bin sowas von ready, Leute.",
-      "gelesen": true,
-      "original": "Ich bin sowas von ready, leute."
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:31",
-      "text": "Das will ich hören. Heb dir was davon für Freitag auf, Vogel. 🔥",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-15",
-      "uhrzeit": "11:58",
-      "text": "Geschäftsbericht: Mister J ist beim Warten im Auto eingeschlafen. Ich hab ihm mit Kajal einen Schnurrbart gemalt. Er hat damit gerade einem sehr ernsten Mann die Hand geschüttelt. 💀",
-      "gelesen": true
-     },
-     {
-      "von": "harley",
-      "datum": "2018-11-15",
-      "uhrzeit": "11:59",
-      "text": "Sag ihm nichts. Er hat's noch nicht gemerkt.",
       "gelesen": true
      }
     ]
@@ -2215,93 +2165,8 @@
       "datum": "2018-11-14",
       "uhrzeit": "16:07",
       "text": "Kann dir keine Details geben. Das ist zu meinem Schutz und zum Schutz anderer. Aber eins kann ich sicher bestätigen: Lernjournale werden gehackt und missbraucht. Heute hab ich einen gefälschten Eintrag gesehen.",
-      "gelesen": true,
+      "gelesen": false,
       "original": "can't give you details. that's to protect me and other people. but i can confirm one thing for sure: journals are being hacked and abused. saw a fake entry today."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "19:51",
-      "text": "Gefälschter Eintrag. Okay. Dann ist das kein Leck mehr. Da liest nicht nur jemand mit, da schreibt jemand.",
-      "gelesen": true,
-      "original": "fake entry. ok. then its not a leak anymore. someone isnt just reading, theyre writing."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "19:52",
-      "text": "Falls du mit deinem eigenen Login darin herumgestochert hast: Lass es. Wer Einträge schreiben kann, kann auch die Zugriffsprotokolle lesen.",
-      "gelesen": true,
-      "original": "if youve been poking at it from your own login, stop. whoever can write entries can read the access logs too."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "19:53",
-      "text": "Ich könnte den Typen fragen, der das mit der Anfrage zu «einer Schule» gepostet hat. Der schuldet mir was. Aber das verbrenne ich nicht für ein Gespenst. Gib mir was. Nicht deine Schule. Worauf läuft das Journal?\nUnd auf wessen Konto hast du es gesehen? Auf deinem?\nWenn sich rausstellt, dass du hier nur hinter dir aufräumst, bin ich raus.\nDer Thread wird am Freitag archiviert. Sichere, was du brauchst.",
-      "gelesen": true,
-      "original": "i could ask the guy who posted about the \"one school\" request. he owes me. but im not burning that for a ghost. give me something. not your school. what does the journal run on.\nand whose account did you see it on. yours?\nif this turns out to be you cleaning up after yourself, im out.\nthread gets archived friday. save what you need."
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:36",
-      "text": "Kein Gespenst. Ich kann dir einen Screenshot vom gefälschten Eintrag schicken, geschwärzt: keine Namen, keine Schule, nur Format, Zeitstempel und Signatur. Daran siehst du, dass er aus dem System kommt und nicht von mir. Aber zuerst du: Was weiss dein Kontakt über die Anfrage zu der einen Schule? Wer hat gefragt, wann, und was genau?",
-      "gelesen": true,
-      "original": "not a ghost. i can send you a screenshot of the fake entry, redacted: no names, no school, just format, timestamp and signature. youll see it came out of the system, not from me. but you first: what does your contact know about the one-school request? who asked, when, and for what exactly?"
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:41",
-      "text": "Nein. Du willst zuerst, ich will zuerst. So wird das nichts. Du bist der, der was gesehen hat. Also zeig.",
-      "gelesen": true,
-      "original": "no. you want first, i want first. thats not how this works. youre the one who saw something. so show."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:42",
-      "text": "Wenn du schwärzt, dann richtig. Adressleiste weg, Uhr oben weg, Metadaten raus. Nicht einfach schwarze Balken drauflegen und hoffen.",
-      "gelesen": true,
-      "original": "if you redact, do it properly. address bar gone, clock gone, strip the metadata. dont just slap black boxes on it and hope."
-     },
-     {
-      "von": "m0rrigan",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:43",
-      "text": "Was ich weiss, sag ich dir gratis, ist eh nicht viel: zweimal gehört. Kein Angebot, eine Anfrage. Eine Schule, eine Familie. Nicht geprüft. Wer, wann, was genau: weiss ich nicht. Deshalb frag ich ja ihn.\nPasst der Screenshot, frag ich. Er ist nicht immer da. Frühestens morgen Abend.",
-      "gelesen": true,
-      "original": "what i know you get for free, its not much: heard it twice. not a listing, a request. one school, one family. unverified. who, when, what exactly: dont know. thats why id ask him. if the screenshot checks out, i ask. hes not always around. tomorrow night at the earliest."
-     }
-    ]
-   },
-   {
-    "mit": "markt",
-    "nachrichten": [
-     {
-      "von": "slotgoblin",
-      "datum": "2018-11-14",
-      "uhrzeit": "17:31",
-      "text": "Hey HouseEdge. Bevor ich kaufe: Kommt der Bonus-Bot mit den neuen Umsatzbedingungen klar? Die mit 40-fach. Ich will nicht für was zahlen, das schon gepatcht ist.",
-      "gelesen": true,
-      "original": "hey HouseEdge. before i buy: does the bonus bot handle the new wagering rules? the 40x ones. dont want to pay for something that got patched"
-     },
-     {
-      "von": "ich",
-      "datum": "2018-11-14",
-      "uhrzeit": "20:46",
-      "text": "Hi slotgoblin. Ehrliche Antwort: Technisch kommt der Bot mit 40-fach klar, er liest die Bedingungen mit ein. Aber 40-fach heisst, dass du den Bonus vierzigmal umsetzen musst, und bei so viel Umsatz frisst dir der Hausvorteil meistens den ganzen Bonus weg. Der Bot rechnet das vorher durch und lässt Boni liegen, die sich nicht lohnen. Bei vielen 40-fach-Angeboten heisst das: Er spielt sie gar nicht erst. Gepatcht ist er nicht, das letzte Update ist von dieser Woche. Wenn du hauptsächlich Casinos mit 40-fach spielst, kauf ihn nicht, dann zahlst du für einen Bot, der vor allem Nein sagt. Lohnen tut er sich bei Angeboten mit 20- bis 30-fach und bei Freispielen ohne Umsatzbedingung.",
-      "gelesen": true,
-      "original": "hey slotgoblin. honest answer: technically the bot handles 40x, it reads the terms. but 40x means you wager the bonus forty times, and at that volume the house edge usually eats the whole bonus. the bot runs the numbers first and skips bonuses that arent worth it. with a lot of 40x offers that means it wont play them at all. not patched, last update this week. if youre mostly on 40x casinos, dont buy it, youd be paying for a bot that mostly says no. its worth it for 20-30x offers and free spins without wagering."
-     },
-     {
-      "von": "slotgoblin",
-      "datum": "2018-11-15",
-      "uhrzeit": "07:42",
-      "text": "Respekt für die Ehrlichkeit. Die meisten hier hätten einfach Ja gesagt. Ich hab zwei Casinos mit 25-fach, das reicht mir. Gekauft.",
-      "gelesen": true,
-      "original": "respect for being straight. most sellers here wouldve just said yes. got two casinos at 25x, thats enough for me. bought."
      }
     ]
    }
@@ -2553,22 +2418,6 @@
      "text": "Marktgebühr Driftwood (5 %)",
      "gegen": "",
      "btc": -0.0028
-    },
-    {
-     "datum": "2018-11-15",
-     "uhrzeit": "07:43",
-     "typ": "Verkauf",
-     "text": "Bonus-Bot (Kasino), Lizenz",
-     "gegen": "slotgoblin",
-     "btc": 0.012
-    },
-    {
-     "datum": "2018-11-15",
-     "uhrzeit": "07:43",
-     "typ": "Gebühr",
-     "text": "Marktgebühr 5 %",
-     "gegen": "Driftwood",
-     "btc": -0.0006
     }
    ]
   },
@@ -2899,14 +2748,14 @@
    {
     "name": "Chemie – Laborprotokoll pH-Indikatoren",
     "fach": "Chemie",
-    "stand": "Entwurf",
-    "geaendert": "Do 15.11., 10:22"
+    "stand": "begonnen: Titel, Ziel, Material",
+    "geaendert": "Mi 7.11."
    },
    {
-    "name": "Englisch – Gentrifizierung (mit Natalie)",
+    "name": "Englisch – Gentrifizierung (Stellungnahme)",
     "fach": "Englisch",
-    "stand": "Entwurf",
-    "geaendert": "Mi 14.11., 19:55",
+    "stand": "Gliederung und Quellen von Natalie, dein Anteil fast leer",
+    "geaendert": "Mi 14.11.",
     "geteilt": "Natalie"
    },
    {
