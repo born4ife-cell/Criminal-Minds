@@ -56,6 +56,7 @@ Kyle möchte Profiler werden. Er bewundert seinen Vater und dessen Arbeit, auch 
 - Special Agent: US-Bürger, 23 bis 36 Jahre, Bachelor, mindestens zwei Jahre Berufserfahrung, Fitnesstest, gründliche Hintergrundprüfung mit Lügendetektor (auch zu unbefugtem Computerzugriff, Straftaten, Kontakten zu Kriminellen, Drogen). Rund 20 Wochen Academy in Quantico, danach Jahre in einer Aussenstelle. Zur BAU kommt man meist erst nach acht bis zehn Jahren als Agent.
 - Andere Wege: FBI-Jugendprogramme (Teen Academy, «Future Agents in Training», mit Elternunterschrift), Studentenpraktikum am College, Polizei und Detective, Psychologie-Doktorat und Verhaltensanalyse bei einer Polizeibehörde (wie Maddies Mutter).
 - Kyles Plan: über die Informatik. Das FBI sucht Cyber-Leute dringend.
+- Kyle wollte schon an FBI-Jugendprogrammen teilnehmen (Teen Academy, «Future Agents in Training»). Dafür braucht es die Unterschrift der Eltern. Jedes Mal gab es einen Grundsatzstreit mit Dad: Leute mit Kyles Verhalten gehörten nicht ins FBI, und solange Kyle sich so benehme, sorge Dad persönlich dafür, dass er keinen Fuss hineinbekomme. Dass Kyle Profiler werden will, hat er Dad nie gesagt.
 - Kyle weiss, dass Garcia früher eine Hackerin war und auf einer Liste des FBI stand. Dad hat sie geholt: Gefängnis oder die BAU. Kyle ist felsenfest überzeugt: Wenn er gut genug ist, gilt das für ihn auch. Er glaubt, dass er gut genug ist, um nicht erwischt zu werden, und dass man ihn, falls doch alles auffliegt, gerade wegen seines Könnens trotzdem nimmt, so wie Garcia.
 
 ## Die Lüge vom Juli 2018
