@@ -83,4 +83,4 @@ Siehe `offen/chronik.md`, Abschnitt 3: die Vase, die Zimmertür, das Muster.
 ## Strafen und Regeln
 - Zu Spielbeginn keine laufenden Strafen. Stand seit Mi 14.11., 16:49: Handy bei Dad; aktuelle Strafen siehe Merkzettel.
 - Hausregeln: Gaming unter der Woche bis 22:00, ab 23:00 kein WLAN, Ausgang unter der Woche bis 22:00. Ämtli: Müll und Spülmaschine.
-- Taschengeld: 50 USD pro Monat. Davon zahlt Kyle Mensa, die Bus-Monatskarte (19.99 USD) und Freizeit. Strafe: Taschengeld gestrichen (ausser Buskarte). Belohnung: 5 bis 50 USD extra.
+- Taschengeld: 50 USD pro Monat. Extrageld: Mom überweist Kyle für sehr gutes Feedback in einem Fach manchmal etwas, auch wenn es anderswo Kritik gab; Dad findet, solange es auch nur eine Kritik gibt, gibt es nichts, und ärgert sich masslos über Moms Überweisungen. Davon zahlt Kyle Mensa, die Bus-Monatskarte (19.99 USD) und Freizeit. Strafe: Taschengeld gestrichen (ausser Buskarte). Belohnung: 5 bis 50 USD extra.
