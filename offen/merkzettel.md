@@ -27,11 +27,17 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - Das Foto des gefälschten Eintrags und die Bearbeitung am DC-Handy (Mi 20:48–20:55): vor allen (gelöscht, nichts verschickt).
 - Die Nacht vom 13./14.11.: Recherche auf dem DC-Handy (Maddie, CampusLog, Familie/BAU) und die Zusage an Harley und Joker für Freitag: vor allen.
 
+- Do 15.11., 19:51–19:53 (Familiengespräch): Kyle hat Dad und Mom vom Forum über Datenverkäufe erzählt, aber gesagt, er habe erst nach dem gefälschten Eintrag mit Tor gesucht (in Wahrheit schon Di 23:06), auf welchem Gerät hat er nicht gesagt, und er habe dort nichts geschrieben (in Wahrheit DMs mit m0rrigan). Dad glaubt ihm «für heute».
+
 ## Offene Fragen und Spuren
 
 (noch leer)
 
 ## Versprechen und Abmachungen
+
+- **Dad (Do 15.11., 19:53):** Um 20:30 bringt Kyle seinen Gaming-PC in Dads Arbeitszimmer und zeigt ihm dort das Forum und alles, was er gesehen hat. Danach bleibt der PC bei Dad. Hausaufgaben am Schul-Laptop unten bis 22:00, Englisch zuerst. Das Dach ist verboten (Dad: «Es kann sein, dass jemand dir wehtun will»). Die Strafe von heute Morgen gilt weiter.
+- **Natalie (Do 15.11., 19:02):** Sie schickt bis 20:30 zwei Sätze und eine Quelle (viertes Argument: Virginia verbietet Mietpreisbremsen) auf die Schulmail. Kyle schreibt den Schluss. Fr 07:45 lesen sie den Text in der Bibliothek zusammen durch.
+- **Mom (Do 15.11., 19:32):** Morgen suchen sie mit Simon einen Ort, an dem Kyle runterkommen kann und von dem mindestens ein Mensch weiss.
 
 - **Mit Jack (Mi 14.11., 16:11, Versprechen):** Jack sagt Dad nicht sofort, was Kyle ihm anvertraut. Bedingungen: Ist jemand in Gefahr, schweigt er nicht, sagt es Kyle aber vorher ins Gesicht. Fragt Dad ihn direkt, lügt er nicht.
 - **Mit Jack (Mi 14.11., 16:14, Datenverkäufe):** Kyle hat Jack von den Datenverkäufen erzählt (ohne Quelle). Kyle verspricht: Wenn Dad die Infos nicht hat und sie dringend braucht, legt er alles offen. Jack: heute Abend reden sie noch mal. Bedingungen: Kyle trifft den Forumskontakt nirgends in echt. Wird es konkret (zeigt jemand auf sie), sagt Jack es Dad, mit Vorwarnung.
