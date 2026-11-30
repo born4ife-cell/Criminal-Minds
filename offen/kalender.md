@@ -138,6 +138,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 ====================================================================
 [x] Biologie: Begriffstest Zellatmung · geschrieben Do 15.11., 08:20 (Mi Abend und im Auto gelernt), Rückgabe nächste Woche
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
+[x] Französisch (Laurent): Test Subjonctif présent et vocabulaire (Unité 4), geschrieben Fr 09.11., zurück Do 15.11.: 15/30 Punkte, 50 %, F (Schweizer Note 3.5). Kommentar: «Insuffisant. Les bases du subjonctif ne sont pas acquises. Travail personnel nettement insuffisant.»
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 erledigt (4–7 im Unterricht, 8–10 mittags, 11 um 16:39) · Mi 14.11.
 [ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · Mi 14.11. abends Durchführung und Beobachtung grob; Do 15.11. Auswertung, Tabelle, Vergleich, Fehlerquellen und Fazit fertig (ca. 95 %, noch durchlesen, hochladen) · fällig Fr 16.11., 10:30
