@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 1 (Mittwoch, 14.11.2018, 18:45) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 2 (Donnerstag, 15.11.2018, 18:58) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -138,4 +138,21 @@ KAPITEL 1 (13.–14.11.2018), was Kyle erlebt hat
 - ONKEL SEAN («Miyagi»): hielt zu Kyle, bietet sein Sofa an, kommt Thanksgiving. Chat in der Spielwelt gelöscht (siehe aufzeichnungen/miyagi-chat-2018-11-14.md). Dad weiss nichts davon.
 - M0RRIGAN (relay//null, Kyles Forenkontakt): antwortete Mi 14:52 ohne Schulnamen (nur Region, Art, Stufe; Gerücht über «eine Schule» unsicher). Kyle schrieb Mi 16:07 zurück, keine Antwort mehr bis Kapitelende.
 - HARLEY und JOKER: Harley lud Kyle für Fr 16.11., ca. 21:30, an einen verlassenen Ort ein; Ort kommt Freitagnachmittag. Kyle sagte zu.
-- REBECCA MARSH: Mom will sie noch fragen, ob sie Kyle und Jack am Do 15.11. abholt (noch nicht gefragt).
+- REBECCA MARSH: Mom hatte sie für die Abholung am Do 15.11. um 16:15 angefragt und sie sagte zu; Mom sagte am Do mittags ab und holte selbst ab (erledigt).
+
+KAPITEL 2 (14.–15.11.2018), was Kyle erlebt hat
+- MR LINDQVIST (Biologie, neu): ruhig, sachlich; Begriffstest Zellatmung Do 08:20 am Schul-PC (Rückgabe nächste Woche), dann Einstieg Photosynthese; Kyles Frage zur Thylakoidmembran gefiel ihm.
+- MRS DELGADO (Politik und Gesellschaft, neu): Gewaltenteilung; Jack sitzt im selben Kurs. Kyle war abwesend, antwortete auf Nachfrage präzise (Supreme Court).
+- PRIYA (Förderprogramm, 11. Klasse, neu für Kyle): in der Probesitzung Do 15:30 mit fünf Teilnehmenden; Kyle half ihr beim Filter. Nicht zu verwechseln mit Priya aus Jacks Umfeld, falls es nicht dieselbe ist (nicht geklärt).
+- SLOTGOBLIN (Käufer im DC-Markt, Kyle kennt nur den Nick): fragte Mi 17:31 nach dem Bonus-Bot, Kyle riet ehrlich von 40-fach ab; Do 07:42 kaufte er (Sale 0.012 BTC, Gebühr 0.0006). Englisch, höflich.
+- MORRIGAN: Mi 19:51–19:53 und 20:41–20:43 Antworten: es kann jemand schreiben, nicht nur lesen; Kyle soll mit seinem eigenen Login nichts mehr anfassen; er kennt nur Gerüchte (ein Auftrag, eine Schule, eine Familie); er will zuerst ein geschwärztes Bild sehen und fragt dann jemanden (frühestens Do Abend). Kyle hat das Bild gelöscht und nichts geschickt. Thread wird Fr archiviert.
+- HARLEY und JOKER: Harley schreibt Mi 18:47/18:48 und Do 11:58/11:59 kurze, lustige Nachrichten (Joker schlief im Auto, Eyeliner-Schnurrbart). Kyle bestätigte Mi 20:29, Harley antwortete 20:31: für Freitag aufheben. Ort kommt Fr nachmittag. Joker hat sich nicht gemeldet.
+- MADAME LAURENT: Do 07:45 Gespräch mit Dad und Schul-IT (Kyle weiss nur: Dad war dort); 09:30 kühl; tadelte Kyles «arrive» an der Tafel; kündigte einen Vermerk an («Dienstag habe ich nicht vergessen»); Lernjournal 10:20 bittet um ein Elterngespräch. Kyle verliess um ca. 10:05 den Unterricht. Kyles Liste (acht Punkte mit Jack als Zeugen; Wortlaut: offen/aufzeichnungen/liste-laurent-2018-11-15.md) geht über Mom an Simon.
+- ULRICH WEBER: Do 10:00 Gesprächsübung mit Kyle gepaart, stichelt leise (Dads Wagen, Handy, «Rabattkind», FBI-Papa). Kyle sagte einmal «Ferme-la, Ulrich», Laurent hörte es. Ulrich: «Ich habe nur gefragt, wie es ihm geht.»
+- SIMON: Do 10:25 nahm Kyle ohne Vorwurf auf, rief vor Kyle das Sekretariat an; er glaubt Kyle (nichts geschrieben), wertet das Stoppen positiv, den Abgang als ernsten Verstoss; will konkrete Beispiele zu Ulrich, setzt diese Woche Gespräch Kyle/Laurent/Simon an; war bei Dad dabei (Flur), bei Moms Mittagessen kurz weg.
+- MR BENNETT: Do 15:21 nahm das unterschriebene Formular von Kyle entgegen (Kyles Entscheidung); Probesitzung gut; Start Di 20.11., 08:20.
+- MRS OKAFOR: Do Mathe, Kyle 15 Minuten später (Simon entschuldigte), Logarithmen, S. 118, Nr. 1–6 bis Mo 19.11.
+- SOPHIE: Do Physik: hat von der «Quarantäne» gehört, neckte leise, gab Kyle eine kleine Zeichnung auf einer Minz-Verpackung; mit ihr Auswertungsplan Messreihe 2.
+- JACK: erste Cellostimme im Quartett (Mrs Gardner, Do 15:20); half Kyle bei der Liste zu Laurent und bestätigte die Vorfälle.
+- MRS PARKER: beaufsichtigte Do die Projektarbeit in der Bibliothek (Kyle blieb im Raum).
+- REBECCA MARSH: siehe oben.
