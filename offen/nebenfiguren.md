@@ -179,3 +179,7 @@ KAPITEL 3 (15.11.2018, 18:58–22:23), was Kyle erlebt hat
 - Diverse Freundinnen, auch aus Berechnung (eine hat ihm die Hausaufgaben gemacht), einmal eine Freundin und Affären nebenher. Maya ist nicht die erste.
 - Zu Hause ist er der Mustersohn: Er umgarnt Mom und Dad, mit Dad anders als mit Mom, und die Eltern merken nichts. Kyle kann so nicht sein.
 - Vor den Eltern halten die Brüder zusammen. Untereinander kann Jacks Art Streit geben.
+
+## Silas Rourke (Spielerfestlegung Kap. 4)
+- 12. Klasse, Internatsschüler. An der Schule als «der Kiosk» bekannt: Bei ihm bekommt man fast alles, was die Akademie nicht gern sieht oder nicht verkauft: gebrauchte Handys (gefragt bei Internatsschülern, denen Geräte eingezogen werden), Ladekabel, Kopfhörer, Energydrinks, Prepaid-Karten. Bar, keine Fragen. Drogen und Vapes führt er nicht («Damit fliegt man raus»).
+- Kyle kennt ihn vom Sehen und vom Ruf.
