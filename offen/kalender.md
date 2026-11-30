@@ -126,7 +126,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Förderprogramm: Anmeldeformular mit Elternunterschrift (Mom unterschreibt Mi Abend) · fällig Fr 16.11., 16:00 · Probesitzung Do 15.11., 15:30
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
-[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Messreihe 2 aufgenommen Mi 14.11.) · fällig Di 20.11., 10:50
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig, Fehlerbetrachtung und Text fehlen) · fällig Di 20.11., 10:50
 [ ] Lernjournal: Wochenreflexion · Fr 16.11., 15:10
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
 
@@ -167,3 +167,5 @@ Do 15.11., 09:20, Biologie, Mr Lindqvist: «Begriffstest Zellatmung geschrieben 
 Do 15.11., 10:20, Französisch, Madame Laurent: «Kyle hat die Hausaufgaben fristgerecht abgegeben und war pünktlich. Im Unterricht war seine Beteiligung minimal, in der Gesprächsübung wurde er im Ton unangemessen (Wortwahl gegenüber seinem Partner). Ich habe einen Vermerk angekündigt. Daraufhin verliess er gegen 10:05 ohne Erlaubnis den Unterricht, trotz zweimaliger Aufforderung zu bleiben. Das Sekretariat und die Schulleitung wurden informiert. Ich bitte um ein Gespräch mit den Eltern.» (Gelesen: Mom ✓, Dad ✓)
 Do 15.11., 11:20, Mathematik, Mrs Okafor: «Kam 15 Minuten nach Beginn (entschuldigt durch die Lernbegleitung). Arbeitete still für sich an den Einstiegsaufgaben zu Logarithmen, alle korrekt und schnell, beteiligte sich aber nicht an der Besprechung. Hausaufgabe: S. 118, Nr. 1–6, bis Mo 19.11.»
 Do 15.11., 12:20, Politik und Gesellschaft, Mrs Delgado: «Thema Gewaltenteilung. Kyle wirkte abwesend und hat kaum mitgeschrieben. Auf direkte Nachfrage gab er eine präzise Antwort zur Rolle des Supreme Court bei der Kontrolle der Exekutive.»
+Do 15.11., 14:00, Physik, Mr Sullivan: «Theorieblock Induktion. Kyle war ruhig und konzentriert, meldete sich wenig, löste die Rechenaufgaben zum Generatorprinzip aber korrekt. Mit Sophie den Auswertungsplan für Messreihe 2 aufgestellt (Abgabe Di 20.11.).»
+Do 15.11., 15:20, Individuelle Projektarbeit, Mrs Parker: «Kyle hat in der Bibliothek still und ausdauernd an der Auswertung seiner MotorLab-Messreihe gearbeitet (Tabellen und erste Grafik). Arbeitete selbstständig, verliess den Raum nicht.»
