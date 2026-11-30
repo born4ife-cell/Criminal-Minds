@@ -7,6 +7,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 
 ## Grunddaten
 - 16 Jahre, geboren am 9. Januar 2002, elf Minuten vor Jack. Die Zwillinge werden am 9. Januar 2019 siebzehn.
+- Etwa 1,79 m, sportlich-muskulös (Jack etwa 1,78 m, schlanker; Dad 1,87 m, Mom 1,68 m).
 - Zwillingsbruder von Jack. Eltern Aaron (43, leitet die BAU) und Haley (unterrichtet an der Akademie).
 - Wohnt extern: 1847 Willow Creek Drive, Stafford, Virginia 22554.
 - ADHS (Diagnose mit 7 oder 8). Nimmt an Schultagen morgens Methylphenidat, freiwillig, weil es ihm hilft. Vergisst es aber regelmässig. Am Wochenende nichts.
