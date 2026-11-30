@@ -33,6 +33,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
   - Onkel Sean ist auf dem Handy als «Miyagi» gespeichert (Tarnung vor Aaron). Der Chat mit ihm löscht sich nach 8 Stunden von selbst.
   - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle eingeladen, neugierig, schnell misstrauisch, englisch).
 - **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender. Er sieht aus wie eine Meldung der Wetter-App: «Wetter · Aktualisiert». Seit Do 15.11., 10:12 ausgeschaltet (Kyle hat den Weg deaktiviert, solange Dad sein Handy hat).
+- **Ersatz-Powerbank** (Spielerfestlegung Kap. 3): liegt sonst unter einem Stapel Hosen im Schrank; seit Do 15.11., 22:01 mit Kabel im Geheimfach beim DC-Handy. Dad weiss nichts davon (seine Powerbank hat Dad).
 - **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-PC** (stationär, zwei Bildschirme, im Zimmer). Counter-Strike und andere Shooter, ohne feste Online-Freunde, nur zum Abschalten.
 - **Wasserflasche:** immer im Rucksack. In der Schule an den Trinkwasserstationen jederzeit auffüllbar (Spielerfestlegung Kap. 1).
