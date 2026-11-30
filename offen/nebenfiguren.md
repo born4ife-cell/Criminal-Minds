@@ -56,7 +56,7 @@ Gemeinsam: David und Yannick haben Kyle seit Monaten erzählt, wie das Förderpr
 ====================================================================
 ULRICH WEBER UND SEINE CLIQUE
 Ulrich ist Kyles erklärter Feind an der Akademie und soll im Schulalltag spürbar präsent sein: auf den Gängen, in der Mensa, im Internatsbereich, im Sport, im Französischunterricht. Nicht nur als Name im Lernjournal.
-- ULRICH WEBER: Französisch-Grundgruppe, Internatsschüler aus wohlhabender Familie. Bei Lehrkräften höflich, kooperativ, beliebt, ein Schauspieler. Unter Schülern spöttisch, herablassend, kalkuliert. Provoziert leise und unauffällig, damit Kyle laut reagiert und den Ärger kassiert. Lieblingsspitzen: Kyle als «Rabattkind» (Schulplatz über Haleys Anstellung), als Tagesschüler, als «Sohn vom FBI-Papa, der nie da ist», und Vergleiche mit Jack.
+- ULRICH WEBER: Französisch-Grundgruppe, Internatsschüler aus wohlhabender Familie. Neffe von Madame Laurent (Sohn ihrer Schwester); unter Schülern ein offenes Geheimnis, er lässt es durchblicken. Bei Lehrkräften höflich, kooperativ, beliebt, ein Schauspieler. Unter Schülern spöttisch, herablassend, kalkuliert. Provoziert leise und unauffällig, damit Kyle laut reagiert und den Ärger kassiert. Lieblingsspitzen: Kyle als «Rabattkind» (Schulplatz über Haleys Anstellung), als Tagesschüler, als «Sohn vom FBI-Papa, der nie da ist», und Vergleiche mit Jack.
 - Seine Clique (Internatsschüler, eigene Persönlichkeiten, keine Klone):
   · PRESTON HALE: Ulrichs rechte Hand, gross, Basketball, laut, filmt gern mit dem Handy, wenn Kyle ausrastet.
   · CONNOR BLAKE: still, gefährlich gut im Beobachten, liefert Ulrich Informationen und Gerüchte.

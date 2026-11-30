@@ -40,6 +40,9 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Kyle hat schon Strafen auf sich genommen für Dinge, die eigentlich Jack getan hatte. Dad weiss das nicht. Kyle hält Jack immer raus.
 - Jack leiht Kyle sein Handy, wenn Kyle verspricht, dass Dad ihn nicht damit erwischt.
 
+## Laurent
+- Laurent unterrichtet Kyle seit Spätsommer 2017 und stellt ihn seither bloss. Sie ist Ulrichs Tante. Kyle hat es den Eltern lange nicht gesagt, aus Stolz: Er wollte es allein regeln und kein Papasöhnchen sein. Jack weiss alles, hat vieles selbst gesehen und Kyle immer wieder gedrängt, es den Eltern zu sagen.
+
 ## Robin
 - **Schul-Robin:** der anonyme Helfer, der für andere Regeln bricht.
 - **Cliquen-Robin:** der «gefallene Robin» in der DC-Gang bei Harley und Joker. Sie kennen nur Robin, nicht Kyle Hotchner.

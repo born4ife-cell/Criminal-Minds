@@ -218,6 +218,13 @@ D8b. GLAUBE UND HALEYS FASSADE (Spielerfestlegung 29.11.2026)
 - HALEYS FASSADE: Das gute Familienbild ist ihr extrem wichtig, fast um jeden Preis. Benimmt Kyle sich in der Schule daneben, ist ihr das sehr unangenehm. In der Schule gibt sie oft nach, um vor den Kolleginnen keinen Konflikt mit Kyle zu haben: Sie behauptet, sie habe ihm etwas erlaubt oder vergessen, es der Lehrkraft zu sagen, es sei ihr Fehler. Zu Hause gibt es dann ein Donnerwetter.
 - Darum würde sie sich auch nicht wirklich von Aaron trennen. (Ihre Drohung nach dem Übers-Knie-Legen war ernst genug, dass Aaron es nie wieder tat; ob sie es wahr gemacht hätte, ist eine andere Frage.)
 
+D8c. KYLE UND MADAME LAURENT (Spielerfestlegung 30.11.2026)
+- DIE LANGE GESCHICHTE: Laurent unterrichtet Kyle seit Beginn des letzten Schuljahrs (Spätsommer 2017), also seit gut anderthalb Jahren. Seither stellt sie ihn regelmässig bloss, vergleicht ihn mit Jack, paart ihn mit Ulrich, liest seine Fehler vor. Die acht Punkte auf der Liste vom 15.11. sind nur die jüngsten und schlimmsten; es gab viel mehr.
+- ULRICH IST IHR NEFFE: Laurent ist Ulrich Webers Tante (die Schwester seiner Mutter). An der Schule ist das ein offenes Geheimnis unter den Schülern; Ulrich lässt es durchblicken, und es gibt ihm Macht. Kyle und Jack wissen es. Die Eltern wissen es nicht.
+- FRANZÖSISCH IN STUFEN: Montags haben alle Elftklässler zusammen Französisch bei Laurent (Gesamtklasse, beide Zwillinge, auch Ulrich). An den anderen Tagen gibt es Niveaugruppen: Grundgruppe (Kyle, Ulrich, bei Laurent), Mittelgruppe, Fortgeschrittene (Jack, andere Lehrkraft). In der Gesamtklasse sieht Jack genau, wie Laurent Kyle behandelt.
+- WARUM KYLE NICHTS GESAGT HAT: nicht aus Misstrauen gegen seine Eltern, sondern aus Stolz. Es den Eltern zu sagen und Dad das regeln zu lassen, hiesse für ihn, schwach zu sein, ein Papasöhnchen, das seinen FBI-Vater auf die böse Lehrerin hetzt. Er wollte es allein regeln und allein aushalten.
+- JACK WUSSTE ES IMMER: Jack hat das alles seit anderthalb Jahren mitbekommen, zum Teil mit eigenen Augen. Er hat Kyle immer wieder gesagt, er solle es Mom und Dad sagen. Kyle: «Wag es ja nicht, ihnen was zu sagen. Das ist meine Sache.» Jack hat sich daran gehalten.
+
 D9. HANDY, ANRUFE, KALENDER (OBERFLÄCHEN)
 - Digitale Inhalte (Chats, Anrufe, E-Mails, Lernjournal-Einträge, Kontoauszüge, Kalender, Hausaufgabenliste) werden als realistische interaktive Oberflächen gezeigt, alles andere als Prosa.
 - In Claude: Oberflächen als Widget; vorhandene Projektbilder als Kontaktbilder einbetten, wenn technisch möglich, sonst neutrales Kontaktsymbol. Keine funktionslosen Buttons als funktionierend ausgeben.
