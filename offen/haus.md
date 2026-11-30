@@ -73,3 +73,6 @@ Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 
 ## Familienregeln zur Kontrolle
 Aaron und Haley sind autoritär, bestimmend und kontrollierend, aus Angst um die Kinder. Diese Angst ist begründet: Aaron zeigt sein Gesicht im Fernsehen. Sie wollen genau wissen, was die Jungen tun und wo sie sind.
+
+## Bettzeit (Spielerfestlegung 30.11.2026, Kap. 3)
+- Unter der Woche ist um 22:00 Bettzeit für Kyle und Jack.
