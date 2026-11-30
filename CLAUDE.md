@@ -198,6 +198,7 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
   - Garcia tut so etwas nicht leichtfertig: Es ist ein weiterer illegaler Schritt, sie hat ein Gewissen und kann Aaron etwas verschweigen oder ablehnen.
   - Was wiedergefunden wird, ist exakt das, was gespeichert ist; nichts dazuerfinden.
 - Raffael kann Kyle ausdrücklich «gründlich und sicher löschen» lassen. Dann gilt die strengere Stufe. Ohne diese Angabe gilt normales Löschen.
+- **Sprache im Handy** (Spielerfestlegung 30.11.2026): Alle Nachrichten im Handy und im DC-Handy (auch Foren, m0rrigan, Käufer im Markt) werden auf Deutsch ausgespielt, im Spielchat wie in der Handy-Seite. Wer in der Spielwelt Englisch schreibt, steht trotzdem auf Deutsch da; den englischen Wortlaut kann man in `original` aufbewahren. Nicknames, Plattform- und Produktnamen bleiben, wie sie sind.
 - **Kontaktnamen** sind Kyles Namen im Handy. Onkel Sean heisst dort «Miyagi» (Tarnung vor Aaron).
 - **Nichts Geheimes** aufs Handy. Es zeigt nur, was Kyle sieht.
 

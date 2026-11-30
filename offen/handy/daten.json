@@ -2116,50 +2116,57 @@
       "von": "m0rrigan",
       "datum": "2018-10-22",
       "uhrzeit": "02:14",
-      "text": "you're in. relay//null. don't post for two weeks, just read. people here notice things.",
-      "gelesen": true
+      "text": "Du bist drin. relay//null. Zwei Wochen nichts posten, nur lesen. Den Leuten hier fällt einiges auf.",
+      "gelesen": true,
+      "original": "you're in. relay//null. don't post for two weeks, just read. people here notice things."
      },
      {
       "von": "ich",
       "datum": "2018-10-22",
       "uhrzeit": "02:20",
-      "text": "thanks",
-      "gelesen": true
+      "text": "Danke.",
+      "gelesen": true,
+      "original": "thanks"
      },
      {
       "von": "m0rrigan",
       "datum": "2018-10-22",
       "uhrzeit": "02:21",
-      "text": "not a favor. you solved the puzzle. but i'll be watching what you ask.",
-      "gelesen": true
+      "text": "Kein Gefallen. Du hast das Rätsel gelöst. Aber ich schau mir an, was du fragst.",
+      "gelesen": true,
+      "original": "not a favor. you solved the puzzle. but i'll be watching what you ask."
      },
      {
       "von": "ich",
       "datum": "2018-11-13",
       "uhrzeit": "23:26",
-      "text": "re: student data thread. did any of those listings name schools? VA private K-12 specifically. not buying, not selling. just want to know if my own stuff is out there.",
-      "gelesen": true
+      "text": "Wegen dem Thread zu den Schülerdaten: Standen in den Inseraten Schulnamen? Konkret private K-12-Schulen in Virginia. Ich kauf nicht, ich verkauf nicht. Ich will nur wissen, ob meine eigenen Sachen da draussen sind.",
+      "gelesen": true,
+      "original": "re: student data thread. did any of those listings name schools? VA private K-12 specifically. not buying, not selling. just want to know if my own stuff is out there."
      },
      {
       "von": "m0rrigan",
       "datum": "2018-11-14",
       "uhrzeit": "14:52",
-      "text": "no school names. never are. listings say region + type + grades. \"VA/MD, private, K-12, ~40 families\" kind of thing. whoever builds those knows a name drops the price and raises the heat.\n\nthe \"one school, specific families\" thing nullbyte mentioned — heard it twice, can't vouch for either. could be noise.\n\nnow my turn. \"my own stuff\" from a kid who says K-12 private. so you're a student. or someone close to one. which school, and why do you think it's yours? you don't have to answer. but if you want me to look, i need more than a state.",
-      "gelesen": true
+      "text": "Keine Schulnamen. Stehen nie drin. Die Inserate nennen Region, Schulart und Klassenstufen. So was wie «VA/MD, privat, K-12, ca. 40 Familien». Wer die zusammenstellt, weiss, dass ein Name den Preis drückt und Ärger bringt.\n\nDie Sache mit der «einen Schule, bestimmten Familien», die nullbyte erwähnt hat: zweimal gehört, kann für keins von beiden geradestehen. Kann Rauschen sein.\n\nJetzt ich. «Meine eigenen Sachen» von jemandem, der private K-12 sagt. Also bist du Schüler. Oder jemand, der einem nahesteht. Welche Schule, und warum glaubst du, dass es deine ist? Musst du nicht beantworten. Aber wenn ich mich umschauen soll, brauch ich mehr als einen Bundesstaat.",
+      "gelesen": true,
+      "original": "no school names. never are. listings say region + type + grades. \"VA/MD, private, K-12, ~40 families\" kind of thing. whoever builds those knows a name drops the price and raises the heat.\n\nthe \"one school, specific families\" thing nullbyte mentioned — heard it twice, can't vouch for either. could be noise.\n\nnow my turn. \"my own stuff\" from a kid who says K-12 private. so you're a student. or someone close to one. which school, and why do you think it's yours? you don't have to answer. but if you want me to look, i need more than a state."
      },
      {
       "von": "m0rrigan",
       "datum": "2018-11-14",
       "uhrzeit": "14:53",
-      "text": "and r0b1n — if this is about one person, say so. that changes what i'd ask around for.",
-      "gelesen": true
+      "text": "Und r0b1n: Wenn es um eine einzelne Person geht, sag das. Dann frag ich nach anderen Dingen herum.",
+      "gelesen": true,
+      "original": "and r0b1n — if this is about one person, say so. that changes what i'd ask around for."
      },
      {
       "von": "ich",
       "datum": "2018-11-14",
       "uhrzeit": "16:07",
-      "text": "can't give you details. that's to protect me and other people. but i can confirm one thing for sure: journals are being hacked and abused.",
-      "gelesen": false
+      "text": "Kann dir keine Details geben. Das ist zu meinem Schutz und zum Schutz anderer. Aber eins kann ich sicher bestätigen: Lernjournale werden gehackt und missbraucht.",
+      "gelesen": false,
+      "original": "can't give you details. that's to protect me and other people. but i can confirm one thing for sure: journals are being hacked and abused."
      }
     ]
    }
@@ -2199,19 +2206,22 @@
     "nick": "r0b1n",
     "threads": [
      {
-      "titel": "[read only] newcomers: the rules",
+      "titel": "[nur lesen] Neue: die Regeln",
       "antworten": 0,
-      "letzte": "angeheftet"
+      "letzte": "angeheftet",
+      "original": "[read only] newcomers: the rules"
      },
      {
-      "titel": "campus networks are a joke (and that's the problem)",
+      "titel": "Campus-Netze sind ein Witz (und genau das ist das Problem)",
       "antworten": 27,
-      "letzte": "13.11., 21:30"
+      "letzte": "13.11., 21:30",
+      "original": "campus networks are a joke (and that's the problem)"
      },
      {
-      "titel": "who is selling 'student data' and to whom",
+      "titel": "Wer verkauft «Schülerdaten», und an wen?",
       "antworten": 9,
-      "letzte": "11.11., 03:17"
+      "letzte": "11.11., 03:17",
+      "original": "who is selling 'student data' and to whom"
      }
     ]
    }
