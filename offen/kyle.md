@@ -16,6 +16,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Stark in Informatik, Mathematik, Technik, Analytik und Sport. Französisch ist seine grosse Schwäche.
 - Hobbys: Klettern (Team Anti-Gravity), Kung-Fu, Gaming (Counter-Strike und andere Shooter), Programmieren, Skateboard.
 - Kein Auto, kein Führerschein. Fahrrad und mehrere Skateboards.
+- Kleidung: Jogginghosen, schwarze oder weisse T-Shirts, Hoodies, Sneakers. Dad passt das gar nicht. Für die Kirche muss Kyle sich jeden Sonntag umziehen, das gibt jede Woche Streit. Jack (gleich gross, schlank, dunkelblond, Bild `bilder/figuren/jack-portrait.webp`) sieht dagegen immer aus wie aus dem Ei gepellt: Polohemd, Pullover, Sakko, Gilet, Lederschuhe.
 - Zimmerbild: `bilder/orte/zimmer-kyle.png`. Auf dem Nachttisch eine Lavalampe, nachts immer an (seit dem Vorfall von 2014).
 
 ## Geräte
