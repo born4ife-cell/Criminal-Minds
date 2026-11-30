@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Mittwoch, 14.11.2018, 18:45 (Ende Kapitel 1)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Donnerstag, 15.11.2018, 18:58 (Ende Kapitel 2)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -85,28 +85,45 @@ MI 14.11. (erledigt)
 - 16:44 Dad holte Kyle und Jack an der Akademie ab (statt Bus, Mom hatte 16:15–18:00 Konferenz)
 - ca. 18:30 Abendessen (Lasagne); Kyle bleibt oben, Mom will ihm einen Teller bringen
 
-DO 15.11.
-- Morgens: Dad fährt Kyle und Jack zur Schule (Dad trägt das; Kyles Handy und Powerbank bleiben bei Dad)
-- Heimweg: Mom will Rebecca Marsh noch fragen. Sonst Bus, beide zusammen, nach Ankunft zu Hause bei Mom/Dad melden. Kyle und Jack dürfen nicht allein irgendwohin.
-- 08:20 Kyle: Biologie-Begriffstest Zellatmung (Lernkarten Kap. 6)
-- 13:00–16:00 Mom: frei (Eintrag «Zeit für mich»)
-- 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner, Musiksaal (grün)
-- 15:30 Kyle: Probesitzung Informatik-Förderprogramm, Bennett, Informatiklabor (blau, «Einladung», nur wenn Kyle zusagt)
-- 20:00–21:15 Mom: Yoga (grau)
-- Mom will Rebecca noch fragen (Stand Mi 18:45 noch nicht gefragt).
+DO 15.11. (erledigt)
+- Morgens: Dad fuhr Kyle und Jack zur Schule (Kyles Handy und Powerbank blieben bei Dad) · erledigt
+- 08:20 Kyle: Biologie-Begriffstest Zellatmung · geschrieben
+- 09:30 Französisch (Laurent): Kyle verliess um ca. 10:05 den Unterricht unerlaubt (siehe Lernjournal 10:20)
+- 10:40 Dad an der Schule, Strafe (siehe unten)
+- 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner · erste Cellostimme · erledigt
+- 15:22 Kyle gab das Bennett-Formular ab; 15:30–16:00 Probesitzung Informatik-Förderprogramm · erledigt
+- 16:02 Heimweg mit Mom (Haupteingang; Rebecca Marsh abgesagt) · erledigt
+- 16:35–17:15 Liste zu Madame Laurent (Kyle und Jack) · erledigt, liegt bei Mom für Simon
+- 19:00 Abendessen, danach Gespräch zu viert (Dad, Mom, Kyle, Jack) · steht an (Beginn nach Ende Kap. 2)
+- 20:00–21:15 Mom: Yoga (grau; heute Abend vermutlich nicht, Familiengespräch geht vor) · offen
+
+STRAFE UND AUFLAGEN (Dad, Do 15.11., 10:42; gelten bis auf Weiteres)
+- Alle Pausen und Freistunden bei Simon oder vor Erwachsenen. Kein unbeaufsichtigtes Herumgehen.
+- Wochenende gestrichen (Fr 16.11. bis So 18.11.: kein Ausgang; Schule, Samstagsmodule und Gottesdienst bleiben).
+- Handy und Powerbank bleiben bei Dad, bis er etwas anderes sagt.
+- Heute Abend soll Kyle genau sagen, wo er um 10:05–10:25 war.
+- Dads Regeln seit Di 13.11. gelten weiter (nicht allein, 22:00, raus aus dem Fall).
 
 FR 16.11.
-- bis 16:00 Kyle: Anmeldeformular Förderprogramm mit Elternunterschrift bei Bennett abgeben (blau, rot markiert)
-- 14:10 Kyle: Kung-Fu bei Henderson. WARNUNG: nächste Verspätung diese Woche = Disziplinarmeldung + Elterngespräch (blau, rot markiert)
+- 08:20 Kyle: Englisch (Parker), Stellungnahme Gentrifizierung abgeben (blau, rot markiert)
+- 09:30 Französisch (Laurent), Grundgruppe. Liste zu Laurent geht über Mom morgen an Simon; Simon setzt diese Woche ein Gespräch Kyle, Laurent, Simon an (Termin offen)
+- 10:30 Kyle: Chemie, Laborprotokoll pH-Indikatoren abgeben (Castellano; blau, rot markiert)
+- 14:10 Kyle: Kung-Fu bei Henderson. WARNUNG: nächste Verspätung diese Woche = Disziplinarmeldung + Elterngespräch (blau, rot markiert). Pausen und Freistunden bei Simon.
+- bis 16:00 Anmeldeformular Förderprogramm: abgegeben (erledigt Do 15:22)
 - ab 19:45 Jack: Jam-Session mit Ethan und Maya im Keller (grün)
+- Wochenendstrafe gilt ab Freitag (siehe oben)
 
 SA 17.11.
 - 09:00–12:00 Samstagsmodule (beide)
-- Nachmittag offen
+- Nachmittag: für Kyle gestrichen (Strafe, kein Ausgang)
 
 SO 18.11.
 - 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag)
 - danach frei
+
+DI 20.11.
+- 08:20 Kyle: Start Förderprogramm Informatik (Bennett)
+- 10:50 Kyle: Physik, MotorLab-Messreihe 2 abgeben (Sullivan)
 
 GEBURTSTAG DER ZWILLINGE: Mittwoch, 9. Januar 2019 (17).
 
@@ -116,27 +133,28 @@ THANKSGIVING-WOCHE (fest eingeplant)
 - Fr 23.11.–So 25.11.: schulfrei.
 
 ====================================================================
-4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Mi 14.11., 18:45)
+4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Do 15.11., 18:58)
 ====================================================================
-[ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6) · Test Do 15.11., 08:20
+[x] Biologie: Begriffstest Zellatmung · geschrieben Do 15.11., 08:20 (Mi Abend und im Auto gelernt), Rückgabe nächste Woche
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 erledigt (4–7 im Unterricht, 8–10 mittags, 11 um 16:39) · Mi 14.11.
-[ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · begonnen Mi 14.11. (Titel, Ziel, Material) · fällig Fr 16.11., 10:30
-[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil (noch weitgehend offen, Natalie hat Gliederung und Quellen) · fällig Fr 16.11., 08:20
-[ ] Förderprogramm: Anmeldeformular mit Elternunterschrift (Mom unterschreibt Mi Abend) · fällig Fr 16.11., 16:00 · Probesitzung Do 15.11., 15:30
+[ ] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · Mi 14.11. abends Durchführung und Beobachtung grob; Do 15.11. Auswertung, Tabelle, Vergleich, Fehlerquellen und Fazit fertig (ca. 95 %, noch durchlesen, hochladen) · fällig Fr 16.11., 10:30
+[ ] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung, Stellungnahme 400 Wörter, eigener Anteil: Mi Abend Rohfassung der Gegenargumente (ca. 200 Wörter, holprig) geschrieben, Schluss fehlt; Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
+[x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
+[ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
-[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Messreihe 2 aufgenommen Mi 14.11.) · fällig Di 20.11., 10:50
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig, Fehlerbetrachtung und Text fehlen) · fällig Di 20.11., 10:50
 [ ] Lernjournal: Wochenreflexion · Fr 16.11., 15:10
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
 
 ====================================================================
 5. HAUSAUFGABEN UND ABGABEN – JACK (sichtbar im Familienkalender)
 ====================================================================
-[ ] Biologie: Begriffstest Zellatmung · Do 15.11.
-[ ] Französisch Fortgeschrittene: Dissertation courte «Faut-il interdire les portables à l'école?» · Do 15.11.
-[ ] Mathematik: S. 112, Nr. 4–11 · Do 15.11. (Jack)
-[ ] Quartett-Vorspiel vorbereiten (Schubert, 1. Cellostimme) · Do 15.11.
+[x] Biologie: Begriffstest Zellatmung · Do 15.11. (Kyle nach Angabe: geschrieben; Jack nicht gesondert bekannt)
+[ ] Französisch Fortgeschrittene: Dissertation courte «Faut-il interdire les portables à l'école?» · Do 15.11. (Stand für Kyle nicht bekannt)
+[ ] Mathematik: S. 112, Nr. 4–11 · Do 15.11. (Jack; Stand für Kyle nicht bekannt)
+[x] Quartett-Vorspiel (Schubert) · Do 15.11., 15:20 · Jack bekam die erste Cellostimme, Hannah die zweite
 [ ] Literaturwerkstatt: Kurzgeschichte, Entwurf · Mo 19.11.
 [ ] Musikprojekt «Through the Ages»: Zeitleiste 1600–1750 · Mi 21.11.
 
@@ -163,3 +181,10 @@ Mi 14.11., 13:50, Geschichte, Mr Mitchell: «30 Sekunden zu spät. Bildanalyse �
 Mi 14.11., 15:00, Physik, Mr Sullivan: «Hervorragende Laborstunde. Kyle und Sophie haben am neuen Motor die Messreihe 2 vollständig aufgenommen. Als der Drehzahlmesser ausfiel, hat Kyle die Drehzahl über die Zeitlupenkamera des Handys und eine Markierung auf der Welle bestimmt und die Werte gegen die Stromaufnahme geprüft. Ungewöhnlicher, aber sauber begründeter Ansatz, der über die Aufgabe hinausgeht. Vorbildliche Zusammenarbeit, klare Aufgabenteilung. Weiter so.»
 Mi 14.11., 15:58, Französisch, Mme Laurent (Stand 18:45: nach Dad, Mom und Jack gefälscht; mittwochs kein Französisch für Kyle, Signatur «Mme». Dad lässt den Eintrag sichern.): «Kyle hat heute im Unterricht erklärt, er werde nicht mehr nach Hause kommen, wenn sein Vater ihn noch einmal vor der Familie blossstellt. Ich bitte die Eltern, das ernst zu nehmen. Er meint es so.»
 Mi 14.11., 16:00, Informatik, Mr Bennett: «Ausgezeichnete Projektzeit. Kyle hat seine spontane Bildauswertung aus dem Physiklabor in ein sauberes, wiederverwendbares Modul umgebaut, mit Tests und einer Fehlergrenze für hohe Drehzahlen. Klares Ziel, klares Ergebnis, gute Dokumentation. Hat David bei einem Fehler geholfen, ohne ihm die Lösung abzunehmen. Genau die Arbeitsweise, die ich mir im Förderprogramm wünsche.»
+Do 15.11., 09:20, Biologie, Mr Lindqvist: «Begriffstest Zellatmung geschrieben (Rückgabe nächste Woche). Im Anschluss Einstieg Photosynthese: Kyle hat die Parallelen zur Atmungskette selbst angesprochen, gute Frage zur Rolle der Thylakoidmembran. Kein Material vergessen.»
+Do 15.11., 10:20, Französisch, Madame Laurent: «Kyle hat die Hausaufgaben fristgerecht abgegeben und war pünktlich. Im Unterricht war seine Beteiligung minimal, in der Gesprächsübung wurde er im Ton unangemessen (Wortwahl gegenüber seinem Partner). Ich habe einen Vermerk angekündigt. Daraufhin verliess er gegen 10:05 ohne Erlaubnis den Unterricht, trotz zweimaliger Aufforderung zu bleiben. Das Sekretariat und die Schulleitung wurden informiert. Ich bitte um ein Gespräch mit den Eltern.» (Gelesen: Mom ✓, Dad ✓)
+Do 15.11., 11:20, Mathematik, Mrs Okafor: «Kam 15 Minuten nach Beginn (entschuldigt durch die Lernbegleitung). Arbeitete still für sich an den Einstiegsaufgaben zu Logarithmen, alle korrekt und schnell, beteiligte sich aber nicht an der Besprechung. Hausaufgabe: S. 118, Nr. 1–6, bis Mo 19.11.»
+Do 15.11., 12:20, Politik und Gesellschaft, Mrs Delgado: «Thema Gewaltenteilung. Kyle wirkte abwesend und hat kaum mitgeschrieben. Auf direkte Nachfrage gab er eine präzise Antwort zur Rolle des Supreme Court bei der Kontrolle der Exekutive.»
+Do 15.11., 14:00, Physik, Mr Sullivan: «Theorieblock Induktion. Kyle war ruhig und konzentriert, meldete sich wenig, löste die Rechenaufgaben zum Generatorprinzip aber korrekt. Mit Sophie den Auswertungsplan für Messreihe 2 aufgestellt (Abgabe Di 20.11.).»
+Do 15.11., 15:20, Individuelle Projektarbeit, Mrs Parker: «Kyle hat in der Bibliothek still und ausdauernd an der Auswertung seiner MotorLab-Messreihe gearbeitet (Tabellen und erste Grafik). Arbeitete selbstständig, verliess den Raum nicht.»
+Do 15.11., 16:00, Informatik – Förderprogramm (Probesitzung), Mr Bennett: «Anmeldeformular mit Elternunterschrift abgegeben, danke. In der Probesitzung (fünf Teilnehmende) sollte ein fehlerhafter Sensor-Datenstrom bereinigt werden. Kyle fand als Erster die Ursache (Zeitstempel doppelt gezählt), erklärte sie knapp und half danach Priya beim Filter. Willkommen im Programm. Start: Di 20.11., 08:20.»

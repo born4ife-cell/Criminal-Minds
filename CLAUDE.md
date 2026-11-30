@@ -13,7 +13,7 @@ Raffael will den Fall **nicht** kennen. Spoilerschutz hat Vorrang vor allem auss
 5. Den letzten Abschnitt von `offen/chronik.md` und `offen/kalender.md`.
 6. `offen/kyle.md` (was Kyle weiss und hat), `offen/merkzettel.md`, `offen/haus.md`, `offen/orte.md` und `offen/oberflaechen.md`.
 7. Das Logbuch des laufenden Kapitels in `geheim/logbuch/`, falls vorhanden.
-8. `regie/lehren-kapitel-2.md` (was im verworfenen Kapitel 2 nicht geklappt hat).
+8. `regie/lehren-kapitel-2.md` (was in Kapitel 2 und im verworfenen Kapitel 3 nicht geklappt hat).
 
 Figurendateien liest du **nicht** alle. Du liest nur die der Figuren, die in der nächsten Szene vorkommen oder im Hintergrund handeln.
 
