@@ -23,9 +23,9 @@ MONTAG
 08:20–09:20 | Mathematik | Mathematik (gemeinsam)
 09:30–10:20 | Französisch – Gesamtklasse (Laurent) | Französisch – Gesamtklasse (Laurent, gemeinsam)
 10:30–11:20 | Geschichte (Mitchell) | Geschichte (gemeinsam)
-11:30–12:20 | Informatik | Literaturwerkstatt
+11:30–12:20 | Informatik | Debattieren und Rhetorik
 12:20–13:00 | Mittagspause | Mittagspause
-13:00–14:00 | Englisch (Parker) | Musiktheorie und Gehörbildung
+13:00–14:00 | Englisch (Parker) | Recht und Ethik (Schwerpunkt)
 14:10–15:00 | Religion und Ethik | Religion und Ethik (gemeinsam)
 15:10–16:00 | Kung-Fu (Henderson) | Cello – Einzelunterricht
 
@@ -46,9 +46,9 @@ MITTWOCH
 10:15–11:15 | Chemie | Chemie – andere Arbeitsgruppe
 11:25–12:20 | Englisch (Parker) | Englisch (gemeinsam)
 12:20–13:00 | Mittagspause | Mittagspause
-13:00–13:50 | Geschichte – Projektarbeit (Mitchell) | Musikgeschichte – Projektarbeit
-14:00–15:00 | Physik – Laborarbeit (Sullivan, MotorLab mit Sophie) | Orchesterprobe
-15:10–16:00 | Informatik – Projektzeit | Informatik – Musikprojekt / Lernzeit
+13:00–13:50 | Geschichte – Projektarbeit (Mitchell) | Recht und Ethik – Projektarbeit
+14:00–15:00 | Physik – Laborarbeit (Sullivan, MotorLab mit Sophie) | Orchester (Wahlfach)
+15:10–16:00 | Informatik – Projektzeit | Lernzeit
 
 DONNERSTAG
 07:55–08:15 | Morgenandacht | Morgenandacht (gemeinsam)
@@ -58,7 +58,7 @@ DONNERSTAG
 11:30–12:20 | Politik und Gesellschaft | Politik und Gesellschaft (gemeinsam)
 12:20–13:00 | Mittagspause | Mittagspause
 13:00–14:00 | Physik (Sullivan) | Physik – andere Arbeitsgruppe
-14:10–15:20 | Individuelle Projektarbeit | Musikprojekt
+14:10–15:20 | Individuelle Projektarbeit | Mock Trial (Schulgericht)
 15:30–16:00 | Informatik – Förderprogramm (Bennett; Probesitzung 15.11.) | Basketball – Wurftraining
 
 BASKETBALL (Jack, Schulteam, Captain seines Jahrgangs): Saisonstart Mo 19.11.; Teamtraining Mo, Mi, Fr 16:15–17:45, Spiele meist samstags.
@@ -75,9 +75,9 @@ FREITAG
 15:10–16:00 | Lernjournal und Wochenabschluss | Lernjournal und Wochenabschluss
 
 SAMSTAG
-09:00–10:20 | Behavioral Psychology & Criminology – Theorie (mit Natalie und Tyler) | Music, Composition & Performance – Theorie
+09:00–10:20 | Behavioral Psychology & Criminology – Theorie (mit Natalie und Tyler) | Law, Ethics & Society – Theorie
 10:20–10:35 | Pause | Pause
-10:35–12:00 | Behavioral Psychology & Criminology – Fallbesprechung, Hypothesen, Ethik | Music, Composition & Performance – Cello, Kammermusik, Ensemble
+10:35–12:00 | Behavioral Psychology & Criminology – Fallbesprechung, Hypothesen, Ethik | Law, Ethics & Society – Fallanalyse, Plädoyer
 
 ====================================================================
 3. TERMINE DER STARTWOCHE
@@ -157,7 +157,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Mathematik: S. 112, Nr. 4–11 · Do 15.11. (Jack; Stand für Kyle nicht bekannt)
 [x] Quartett-Vorspiel (Schubert) · Do 15.11., 15:20 · Jack bekam die erste Cellostimme, Hannah die zweite
 [ ] Literaturwerkstatt: Kurzgeschichte, Entwurf · Mo 19.11.
-[ ] Musikprojekt «Through the Ages»: Zeitleiste 1600–1750 · Mi 21.11.
+[ ] (Jack) Recht und Ethik: Fallanalyse «Tinker v. Des Moines» · Mi 21.11.
 
 ====================================================================
 6. LERNJOURNAL – LETZTE EINTRÄGE VOR SPIELBEGINN (für Kyle und Eltern sichtbar)
