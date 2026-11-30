@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Donnerstag, 15.11.2018, 18:58 (Ende Kapitel 2)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Donnerstag, 15.11.2018, 22:23 (Ende Kapitel 3)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
