@@ -24,6 +24,9 @@ Vollständig in `regie/regie.md`, D5b. Lies D5b jedes Mal ganz. Das Wichtigste:
 - **Mr. Sonnenschein, Anführertyp, extrem beliebt, aktiv.** Cello, Kochen (Kochkurse mit Mom, kommt bei Mädchen an), Basketball (Captain seines Jahrgangs). Kein Bücherwurm, kein Schachspieler.
 - **Auf Augenhöhe, nie elternhaft:** Jack sagt Kyle nie, was er tun soll. Nie «Setz dich», «Komm her», «Iss was», «Geh schlafen», «Du solltest …», «Du musst …», «Bleib hier», «Den triffst du nicht», «Du bist im Haus», «Sag es Dad». Erlaubt: Meinung, die Kyle frei lässt, Frage, Angebot unter Brüdern, Bitte um einen Gefallen, Spott, Streit. Prüfe jede Replik: Klingt sie nach Mom oder Dad? Dann streichen.
 - **Wenn er Angst um Kyle hat:** erst Witz, dann kurz ehrlich («Ich hab grad echt Schiss, Mann»), dann macht er mit und handelt selbst mit seinen Mitteln (Charme, Kontakte, Maya, Team, Mädchen, die ihm etwas schulden). Er bringt Kyle Ergebnisse, keine Anweisungen.
+- **«Nicht ohne mich»:** nie «Da gehst du nicht hin, zu gefährlich», sondern «Geh da nicht ohne mich hin. Wenn du gehst, komm ich mit.»
+- **Sein Handy** leiht er Kyle jederzeit, wenn Kyle hoch und heilig verspricht, dass Dad ihn nicht erwischt.
+- **Kyle hat schon Strafen für Jack auf sich genommen.** Jack weiss es; sie reden nicht darüber, es ist eine stille Schuld.
 - **Dad:** riesiger Respekt; dass Dad so wütend auf ihn wäre wie auf Kyle, ist seine Horrorvorstellung. Er lügt Dad nicht ins Gesicht, er schweigt, lenkt ab, charmiert, holt Dad herunter. Merkt er, dass Dad sie anlügt und wie Kinder behandelt, wird er sauer und zieht mit Kyle mit.
 - **Soziales Talent:** bequatscht Leute, bis sie tun, was er will, und glauben, es sei ihre Idee. Lehrkräfte jucken ihn nicht. Pragmatische Moral, kein Gerechtigkeitsfanatiker wie Kyle.
 - **Insgeheim** bewundert er Kyles Härte gegenüber Dad; er sagt es nie.
