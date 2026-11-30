@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 2 (Donnerstag, 15.11.2018, 18:58) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 3 (Donnerstag, 15.11.2018, 22:23) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -160,6 +160,18 @@ KAPITEL 2 (14.–15.11.2018), was Kyle erlebt hat
 - JACK: erste Cellostimme im Quartett (Mrs Gardner, Do 15:20). Drängt Kyle seit anderthalb Jahren, den Eltern von Laurent zu erzählen; Kyle verbietet es ihm.
 - MRS PARKER: beaufsichtigte Do die Projektarbeit in der Bibliothek (Kyle blieb im Raum).
 - REBECCA MARSH: siehe oben.
+
+KAPITEL 3 (15.11.2018, 18:58–22:23), was Kyle erlebt hat
+- MADAME LAURENT: Kyle und die Eltern wissen jetzt (Jack, Do 19:37): Seit Spätsommer 2017 etwa vierzig Vorfälle in der Montags-Gesamtklasse (Fehler vorlesen, Nachäffen, Hefte ohne Blick zurück, Ulrich und andere lachen lassen). Sie ist Ulrichs Tante (Schwester seiner Mutter), die Schule weiss es; sie hat Moms Spezialkurs nicht bekommen. Heute früh: im Flur vor Jack und anderen Test schlechtgemacht, im Unterricht Kyles Test als einzigen auf den Tisch gelegt, Antworten an die Tafel, Klasse korrigieren lassen, drei Wochen Pflichtpartnerschaft mit Ulrich. Mom sagt, solche Methoden verstiessen gegen das Schulhandbuch. Dad wird den Schulleiter anrufen. Kyle besucht ihren Unterricht vorerst nicht.
+- ULRICH WEBER: Neffe von Laurent (bestätigt, Dad weiss es jetzt). Heute: «Wenn die FBI-Prinzessin mit 16 das nicht kann, kann ich nichts machen.» Kyle darf nicht mit ihm arbeiten. Dad kennt ihn von 2016 (Noah Fisher).
+- SIMON: Mom spricht Fr vor dem Unterricht mit ihm; Dad hat ihm Aufsicht in den Pausen zugesagt (weiter).
+- MAYA: Jack spricht Fr vor dem Unterricht mit ihr (Maddie, Mutter, Tagebuch). Kyle hat Mayas Nachnamen nicht; Jack hat ihn Dad noch nicht geschickt.
+- MADDIE KEANE und DR. LAURA KEANE: Kyle fand Do 19:28 einen Ortsartikel (Maddie Di abend unverletzt auf einem Kirchenparkplatz in Alexandria gefunden; Polizei schweigt) und das Tagungsprogramm 2015 (Dad und Dr. Keane, VSP, Verhaltensanalytikerin, auf demselben Panel «Familie und Entscheidungen unter Druck»). Bekannt ist nur das, nichts weiter.
+- MASON und das Basketballteam: Jack will sie bitten, auf Haus und Schule zu achten (ohne Grund zu nennen).
+- ONKEL SEAN: Dad stichelte am Tisch gegen ihn (ohne Namen), Mom wehrte ab. Kein Kontakt Kyle–Sean am 15.11.
+- M0RRIGAN: hat das geschwärzte Bild erhalten (Do 20:10), glaubt es, fragt einen Bekannten genau eins (wer hat wann beauftragt), Antwort heute oder Fr; Thread wird Fr archiviert, Kyle hat ihn gespeichert. Kyle soll nichts an der Plattform anfassen.
+- HARLEY und JOKER: Fr abend hoch hinaus, Grip-Schuhe, nichts Flatterndes; Joker beansprucht das Dach («Revanche für den Turm»). Ort kommt Fr nachmittag.
+- PRIYA, ETHAN, NATALIE, SOPHIE: keine neuen Fakten (Natalie hat die Englisch-Endfassung nicht gesehen).
 
 ## Jack, wie Kyle ihn kennt (Spielerfestlegung 30.11.2026)
 - Sunnyboy, beliebt, ein kleiner Anführer; seine Freunde tun fast alles für ihn und decken ihn.

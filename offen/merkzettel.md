@@ -14,16 +14,18 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Mi 14.11., 15:58:** Ein gefälschter Lernjournal-Eintrag («Mme Laurent») ist aufgetaucht (Wortlaut in `offen/kalender.md`, Abschnitt 7). Dad, Mom und Jack halten ihn für gefälscht. Kyle vermutet einen Zusammenhang mit den Datenverkäufen im Forum.
 - **Mi 14.11., 16:49:** Dad hat Kyles Handy und die Powerbank an sich genommen (im Auto, 16:48–16:49). 17:09: Kyle hat den Chat mit «Miyagi» gelöscht. Kyle hat den Chat mit «Miyagi» gelöscht. Dad weiss davon nichts, hat aber gesehen, dass Kyle sich über die Sitze nach vorn gelehnt hat.
 - **DC-Handy (Stand Do 15.11., Kapitelende):** liegt eingeschaltet im Geheimfach im Rucksack (zuletzt 45 %), Dad hat es nicht entdeckt. Der getarnte Hinweis auf das normale Handy ist von Kyle abgeschaltet und bleibt aus, bis er ihn wieder einschaltet.
-- **morrigan (Kap. 2):** Er will zuerst ein geschwärztes Bild des gefälschten Eintrags sehen, dann fragt er einen Bekannten (frühestens Do Abend). Kyle hat das Bild gelöscht und nichts geschickt; er hat vor dem Eintrag nur die Gerüchte (ein Auftrag, eine Schule, eine Familie, unbestätigt). Forum-Thread wird Fr archiviert.
-- **Harley (Kap. 2):** Fr 16.11., ca. 21:30 steht, der Ort kommt Fr nachmittag aufs DC-Handy. Das kollidiert mit der Wochenendstrafe (Handy bei Dad, kein Ausgang).
+- **morrigan (Kap. 3, Do 15.11.):** Kyle hat Do 20:10 das geschwärzte Bild geschickt und ihm geschrieben, der Eintrag sei gefälscht und betreffe seine Familie (Details: Kap. 3 Chronik). morrigan hat einem Bekannten eine Frage geschickt (wer hat wann beauftragt), Antwort heute Nacht oder Fr; nicht drängeln, nichts an der Plattform anfassen. Kyle hat den Thread in der verschlüsselten Notiz gespeichert. Forum-Thread wird Fr archiviert. (Kap. 2: Kyle hatte das Bild zuerst gelöscht, jetzt wiederhergestellt.)
+- **Harley (Kap. 3):** Fr 16.11., ca. 21:30 steht (hoch hinaus, Grip-Schuhe, nichts Flatterndes); Joker beansprucht das Dach. Der Ort kommt Fr nachmittag aufs DC-Handy. Das kollidiert mit der Wochenendstrafe (Handy bei Dad, kein Ausgang, Dachverbot) und Jacks Zusage «nicht ohne mich».
 
 ## Was Kyle verheimlicht (und vor wem)
 
-- Robin, das DC-Handy, die Foren, die Hacker-Kontakte: vor allen. (Do 15.11., ca. 19:57: Jack weiss jetzt, dass im Internet Schülerdaten aus Virginia-Journals verkauft werden und jemand gezielt danach sucht. Woher Kyle das weiss, hat er ihm nicht gesagt.)
+- Robin, das DC-Handy, die Foren, die Hacker-Kontakte: vor allen. (Do 15.11., ca. 19:57: Jack weiss jetzt, dass im Internet Schülerdaten aus Virginia-Journals verkauft werden und jemand gezielt danach sucht. Woher Kyle das weiss, hat er ihm nicht gesagt.) Die Ersatz-Powerbank (mit Kabel) liegt seit Do 22:00 im Geheimfach beim DC-Handy; Dad hat nur die andere. Das Ladekabel hat Dad Do 22:22 aus der Steckdose gezogen (das am Schreibtisch).
+- Do 15.11., 20:10: Kyle hat m0rrigan das geschwärzte Bild des gefälschten Eintrags geschickt und von «unserer Familie» geschrieben: vor allen.
+- **Dach des Schuppens (Do 10:05–10:25): erledigt, nicht mehr geheim.** Kyle hat es Do 19:34 Dad und Mom gesagt (nicht, dass er dort das DC-Handy benutzt hat).
 - Harley, Joker und die DC-Gang: vor der Familie und den Freunden.
 - Die Lüge vom Juli (angeblich bei Ben Carter): Kyle glaubt, niemand weiss, wo er wirklich war.
 - Onkel Sean («Miyagi»): vor Dad. Der Chat löscht sich nach 8 Stunden von selbst; Kyle hat ihn am Mi 17:09 zusätzlich von Hand gelöscht.
-- Do 15.11., 10:05–10:25: wo er wirklich war (Dach des Geräteschuppens hinter der Kletterhalle, mit dem DC-Handy): vor Dad und Mom (sie wissen nur «frische Luft», allein).
+- Do 15.11., 10:05–10:25: das DC-Handy auf dem Dach: vor Dad und Mom. (Das Dach selbst: erledigt, Do 19:34 gesagt.)
 - Das Foto des gefälschten Eintrags und die Bearbeitung am DC-Handy (Mi 20:48–20:55): vor allen (gelöscht, nichts verschickt).
 - Die Nacht vom 13./14.11.: Recherche auf dem DC-Handy (Maddie, CampusLog, Familie/BAU) und die Zusage an Harley und Joker für Freitag: vor allen.
 
@@ -33,20 +35,22 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 ## Versprechen und Abmachungen
 
-- **Jack (Do 15.11., abends):** Jack hat das Laurent-Versprechen gebrochen und den Eltern alles erzählt. Kyle nimmt es ihm nicht übel. Jack: «Nicht ohne mich», wenn Kyle rausfinden will, was läuft. Jack fragt Maya morgen früh nach Maddie. Kyle soll es Jack sagen, wenn's brenzlig wird.
-- **Dad (Do 15.11., 19:44):** Kyle geht nicht mehr in Laurents Unterricht, bis Dad mit der Schulleitung gesprochen hat (Fr 07:30 Anruf). Keine Stunde neben Ulrich. Das Dach: nie wieder. Wenn es zu viel wird: zu Simon oder Dad anrufen.
-- **Mom (Do 15.11., 19:49):** Französisch lernen Kyle und Mom zusammen am Küchentisch.
+- **Jack (Do 15.11., abends):** Jack hat das Laurent-Versprechen gebrochen und den Eltern alles erzählt (das alte Versprechen «sag nichts» ist damit hinfällig). Kyle nimmt es ihm nicht übel. Jack: «Nicht ohne mich», wenn Kyle rausfinden will, was läuft («keine Bitte, eine Drohung»). Kyle: Bescheid sagen heisst vorher, nicht hinterher. Jack fragt Fr früh Maya nach Maddie und lässt das Team (Mason) aufpassen. Nichts im Netz allein machen.
+- **Dad (Do 15.11., 19:44):** Kyle geht nicht mehr in Laurents Unterricht, bis Dad mit der Schulleitung gesprochen hat (Fr 07:30 Anruf). Keine Stunde neben Ulrich. Das Dach: nie wieder. Wenn es zu viel wird: zu Simon (auch sein Zimmer) oder Dad anrufen, auch in einer Besprechung.
+- **Dad (Do 15.11., 22:22):** Fr 07:10 angezogen am Frühstück, Dad fährt. Lernjournal-Wochenreflexion fällig Fr 15:10 (in Freistunde/Mittagspause, mit Aufsicht). Schul-PC nach der Schule in der Küche.
+- **Mom (Do 15.11., 19:49 und 21:52):** Französisch lernen Kyle und Mom zusammen am Küchentisch, Samstag. Nächstes Mal nach vier Mal, nicht nach vierzig: sagen, wenn es ein Problem gibt. Strafe (PC, Handy, Wochenende) gilt vorerst weiter; Mom und Dad sind noch nicht fertig.
+- **Harley/Joker:** siehe oben (Fr 21:30). Kyles Zusage vom Mittwoch steht, ist aber mit Dachverbot und Aufsicht kaum vereinbar.
 
 - **Mit Jack (seit anderthalb Jahren):** Jack sagt Mom und Dad nichts über Madame Laurent. Kyle: «Wag es ja nicht. Das ist meine Sache.»
 - **Mit Jack (Mi 14.11., morgens):** Maya bleibt draussen. Kyle lügt Dad nicht mehr an. Den Namen gibt Jack selbst, wenn nötig. (erledigt Mi 07:00: Jack hat Maya, nur den Vornamen, genannt; Dad will sich vor einem Kontakt melden und braucht den Nachnamen.)
 - **Jack an Kyle (Mi 14.11., 20:28):** Jack trifft niemanden Fremdes. Kommt bei ihm eine schlimmere Nachricht als heute, sagt er es Kyle zuerst. Mayas Nachnamen hat er Dad noch nicht geschickt; er will Maya vorher Bescheid sagen. Am Do (Vorspiel-Tag) ging das nicht mehr, verschoben auf Fr vor der Probe.
 - **Dads Regeln seit Di 13.11.:** Keiner geht allein irgendwohin, Schulweg mit Mom oder zu zweit. 22:00 heisst 22:00. Kyle hält sich komplett aus dem Fall raus. Gelten weiter. Dazu seit Mi 16:49: Dad behält Kyles Handy und Powerbank, Dad fährt Do früh.
-- **Dads Strafe (Do 15.11., 10:42, nach dem Abgang aus Französisch):** Ab sofort jede Pause und jede Freistunde bei Simon oder dort, wo ein Erwachsener Kyle sieht. Das Wochenende ist gestrichen. Das Handy bleibt bei Dad, bis er etwas anderes sagt. Heute Abend soll Kyle genau sagen, wo er war.
+- **Dads Strafe (Do 15.11., 10:42, nach dem Abgang aus Französisch):** Ab sofort jede Pause und jede Freistunde bei Simon oder dort, wo ein Erwachsener Kyle sieht. Das Wochenende ist gestrichen. Das Handy bleibt bei Dad, bis er etwas anderes sagt. (Heute Abend genau sagen, wo er war: erledigt, Do 19:34.) Gilt weiter, Stand 22:23; Dad bespricht Wochenende und Handy mit Mom.
 - **Simon (Do 15.11.):** Er setzt diese Woche ein Gespräch Kyle, Madame Laurent und Simon an. Er will von Kyle ein, zwei konkrete Beispiele zu Ulrich.
-- **Mom (Do 15.11., 12:34):** Kyle soll bis heute Abend aufschreiben, was mit Madame Laurent los ist. Kyle hat abgelehnt («Da gibt's nichts aufzuschreiben»). Es gibt keine Liste.
-- **Mom (Do 15.11., 12:34/12:48):** Heute Abend, nach dem Essen, reden Dad, Mom und Kyle alles auf den Tisch (auch Dads Telefonat vom Mittwoch und das Handy). Mom fragt Dad nach seiner Angst und danach, warum er Kyle so behandelt.
-- **Mom (Do 15.11., 12:39):** Wird der Druck zu gross: Simon oder Mom aus dem Unterricht holen, jederzeit, nicht allein draussen sein.
-- **Dad (Do 15.11., 10:42):** Kyle soll heute Abend genau sagen, wo er um 10:05–10:25 war (bisher nur «frische Luft»).
+- **Mom (Do 15.11., 12:34):** Kyle soll bis heute Abend aufschreiben, was mit Madame Laurent los ist. (erledigt: Jack hat Do 19:37 alles erzählt, Kyle hat Do 19:40 den Vormittag erzählt.)
+- **Mom (Do 15.11., 12:34/12:48):** Heute Abend reden alle alles auf den Tisch. (erledigt Do 19:31–19:50, Wohnzimmer; Dads Angst bleibt offen, Mom hat sie am Abend nicht geklärt, soweit Kyle weiss.)
+- **Mom (Do 15.11., 12:39):** Wird der Druck zu gross: Simon oder Mom aus dem Unterricht holen, jederzeit, nicht allein draussen sein. (gilt weiter, von Mom Do 21:52 wiederholt.)
+- **Dad (Do 15.11., 10:42):** Kyle soll heute Abend genau sagen, wo er um 10:05–10:25 war. (erledigt Do 19:34: Dach, allein.)
 - **Mom:** Im Auto (Mi 07:25) will sie «ganz» hören, worum es ging. (erledigt Mi 07:45)
 - **Mom:** Kyle soll Dad ein Dankeschön schreiben (wegen des Handys am Morgen). Offen, Kyle hat jetzt kein Handy.
 - **Mom:** Bennett-Formular unterschrieben, Kyle hat es Do 15:22 bei Mr Bennett abgegeben (erledigt). Probesitzung besucht, Start im Förderprogramm Di 20.11., 08:20.

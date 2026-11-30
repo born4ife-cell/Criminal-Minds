@@ -95,31 +95,44 @@ DO 15.11. (erledigt)
 - 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner · erste Cellostimme · erledigt
 - 15:22 Kyle gab das Bennett-Formular ab; 15:30–16:00 Probesitzung Informatik-Förderprogramm · erledigt
 - 16:02 Heimweg mit Mom (Haupteingang; Rebecca Marsh abgesagt) · erledigt
-- 19:00 Abendessen, danach Gespräch zu viert (Dad, Mom, Kyle, Jack) · steht an (Beginn nach Ende Kap. 2)
-- 20:00–21:15 Mom: Yoga (grau; heute Abend vermutlich nicht, Familiengespräch geht vor) · offen
+- 19:00 Abendessen, danach Gespräch zu viert (Dad, Mom, Kyle, Jack) · erledigt (Abendessen 19:00, Wohnzimmer 19:31–19:50, siehe Chronik Kapitel 3)
+- 19:50 Mom und Dad besprechen sich im Arbeitszimmer (Inhalt unbekannt) · erledigt
+- 20:00–21:15 Mom: Yoga · nicht hingegangen
+- 21:48 Chemie-Laborprotokoll hochgeladen, 21:57 Englisch-Stellungnahme abgegeben (siehe Abschnitt 4) · erledigt
+- 22:20 Dad kontrolliert das Zimmer, nimmt den Schul-PC mit in die Küche · erledigt
 
-STRAFE UND AUFLAGEN (Dad, Do 15.11., 10:42; gelten bis auf Weiteres)
-- Alle Pausen und Freistunden bei Simon oder vor Erwachsenen. Kein unbeaufsichtigtes Herumgehen.
-- Wochenende gestrichen (Fr 16.11. bis So 18.11.: kein Ausgang; Schule, Samstagsmodule und Gottesdienst bleiben).
+STRAFE UND AUFLAGEN (Dad, Do 15.11., 10:42; Stand Do 15.11., 22:23, gelten bis auf Weiteres)
+- Alle Pausen und Freistunden bei Simon oder vor Erwachsenen. Kein unbeaufsichtigtes Herumgehen. (gilt weiter)
+- Wochenende gestrichen (Fr 16.11. bis So 18.11.: kein Ausgang; Schule, Samstagsmodule und Gottesdienst bleiben). Dad hat nach dem Wohnzimmer gesagt: Wochenende und Handy werden mit Mom besprochen, Stand 22:23 weiter gültig.
 - Handy und Powerbank bleiben bei Dad, bis er etwas anderes sagt.
-- Heute Abend soll Kyle genau sagen, wo er um 10:05–10:25 war.
+- Schul-PC ab Schulschluss am Küchentisch (neu, Do 19:35).
+- Dach: nie wieder. Wenn es zu viel wird: Simon, sein Zimmer, oder Dad anrufen (auch in einer Besprechung). Jemand muss wissen, wo Kyle ist. (neu, Do 19:47)
+- Aufgehoben (Do 19:39 und 19:49): Dads Anruf bei Laurent am Freitag; tägliches Französisch-Zeigen für die Eltern (stattdessen Samstag mit Mom am Küchentisch).
+- Laurent: Kyle geht nicht mehr in ihren Unterricht, bis Dad mit dem Schulleiter gesprochen hat; keine Zusammenarbeit mit Ulrich Weber. (neu, Do 19:44)
+- Die Frage nach dem Aufenthalt von 10:05–10:25 ist beantwortet (Dach des Schuppens, allein).
 - Dads Regeln seit Di 13.11. gelten weiter (nicht allein, 22:00, raus aus dem Fall).
 
 FR 16.11.
-- 08:20 Kyle: Englisch (Parker), Stellungnahme Gentrifizierung abgeben (blau, rot markiert)
-- 09:30 Französisch (Laurent), Grundgruppe. Simon setzt diese Woche ein Gespräch Kyle, Laurent, Simon an (Termin offen)
-- 10:30 Kyle: Chemie, Laborprotokoll pH-Indikatoren abgeben (Castellano; blau, rot markiert)
+- 07:10 Frühstück, Kyle angezogen; Dad fährt Kyle und Jack zur Schule (neu)
+- 07:30 Dad ruft den Schulleiter an (Laurent-Sache, Kyle nicht in ihrem Unterricht, keine Zusammenarbeit mit Ulrich). Mom spricht vor dem Unterricht mit Simon und sichert eine Kopie des Tests (soweit Kyle weiss)
+- 08:20 Kyle: Englisch (Parker), Stellungnahme Gentrifizierung: schon abgegeben (Do 21:57)
+- 09:30 Französisch (Laurent), Grundgruppe: Kyle geht nicht hin; wie die Stunde behandelt wird, entscheidet die Schule (nach Dads Anruf). Simon setzt diese Woche ein Gespräch Kyle, Laurent, Simon an (Termin offen; Stand unklar)
+- 10:30 Kyle: Chemie, Laborprotokoll pH-Indikatoren: schon hochgeladen (Do 21:48)
 - 14:10 Kyle: Kung-Fu bei Henderson. WARNUNG: nächste Verspätung diese Woche = Disziplinarmeldung + Elterngespräch (blau, rot markiert). Pausen und Freistunden bei Simon.
+- 15:10 Kyle: Lernjournal und Wochenabschluss, Wochenreflexion abgeben (Entwurf ca. 150 Wörter, Schluss fehlt; Dad: in einer Freistunde oder der Mittagspause schreiben, mit Aufsicht)
 - bis 16:00 Anmeldeformular Förderprogramm: abgegeben (erledigt Do 15:22)
+- vor dem Unterricht Jack trifft Maya (Maddie); Jack schreibt Dad die Namen der Zeugen (Laurent)
 - ab 19:45 Jack: Jam-Session mit Ethan und Maya im Keller (grün)
+- ca. 21:30 DC-Handy: Harley schickt Fr nachmittag den Ort (Kyle hat zugesagt; Wochenendstrafe gilt ab Freitag)
 - Wochenendstrafe gilt ab Freitag (siehe oben)
 
 SA 17.11.
 - 09:00–12:00 Samstagsmodule (beide)
+- Samstag, Küchentisch: Kyle lernt Französisch mit Mom (ohne Ausgang; Zeit offen)
 - Nachmittag: für Kyle gestrichen (Strafe, kein Ausgang)
 
 SO 18.11.
-- 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag)
+- 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad: «Wenn ich kann, komme ich»)
 - danach frei
 
 DI 20.11.
@@ -142,12 +155,14 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 erledigt (4–7 im Unterricht, 8–10 mittags, 11 um 16:39) · Mi 14.11.
 [x] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · hochgeladen Do 15.11., 21:48 · fällig Fr 16.11., 10:30
-[x] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung (hochgeladen Do 15.11., 21:57, Kyle allein), Stellungnahme 400 Wörter, eigener Anteil: Do 15.11. abends vier Gegenargumente und Schluss geschrieben (ca. 390 Wörter, ca. 90 %); Quelle zum Mieterschutz fehlt (Natalie); Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
+[x] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung (hochgeladen Do 15.11., 21:57, Kyle allein; Mieterschutz-Quelle Nr. 5 aus Natalies Liste eingetragen, Kyles Einschätzung 88 %), Stellungnahme 400 Wörter, eigener Anteil: Do 15.11. abends vier Gegenargumente und Schluss geschrieben (ca. 390 Wörter, ca. 90 %); Quelle zum Mieterschutz fehlt (Natalie); Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig, Fehlerbetrachtung und Text fehlen) · fällig Di 20.11., 10:50
-[ ] Lernjournal: Wochenreflexion · Fr 16.11., 15:10
+[ ] Lernjournal: Wochenreflexion · Fr 16.11., 15:10 (Entwurf Do 22:01–22:20, ca. 150 Wörter, Stand 65 %, ehrlich zum Abgang am Donnerstag, Schluss fehlt)
+[ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
+[x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
 
 ====================================================================
