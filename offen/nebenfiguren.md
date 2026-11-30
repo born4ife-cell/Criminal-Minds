@@ -98,7 +98,8 @@ SIEZEN (und werden gesiezt):
 - LILY PARK · 11. Klasse, Chemie-Ass, hilft Jack bei Chemie; er stellt ihr ein Date in Aussicht.
 - MASON · Basketball, Jacks Teamkollege und einer seiner zwei besten Freunde (neben Kyle). Teil der Clique um die Zwillinge.
 - PRIYA · Mitschülerin, sitzt oft an Jacks Tisch.
-- SPENCER REID · erwachsener Vertrauter Jacks.
+- SPENCER REID · Jack freundlich verbunden.
+- DAVE ROSSI und EMILY PRENTISS · Jacks erwachsene Vertraute: Rossi kocht mit ihm, Emily spricht mit ihm Französisch.
 Jack ist an der Akademie sehr beliebt, Kyles Freunde mögen ihn auch.
 
 ====================================================================
