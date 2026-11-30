@@ -16,7 +16,7 @@ Bilder: `bilder/orte/kueche-wohnzimmer.png`, `bilder/orte/zimmer-kyle.png`, `bil
 - **Gegenüber von Kyles Zimmer das Familienbad** mit Badewanne, Dusche, Doppellavabo und Klo, das einzige Bad im Haus (alle vier teilen es). Zähne putzen die Jungen immer hier oben (Spielerfestlegung Kap. 2); nachts geht Kyle dafür nur über den Flur, nicht die Treppe hinunter.
 - Am anderen Ende des Flurs das grosse **Elternschlafzimmer** (ohne eigenes Bad). Von dort hört man aus Kyles Zimmer nur Lautes (Schreien, Türenknallen).
 - **Gästezimmer** neben dem Elternschlafzimmer (Jessica, Sean oder Haleys Mutter, wenn sie übernachten).
-- Im Flurdecke die Klappe zum **Dachboden**: Dort schliesst Aaron eingezogene Sachen ein (Skateboards, Gaming-Zubehör). Abschliessbar.
+- In der Flurdecke die Klappe zum **Dachboden** mit einer ausklappbaren Holztreppe (man zieht sie mit einer Stange herunter; sie quietscht). Dort schliesst Aaron eingezogene Sachen ein (Skateboards, Gaming-Zubehör). Die Klappe ist abschliessbar.
 
 Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 
