@@ -418,7 +418,7 @@
      "von": "jack",
      "datum": "2018-11-12",
      "uhrzeit": "13:10",
-     "text": "Laurent hat in meiner Gruppe gefragt, ob du «immer so» bist. Ich hab gesagt, nur dienstags bis sonntags.",
+     "text": "Laurent hat in der Gesamtklasse gefragt, ob du «immer so» bist. Ich hab gesagt, nur dienstags bis sonntags.",
      "gelesen": true
     },
     {
@@ -836,7 +836,7 @@
      "von": "reid",
      "datum": "2018-11-08",
      "uhrzeit": "21:05",
-     "text": "Jack sagt, du hältst Schach für «Mathe mit Pferden». Das ist erstaunlich nah an der Wahrheit, aber unvollständig. Wenn du willst, zeig ich dir am Wochenende, warum.",
+     "text": "Jack sagt, du hältst Wahrscheinlichkeitsrechnung für «Glücksspiel mit Ausreden». Das ist erstaunlich nah an der Wahrheit, aber unvollständig. Wenn du willst, zeig ich dir am Wochenende, warum.",
      "gelesen": true
     },
     {
@@ -2900,14 +2900,14 @@
    {
     "name": "Französisch – Arbeitsblatt Subjonctif",
     "fach": "Französisch",
-    "stand": "fertig (Lernbegleitung mit Mr Simon)",
+    "stand": "fertig (Lernbegleitung mit Simon)",
     "geaendert": "Mi 14.11."
    },
    {
     "name": "Chemie – Laborprotokoll pH-Indikatoren",
     "fach": "Chemie",
-    "stand": "Entwurf",
-    "geaendert": "Do 15.11., 10:22"
+    "stand": "Entwurf, ca. 95 % (Tabelle, Vergleich, Fehlerquellen, Fazit), nur noch durchlesen",
+    "geaendert": "Do 15.11., 18:25"
    },
    {
     "name": "Englisch – Gentrifizierung (mit Natalie)",
@@ -2919,8 +2919,8 @@
    {
     "name": "MotorLab – Messreihe 2",
     "fach": "Physik",
-    "stand": "Messwerte vollständig, Auswertung offen",
-    "geaendert": "Mi 14.11.",
+    "stand": "Tabelle und erste Grafik fertig, Fehlerbetrachtung und Text offen",
+    "geaendert": "Do 15.11., 15:20",
     "geteilt": "Sophie"
    },
    {

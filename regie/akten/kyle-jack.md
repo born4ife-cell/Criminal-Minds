@@ -1,7 +1,10 @@
 # Kyle und Jack
 
+> **Neu (30.11.2026), hat Vorrang vor allem in dieser Akte:** Es gibt KEINEN DC-Laptop, nur das DC-Handy. Jack ist neu gefasst (`regie/regie.md` D5b): kein Lesen, kein Schach; Cello als Hobby, Kochen, Basketball, Schwerpunkt Recht und Ethik; Alkohol, Rauchen, Kiffen und Mädchengeschichten sind feststehend; Vertraute sind Rossi und Emily, nicht Reid. Laurent siehe D8c. Ereignisse aus alten Kapitelfassungen (z. B. CAUSA, Hausarrest, Termine) gelten nicht; massgeblich sind `offen/chronik.md` und die Logbücher.
+
+
 Spielerlesbar. Ursprung: Akte 03 (V6).
-**Bei Widerspruch hat `regie/regie.md` (V7) Vorrang.** Insbesondere ersetzt: «Kyle hat keine Freunde» (jetzt fünf Freunde), «zwei geheime Handys / Linux-Laptop» (jetzt ein DC-Handy, ein DC-Laptop), die alte Startszene, Vorsichtsklauseln (es gilt D0/D11), Verweise auf nummerierte Dateien und Kapitelprotokolle zum Hochladen.
+**Bei Widerspruch hat `regie/regie.md` (V7) Vorrang.** Insbesondere ersetzt: «Kyle hat keine Freunde» (jetzt fünf Freunde), «zwei geheime Handys / Linux-Laptop» (jetzt ein DC-Handy, KEIN Laptop), die alte Startszene, Vorsichtsklauseln (es gilt D0/D11), Verweise auf nummerierte Dateien und Kapitelprotokolle zum Hochladen.
 
 ---
 
