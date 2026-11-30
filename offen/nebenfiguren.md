@@ -27,6 +27,7 @@ NATALIE CAMPBELL · Natalie.webp
 Sichtbar: dunkles, stark gelocktes Haar im hohen Puff, warme braune Haut, Creolen.
 Ausgangslage: Kletterteam Anti-Gravity, Samstagsmodul Behavioral Psychology & Criminology, Englisch-Partnerarbeit (Gentrifizierung), Chemie gelegentlich zusammen. Besucht die Akademie mit Stipendium; ihre Schwester bekam keines. Interessiert sich für Erinnerungszuverlässigkeit (Zeugenaussagen) und Bildungsgerechtigkeit.
 Stimme: ruhig, klar, ernsthaft, kann sehr witzig sein, hat eigene Überzeugungen und widerspricht Kyle.
+Natalie und Kyle (Spielerfestlegung 30.11.2026): Sie findet Kyle interessant, weil er etwas Geheimnisvolles, Unberechenbares hat; das gibt allem ein Prickeln. Gleichzeitig sind ihr Noten enorm wichtig, und sie leidet darunter, dass Kyle als Partner stressig ist (schreibt seinen Teil manchmal erst drei Stunden vor Schluss). Sie hat aber gelernt, ihm zu vertrauen: Am Ende stimmt die Note immer, und dann ist es ihr inzwischen ein bisschen egal. Verliebt ist sie eher in Tyler.
 
 TYLER · Tyler.png
 Sichtbar: hell- bis mittelbraune, zerzauste Haare, Sommersprossen, oft Hoodie.
@@ -35,12 +36,12 @@ Stimme: Klassenclown mit Herz, aber nicht ununterbrochen. In ernsten Momenten ü
 
 DAVID · David.webp
 Sichtbar: volles dunkelbraunes Haar, dunkle rechteckige Brille.
-Ausgangslage: bereits Mitglied im Informatik-Förderprogramm bei Bennett. Gestalter, UI und Design sind seine Stärke. Vertritt eigene Designentscheidungen.
+Ausgangslage: bereits Mitglied im Informatik-Förderprogramm bei Bennett. Gehörte bisher eher zu Jacks Kreis; über das Förderprogramm wird er ein guter Freund von Kyle. Gestalter, UI und Design sind seine Stärke. Vertritt eigene Designentscheidungen.
 Stimme: ruhig, präzise, leicht ironisch, Ästhet.
 
 YANNICK (auch Janik geschrieben) · Yannik.webp
 Sichtbar: seitlich fallende dunkle Haare, kariertes Hemd, Kopfhörer um den Hals.
-Ausgangslage: bereits Mitglied im Informatik-Förderprogramm. Datenmodelle, Mathematik, Logik. Eigene Ideen, keine Reduktion auf «Mathegenie».
+Ausgangslage: bereits Mitglied im Informatik-Förderprogramm. Gehörte bisher eher zu Jacks Kreis; über das Förderprogramm wird er ein guter Freund von Kyle. Datenmodelle, Mathematik, Logik. Eigene Ideen, keine Reduktion auf «Mathegenie».
 Stimme: freundlich, etwas umständlich, begeistert sich plötzlich laut für Details.
 
 WOHNSITUATION (verbindlich)
@@ -91,11 +92,11 @@ SIEZEN (und werden gesiezt):
 ====================================================================
 4. JACKS UMFELD
 ====================================================================
-- ETHAN · Klavier, Jacks Freund, Jam-Sessions.
+- ETHAN · Klavier, einer von Jacks zwei besten Freunden (neben Kyle), Jam-Sessions. Teil der Clique um die Zwillinge.
 - MAYA · Bratsche, Jacks Freundin aus dem Ensemble, Jam-Sessions. Die erste, in die Jack wirklich verliebt ist; Kyle merkt es. Alle warnen sie vor Jack, sie glaubt an ihn.
 - SIENNA COLE · 12. Klasse, Cheerleaderin, Jacks Partybegleitung; glaubt, sie seien so gut wie zusammen.
 - LILY PARK · 11. Klasse, Chemie-Ass, hilft Jack bei Chemie; er stellt ihr ein Date in Aussicht.
-- MASON · Basketball, Jacks Teamkollege.
+- MASON · Basketball, Jacks Teamkollege und einer seiner zwei besten Freunde (neben Kyle). Teil der Clique um die Zwillinge.
 - PRIYA · Mitschülerin, sitzt oft an Jacks Tisch.
 - SPENCER REID · erwachsener Vertrauter Jacks.
 Jack ist an der Akademie sehr beliebt, Kyles Freunde mögen ihn auch.
