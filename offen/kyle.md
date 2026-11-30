@@ -39,7 +39,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Kyle weiss von Jacks heimlichem Leben (Rauchen, Alkohol, Partys mit Alibi, mehrere Mädchen gleichzeitig) und hat ihn selbst schon gedeckt. Jack weiss, dass Kyle es weiss. Beide halten dicht.
 - Kyle hat schon Strafen auf sich genommen für Dinge, die eigentlich Jack getan hatte. Dad weiss das nicht. Kyle hält Jack immer raus.
 - Jack muss sich für seine Noten enorm anstrengen (ausser Französisch und Musik); Kyle fällt die Schule ausser Französisch leicht. In Prüfungsphasen hat Kyle Jack schon von seinem Methylphenidat gegeben, als Jack darum bat, und schon Hausaufgaben für ihn geschrieben. Beide schweigen darüber.
-- Kyle ist ein bisschen in Sophie verliebt (gesagt hat er es ihr nicht). Jack ist sein allerbester Freund, auch in der Schule; um die beiden gibt es eine grosse Clique (Ethan, Mason, dazu David und Yannick aus dem Förderprogramm).
+- Kyle ist ein bisschen in Sophie verliebt (gesagt hat er es ihr nicht). Zu Hause ist Jack sein allerbester Freund; in der Schule sind sie eher humorvolle Rivalen mit eigenem Leben (etwa dreimal pro Woche zusammen Mittagessen, bei Debatten gern auf Gegenseiten). Um die beiden gibt es eine grosse Clique (Ethan, Mason, dazu David und Yannick aus dem Förderprogramm).
 - Kyle deckt Jack bedingungslos, auch vor Mädchen (Sienna Cole, Lily Park und andere). Lügen ist ihm ziemlich egal, nur Jack lügt er nicht gern an. Kyle merkt, dass Maya für Jack etwas ganz Besonderes ist.
 - Jack leiht Kyle sein Handy, wenn Kyle verspricht, dass Dad ihn nicht damit erwischt.
 
