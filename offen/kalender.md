@@ -117,7 +117,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 ====================================================================
 4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Mi 14.11., 18:45)
 ====================================================================
-[ ] Biologie: Begriffstest Zellatmung (Lernkarten Kap. 6; Mi Abend halbherzig durchgegangen) · Test Do 15.11., 08:20
+[x] Biologie: Begriffstest Zellatmung · geschrieben Do 15.11., 08:20 (Mi Abend und im Auto gelernt), Rückgabe nächste Woche
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
 [x] Französisch (Laurent): Arbeitsblatt Subjonctif présent (20 Sätze) · erledigt Mi 14.11. in der Lernbegleitung
 [x] Mathematik: Exponentialfunktionen, Buch S. 112, Nr. 4–11 erledigt (4–7 im Unterricht, 8–10 mittags, 11 um 16:39) · Mi 14.11.
@@ -162,3 +162,4 @@ Mi 14.11., 13:50, Geschichte, Mr Mitchell: «30 Sekunden zu spät. Bildanalyse �
 Mi 14.11., 15:00, Physik, Mr Sullivan: «Hervorragende Laborstunde. Kyle und Sophie haben am neuen Motor die Messreihe 2 vollständig aufgenommen. Als der Drehzahlmesser ausfiel, hat Kyle die Drehzahl über die Zeitlupenkamera des Handys und eine Markierung auf der Welle bestimmt und die Werte gegen die Stromaufnahme geprüft. Ungewöhnlicher, aber sauber begründeter Ansatz, der über die Aufgabe hinausgeht. Vorbildliche Zusammenarbeit, klare Aufgabenteilung. Weiter so.»
 Mi 14.11., 15:58, Französisch, Mme Laurent (Stand 18:45: nach Dad, Mom und Jack gefälscht; mittwochs kein Französisch für Kyle, Signatur «Mme». Dad lässt den Eintrag sichern.): «Kyle hat heute im Unterricht erklärt, er werde nicht mehr nach Hause kommen, wenn sein Vater ihn noch einmal vor der Familie blossstellt. Ich bitte die Eltern, das ernst zu nehmen. Er meint es so.»
 Mi 14.11., 16:00, Informatik, Mr Bennett: «Ausgezeichnete Projektzeit. Kyle hat seine spontane Bildauswertung aus dem Physiklabor in ein sauberes, wiederverwendbares Modul umgebaut, mit Tests und einer Fehlergrenze für hohe Drehzahlen. Klares Ziel, klares Ergebnis, gute Dokumentation. Hat David bei einem Fehler geholfen, ohne ihm die Lösung abzunehmen. Genau die Arbeitsweise, die ich mir im Förderprogramm wünsche.»
+Do 15.11., 09:20, Biologie, Mr Lindqvist: «Begriffstest Zellatmung geschrieben (Rückgabe nächste Woche). Im Anschluss Einstieg Photosynthese: Kyle hat die Parallelen zur Atmungskette selbst angesprochen, gute Frage zur Rolle der Thylakoidmembran. Kein Material vergessen.»
