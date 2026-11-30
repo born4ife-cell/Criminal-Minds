@@ -42,5 +42,5 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Mom:** Kyle soll Dad ein Dankeschön schreiben (wegen des Handys am Morgen). Offen, Kyle hat jetzt kein Handy.
 - **Mom:** Bennett-Formular hat sie Mi Abend unterschrieben, es liegt unten; Kyle soll es Do abgeben (Frist Fr 16:00). Do 15:30 Probesitzung.
 - **Mom (Mi 21:04):** Tür heute Nacht offen lassen, nur angelehnt.
-- **Do 15.11.:** Heimweg mit Rebecca (Mom will sie noch fragen) oder Bus, beide zusammen, zu Hause melden. Bio-Test 08:20.
+- **Do 15.11.:** Heimweg: Mom holt Kyle und Jack um 16:00 am Haupteingang ab (statt Mrs Marsh). Bio-Test 08:20 (geschrieben).
 - **Harley und Joker:** Kyle hat für Freitag, 16.11., ca. 21:30, zugesagt («bin dabei, was immer ihr geplant habt»). Den Ort schickt Harley am Freitagnachmittag (auf das DC-Handy).

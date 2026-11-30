@@ -87,7 +87,7 @@ MI 14.11. (erledigt)
 
 DO 15.11.
 - Morgens: Dad fährt Kyle und Jack zur Schule (Dad trägt das; Kyles Handy und Powerbank bleiben bei Dad)
-- 16:15 Heimweg: Rebecca Marsh holt Kyle und Jack am Haupteingang ab (Mom hat Mi Abend gefragt, Rebecca hat zugesagt). Bis dahin im Schulhaus bei Leuten. Kyle und Jack dürfen nicht allein irgendwohin.
+- 16:00 Heimweg: Mom holt Kyle und Jack am Haupteingang ab (ursprünglich Rebecca Marsh um 16:15, Mom hat es Do mittags geändert). Bis dahin im Schulhaus bei Leuten. Kyle und Jack dürfen nicht allein irgendwohin.
 - 08:20 Kyle: Biologie-Begriffstest Zellatmung (Lernkarten Kap. 6)
 - 13:00–16:00 Mom: frei (Eintrag «Zeit für mich»)
 - 15:20 Jack: Quartett-Vorspiel bei Mrs Gardner, Musiksaal (grün)
