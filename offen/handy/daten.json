@@ -1,9 +1,9 @@
 {
  "_hinweis": "Nur was auf Kyles Handys sichtbar ist. Deutsch, exakt. Geführt vom Agent 'handy'.",
  "jetzt": {
-  "datum": "2018-11-14",
-  "uhrzeit": "18:45",
-  "wochentag": "Mittwoch",
+  "datum": "2018-11-15",
+  "uhrzeit": "12:20",
+  "wochentag": "Donnerstag",
   "akku": 27
  },
  "kontakte": [
@@ -1424,10 +1424,10 @@
   },
   {
    "datum": "2018-11-15",
-   "von": "16:05",
+   "von": "16:15",
    "bis": "",
-   "titel": "Jungs: Heimweg mit Rebecca Marsh? (angefragt, sonst Bus zusammen)",
-   "wer": "eltern"
+   "titel": "Rebecca Marsh holt Kyle und Jack am Haupteingang ab",
+   "wer": "gemeinsam"
   },
   {
    "datum": "2018-11-14",
@@ -1449,17 +1449,19 @@
    "fach": "Biologie",
    "aufgabe": "Begriffstest Zellatmung (Lernkarten Kap. 6)",
    "faellig": "2018-11-15 08:20",
-   "erledigt": false
+   "erledigt": true
   },
   {
    "fach": "Chemie",
    "aufgabe": "Laborprotokoll pH-Indikatoren (Versuch 07.11.) – begonnen: Titel, Ziel, Material; Durchführung und Auswertung fehlen",
+   "stand": "Durchführung, Beobachtungen, erster Teil der Auswertung; Vergleich, Tabelle, Fehlerquellen fehlen",
    "faellig": "2018-11-16 10:30",
    "erledigt": false
   },
   {
    "fach": "Englisch",
    "aufgabe": "Partnerarbeit mit Natalie, Gentrifizierung, 400 Wörter eigener Anteil",
+   "stand": "Rohfassung Gegenargumente (ca. 200 Wörter), Schluss fehlt",
    "faellig": "2018-11-16 08:20",
    "erledigt": false
   },
@@ -1467,6 +1469,12 @@
    "fach": "Förderprogramm",
    "aufgabe": "Anmeldeformular mit Elternunterschrift",
    "faellig": "2018-11-16 16:00",
+   "erledigt": false
+  },
+  {
+   "fach": "Mathematik (Okafor)",
+   "aufgabe": "Logarithmen, S. 118, Nr. 1–6",
+   "faellig": "2018-11-19 08:20",
    "erledigt": false
   },
   {
@@ -2748,14 +2756,14 @@
    {
     "name": "Chemie – Laborprotokoll pH-Indikatoren",
     "fach": "Chemie",
-    "stand": "begonnen: Titel, Ziel, Material",
-    "geaendert": "Mi 7.11."
+    "stand": "Entwurf",
+    "geaendert": "Do 15.11., 10:22"
    },
    {
-    "name": "Englisch – Gentrifizierung (Stellungnahme)",
+    "name": "Englisch – Gentrifizierung (mit Natalie)",
     "fach": "Englisch",
-    "stand": "Gliederung und Quellen von Natalie, dein Anteil fast leer",
-    "geaendert": "Mi 14.11.",
+    "stand": "Entwurf",
+    "geaendert": "Mi 14.11., 19:55",
     "geteilt": "Natalie"
    },
    {
