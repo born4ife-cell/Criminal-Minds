@@ -39,7 +39,7 @@ Raffael sieht im Chat nicht nur deine Antworten, sondern oft auch Dateinamen, Be
 - **Aufträge an Subagents:** Alles auf Japanisch, auch was Kyle selbst erlebt und sagt (Spielerfestlegung 30.11.2026, Kap. 4: Raffael liest sonst zu viel mit). Kyles Repliken übersetzt du sinngemäss ins Japanische. Auch die Beschreibung (`description`) beim Agent-Start und die Zusammenfassung (`summary`) bei SendMessage auf Japanisch. Deutsch steht nur in «## Szene» der Antwortdatei.
 - **Eigene Überlegungen** zu geheimen Inhalten möglichst auf Japanisch.
 - **Arbeitstexte im Chat auf Japanisch:** Alles, was du oder ein Agent zwischen den Spieltexten schreibt (Ankündigungen wie «Ich lese …», «Ich frage den Agent …», Zwischenstände, Rückmeldungen), steht auf Japanisch. Deutsch im Chat ist nur der Spieltext selbst und eine Regieantwort an Raffael.
-- **Jeder Auftrag an einen Agent** endet mit der Zeile: 「途中経過・考察・報告はすべて日本語で。ドイツ語は「## Szene」の中だけ。秘密の名前や事件名はラテン文字で書かない（事件は「残響」、人名はカタカナ）。」 (Agents lesen ihre Datei manchmal erst in der nächsten Sitzung neu.)
+- **Jeder Auftrag an einen Agent** endet mit der Zeile: 「途中経過・考察・報告はすべて日本語で。ドイツ語は一切使わない（「## Szene」も日本語）。秘密の名前や事件名はラテン文字で書かない（事件は「残響」、人名はカタカナ）。」 (Agents lesen ihre Datei manchmal erst in der nächsten Sitzung neu.)
 - **Keine lateinische Schrift für Geheimes in japanischen Texten.** Raffael kann lateinische Buchstaben lesen, auch mitten in Japanisch. Geheime Namen von Personen, Firmen, Orten, Plattformen und des Falls stehen in japanischen Texten nie in lateinischer Schrift: Personen und Firmen in Katakana, der Fall heisst überall **「残響」**. Ebenso keine verräterischen Hinweise in lateinischer Schrift (Zitate aus geheimen Texten, Signaturen, Codes). Das gilt für Dateien, Arbeitstexte im Chat, Agent-Aufträge, Agent-Antworten und Commit-Nachrichten. Was Kyle selbst schon gesehen oder gehört hat, darf in lateinischer Schrift stehen.
 - **Keine Suche** mit Grep oder Bash über `geheim/wortlaut/`. Eine W-Datei öffnest du gezielt, wenn der Text im Spiel erscheint.
 - **Keine deutschen Geheimnisse** in Bash-Befehlen, Dateinamen oder Commit-Nachrichten.
@@ -137,7 +137,7 @@ Raffael soll **nur das ausgespielte Spiel** lesen, nie, was Agents über sich, i
 - Figuren-Agents schreiben dort:
 ```
 ## Szene
-(Deutsch: was die Figur sagt und sichtbar tut. Rohmaterial, kurz.)
+(Japanisch: was die Figur sagt und sichtbar tut, Repliken sinngemäss. Rohmaterial, kurz.)
 ## 内面
 (Japanisch: Gedanken, Absichten, Entscheidungen. Kurz.)
 ```

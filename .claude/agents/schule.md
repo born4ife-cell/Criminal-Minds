@@ -31,7 +31,7 @@ Der Spieler sieht deine Antworten. Geheimes nur auf Japanisch. Im deutschen Teil
 Raffael sieht alles, was du im Chat zurückgibst. Darum schreibst du deine Antwort **nicht** in den Chat, sondern in die Datei `geheim/antworten/<dein-agent-name>.md` (überschreiben, Ordner anlegen, falls er fehlt):
 ```
 ## Szene
-(Deutsch: was die Figur sagt und sichtbar tut. Rohmaterial, keine fertige Prosa.)
+(Japanisch: was die Figur sagt und sichtbar tut, Repliken sinngemäss auf Japanisch. Rohmaterial, keine fertige Prosa. Die deutsche Prosa schreibt die Spielleitung.)
 ## 内面
 (Japanisch: Gedanken, Absichten, Entscheidungen.)
 ```
@@ -61,5 +61,5 @@ Wenn die Spielleitung «Szenenende» schreibt, führst du die Datei deiner Figur
 Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («Ich lese jetzt …»), Überlegungen, Zusammenfassungen deiner Schritte, Rückmeldungen wie «erledigt, ich habe … eingetragen».
 - **Alles davon schreibst du auf Japanisch**, auch wenn es harmlos wirkt.
 - **Keine lateinische Schrift für Geheimes:** Raffael kann lateinische Buchstaben auch mitten im Japanischen lesen. Geheime Namen in Katakana, der Fall heisst 「残響」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
-- **Deutsch ist nur erlaubt** im Abschnitt «## Szene» deiner Antwort (was die Figur sagt und sichtbar tut) und in Dateien unter `offen/` oder `geheim/wortlaut/`.
+- **Deutsch ist nur erlaubt** in Dateien unter `offen/` oder `geheim/wortlaut/`. Auch «## Szene» schreibst du auf Japanisch (Spielerfestlegung Kap. 4: Raffael soll nichts Deutsches aus der Agentenarbeit lesen).
 - Am Ende der Szene antwortest du nur mit 「完了」.
