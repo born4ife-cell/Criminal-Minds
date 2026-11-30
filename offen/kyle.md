@@ -33,7 +33,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
   - Onkel Sean ist auf dem Handy als «Miyagi» gespeichert (Tarnung vor Aaron). Der Chat mit ihm löscht sich nach 8 Stunden von selbst.
   - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle eingeladen, neugierig, schnell misstrauisch, englisch).
 - **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender. Er sieht aus wie eine Meldung der Wetter-App: «Wetter · Aktualisiert». Seit Do 15.11., 10:12 ausgeschaltet (Kyle hat den Weg deaktiviert, solange Dad sein Handy hat).
-- **Ersatz-Powerbank** (Spielerfestlegung Kap. 3): liegt sonst unter einem Stapel Hosen im Schrank; seit Do 15.11., 22:01 mit Kabel im Geheimfach beim DC-Handy. Dad weiss nichts davon (seine Powerbank hat Dad).
+- **Ersatz-Powerbank** (Spielerfestlegung Kap. 3): liegt sonst unter einem Stapel Hosen im Schrank; seit Do 15.11., 22:00 mit Kabel im Geheimfach beim DC-Handy. Dad weiss nichts davon (seine Powerbank hat Dad).
 - **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-PC** (stationär, zwei Bildschirme, im Zimmer). Counter-Strike und andere Shooter, ohne feste Online-Freunde, nur zum Abschalten.
 - **Wasserflasche:** immer im Rucksack. In der Schule an den Trinkwasserstationen jederzeit auffüllbar (Spielerfestlegung Kap. 1).
@@ -51,7 +51,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Jack leiht Kyle sein Handy, wenn Kyle verspricht, dass Dad ihn nicht damit erwischt.
 
 ## Laurent
-- Laurent unterrichtet Kyle seit Spätsommer 2017 und stellt ihn seither bloss. Sie ist Ulrichs Tante. Locker vierzig Vorfälle. Kyle hat es den Eltern nie gesagt, auch Mom am 15.11. nicht, aus Stolz: Er wollte es allein regeln und kein Papasöhnchen sein. Laurent wollte den beliebten Französischkurs für Begabte, den jetzt Mom gibt; seither hat sie Kyle auf dem Kieker. Jack weiss alles, hat vieles selbst gesehen und Kyle immer wieder gedrängt, es den Eltern zu sagen.
+- Laurent unterrichtet Kyle seit Spätsommer 2017 und stellt ihn seither bloss. Sie ist Ulrichs Tante. Locker vierzig Vorfälle. Kyle hat es den Eltern lange nicht gesagt, aus Stolz: Er wollte es allein regeln und kein Papasöhnchen sein. Laurent wollte den beliebten Französischkurs für Begabte, den jetzt Mom gibt; seither hat sie Kyle auf dem Kieker. Jack weiss alles, hat vieles selbst gesehen und Kyle immer wieder gedrängt, es den Eltern zu sagen. Am Do 15.11. abends hat Jack es den Eltern erzählt (19:37), danach Kyle selbst, was an diesem Tag in der Stunde passiert ist (19:40).
 
 ## Ulrich
 - Seit Herbst 2016: Ulrichs Clique sperrte den Siebtklässler Noah Fisher im Geräteraum ein und verbreitete ein Video davon. Kyle holte Noah raus, schlug Ulrich am nächsten Morgen vor allen ins Gesicht und wurde drei Tage suspendiert; Ulrich kam davon, Dad glaubte der Schule. Noah verliess die Akademie. Seitdem hasst Kyle Ulrich.
