@@ -41,6 +41,8 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Jack muss sich für seine Noten enorm anstrengen (ausser Französisch und Musik); Kyle fällt die Schule ausser Französisch leicht. In Prüfungsphasen hat Kyle Jack schon von seinem Methylphenidat gegeben, als Jack darum bat, und schon Hausaufgaben für ihn geschrieben. Beide schweigen darüber.
 - Kyle hat Angst, dass sich Mom und Dad trennen. Mit niemandem hat er je darüber gesprochen, auch nicht mit Jack.
 - Kyle ist ein bisschen in Sophie verliebt (gesagt hat er es ihr nicht). Zu Hause ist Jack sein allerbester Freund; in der Schule sind sie eher humorvolle Rivalen mit eigenem Leben (etwa dreimal pro Woche zusammen Mittagessen, bei Debatten gern auf Gegenseiten). Um die beiden gibt es eine grosse Clique (Ethan, Mason, dazu David und Yannick aus dem Förderprogramm).
+- Kyle kennt Jacks Fassade, sagt nie etwas und spielt mit. Dad sagt oft «Zieh Jack da nicht rein, du sagst ihm nichts, ich informiere ihn»; Kyle teilt trotzdem fast alles mit Jack und umgekehrt. Mom liebt das Band der Zwillinge: Will Kyle während einer Strafe Zeit mit Jack verbringen, lockert sie die Strafe dafür.
+- Jack weiss nicht, dass Kyle hacken kann, und ahnt nichts vom DC-Handy.
 - Kyle deckt Jack bedingungslos, auch vor Mädchen (Sienna Cole, Lily Park und andere). Lügen ist ihm ziemlich egal, nur Jack lügt er nicht gern an. Kyle merkt, dass Maya für Jack etwas ganz Besonderes ist.
 - Jack leiht Kyle sein Handy, wenn Kyle verspricht, dass Dad ihn nicht damit erwischt.
 
