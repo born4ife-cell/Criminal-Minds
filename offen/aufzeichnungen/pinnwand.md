@@ -8,3 +8,5 @@ Bei dir auch? → Strich.
 Ab fünf schauen wir nach dem Wetter.
 
 Darunter, von Kyle selbst gesetzt: |||  (drei Striche, mit verschiedenen Stiften)
+
+Stand Fr 16.11., 12:21 (Kyle sieht im Vorbeigehen): fünf Striche. Der vierte mit schwarzem Filzstift, der fünfte mit blauem Kuli, daneben ein kleiner gezeichneter Blitz.

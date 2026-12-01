@@ -157,6 +157,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · hochgeladen Do 15.11., 21:48 · fällig Fr 16.11., 10:30
 [x] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung (hochgeladen Do 15.11., 21:57, Kyle allein; Mieterschutz-Quelle Nr. 5 aus Natalies Liste eingetragen, Kyles Einschätzung 88 %), Stellungnahme 400 Wörter, eigener Anteil: Do 15.11. abends vier Gegenargumente und Schluss geschrieben (ca. 390 Wörter, ca. 90 %); Quelle zum Mieterschutz fehlt (Natalie); Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
+[ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11.
 [ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 08:20
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
@@ -207,3 +208,5 @@ Do 15.11., 14:00, Physik, Mr Sullivan: «Theorieblock Induktion. Kyle war ruhig 
 Do 15.11., 15:20, Individuelle Projektarbeit, Mrs Parker: «Kyle hat in der Bibliothek still und ausdauernd an der Auswertung seiner MotorLab-Messreihe gearbeitet (Tabellen und erste Grafik). Arbeitete selbstständig, verliess den Raum nicht.»
 Do 15.11., 16:00, Informatik – Förderprogramm (Probesitzung), Mr Bennett: «Anmeldeformular mit Elternunterschrift abgegeben, danke. In der Probesitzung (fünf Teilnehmende) sollte ein fehlerhafter Sensor-Datenstrom bereinigt werden. Kyle fand als Erster die Ursache (Zeitstempel doppelt gezählt), erklärte sie knapp und half danach Priya beim Filter. Willkommen im Programm. Start: Di 20.11., 08:20.»
 Fr 16.11., 09:21, Englisch, Mrs Parker: «Knapp pünktlich. Partnerarbeit Gentrifizierung fristgerecht hochgeladen. In der Diskussion zu The Great Gatsby, Kap. 6, eine treffende Beobachtung zu Gatsbys selbst erfundener Vergangenheit, danach kaum noch Beteiligung. Lesen bis Mo 19.11.: Kap. 7.»
+Fr 16.11., 11:21, Chemie, Mr Castellano: «Laborprotokoll pH-Indikatoren fristgerecht hochgeladen, Rückgabe nächste Woche. Heute Theorie zu Puffersystemen: Kyle folgte und rechnete die Beispielaufgabe richtig, wirkte aber müde. Hausaufgabe: Arbeitsblatt Puffer Nr. 1–4 bis Mi 21.11.»
+Fr 16.11., 12:21, Mathematik, Mrs Okafor: «Logarithmengesetze vertieft. Arbeitete zügig und fehlerfrei, packte aber schon vor dem Läuten ein. Bitte bis zum Ende der Stunde bleiben. Hausaufgabe weiterhin S. 118, Nr. 1–6 bis Mo 19.11.»
