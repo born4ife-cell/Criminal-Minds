@@ -63,6 +63,7 @@ Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 ## Sicherheitssystem (wegen Aarons Beruf, vom FBI betreut)
 - **Haustür:** Fingerabdruck und Gesichtserkennung gleichzeitig.
 - **Alle anderen Türen** (Terrasse, Garage, Keller nach aussen): Gesichtserkennung.
+- **Nebentür der Garage** (Spielerfestlegung Kap. 5): kleine Tür neben dem grossen Tor, öffnet mit Fingerabdruck, relativ leise. Bei geschlossener Tür zum Eingangsflur hört man sie im Haus nicht (anders als das Garagentor). Jedes Öffnen wird protokolliert. Die Tür zwischen Eingangsflur und Garage ist schwer und zieht sich automatisch zu.
 - **Alles ist immer verriegelt.** Niemand muss abends Türen kontrollieren. Das System erledigt das.
 - **Fenster** lassen sich nur **kippen**, nicht ganz öffnen (ganz öffnen würde Alarm auslösen). Gelüftet wird über Kippen und über eine gesicherte Lüftung, die ein Computer überwacht. Durchs Fenster kommt niemand raus.
 - **Fensterscheiben** sind innen und aussen mit einem Spezialgitter beschichtet. Ein harter Schlag, etwa ein Stein, löst Alarm aus.
