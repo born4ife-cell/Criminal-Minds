@@ -21,6 +21,8 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 ## Was Kyle verheimlicht (und vor wem)
 
+- Fr 16.11., 14:27: Das DC-Handy liegt in Jacks grauer Basketballtasche, im Seitenfach in einer alten Socke. Seit 18:26 weiss Jack, dass dort «etwas wie ein Handy» von Kyle liegt, von dem Dad nichts weiss (Inhalt kennt er nicht). Jack nimmt die Tasche zur Jam-Session mit in den Keller und lässt sie nicht aus den Augen.
+- Jacks Geheimnis (seit 18:26, «Socken-Regel»): In der anderen Socke liegt eine Pillendose mit orangen Tabletten. Jack: Adderall, ohne Rezept von jemandem aus dem Team gekauft, «nur in Prüfungen, ab und zu». Wer, sagt er nicht. Kyle hat versprochen, es niemandem zu sagen. Abmachung: Jeder Zwilling hat seine Socke, nachgefragt wird nicht.
 - Fr 16.11., 12:26: zweites geheimes Handy (iPhone 6, gejailbreakt) und Prepaid-SIM, bei Silas Rourke hinter der Turnhalle für 100 USD bar gekauft: vor allen. Simon glaubt, Kyle war 12:20–12:30 am Spind und auf dem Klo. Das iPhone liegt seit 13:04 bei Tyler (ausgeschaltet), Rückgabe Sa im Samstagsmodul; die SIM ist im Geheimfach des Rucksacks.
 - Fr 16.11., 08:15: der Wetterbericht-Zettel an der Pinnwand bei den Elftklässler-Spinden (anonym). 12:21: fünf Striche, der fünfte mit einem kleinen Blitz.
 - Robin, das DC-Handy, die Foren, die Hacker-Kontakte: vor allen. (Do 15.11., ca. 19:57: Jack kennt jetzt das Gerücht, dass im Internet Schülerdaten aus Virginia-Journals verkauft werden und jemand gezielt danach sucht. Woher Kyle das weiss, hat er ihm nicht gesagt.) Die Ersatz-Powerbank (mit Kabel) liegt seit Do 22:00 im Geheimfach beim DC-Handy; Dad hat nur die andere. Das Ladekabel fürs DC-Handy liegt auf dem Schreibtisch; Dad hat Do 22:22 nur das Netzteil des Laptops mitgenommen.
