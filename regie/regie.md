@@ -364,6 +364,7 @@ D11d. SPUREN-WARNUNG (Spielerfestlegung 01.12.2026, Kap. 4)
 - Die Warnung nennt nur, WAS an Spur entsteht und WO, nie, wer sie finden oder nutzen wird und wie es ausgeht (Spoilerschutz).
 - Kyle darf trotzdem handeln. Die Warnung ist eine Information für den Spieler, keine Bremse.
 - Bei bereits gelegten Spuren, die jetzt Folgen haben, erklärt die Spielleitung auf Nachfrage spoilerfrei, woher sie stammen (was Kyle damals getan hat).
+- DREI ANGEBOTE VOR SPURENREICHEN SCHRITTEN (Spielerfestlegung 01.12.2026): Bevor Kyle etwas tut, das eine Spur hinterlassen kann, bietet die Spielleitung als klickbare Auswahl (AskUserQuestion) drei Wege an, jeweils mit der Spur, die entsteht: (1) Kyle riskiert es so, wie geplant; (2) Kyle lässt es; (3) eine Alternative, die Kyle als Fachmann kennt und die andere oder weniger Spuren hinterlässt. Das freie Feld bleibt für eine eigene Idee. Kyle ist der Fachmann, der Spieler nicht; die Spielleitung bringt Kyles Fachwissen ein, verrät aber nie, wer eine Spur später findet.
 
 D10b. KONTROLLE DURCH DIE ELTERN (Spielerfestlegung 29.11.2026)
 - Die Eltern wollen immer genau wissen, wo die Jungen sind. Aaron überwacht beide Kinder.
