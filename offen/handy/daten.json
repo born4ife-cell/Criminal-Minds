@@ -2081,14 +2081,36 @@
             "datum": "2018-11-16",
             "uhrzeit": "16:02",
             "text": "Okay, Vogel. Die alte Textilfabrik an der Brooke Road, hinter der Bahnlinie. Nicht der Haupteingang, das Loch im Zaun beim Wasserturm. 21:30. Ja oder Nein?",
-            "gelesen": false
+            "gelesen": true
           },
           {
             "von": "harley",
             "datum": "2018-11-16",
             "uhrzeit": "17:30",
             "text": "Keine Haken? Robin. Ich mag's nicht, wenn man mich warten lässt. 🖤",
-            "gelesen": false
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-16",
+            "uhrzeit": "18:34",
+            "text": "Wird heute leider nichts. Stress in der Familie. Ich kann definitiv nicht kommen.",
+            "gelesen": true,
+            "original": "dass das heute leider nichts wird. stress in der familie. und dass ich definitiv nicht kommen kann"
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-16",
+            "uhrzeit": "18:37",
+            "text": "Familienangelegenheiten, aha.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-16",
+            "uhrzeit": "18:52",
+            "text": "Hat dich dein Anwalts-Daddy beim Abendessen erwischt? Armer Vogel. Die Dachroute heb ich dir auf. Da klettert keiner hoch. Die gehört dir.",
+            "gelesen": true
           }
         ]
       },
@@ -2241,6 +2263,20 @@
             "datum": "2018-11-16",
             "uhrzeit": "08:12",
             "text": "Wer zuerst oben ist, hm? Dann sei pünktlich, Kleiner. Ich warte nicht auf Leute, die zu spät kommen. Und auf Vögel, die sich nicht trauen, schon gar nicht.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-16",
+            "uhrzeit": "18:19",
+            "text": "Harley sagt, du liest nicht mal mehr. Tick, tack, Vögelchen. Drei Stunden noch.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-16",
+            "uhrzeit": "19:14",
+            "text": "Hey, Kleiner. Wenn's wirklich was Ernstes ist, reicht ein Wort. Wenn nicht, lästern wir heute am Feuer über dich. 🔥",
             "gelesen": true
           }
         ]
@@ -2766,13 +2802,39 @@
       "anbieter": "Chinesische Cloud (Shenzhen)",
       "bezahlt_bis": "2018-12-05",
       "zahlung": "Bitcoin, monatlich",
-      "speicher": "38 % belegt"
+      "speicher": "38 % belegt",
+      "formulare": [
+        {
+          "name": "Wetterstation",
+          "typ": "anonymes Formular",
+          "erstellt": "2018-11-16 20:30",
+          "status": "online, Link noch nicht verteilt, Zugriffslogs aus",
+          "antworten": "Briefkasten (DC-Handy)"
+        }
+      ]
     },
     "vpn": {
       "aktiv": true,
       "server": "Reykjavík"
     },
-    "anrufe": [],
+    "anrufe": [
+      {
+        "mit": "harley",
+        "richtung": "aus",
+        "status": "beendet",
+        "datum": "2018-11-16",
+        "uhrzeit": "19:44",
+        "dauer": "2:04"
+      },
+      {
+        "mit": "harley",
+        "richtung": "aus",
+        "status": "beendet",
+        "datum": "2018-11-16",
+        "uhrzeit": "20:31",
+        "dauer": "0:00 (einmal klingeln lassen)"
+      }
+    ],
     "wallet": {
       "name": "Wallet",
       "adresse": "bc1q…7xk2",
