@@ -157,6 +157,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · hochgeladen Do 15.11., 21:48 · fällig Fr 16.11., 10:30
 [x] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung (hochgeladen Do 15.11., 21:57, Kyle allein; Mieterschutz-Quelle Nr. 5 aus Natalies Liste eingetragen, Kyles Einschätzung 88 %), Stellungnahme 400 Wörter, eigener Anteil: Do 15.11. abends vier Gegenargumente und Schluss geschrieben (ca. 390 Wörter, ca. 90 %); Quelle zum Mieterschutz fehlt (Natalie); Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
+[ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 08:20
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
 [ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig, Fehlerbetrachtung und Text fehlen) · fällig Di 20.11., 10:50
@@ -205,3 +206,4 @@ Do 15.11., 12:20, Politik und Gesellschaft, Mrs Delgado: «Thema Gewaltenteilung
 Do 15.11., 14:00, Physik, Mr Sullivan: «Theorieblock Induktion. Kyle war ruhig und konzentriert, meldete sich wenig, löste die Rechenaufgaben zum Generatorprinzip aber korrekt. Mit Sophie den Auswertungsplan für Messreihe 2 aufgestellt (Abgabe Di 20.11.).»
 Do 15.11., 15:20, Individuelle Projektarbeit, Mrs Parker: «Kyle hat in der Bibliothek still und ausdauernd an der Auswertung seiner MotorLab-Messreihe gearbeitet (Tabellen und erste Grafik). Arbeitete selbstständig, verliess den Raum nicht.»
 Do 15.11., 16:00, Informatik – Förderprogramm (Probesitzung), Mr Bennett: «Anmeldeformular mit Elternunterschrift abgegeben, danke. In der Probesitzung (fünf Teilnehmende) sollte ein fehlerhafter Sensor-Datenstrom bereinigt werden. Kyle fand als Erster die Ursache (Zeitstempel doppelt gezählt), erklärte sie knapp und half danach Priya beim Filter. Willkommen im Programm. Start: Di 20.11., 08:20.»
+Fr 16.11., 09:21, Englisch, Mrs Parker: «Knapp pünktlich. Partnerarbeit Gentrifizierung fristgerecht hochgeladen. In der Diskussion zu The Great Gatsby, Kap. 6, eine treffende Beobachtung zu Gatsbys selbst erfundener Vergangenheit, danach kaum noch Beteiligung. Lesen bis Mo 19.11.: Kap. 7.»
