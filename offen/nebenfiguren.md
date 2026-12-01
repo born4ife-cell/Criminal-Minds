@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 3 (Donnerstag, 15.11.2018, 22:23) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 4 (Freitag, 16.11.2018, 18:30) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -172,6 +172,26 @@ KAPITEL 3 (15.11.2018, 18:58–22:23), was Kyle erlebt hat
 - M0RRIGAN: hat das geschwärzte Bild erhalten (Do 20:10), glaubt es, fragt einen Bekannten genau eins (wer hat wann beauftragt), Antwort heute oder Fr; Thread wird Fr archiviert, Kyle hat ihn gespeichert. Kyle soll nichts an der Plattform anfassen.
 - HARLEY und JOKER: Fr abend hoch hinaus, Grip-Schuhe, nichts Flatterndes; Joker beansprucht das Dach («Revanche für den Turm»). Ort kommt Fr nachmittag.
 - PRIYA, ETHAN, NATALIE, SOPHIE: keine neuen Fakten (Natalie hat die Englisch-Endfassung nicht gesehen).
+
+KAPITEL 4 (15.11., 22:23, bis 16.11.2018, 18:30), was Kyle erlebt hat
+- SILAS ROURKE: heisst in Kyles Notizen jetzt so (siehe unten). Fr 07:48–07:53 verhandelt, Fr 12:25 hinter der Turnhalle: iPhone 6 und Prepaid-SIM für 100 USD bar. Sagt: «Ich kenne deinen Namen nicht», Kyle soll ihn nie nennen (Heft mit Initialen und Betrag).
+- DR. GRAHAM WHITFIELD (Schulleiter): Fr 16:04–16:40 im Büro. Folgt Dads Forderungen (schriftliche Bestätigung, nichts in den Akten, Passwortänderung mit IT, Kopie des Logs); nicht Dads Gegenspieler, will Ruhe. Dads Anruf am Morgen: Kyle am Montag nicht in Laurents Unterricht.
+- ADRIAN KESSLER (externer Berater der Firma Meridian, die das Campus-Log-System eingerichtet hat): Fr 07:50 Besucherausweis und Laptoptasche in der Aula gesehen (Kyle wusste nicht, wer er ist); 16:04 Büro: erklärt, der Eintrag vom Mi 15:58 stamme aus einer Sitzung in Kyles Konto, am Di 23:27 sei dasselbe Konto über VPN aus Island eingeloggt, «das Log zeigt das Konto, nicht, wer vor der Tastatur sass». Antwortete sachlich auf Dads vier Fragen, gab Dad die Kopie des Logs (Hash-Werte, Prüfprotokoll «keine Funde» seit 1.9.). Dad gab ihm eine Karte mit seiner privaten Nummer. Kyle kennt von ihm nur diesen Auftritt und den Vornamen («Adrian. Du bist Kyle.»).
+- HARGROVE (IT-Mitarbeiter der Schule): Fr 16:12 beendet alle Sitzungen, Kyle setzt vor ihm das neue Passwort.
+- NATALIE: Fr 09:20 nach Englisch: ärgerte sich, dass Kyle die Stellungnahme allein abgegeben hat; nach Kyles Entschuldigung bleibt sie Partnerin. Will künftig vorher «Ich lade heute Abend hoch» und mittags die Endfassung. Fragt nicht nach Kyles Zuhause (Kyle sagte: «zu Hause ein Jahrtausendstress», «weiss nicht, was heute Abend oder morgen passiert»). Endfassung kam per Schulmail um ca. 09:58.
+- SOPHIE: Fr 12:35 Schulmail von Kyle (Fehlerbetrachtung), 15:31 ihre Antwort: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie.
+- TYLER: Fr 12:40–12:46 Kyles Schulmail (verklausuliert), Tylers Antwort: verstanden. 13:04 nimmt er unter dem Tisch eine Papiertüte (ein Handy, er hat es erfühlt) und nimmt sie nach Hause, ausgeschaltet, Rückgabe Sa im Samstagsmodul. Fr 15:10 zwinkert er («Der Tresor ist zu»).
+- SIMON: Fr 09:22–10:18 und 12:31–12:58 Kyles Raum (Tee, Kekse, Sandwich von Simons Frau). Hört Kyle lange zu, fragt einmal, ob es zu Hause etwas gibt, wovor er Angst hat; Kyle sagt nein, Dad sei «wie Öl und Feuer», aber niemand schütze so gut. Simon leitet nichts ohne Kyles Einverständnis weiter, plant für nächste Woche Optionen und nennt den Dreiergesprächs-Termin vorher. Lässt Kyle am Mittag 12:20–12:30 allein (Spind, Toilette), Kyle sagte dort nichts, was Simon hätte stören sollen. Fr 15:10 Wochenabschluss.
+- MR HENDERSON: Fr 14:10 Kung-Fu: Kyle pünktlich, 14:24 durfte er fünf Minuten auf die Toilette (blieb vier). Eintrag gut.
+- MRS PARKER: Fr 08:20 Gatsby Kap. 6, Kyle brachte eine treffende Beobachtung. Hausaufgabe Kap. 7.
+- MR CASTELLANO, MRS OKAFOR: Fr Chemie (Puffer) und Mathe (Logarithmen); Okafor bat, bis zum Läuten zu bleiben.
+- MAYA: Fr 07:46 am Eingang gesehen (mit Jack). Sie hat Jack heute früh von Maddie erzählt, verlangt, dass niemand es erfährt; Kyle weiss es über Jack seit 18:24 (siehe Merkzettel).
+- JACK: Fr 18:26–18:29: Kyle weiss jetzt von Jacks Adderall (ohne Rezept, «von jemandem aus dem Team», «in Prüfungen, ab und zu»); die Brüder haben die «Socken-Regel» vereinbart. Jack verwahrt Kyles DC-Handy in der Basketballtasche, ahnt aber nicht, was es ist. Kyle hat Jack noch nichts von Tür, Büro und Dads Anruf erzählt.
+- DAD (Fr 09:33): sagte Kyle zum ersten Mal, es gebe einen Fall, den er ernst nehme; ob er die Familie betreffe, wisse er nicht.
+- MOM: Fr 06:20 und 16:11 übel, spricht von Anspannung.
+- HARLEY und JOKER: Fr 06:51 und 07:02, 07:41 und 08:12 kurze Nachrichten (Ort kommt gegen vier, Joker: pünktlich); Kyle antwortete 07:18/07:19. Danach hat er das DC-Handy nicht mehr.
+- M0RRIGAN: Fr 06:00 Thread archiviert; bis 13:41 keine Nachricht.
+- ULRICH WEBER: im Unterricht und am Tor nicht gesehen (keine neuen Fakten).
 
 ## Jack, wie Kyle ihn kennt (Spielerfestlegung 30.11.2026)
 - Sunnyboy, beliebt, ein kleiner Anführer; seine Freunde tun fast alles für ihn und decken ihn.
