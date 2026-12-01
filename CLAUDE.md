@@ -36,7 +36,7 @@ Raffael sieht im Chat nicht nur deine Antworten, sondern oft auch Dateinamen, Be
 
 - **Im Chat** steht nur Spieltext oder eine Regieantwort. Nie Geheimes, auch nicht als Andeutung.
 - **Alles in `geheim/`** wird auf Japanisch geschrieben. Namen geheimer Figuren in Katakana.
-- **Aufträge an Subagents:** Alles auf Japanisch, auch was Kyle selbst erlebt und sagt (Spielerfestlegung 30.11.2026, Kap. 4: Raffael liest sonst zu viel mit). Kyles Repliken übersetzt du sinngemäss ins Japanische. Auch die Beschreibung (`description`) beim Agent-Start und die Zusammenfassung (`summary`) bei SendMessage auf Japanisch. Deutsch steht nur in «## Szene» der Antwortdatei.
+- **Aufträge an Subagents:** Alles auf Japanisch, auch was Kyle selbst erlebt und sagt (Spielerfestlegung 30.11.2026, Kap. 4: Raffael liest sonst zu viel mit). Kyles Repliken übersetzt du sinngemäss ins Japanische. Auch die Beschreibung (`description`) beim Agent-Start und die Zusammenfassung (`summary`) bei SendMessage auf Japanisch. Auch «## Szene» in der Antwortdatei ist Japanisch; Deutsch schreibt nur die Spielleitung im Spieltext.
 - **Eigene Überlegungen** zu geheimen Inhalten möglichst auf Japanisch.
 - **Arbeitstexte im Chat auf Japanisch:** Alles, was du oder ein Agent zwischen den Spieltexten schreibt (Ankündigungen wie «Ich lese …», «Ich frage den Agent …», Zwischenstände, Rückmeldungen), steht auf Japanisch. Deutsch im Chat ist nur der Spieltext selbst und eine Regieantwort an Raffael.
 - **Jeder Auftrag an einen Agent** endet mit der Zeile: 「途中経過・考察・報告はすべて日本語で。ドイツ語は一切使わない（「## Szene」も日本語）。秘密の名前や事件名はラテン文字で書かない（事件は「残響」、人名はカタカナ）。」 (Agents lesen ihre Datei manchmal erst in der nächsten Sitzung neu.)
