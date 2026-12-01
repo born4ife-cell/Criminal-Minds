@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 4 (Freitag, 16.11.2018, 18:30) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 5 (Samstag, 17.11.2018, 00:57) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -192,6 +192,21 @@ KAPITEL 4 (15.11., 22:23, bis 16.11.2018, 18:30), was Kyle erlebt hat
 - HARLEY und JOKER: Fr 06:51 und 07:02, 07:41 und 08:12 kurze Nachrichten (Ort kommt gegen vier, Joker: pünktlich); Kyle antwortete 07:18/07:19. Danach hat er das DC-Handy nicht mehr.
 - M0RRIGAN: Fr 06:00 Thread archiviert; bis 13:41 keine Nachricht.
 - ULRICH WEBER: im Unterricht und am Tor nicht gesehen (keine neuen Fakten).
+
+KAPITEL 5 (16.11., 18:30, bis 17.11.2018, 00:57), was Kyle erlebt hat
+- NAOMI (Gang um Harley und Joker): Kyle kennt sie schon aus der Zeit vor dem Spielbeginn (3.11. Heimweg). Heute in der Halle: Decke, bemerkt die Wange, gibt Wasser, fragt «Wo schläfst du heute?», verbindet Kyles Hand (Wasser, Gaze, Tape), fragt nach der letzten Tetanusimpfung, geht mit Kyle zu Fuss bis zur Tankstelle (Brooke Road, 25 Min.), fragt nicht nach dem Vater. Verwahrt seit 23:08 das DC-Handy (aus, ohne SIM) und die Prepaid-Zahlkarte. Ruhig, vorsichtig, dem Anschein nach die Vernünftige der Gruppe.
+- TOM (Gang): in der Halle (Palette, Dosenbier, bietet Kyle keines an), deckt das Feuer mit Sand, sagt «Ich habe nichts gesehen», verabschiedet sich mit der Faust. Sagt sonst wenig.
+- HARLEY: Rote Haare in zwei Zöpfen, grosser Pelzmantel. Holt Kyle in die Halle, legt die Dachroute (Regenrinne, Träger, Nachbardach). Nach dem Deputy-Besuch verlangt sie: «Du warst heute nicht hier» (Kyle hat zugesagt: niemanden getroffen, Jokers Wagen und Namen nicht gekannt). Kyle hat mit ihr 19:44 telefoniert (Haltestelle Brooke Road). Als Kyle das DC-Handy Naomi gab, sagte sie lächelnd «Mach, was du willst, Vogel».
+- JOKER: Fährt einen alten dunkelblauen Sedan (ein Rücklicht gesprungen, Delle an der Beifahrertür). Kauft Tacos (Truck jenseits der Gleise, nur Bar), schaut die Wange an, rät: «Keine andere Karre als meine und Harleys heute», Kyle schwor, keinen Tee von niemandem zu trinken. Gibt ihm 40 USD und das Skateboard zurück («wenn dir wirklich die Hand ausrutscht, schick einen Punkt auf DC»). Hat nach dem Deputy-Besuch sein Auto heute nicht mehr bewegt und will es «wechseln».
+- DEPUTY (Stafford County Sheriff, unbekannter Name): 22:44–22:55 an der Brooke Road: leuchtet Halle und Wagen an, funkt, hebt ein blutiges Desinfektionstuch (Kyles Hand) auf. Hat Kyle nicht gefunden.
+- DEREK MORGAN: 21:30 bis 23:39 auf der Suche (hat Kyles Nummer-Anruf aus der Telefonzelle 23:39 angenommen), holte Kyle 23:58 an der Tankstelle ab, verband nichts, riet zur Tetanusimpfung und zum Hausarzt, ging mit ins Haus, ist 00:50 gegangen. Kyle kennt seine Nummer auswendig (Familienfreund). Sagte, er sei kein Schiedsrichter und könne den Fall nicht erzählen.
+- DR. WALKER (Hausarzt, Samstagssprechstunde): Name nur über Mom (00:41); mehr weiss Kyle nicht.
+- ADRIAN KESSLER (öffentlich): Berater für Bildungstechnologie und Datensicherheit, selbstständig seit 2017; 2012–2017 bei Meridian EdTech (Richmond) als Einführungsleiter (u. a. Covenant Ridge); Vortrag 2016 «Kinderdaten: Wer sieht eigentlich zu?» (kritisch gegenüber Plattformen, Herstellerzugriff, Auditlogs); sieht aus wie der Mann im Büro. Keine bekannte Verbindung zu Harley/Joker.
+- MERIDIAN EDTECH (Richmond): Anbieter von Campus-Log (Lernjournal und Elternportal); Kunden u. a. Covenant Ridge und weitere private Schulen in Virginia und Maryland.
+- JACK: Fr 18:41–18:46 hat Kyle ihm die Lage in der Schule erzählt; Jack bietet an, am Montag zu fragen, wer das Passwort gekannt haben könnte. 00:43 sagte er Dad, er wisse es von Kyle. Hat Kyles Zettel (liegt in seiner Schreibtischschublade). 00:57 fragt er nach Dads Hand und «oben».
+- MOM: hat Kyles Hand neu verbunden, ist mit zum Hausarzt morgen (sie lässt sich auch untersuchen).
+- MAYA, ETHAN, MASON: Jam abgesagt (Jack, 19:36); keine neuen Fakten für Kyle.
+- SEAN (Miyagi): Dad stichelte beim Abendessen (18:53); kein Kontakt Kyle–Sean.
 
 ## Jack, wie Kyle ihn kennt (Spielerfestlegung 30.11.2026)
 - Sunnyboy, beliebt, ein kleiner Anführer; seine Freunde tun fast alles für ihn und decken ihn.

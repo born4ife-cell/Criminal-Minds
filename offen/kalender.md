@@ -142,12 +142,12 @@ FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
 FR 16.11. ABEND (Kapitel 5, 18:30–00:57; neu)
 - 18:53 Streit am Esstisch; 19:09 Gaming-PC (samt Monitoren, Dads Kabel) in die Garage neben die Tür (Dauer offen); 19:10 Ohrfeige; Geschichte-Wiederholung um 19:15 Küche nicht gemacht (Kyle ging 19:17 weg)
 - 19:45 Jack: Jam-Session mit Ethan und Maya im Keller: abgesagt (Jack, 19:36)
-- 19:17–00:34 Kyle war weg; 23:42 Telefon mit Dad, Morgan holte ihn ab; 00:34 zuhause. Sheriff und Mom/Dad waren informiert (siehe Chronik)
+- 19:17–00:34 Kyle war weg; 23:42 Telefon mit Dad, Morgan holte ihn ab; 00:34 zuhause. (siehe Chronik)
 - 00:42–00:52 Gespräch im Wohnzimmer (Kyle, Jack, Mom, Dad, Morgan): keine neue Strafe für das Weggehen; Rest morgen
 - Kein neues Lernjournal und keine Abgaben am Freitagabend (keine Lektion)
 
 SA 17.11. (Stand 00:57)
-- 08:00 Küche: Gespräch Kyle und Dad («Die Wahrheit. Alles.»); Mom setzt sich dazu (sie hat es angekündigt). Danach Geschichte (Dad: «Wiederholung») am Küchentisch, mit Dad in der Nähe
+- 08:00 Küche: Gespräch Kyle und Dad («Die Wahrheit. Alles.»); ob Mom dabei sitzt, ist offen. Danach Geschichte (Dad: «Wiederholung») am Küchentisch, mit Dad in der Nähe
 - früh, Zeit offen: Hausarzt Dr. Walker (Samstagssprechstunde): Kyle (Tetanus, linke Hand), Mom (eigene Untersuchung, Zusage Fr 00:53)
 - 09:00–12:00 Samstagsmodule (beide). Kyle wollte hin (Tyler gibt das iPhone 6 zurück); Kollision mit 08:00-Gespräch und Arzt möglich; Dad entscheidet
 - normales Handy: Dad gibt es heute zurück (Zeit offen); kein Gaming-PC (Garage)

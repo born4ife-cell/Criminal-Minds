@@ -13,7 +13,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
   - Offen: Wann und wie kann er es Dad stecken?
 - **Mi 14.11., 15:58:** Ein gefälschter Lernjournal-Eintrag («Mme Laurent») ist aufgetaucht (Wortlaut in `offen/kalender.md`, Abschnitt 7). Dad, Mom und Jack halten ihn für gefälscht. Kyle vermutet einen Zusammenhang mit den Datenverkäufen im Forum. (Fr 16:38: Die Schule hat schriftlich bestätigt, dass der Eintrag nicht von Kyle stammt; Kessler: Spur über Kyles Konto, siehe «Offene Fragen und Spuren».)
 - **Mi 14.11., 16:49:** Dad hat Kyles Handy und die Powerbank an sich genommen (im Auto, 16:48–16:49). 17:09: Kyle hat den Chat mit «Miyagi» gelöscht. Dad weiss davon nichts, hat aber gesehen, dass Kyle sich über die Sitze nach vorn gelehnt hat.
-- **DC-Handy (Stand Fr 16.11., 18:30, Kapitelende 4):** liegt eingeschaltet, lautlos, in einer alten Socke in Jacks grauer Basketballtasche (Fr 14:27: 70 %, Powerbank in Kyles Rucksack), Dad hat es nicht entdeckt. Der getarnte Hinweis auf das normale Handy ist von Kyle abgeschaltet und bleibt aus, bis er ihn wieder einschaltet. (Davor: Do 22:23 im Geheimfach, 87 %.)
+- **DC-Handy (Stand Sa 17.11., 00:57, Kapitelende 5):** Naomi hat es seit Fr 23:08 (ausgeschaltet, ohne SIM, Prepaid-Zahlkarte in der Hülle). Die SIM steckt unter der Einlegesohle von Kyles linkem Laufschuh. Dad hat es nicht entdeckt. Der getarnte Hinweis auf das normale Handy ist abgeschaltet. Wie und wann Kyle es zurückbekommt, ist offen. (Davor: Fr 14:27 in Jacks Tasche, 70 %; Do 22:23 im Geheimfach, 87 %.)
 - **morrigan (Kap. 3, Do 15.11.):** Kyle hat Do 20:10 das geschwärzte Bild geschickt und ihm geschrieben, der Eintrag sei gefälscht und betreffe seine Familie (Details: Kap. 3 Chronik). morrigan hat einem Bekannten eine Frage geschickt (wer hat wann beauftragt), Antwort heute Nacht oder Fr; nicht drängeln, nichts an der Plattform anfassen. Kyle hat den Thread in der verschlüsselten Notiz gespeichert. Forum-Thread wird Fr archiviert. (Kap. 2: Kyle hatte das Bild zuerst gelöscht, jetzt wiederhergestellt.)
 - **Harley (Kap. 3):** Fr 16.11., ca. 21:30 steht (hoch hinaus, Grip-Schuhe, nichts Flatterndes); Joker beansprucht das Dach. Der Ort kommt Fr nachmittag aufs DC-Handy. Das kollidiert mit der Wochenendstrafe (Handy bei Dad, kein Ausgang, Dachverbot) und Jacks Zusage «nicht ohne mich».
 
@@ -21,8 +21,17 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 ## Was Kyle verheimlicht (und vor wem)
 
+- **Neu seit Fr 16.11. abends (Kapitel 5):**
+  - Harley, Joker, Naomi, Tom und die Halle an der Brooke Road: Kyle war dort (19:17–23:05). Harleys Bedingung (22:57/22:59): «Du warst heute nicht hier, hast niemanden getroffen, kennst weder Jokers Wagen noch Namen, hast allein den Kopf gekühlt.» Kyle hat Ja gesagt. Vor Dad, Mom, Jack (Jack weiss nur, dass er weg war und wann er zurückkam), Morgan.
+  - Das DC-Handy hat Naomi (aus, ohne SIM). Die SIM ist unter der Einlegesohle von Kyles linkem Laufschuh. Die Prepaid-Zahlkarte ist bei Naomi. Vor Dad, Mom, Morgan und Jack (Jack kennt das Handy aus der Tasche, nicht den Verbleib).
+  - Das iPhone 6 (Tyler) und die SIM im Geheimfach: weiter heimlich (Sa im Samstagsmodul).
+  - Dach-Wettkampf und Kletterei (22:14–22:37) und der Schnitt an der Hand: Kyle sagt «gerutscht» (Mom hat es ihm nicht geglaubt, Morgan weiss nur «rostige Kante»). Wo und wie, weiss Kyle bisher nur Naomi.
+  - Wetterstation (anonymes Formular, DC-Handy, Cloud): niemandem gesagt, nicht verteilt (siehe `offen/aufzeichnungen/wetterstation.md`).
+  - Das Dienstag-Login (Island, 23:27) war Kyles eigenes: Jack hat er es am Fr 18:41 nicht gesagt, Dad und Mom auch nicht.
+  - Jokers Fahrzeug (alter dunkelblauer Sedan): Kyle war darin. Ein Deputy hat den Wagen gesehen (22:49–22:55); Kyle weiss nicht, was er gemeldet hat.
+
 - Fr 16.11., 16:02 und 16:47: Kyle hat Dad ins Gesicht gesagt, er habe das Dienstagabend-Login nicht gemacht (Fr 16:02, «unmöglich») und kein anderes Handy (Fr 16:47). Beides stimmt nicht. Dad hat ihm geglaubt, soweit Kyle erkennen kann.
-- Fr 16.11., 14:27: Das DC-Handy liegt in Jacks grauer Basketballtasche, im Seitenfach in einer alten Socke. Seit 18:26 weiss Jack, dass dort «etwas wie ein Handy» von Kyle liegt, von dem Dad nichts weiss (Inhalt kennt er nicht). Jack nimmt die Tasche zur Jam-Session mit in den Keller und lässt sie nicht aus den Augen.
+- (Überholt seit Fr 19:14: Das DC-Handy liegt nicht mehr in Jacks Tasche, siehe oben.) Fr 16.11., 14:27: Das DC-Handy lag in Jacks grauer Basketballtasche, im Seitenfach in einer alten Socke. Seit 18:26 weiss Jack, dass dort «etwas wie ein Handy» von Kyle liegt, von dem Dad nichts weiss (Inhalt kennt er nicht). Jack nimmt die Tasche zur Jam-Session mit in den Keller und lässt sie nicht aus den Augen.
 - Jacks Geheimnis (seit 18:26, «Socken-Regel»): In der anderen Socke liegt eine Pillendose mit orangen Tabletten. Jack: Adderall, ohne Rezept von jemandem aus dem Team gekauft, «nur in Prüfungen, ab und zu». Wer, sagt er nicht. Kyle hat versprochen, es niemandem zu sagen. Abmachung: Jeder Zwilling hat seine Socke, nachgefragt wird nicht.
 - Fr 16.11., 12:26: zweites geheimes Handy (iPhone 6, gejailbreakt) und Prepaid-SIM, bei Silas Rourke hinter der Turnhalle für 100 USD bar gekauft: vor allen. Simon glaubt, Kyle war 12:20–12:30 am Spind und auf dem Klo. Das iPhone liegt seit 13:04 bei Tyler (ausgeschaltet), Rückgabe Sa im Samstagsmodul; die SIM ist im Geheimfach des Rucksacks.
 - Fr 16.11., 08:15: der Wetterbericht-Zettel an der Pinnwand bei den Elftklässler-Spinden (anonym). 12:21: fünf Striche, der fünfte mit einem kleinen Blitz.
@@ -41,11 +50,28 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Fr 16.11., 16:04–16:10 (Büro des Schulleiters):** Kessler (Meridian) sagt, der Eintrag vom Mi 15:58 stamme aus einer Sitzung in Kyles Konto; dasselbe Konto sei Di 23:27 über VPN aus Island eingeloggt gewesen (das war Kyles eigenes Login). Mi 15:58: Desktop-Browser, kein Schul-PC; Di 23:27: Smartphone-Browser. Passwort seit Ende August unverändert, Admin-Zugriff «normalerweise» im Protokoll, im Zeitraum nichts. Die Schule bestätigt schriftlich, dass der Eintrag nicht von Kyle ist; das Passwort wurde Fr 16:13 geändert, Dad hat es auf einem Zettel und eine Kopie des Logs.
 - Mom hatte Di Abend Kyles normales Handy (sagte sie Fr 16:11); Dad fragte Kyle Fr 16:02 direkt nach dem Login am Dienstagabend. Kyle hat es abgestritten.
 - m0rrigans Bekannter: Antwort auf «wer hat wann beauftragt» steht aus (heute Nacht oder Fr). Kyle hat seit Fr 13:41 nicht nachgesehen.
-- Harleys Ort für 21:30: noch nicht gesehen (sollte gegen vier kommen). Das DC-Handy liegt in Jacks Tasche.
+- Harleys Ort für 21:30: erledigt (gesehen Fr 18:33, Kyle war ab 21:37 dort).
+- m0rrigans Antwort steht weiter aus (Kyle hat das Handy nicht mehr; Fr 18:34 kein Eintrag).
+- Der Deputy in der Halle (Fr 22:44–22:55) hat ins Funkgerät gesprochen; was er über Jokers Wagen gemeldet hat, weiss Kyle nicht.
+- Ob Mom die Ohrfeige kennt, weiss Kyle nicht (sie hat sie nicht erwähnt).
 - Maddie: «Jemand hat mir im Auto warmen Tee gegeben. Er war nett.» Gefunden auf einem Kirchenparkplatz (siehe oben).
 - Dad will selbst mit Jack reden (wann, ist offen; Kyle hat Dad nichts versprochen, Jack gegenüber hat er Fr 14:08 nur angedeutet: «es geht um die ganze Familie, Dad spricht es zu Hause an»). Mom will heute Abend ruhig mit Dad über das Wecken am Morgen und die Tür reden.
 
 ## Versprechen und Abmachungen
+
+- **Neu seit Fr 16.11. abends (Kapitel 5):**
+  - **Dad (Sa 00:43–00:52, Wohnzimmer):** Morgen 08:00, Küche, Kyle und Dad: «Die Wahrheit. Alles.» (Kyle hat «Ja» gesagt, ohne zu wissen, wie viel.) Für das Weggehen heute Nacht keine weitere Strafe heute; der Rest morgen. Gaming-PC bleibt in der Garage (Dauer offen). Das normale Handy gibt Dad morgen zurück. «Was ihr teilt, kann ich nicht verbieten, aber erzählt niemandem ausserhalb davon» (Kyle und Jack haben beide zugesagt).
+  - **Mom (Sa 00:53):** Morgen früh Hausarzt: Kyle Tetanus (linke Hand), Mom wird selbst untersucht (Kyles und Jacks Bitte). Kyle: bei der Spritze kein Theater. Davor die Zusage an Dad «bis Montag warten» ist damit hinfällig.
+  - **Jack (Sa 00:55):** «Nächstes Mal nimmst du mich mit, nicht einen Zettel.» Kyle hat ihm im Wohnzimmer gesagt, er werde Jack nie wieder etwas verheimlichen. Jack hat jetzt Kyles Zettel (Schreibtischschublade). Kyle schläft heute in Jacks Zimmer an der Wandseite. Jack hat gefragt: «Was ist oben passiert?» (offen).
+  - **Joker (Fr 20:47):** Kyle hat geschworen: heute Nacht in kein anderes Auto als Jokers oder Harleys, keinen Tee von niemandem (erledigt für heute Nacht: Morgan holte ihn).
+  - **Joker (Fr 23:03):** Kyle sendet auf DC einen Punkt, wenn Dad ihn wirklich schlägt (offen; er hat das Handy nicht).
+  - **Naomi (Fr 23:35):** Das Läuten bei Harley wurde abgesagt («ich sehe hier zu»); Naomi brachte ihn bis zur hellen Tankstelle und ging, als er telefonierte (erledigt).
+  - **Harley (Fr 22:59):** «Du warst nicht hier.» Kyle hat zugestimmt. Er kennt Harleys und Jokers Nummern auswendig. Das DC-Handy holt er bei Naomi ab; wie, ist offen. Harley: «Wenn es wirklich in der Zeitung steht, suche ich den Papa.»
+  - **Morgan (Fr 23:40–00:10):** Kyle hat zugesagt, Dad selbst anzurufen und bei der Tankstelle im Laden zu warten (erledigt). Morgan kommt mit ins Haus, ist «kein Schiedsrichter»; Kyle spricht selbst (erledigt).
+  - **Montag (geplant, noch nicht verteilt):** Zweite Pinnwand-Notiz mit dem Wetterstation-Kurzlink (nicht im Schul-WLAN öffnen). Kyle hat noch nicht entschieden. Vorher: das DC-Handy muss zurückkommen.
+  - **Jack (Fr 18:46):** Jack fragt am Montag in der Schule herum, wer das Passwort gekannt haben könnte; bei Dads Fragen sagt Jack die Wahrheit oder schweigt.
+  - **Geschichte-Wiederholung:** Dad: Samstag nach dem Gespräch (Küche). Frist Mo 19.11., 10:30.
+  - **Tyler / iPhone 6:** Kyle wollte es Sa im Samstagsmodul abholen. Kollision: 08:00 Dad, Arzt (offen).
 
 - **Dad am Telefon (Fr 16.11., 09:33, aus Simons Büro):** Auf Kyles Frage, ob sie in Gefahr seien: «Nicht nur Stress. Es gibt einen Fall, den ich ernst nehme. Ob er mit euch zu tun hat, weiss ich noch nicht. Mehr kann ich jetzt nicht sagen.» Kyle hat angeboten, bedingungslos zu kooperieren. Dad: «Das merk ich mir.» Ab heute: das Schulgelände nicht verlassen, mit niemandem mitgehen ausser Dad oder Mom, auch nicht, wenn jemand sagt, Dad schicke ihn («Ich schicke niemanden»). Wenn etwas komisch ist: Simon sagen und Dad anrufen. Jack nichts sagen, Dad redet selbst mit ihm. 16:00 holt Dad ihn selbst ab, am Haupttor, drinnen warten.
 - **Dad (Fr 16.11., 07:09–07:13):** Weil Kyle nach der Warnung auf der Treppe (Do 22:35) noch etwas gesagt hat: Nach der Schule holt Dad oder Mom ihn ab (16:00 Haupttor, kein Bus, kein Fussweg, keine Umwege; eine Minute zu spät, und Dad sucht ihn im Schulhaus). Schullaptop zu Hause nur in der Küche, wenn ein Erwachsener da ist, nachts bei Dad. Wochenende und Handy wie bisher. Laptop gibt Dad ihm im Auto am Schultor. Fr 07:13: Nach dem zweiten Türknallen hat Dad Kyles Zimmertür ausgehängt («Die kriegst du wieder, wenn ich es entscheide»).
