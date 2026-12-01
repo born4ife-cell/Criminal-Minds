@@ -183,3 +183,6 @@ KAPITEL 3 (15.11.2018, 18:58–22:23), was Kyle erlebt hat
 ## Silas Rourke (Spielerfestlegung Kap. 4)
 - 12. Klasse, Internatsschüler. An der Schule als «der Kiosk» bekannt: Bei ihm bekommt man fast alles, was die Akademie nicht gern sieht oder nicht verkauft: gebrauchte Handys (gefragt bei Internatsschülern, denen Geräte eingezogen werden), Ladekabel, Kopfhörer, Energydrinks, Prepaid-Karten. Bar, keine Fragen. Drogen und Vapes führt er nicht («Damit fliegt man raus»).
 - Kyle kennt ihn vom Sehen und vom Ruf.
+
+## Dr. Graham Whitfield (Kap. 4 eingeführt)
+- Schulleiter von Covenant Ridge. Um die sechzig, silbernes Haar, Strickweste unter dem Jackett, spricht leise und gewählt, vermeidet Konflikte mit Eltern, besonders mit wichtigen. Wird gesiezt.
