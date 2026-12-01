@@ -18,6 +18,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Hobbys: Klettern (Team Anti-Gravity), Kung-Fu, Gaming (Counter-Strike und andere Shooter), Programmieren, Skateboard.
 - Kein Auto, kein Führerschein. Fahrrad und mehrere Skateboards.
 - Ordnung: Kyle lässt alles liegen wie Dad (Haare im Lavabo nach dem Rasieren, obwohl er sagt, er habe gewischt; Kleider am Boden, Krümel, Geschirr stehen lassen, leere Milch zurück in den Kühlschrank, Abgelaufenes zurückstellen). Jack und Mom sind extrem ordentlich, fast mit Putzfimmel; im gemeinsamen Bad gibt es darüber ständig Reibereien mit Jack.
+- Scham: In der Familie hat Kyle beim Umziehen keine Hemmungen (Spielerfestlegung Kap. 4). Auch ohne Zimmertür zieht er sich in seinem Zimmer um, notfalls mit dem Rücken zur Tür.
 - Kleidung: Jogginghosen, schwarze oder weisse T-Shirts, Hoodies, Sneakers. Dad passt das gar nicht. Für die Kirche muss Kyle sich jeden Sonntag umziehen, das gibt jede Woche Streit. Jack (gleich gross, schlank, dunkelblond, Bild `bilder/figuren/jack-portrait.webp`) sieht dagegen immer aus wie aus dem Ei gepellt: Polohemd, Pullover, Sakko, Gilet, Lederschuhe.
 - Zimmerbild: `bilder/orte/zimmer-kyle.png`. Auf dem Nachttisch eine Lavalampe, nachts immer an (seit dem Vorfall von 2014).
 
