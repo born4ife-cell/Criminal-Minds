@@ -1498,14 +1498,26 @@
     {
       "fach": "Lernjournal",
       "aufgabe": "Wochenreflexion",
-      "stand": "angefangen (halb fertig)",
+      "stand": "hochgeladen Fr 16.11., 12:58",
       "faellig": "2018-11-16 15:10",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "fach": "Samstagsmodul",
       "aufgabe": "Themenvorschlag Semesterarbeit",
       "faellig": "2018-11-30 23:59",
+      "erledigt": false
+    },
+    {
+      "fach": "Englisch (Parker)",
+      "aufgabe": "The Great Gatsby, Kapitel 7 lesen",
+      "faellig": "2018-11-19 08:20",
+      "erledigt": false
+    },
+    {
+      "fach": "Chemie (Castellano)",
+      "aufgabe": "Arbeitsblatt Puffersysteme, Nr. 1–4",
+      "faellig": "2018-11-21 23:59",
       "erledigt": false
     }
   ],
@@ -2042,6 +2054,41 @@
             "uhrzeit": "21:02",
             "text": "Schlaf gut, Vogel. Morgen brauch ich dich wach. 🖤",
             "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-16",
+            "uhrzeit": "06:51",
+            "text": "Morgen, Vogel. Heute ist Freitag. 🖤 Den Ort kriegst du nachmittags. Iss heute was Anständiges, du brauchst Kraft in den Armen.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-16",
+            "uhrzeit": "07:18",
+            "text": "Morgen. Bin wach. Schick den Ort so früh wie möglich, ich muss vorher noch einiges organisieren.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-16",
+            "uhrzeit": "07:41",
+            "text": "Organisieren? Klingt nach Hausarrest, Vögelchen. 😏 Den Ort kriegst du, wenn ich ihn selber sicher hab. Gegen vier. Und dann will ich ein Ja, kein Vielleicht.",
+            "gelesen": true
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-16",
+            "uhrzeit": "16:02",
+            "text": "Okay, Vogel. Die alte Textilfabrik an der Brooke Road, hinter der Bahnlinie. Nicht der Haupteingang, das Loch im Zaun beim Wasserturm. 21:30. Ja oder Nein?",
+            "gelesen": false
+          },
+          {
+            "von": "harley",
+            "datum": "2018-11-16",
+            "uhrzeit": "17:30",
+            "text": "Keine Haken? Robin. Ich mag's nicht, wenn man mich warten lässt. 🖤",
+            "gelesen": false
           }
         ]
       },
@@ -2173,6 +2220,27 @@
             "datum": "2018-11-15",
             "uhrzeit": "20:31",
             "text": "Morgen gehört das Dach mir. Nur damit du's weisst. Revanche für den Turm.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-16",
+            "uhrzeit": "07:02",
+            "text": "Hoffe, du hast gut geschlafen, Kleiner. Heute Abend bist du nämlich wieder Zweiter.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-16",
+            "uhrzeit": "07:19",
+            "text": "Träum weiter. Das Dach gehört dem, der zuerst oben ist, nicht dem, der am lautesten redet.",
+            "gelesen": true
+          },
+          {
+            "von": "joker",
+            "datum": "2018-11-16",
+            "uhrzeit": "08:12",
+            "text": "Wer zuerst oben ist, hm? Dann sei pünktlich, Kleiner. Ich warte nicht auf Leute, die zu spät kommen. Und auf Vögel, die sich nicht trauen, schon gar nicht.",
             "gelesen": true
           }
         ]
@@ -2611,9 +2679,9 @@
             "original": "campus networks are a joke (and that's the problem)"
           },
           {
-            "titel": "Wer verkauft «Schülerdaten», und an wen?",
+            "titel": "[archiviert] Wer verkauft «Schülerdaten», und an wen?",
             "antworten": 9,
-            "letzte": "11.11., 03:17",
+            "letzte": "16.11., 06:00 (archiviert, nur noch lesbar)",
             "original": "who is selling 'student data' and to whom"
           }
         ]
@@ -3170,8 +3238,8 @@
       {
         "name": "MotorLab – Messreihe 2",
         "fach": "Physik",
-        "stand": "Tabelle und erste Grafik fertig, Fehlerbetrachtung und Text offen",
-        "geaendert": "Do 15.11., 15:20",
+        "stand": "Tabelle und erste Grafik fertig, Fehlerbetrachtung Messreihe 2 von Kyle, 60 %, Text offen",
+        "geaendert": "Fr 16.11., 10:15",
         "geteilt": "Sophie"
       },
       {
@@ -3181,6 +3249,52 @@
         "geaendert": "Mi 14.11."
       }
     ],
-    "mails": []
+    "mails": [
+      {
+        "von": "Kyle",
+        "an": "Natalie Campbell",
+        "betreff": "Gentrifizierung – Endfassung",
+        "text": "Hier die Version, die ich hochgeladen hab. Quelle Nr. 5 aus deiner Liste ist drin. Sorry nochmal. K.",
+        "datum": "2018-11-16",
+        "uhrzeit": "09:58",
+        "ungelesen": false
+      },
+      {
+        "von": "Kyle",
+        "an": "Sophie",
+        "betreff": "MotorLab – Fehlerbetrachtung Messreihe 2",
+        "text": "Hi Sophie, mein Teil steht so weit: Die Fehlerbetrachtung zu Messreihe 2 ist im Dokument (Sensor, Spannung, Streuung, was wir nächstes Mal anders machen). Deine Tabellen und die Grafik find ich echt gut, sauber und übersichtlich. Nur bei der Grafik sollten die Achsen noch Einheiten kriegen. Und schau dir mal den Knick bei 2400 U/min an, ich glaub, da verschluckt der Sensor Markierungen. Siehst du das auch so? Sag Bescheid, wenn dir an meinem Teil was nicht passt. Kyle",
+        "datum": "2018-11-16",
+        "uhrzeit": "12:35",
+        "ungelesen": false
+      },
+      {
+        "von": "Kyle",
+        "an": "Tyler",
+        "betreff": "Schokomilch-Notstand",
+        "text": "Hey, deine philanthropische Leistung wird gebraucht. Ich hab was, das bis Montag nicht in meinem Kühlschrank bleiben kann, sonst trinkt es jemand. Hast du noch Platz in deinem Tresor? Übergabe beim Gemeinschaftsprojekt. Keine Fragen, dafür lebenslang Schokomilch auf mich.",
+        "datum": "2018-11-16",
+        "uhrzeit": "12:40",
+        "ungelesen": false
+      },
+      {
+        "von": "Tyler",
+        "an": "Kyle",
+        "betreff": "Re: Schokomilch-Notstand",
+        "text": "Der Tresor ist offen. Lebenslang ist ein Wort, Hotchner, ich nehm dich beim Wort. 13:00, hinterer Tisch. Ich frag nichts. (Ich frag nachher trotzdem.)",
+        "datum": "2018-11-16",
+        "uhrzeit": "12:46",
+        "ungelesen": false
+      },
+      {
+        "von": "Sophie",
+        "an": "Kyle",
+        "betreff": "Re: MotorLab – Fehlerbetrachtung Messreihe 2",
+        "text": "Danke!! Den Knick bei 2400 seh ich auch. Einheiten mach ich am Wochenende, den Schluss schreib ich. Deine Fehlerbetrachtung ist super 🙂 S.",
+        "datum": "2018-11-16",
+        "uhrzeit": "15:31",
+        "ungelesen": false
+      }
+    ]
   }
 }
