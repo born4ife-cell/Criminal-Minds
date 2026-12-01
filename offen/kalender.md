@@ -142,7 +142,7 @@ FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
 FR 16.11. ABEND (Kapitel 5, 18:30–00:57; neu)
 - 18:53 Streit am Esstisch; 19:09 Gaming-PC (samt Monitoren, Dads Kabel) in die Garage neben die Tür (Dauer offen); 19:10 Ohrfeige; Geschichte-Wiederholung um 19:15 Küche nicht gemacht (Kyle ging 19:17 weg)
 - 19:45 Jack: Jam-Session mit Ethan und Maya im Keller: abgesagt (Jack, 19:36)
-- 19:17–00:34 Kyle war weg; 23:42 Telefon mit Dad, Morgan holte ihn ab; 00:34 zuhause. (siehe Chronik)
+- 19:17–00:33 Kyle war weg; 23:42 Telefon mit Dad, Morgan holte ihn ab; 00:33 zuhause. (siehe Chronik)
 - 00:42–00:52 Gespräch im Wohnzimmer (Kyle, Jack, Mom, Dad, Morgan): keine neue Strafe für das Weggehen; Rest morgen
 - Kein neues Lernjournal und keine Abgaben am Freitagabend (keine Lektion)
 
