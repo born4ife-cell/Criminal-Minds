@@ -34,6 +34,8 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
   - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle eingeladen, neugierig, schnell misstrauisch, englisch).
 - **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender. Er sieht aus wie eine Meldung der Wetter-App: «Wetter · Aktualisiert». Seit Do 15.11., 10:12 ausgeschaltet (Kyle hat den Weg deaktiviert, solange Dad sein Handy hat).
 - **Ersatz-Powerbank** (Spielerfestlegung Kap. 3): liegt sonst unter einem Stapel Hosen im Schrank; seit Do 15.11., 22:00 mit Kabel im Geheimfach beim DC-Handy. Dad weiss nichts davon (seine Powerbank hat Dad).
+- **Zweites geheimes Handy (seit Fr 16.11., 12:26):** altes iPhone 6, iOS 11, gejailbreakt, kleiner Sprung oben rechts im Display, Akku hält etwa einen halben Tag. Dazu eine Prepaid-SIM, bar gekauft, ohne Registrierung, 10 USD Guthaben (noch nicht eingelegt). Gekauft bei Silas Rourke für 100 USD bar. Gedacht als Notfallhandy, damit Kyle das DC-Handy nicht zeigen muss. Liegt im Geheimfach des Rucksacks beim DC-Handy.
+- **Bargeld:** Kyle hatte 120 USD bar in seinem Zimmer versteckt (Spielerfestlegung Kap. 4); nach dem Kauf noch 20 USD.
 - **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-PC** (stationär, zwei Bildschirme, im Zimmer). Counter-Strike und andere Shooter, ohne feste Online-Freunde, nur zum Abschalten.
 - **Wasserflasche:** immer im Rucksack. In der Schule an den Trinkwasserstationen jederzeit auffüllbar (Spielerfestlegung Kap. 1).
