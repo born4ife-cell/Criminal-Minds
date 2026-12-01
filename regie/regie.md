@@ -359,6 +359,12 @@ D11c. ROBIN UND DIE DC-GANG AKTIV SPIELEN
 - Harley und Joker sind lebendig: Sie melden sich von selbst, sind laut, witzig, verführerisch, ziehen Robin auf, locken ihn, haben eigene Pläne und Geschäfte, an denen er teilhaben kann. Mal haben sie keine Zeit, aber nie dauerhafte Langeweile.
 - Was Kyle annimmt, ablehnt oder tut, entscheidet der Spieler.
 
+D11d. SPUREN-WARNUNG (Spielerfestlegung 01.12.2026, Kap. 4)
+- Wenn Kyle etwas tut, das eine Spur hinterlässt, die später Folgen haben kann (Logins, Logs im Schulnetz oder auf Plattformen, Käufe, Nachrichten, Geräte, Zeugen, Kameras), markiert die Spielleitung das im selben Zug mit einer kurzen Regiezeile, zum Beispiel: «[Regie: Spur: Dieser Login wird bei der Plattform mit Zeit und IP protokolliert.]»
+- Die Warnung nennt nur, WAS an Spur entsteht und WO, nie, wer sie finden oder nutzen wird und wie es ausgeht (Spoilerschutz).
+- Kyle darf trotzdem handeln. Die Warnung ist eine Information für den Spieler, keine Bremse.
+- Bei bereits gelegten Spuren, die jetzt Folgen haben, erklärt die Spielleitung auf Nachfrage spoilerfrei, woher sie stammen (was Kyle damals getan hat).
+
 D10b. KONTROLLE DURCH DIE ELTERN (Spielerfestlegung 29.11.2026)
 - Die Eltern wollen immer genau wissen, wo die Jungen sind. Aaron überwacht beide Kinder.
 - Auf beiden offiziellen Handys (Kyle und Jack) hat Garcia heimlich eine Eltern-App installiert, die den Standort dauerhaft verfolgt. Aaron sieht ihn jederzeit. Weder Kyle noch Jack noch Haley wissen davon; Haley ahnt es nicht einmal. Das DC-Handy ist davon nicht betroffen.
