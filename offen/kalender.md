@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Freitag, 16.11.2018, 18:30 (Ende Kapitel 4)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Samstag, 17.11.2018, 00:57 (Ende Kapitel 5)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -139,10 +139,20 @@ FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
 - ca. 21:30 DC-Handy: Harley wollte Fr nachmittag den Ort schicken (Kyle hat zugesagt, ist aber unentschieden; Wochenendstrafe gilt ab Freitag; Kyle hat das DC-Handy seit 14:27 nicht in der Hand)
 - Wochenendstrafe gilt ab Freitag (siehe oben)
 
-SA 17.11.
-- 09:00–12:00 Samstagsmodule (beide)
-- Samstag, Küchentisch: Kyle lernt Französisch mit Mom (ohne Ausgang; Zeit offen)
-- Nachmittag: für Kyle gestrichen (Strafe, kein Ausgang)
+FR 16.11. ABEND (Kapitel 5, 18:30–00:57; neu)
+- 18:53 Streit am Esstisch; 19:09 Gaming-PC (samt Monitoren, Dads Kabel) in die Garage neben die Tür (Dauer offen); 19:10 Ohrfeige; Geschichte-Wiederholung um 19:15 Küche nicht gemacht (Kyle ging 19:17 weg)
+- 19:45 Jack: Jam-Session mit Ethan und Maya im Keller: abgesagt (Jack, 19:36)
+- 19:17–00:34 Kyle war weg; 23:42 Telefon mit Dad, Morgan holte ihn ab; 00:34 zuhause. Sheriff und Mom/Dad waren informiert (siehe Chronik)
+- 00:42–00:52 Gespräch im Wohnzimmer (Kyle, Jack, Mom, Dad, Morgan): keine neue Strafe für das Weggehen; Rest morgen
+- Kein neues Lernjournal und keine Abgaben am Freitagabend (keine Lektion)
+
+SA 17.11. (Stand 00:57)
+- 08:00 Küche: Gespräch Kyle und Dad («Die Wahrheit. Alles.»); Mom setzt sich dazu (sie hat es angekündigt). Danach Geschichte (Dad: «Wiederholung») am Küchentisch, mit Dad in der Nähe
+- früh, Zeit offen: Hausarzt Dr. Walker (Samstagssprechstunde): Kyle (Tetanus, linke Hand), Mom (eigene Untersuchung, Zusage Fr 00:53)
+- 09:00–12:00 Samstagsmodule (beide). Kyle wollte hin (Tyler gibt das iPhone 6 zurück); Kollision mit 08:00-Gespräch und Arzt möglich; Dad entscheidet
+- normales Handy: Dad gibt es heute zurück (Zeit offen); kein Gaming-PC (Garage)
+- Samstag, Küchentisch: Kyle lernt Französisch mit Mom (Zeit offen)
+- Nachmittag: für Kyle gestrichen (Strafe, kein Ausgang), soweit Dad nichts anderes sagt
 - Jack: Basketball-Training Fr 16:15–17:45 (erledigt); Mo, Mi, Fr Training, Spiele meist samstags
 
 SO 18.11.
@@ -174,7 +184,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11.
 [ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
-[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
+[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 00:57: nicht angefangen; Dad: Samstag nach 08:00 Küche)
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
