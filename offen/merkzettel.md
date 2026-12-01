@@ -17,6 +17,8 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **morrigan (Kap. 3, Do 15.11.):** Kyle hat Do 20:10 das geschwärzte Bild geschickt und ihm geschrieben, der Eintrag sei gefälscht und betreffe seine Familie (Details: Kap. 3 Chronik). morrigan hat einem Bekannten eine Frage geschickt (wer hat wann beauftragt), Antwort heute Nacht oder Fr; nicht drängeln, nichts an der Plattform anfassen. Kyle hat den Thread in der verschlüsselten Notiz gespeichert. Forum-Thread wird Fr archiviert. (Kap. 2: Kyle hatte das Bild zuerst gelöscht, jetzt wiederhergestellt.)
 - **Harley (Kap. 3):** Fr 16.11., ca. 21:30 steht (hoch hinaus, Grip-Schuhe, nichts Flatterndes); Joker beansprucht das Dach. Der Ort kommt Fr nachmittag aufs DC-Handy. Das kollidiert mit der Wochenendstrafe (Handy bei Dad, kein Ausgang, Dachverbot) und Jacks Zusage «nicht ohne mich».
 
+- **Fr 16.11., 18:24 (Jack, von Maya, streng vertraulich):** Maddie fehlt diese Woche in der Schule, schreibt Maya nur Nachrichten. Sie ist nach einem Streit mit ihrer Mutter wegen des Handys nachts weg und erinnert sich kaum an etwas. Nur eins: «Jemand hat mir im Auto warmen Tee gegeben. Er war nett.» Gefunden wurde sie auf dem Parkplatz einer Kirche (stand in den Nachrichten). Jack bittet: Mayas Namen nie nennen, auch nicht vor Dad.
+
 ## Was Kyle verheimlicht (und vor wem)
 
 - Fr 16.11., 12:26: zweites geheimes Handy (iPhone 6, gejailbreakt) und Prepaid-SIM, bei Silas Rourke hinter der Turnhalle für 100 USD bar gekauft: vor allen. Simon glaubt, Kyle war 12:20–12:30 am Spind und auf dem Klo. Das iPhone liegt seit 13:04 bei Tyler (ausgeschaltet), Rückgabe Sa im Samstagsmodul; die SIM ist im Geheimfach des Rucksacks.
