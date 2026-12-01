@@ -25,7 +25,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 ## Geräte
 - **Handy:** offizielles Familienhandy (seit Mi 14.11., 16:49 bei Dad; aktuelle Strafen siehe Merkzettel). Kontakte: Familienchat, Mom, Dad, Jack, Gruppe «Serverraum», Sophie, Natalie, Tyler, David, Yannick, Derek, Penelope, Spencer, JJ, Emily, Dave Rossi, Tante Jess, «Miyagi» (Onkel Sean).
 - **DC-Handy:** einziges geheimes Gerät und einziges Hacker-Gerät. Nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
-  - Versteck: Geheimfach im Rucksack (Spielerfestlegung Kap. 1).
+  - Versteck: Geheimfach im Rucksack (Spielerfestlegung Kap. 1). Seit Fr 16.11., 14:27: in Jacks grauer Basketballtasche, Seitenfach, in einer alten Socke.
   - Eigene Prepaid-SIM, nicht auf Kyle registriert. Ins Netz nur über Mobilfunk (5 GB pro Monat), nie über das WLAN zu Hause oder in der Schule.
   - Bezahlt wird alles (Cloud, SIM, VPN) mit Bitcoin. Das Geld verdient Kyle mit zwielichtigen Programmen, die er schreibt und in den Foren verkauft: Bonus-Bots für Online-Kasinos, Quoten-Scanner für Wettbüros und eine Sandbox für Pay-to-win-Handyspiele. Er hasst Firmen, die Menschen absichtlich süchtig machen und ausnehmen. Verkauft wird im Markt von Driftwood unter dem Verkäufernamen «HouseEdge» (nicht r0b1n); das Geld landet in seiner Bitcoin-Wallet auf dem DC-Handy. Seine Grenzen: keine Cheats für Mehrspieler-Spiele, nichts gegen Privatleute, keine Erpresser- oder Spionage-Software. Nie über die Karte.
   - Läuft nur über VPN. Daten in einer chinesischen Cloud, bezahlt mit Bitcoin.
@@ -34,7 +34,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
   - Onkel Sean ist auf dem Handy als «Miyagi» gespeichert (Tarnung vor Aaron). Der Chat mit ihm löscht sich nach 8 Stunden von selbst.
   - Hacker-Kontakte: **Zeile17** (Driftwood, deutschsprachig, hilfsbereit, fragt immer «Wofür brauchst du das?») und **m0rrigan** (relay//null, hat Kyle eingeladen, neugierig, schnell misstrauisch, englisch).
 - **DC-Ping:** Neue Nachrichten auf dem DC-Handy erzeugen auf dem normalen Handy einen getarnten Hinweis ohne Inhalt und Absender. Er sieht aus wie eine Meldung der Wetter-App: «Wetter · Aktualisiert». Seit Do 15.11., 10:12 ausgeschaltet (Kyle hat den Weg deaktiviert, solange Dad sein Handy hat).
-- **Ersatz-Powerbank** (Spielerfestlegung Kap. 3): liegt sonst unter einem Stapel Hosen im Schrank; seit Do 15.11., 22:00 mit Kabel im Geheimfach beim DC-Handy. Dad weiss nichts davon (seine Powerbank hat Dad).
+- **Ersatz-Powerbank** (Spielerfestlegung Kap. 3): liegt sonst unter einem Stapel Hosen im Schrank; seit Do 15.11., 22:00 mit Kabel im Geheimfach von Kyles Rucksack (das DC-Handy selbst liegt seit Fr 16.11., 14:27 in Jacks Sporttasche). Dad weiss nichts davon (seine Powerbank hat Dad).
 - **Zweites geheimes Handy (seit Fr 16.11., 12:26):** altes iPhone 6, iOS 11, gejailbreakt, kleiner Sprung oben rechts im Display, Akku hält etwa einen halben Tag. Dazu eine Prepaid-SIM, bar gekauft, ohne Registrierung, 10 USD Guthaben (noch nicht eingelegt). Gekauft bei Silas Rourke für 100 USD bar. Gedacht als Notfallhandy, damit Kyle das DC-Handy nicht zeigen muss. Seit Fr 16.11., 13:04 bei Tyler (im Gemeinschaftsprojekt übergeben, ausgeschaltet); Kyle holt es Sa 17.11. im Samstagsmodul zurück. Die SIM-Karte liegt im Geheimfach des Rucksacks.
 - **Bargeld:** Kyle hatte 120 USD bar in seinem Zimmer versteckt (Spielerfestlegung Kap. 4); nach dem Kauf noch 20 USD.
 - **Kein geheimer Laptop.**
@@ -49,7 +49,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Kyle hat Angst, dass sich Mom und Dad trennen. Mit niemandem hat er je darüber gesprochen, auch nicht mit Jack.
 - Kyle ist ein bisschen in Sophie verliebt (gesagt hat er es ihr nicht). Zu Hause ist Jack sein allerbester Freund; in der Schule sind sie eher humorvolle Rivalen mit eigenem Leben (etwa dreimal pro Woche zusammen Mittagessen, bei Debatten gern auf Gegenseiten). Um die beiden gibt es eine grosse Clique (Ethan, Mason, dazu David und Yannick aus dem Förderprogramm).
 - Kyle kennt Jacks Fassade, sagt nie etwas und spielt mit. Dad sagt oft «Zieh Jack da nicht rein, du sagst ihm nichts, ich informiere ihn»; Kyle teilt trotzdem fast alles mit Jack und umgekehrt. Mom liebt das Band der Zwillinge: Will Kyle während einer Strafe Zeit mit Jack verbringen, lockert sie die Strafe dafür.
-- Jack weiss nicht, dass Kyle hacken kann, und ahnt nichts vom DC-Handy.
+- Jack weiss nicht, dass Kyle hacken kann. Seit Fr 16.11., 18:26 weiss er nur, dass in seiner Sporttasche «etwas wie ein Handy» von Kyle liegt, von dem Dad nichts weiss (Inhalt und Zweck kennt er nicht, Socken-Regel).
 - Kyle deckt Jack bedingungslos, auch vor Mädchen (Sienna Cole, Lily Park und andere). Lügen ist ihm ziemlich egal, nur Jack lügt er nicht gern an. Kyle merkt, dass Maya für Jack etwas ganz Besonderes ist.
 - Jack leiht Kyle sein Handy, wenn Kyle verspricht, dass Dad ihn nicht damit erwischt.
 

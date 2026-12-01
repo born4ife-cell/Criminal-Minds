@@ -26,7 +26,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - Jacks Geheimnis (seit 18:26, «Socken-Regel»): In der anderen Socke liegt eine Pillendose mit orangen Tabletten. Jack: Adderall, ohne Rezept von jemandem aus dem Team gekauft, «nur in Prüfungen, ab und zu». Wer, sagt er nicht. Kyle hat versprochen, es niemandem zu sagen. Abmachung: Jeder Zwilling hat seine Socke, nachgefragt wird nicht.
 - Fr 16.11., 12:26: zweites geheimes Handy (iPhone 6, gejailbreakt) und Prepaid-SIM, bei Silas Rourke hinter der Turnhalle für 100 USD bar gekauft: vor allen. Simon glaubt, Kyle war 12:20–12:30 am Spind und auf dem Klo. Das iPhone liegt seit 13:04 bei Tyler (ausgeschaltet), Rückgabe Sa im Samstagsmodul; die SIM ist im Geheimfach des Rucksacks.
 - Fr 16.11., 08:15: der Wetterbericht-Zettel an der Pinnwand bei den Elftklässler-Spinden (anonym). 12:21: fünf Striche, der fünfte mit einem kleinen Blitz.
-- Robin, das DC-Handy, die Foren, die Hacker-Kontakte: vor allen. (Do 15.11., ca. 19:57: Jack kennt jetzt das Gerücht, dass im Internet Schülerdaten aus Virginia-Journals verkauft werden und jemand gezielt danach sucht. Woher Kyle das weiss, hat er ihm nicht gesagt.) Die Ersatz-Powerbank (mit Kabel) liegt seit Do 22:00 im Geheimfach beim DC-Handy; Dad hat nur die andere. Das Ladekabel fürs DC-Handy liegt auf dem Schreibtisch; Dad hat Do 22:22 nur das Netzteil des Laptops mitgenommen.
+- Robin, das DC-Handy, die Foren, die Hacker-Kontakte: vor allen. (Do 15.11., ca. 19:57: Jack kennt jetzt das Gerücht, dass im Internet Schülerdaten aus Virginia-Journals verkauft werden und jemand gezielt danach sucht. Woher Kyle das weiss, hat er ihm nicht gesagt.) Die Ersatz-Powerbank (mit Kabel) liegt im Geheimfach von Kyles Rucksack; Dad hat nur die andere. Das Ladekabel fürs DC-Handy hat Kyle Fr 07:08 in den Rucksack gepackt. Das DC-Handy selbst liegt seit Fr 14:27 in Jacks Sporttasche.
 - Do 15.11., 20:10: Kyle hat m0rrigan das geschwärzte Bild des gefälschten Eintrags geschickt und von «unserer Familie» geschrieben: vor allen.
 - **Dach des Schuppens (Do 10:05–10:25): erledigt, nicht mehr geheim.** Kyle hat es Do 19:34 Dad und Mom gesagt (nicht, dass er dort das DC-Handy benutzt hat).
 - Harley, Joker und die DC-Gang: vor der Familie und den Freunden.
@@ -43,7 +43,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - m0rrigans Bekannter: Antwort auf «wer hat wann beauftragt» steht aus (heute Nacht oder Fr). Kyle hat seit Fr 13:41 nicht nachgesehen.
 - Harleys Ort für 21:30: noch nicht gesehen (sollte gegen vier kommen). Das DC-Handy liegt in Jacks Tasche.
 - Maddie: «Jemand hat mir im Auto warmen Tee gegeben. Er war nett.» Gefunden auf einem Kirchenparkplatz (siehe oben).
-- Dad redet mit Jack («um vier», Kyle darf nichts sagen). Mom will heute Abend ruhig mit Dad über das Wecken am Morgen und die Tür reden.
+- Dad will selbst mit Jack reden (wann, ist offen; Kyle hat Dad nichts versprochen, Jack gegenüber hat er Fr 14:08 nur angedeutet: «es geht um die ganze Familie, Dad spricht es zu Hause an»). Mom will heute Abend ruhig mit Dad über das Wecken am Morgen und die Tür reden.
 
 ## Versprechen und Abmachungen
 
