@@ -14,3 +14,9 @@ Spielerlesbar. Damit Wege, Entfernungen und Zeiten über die Kapitel gleich blei
 | **Wasserturm** | stillgelegter Wasserturm, Ort der Gang | (Kyle kennt den Weg, Lage nicht notiert) | Lost Place, Parkour Anfang November |
 | **Treffpunkt Freitag** | wird von Harley am Freitagnachmittag geschickt | offen | Zusage von Kyle für Fr ca. 21:30 |
 | **Dach des Geräteschuppens** | Campus der Akademie, hinter der Kletterhalle, am Waldrand | – | Flaches Dach, nur kletternd über Regenrinne und Fenstersims erreichbar. Hinter einem Lüftungskasten von unten nicht zu sehen. Blick über den Wald. Mobilfunk ca. 3 Balken. Kyles Rückzugsort (Kap. 2). Weg vom Sporttrakt über den Seitenausgang. |
+
+## Pinnwände und der Code der Schüler (Spielerfestlegung Kap. 4)
+- In den Gängen hängen Pinnwände (Clubs, Nachhilfe, Fundsachen, Mitfahrgelegenheiten). Die Schüler nutzen sie für eine eigene Geheimsprache, die Erwachsene nicht verstehen sollen: harmlose «Wetterberichte».
+  - «Sonnig» = alles okay. «Gewitter» = Ärger zu Hause. «Nebel» = etwas ist komisch, jemand lügt oder etwas stimmt nicht. «Wind von draussen» = jemand Fremdes meldet sich oder will etwas. «Tagebuch» = Lernjournal. «Schauen wir nach dem Wetter» = Treffen.
+  - Antwort mit Strichen unter dem Zettel: Ein Strich heisst «bei mir auch».
+- Wo: die grosse Pinnwand vor der Mensa und die kleinere im Gang bei den Spinden der Elftklässler.
