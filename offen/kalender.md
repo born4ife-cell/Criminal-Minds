@@ -196,9 +196,9 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
 [ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11.
 [ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00
-[ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. (Stand Sa 12:33: Nr. 1–4 gelöst, 5–6 offen)
-[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 12:21: Entwurf fertig, ca. 330 Wörter, in der Küche geschrieben, noch nicht hochgeladen; Kyles Einschätzung 88 %)
-[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
+[x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · hochgeladen Sa 17.11., 12:40 (Kyles Einschätzung 100 %)
+[x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · hochgeladen Sa 17.11., 12:48 (ca. 390 Wörter, mit Quellenzitat; Kyles Einschätzung 90 %)
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter; Sa 17.11. 12:50–13:12 Abschnitt 4 «Knick bei 2400» und korrigierte Spalte ergänzt, ca. 300 Wörter, Kyles Einschätzung 88 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
 [x] Lernjournal: Wochenreflexion · hochgeladen Fr 16.11., 12:58 bei Simon (238 Wörter, Kyles Einschätzung 85 %) · fällig Fr 16.11., 15:10
