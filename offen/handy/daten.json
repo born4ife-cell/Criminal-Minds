@@ -1552,14 +1552,8 @@
    "fach": "Samstagsmodul",
    "aufgabe": "Themenvorschlag Semesterarbeit",
    "faellig": "2018-11-30 23:59",
-   "erledigt": false
-  },
-  {
-   "fach": "Chemie (Castellano)",
-   "aufgabe": "Arbeitsblatt Puffersysteme, Nr. 1–4",
-   "faellig": "2018-11-21 23:59",
    "erledigt": false,
-   "stand": "Sa 17.11.: fertig, noch nicht hochgeladen"
+   "stand": "Sa 17.11.: Entwurf steht (Literatur fehlt noch)"
   }
  ],
  "lernjournal": [

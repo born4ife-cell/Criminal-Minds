@@ -195,7 +195,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · hochgeladen Do 15.11., 21:48 · fällig Fr 16.11., 10:30
 [x] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung (hochgeladen Do 15.11., 21:57, Kyle allein; Mieterschutz-Quelle Nr. 5 aus Natalies Liste eingetragen, Kyles Einschätzung 88 %), Stellungnahme 400 Wörter, eigener Anteil: Do 15.11. abends vier Gegenargumente und Schluss geschrieben (ca. 390 Wörter, ca. 90 %); Quelle zum Mieterschutz fehlt (Natalie); Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
-[ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11. (Stand Sa 14:55: fertig, nicht hochgeladen, Kyles Einschätzung 95 %)
+[x] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11. · hochgeladen Sa 17.11., 17:44 (Kyles Einschätzung 97 %)
 [x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen Sa 17.11., 13:40–14:20
 [x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · hochgeladen Sa 17.11., 12:40 (Kyles Einschätzung 100 %)
 [x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · hochgeladen Sa 17.11., 12:48 (ca. 390 Wörter, mit Quellenzitat; Kyles Einschätzung 90 %)
@@ -205,7 +205,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Lernjournal: Wochenreflexion · hochgeladen Fr 16.11., 12:58 bei Simon (238 Wörter, Kyles Einschätzung 85 %) · fällig Fr 16.11., 15:10
 [ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
 [x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
-[ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
+[ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11. (Stand Sa 18:40: Entwurf «Erinnerungslücken unter Stress und Fehlinformationseffekt bei jugendlichen Zeugen», Literatur fehlt, Kyles Einschätzung 85 %)
 
 ====================================================================
 5. HAUSAUFGABEN UND ABGABEN – JACK (sichtbar im Familienkalender)
@@ -305,5 +305,5 @@ Kung-Fu:
 - 28.09. Technikprüfung «Form, 1. Teil»: A (97 %)
 - 26.10. Technikprüfung «Form, 2. Teil»: A (95 %) · Verspätet zur Prüfung erschienen.
 Französisch zusätzlich: Test Subjonctif (09.11.): F (50 %), siehe Abschnitt 4.
-Abgegeben, noch nicht bewertet: Chemie Laborprotokoll pH-Indikatoren (15.11.), Englisch Stellungnahme Gentrifizierung (15.11.), Biologie Begriffstest Zellatmung (15.11.), Mathematik S. 118 (17.11.), Geschichte Quellenanalyse Monroe-Doktrin (17.11.).
+Abgegeben, noch nicht bewertet: Chemie Laborprotokoll pH-Indikatoren (15.11.), Chemie Puffersysteme (17.11.), Englisch Stellungnahme Gentrifizierung (15.11.), Biologie Begriffstest Zellatmung (15.11.), Mathematik S. 118 (17.11.), Geschichte Quellenanalyse Monroe-Doktrin (17.11.).
 Schnitt (ungefähr): Informatik A, Kung-Fu A, Mathematik A, Physik A−, Politik A−, Englisch B+, Chemie B+, Biologie B, Geschichte B−, Religion und Ethik C+, Französisch F.
