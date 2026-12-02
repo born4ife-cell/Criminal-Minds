@@ -171,7 +171,7 @@ NEUE STRAFE (Dad, Sa 17.11., 08:09; gilt bis auf Weiteres, Dauer bestimmt Dad)
 - Dads Regeln und die früheren Auflagen (Abschnitt «Strafe und Auflagen», Abholung 16:00 Haupttor usw.) gelten, soweit nichts anderes gesagt wurde.
 
 SO 18.11.
-- 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad: «Wenn ich kann, komme ich»)
+- 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad, Sa 17.11. Mittag: «Ich komme mit in die Kirche, wenn nichts dazwischenkommt. Hemd. Keine Jogginghose.»)
 - 15:00 Tante Jessica kommt zum Kaffee, Thanksgiving planen (Mom, Sa 17.11. beim Mittagessen); sie bringt Kuchen mit
 - Dad: Gottesdienst in Hemd (weisses Hemd hängt gebügelt am Haken vor Kyles Zimmer), keine Jogginghose; Jack spielt mit dem Quartett den langsamen Satz von Schubert; Jacks Freundin Maya kommt zum Gottesdienst (Dad will ihren Nachnamen von Jack; Jack: «morgen»)
 - danach frei (Strafe gilt: nur Schule und zu Hause)

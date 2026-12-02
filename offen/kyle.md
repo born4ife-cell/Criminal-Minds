@@ -53,7 +53,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Kyle hat Angst, dass sich Mom und Dad trennen. Mit niemandem hat er je darüber gesprochen, auch nicht mit Jack.
 - Kyle ist ein bisschen in Sophie verliebt (gesagt hat er es ihr nicht). Zu Hause ist Jack sein allerbester Freund; in der Schule sind sie eher humorvolle Rivalen mit eigenem Leben (etwa dreimal pro Woche zusammen Mittagessen, bei Debatten gern auf Gegenseiten). Um die beiden gibt es eine grosse Clique (Ethan, Mason, dazu David und Yannick aus dem Förderprogramm).
 - Kyle kennt Jacks Fassade, sagt nie etwas und spielt mit. Dad sagt oft «Zieh Jack da nicht rein, du sagst ihm nichts, ich informiere ihn»; Kyle teilt trotzdem fast alles mit Jack und umgekehrt. Mom liebt das Band der Zwillinge: Will Kyle während einer Strafe Zeit mit Jack verbringen, lockert sie die Strafe dafür.
-- Jack weiss nicht, dass Kyle hacken kann. Seit Fr 16.11., 18:26 weiss er nur, dass in seiner Sporttasche «etwas wie ein Handy» von Kyle liegt, von dem Dad nichts weiss (Inhalt und Zweck kennt er nicht, Socken-Regel).
+- Jack weiss nicht, dass Kyle hacken kann. Er weiss, dass Kyle Geräte hatte, von denen Dad nichts wusste (Fr 16.11. das erste, Sa 17.11. 17:36–20:12 das iPhone in seiner Sporttasche, Socken-Regel; Inhalt und Zweck kennt er nicht). Beide sind seit Sa 17.11. zerstört; seit dem Gespräch am Sa-Abend weiss auch Dad, dass es sie gab.
 - Kyle deckt Jack bedingungslos, auch vor Mädchen (Sienna Cole, Lily Park und andere). Lügen ist ihm ziemlich egal, nur Jack lügt er nicht gern an. Kyle merkt, dass Maya für Jack etwas ganz Besonderes ist.
 - Jack leiht Kyle sein Handy, wenn Kyle verspricht, dass Dad ihn nicht damit erwischt.
 

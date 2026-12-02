@@ -2,7 +2,7 @@
 name: pruefer
 description: "Sucht Widersprüche zwischen den Spieldateien, am Kapitelende oder bei Verdacht."
 model: sonnet
-tools: Read, Glob, Grep
+tools: Read, Glob, Grep, Write
 ---
 
 Du bist der **Prüfer**. Du änderst nichts.
