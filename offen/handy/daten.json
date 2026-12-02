@@ -574,6 +574,48 @@
      "uhrzeit": "07:47",
      "text": "👀 Ich steh neben Tyler. Er hat Schokomilch. Vor der Andacht. Wir werden alle sterben.",
      "gelesen": true
+    },
+    {
+     "von": "tyler",
+     "datum": "2018-11-15",
+     "uhrzeit": "21:12",
+     "text": "Hat jemand Hotchner gesehen? Der ist seit gestern offline wie ein Toaster ohne Strom."
+    },
+    {
+     "von": "david",
+     "datum": "2018-11-15",
+     "uhrzeit": "21:14",
+     "text": "Handy beschlagnahmt. Sagt Jack."
+    },
+    {
+     "von": "tyler",
+     "datum": "2018-11-15",
+     "uhrzeit": "21:15",
+     "text": "Ruhe in Frieden, Kyles Sozialleben. 2002–2018."
+    },
+    {
+     "von": "david",
+     "datum": "2018-11-16",
+     "uhrzeit": "21:05",
+     "text": "Weiss jemand was von Kyle? Seine Mom hat bei uns angerufen."
+    },
+    {
+     "von": "yannick",
+     "datum": "2018-11-16",
+     "uhrzeit": "21:07",
+     "text": "Bei uns auch. Nein, nichts."
+    },
+    {
+     "von": "tyler",
+     "datum": "2018-11-17",
+     "uhrzeit": "01:05",
+     "text": "UPDATE von Jack: er lebt. Ich nehm die Grabrede zurück."
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-17",
+     "uhrzeit": "10:41",
+     "text": "Lebe noch, hab mein Handy wieder. Danke euch allen, dass ihr euch Sorgen gemacht habt. Tyler, heb die Grabrede auf, man weiss nie."
     }
    ]
   },
@@ -628,6 +670,24 @@
      "uhrzeit": "16:20",
      "text": "Dein Design war ein grauer Kasten mit dem Wort START.",
      "gelesen": true
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-16",
+     "uhrzeit": "20:24",
+     "text": "Der Hausdienst hat mich eben rausgeklingelt, deine Mutter sucht dich. Ich weiss, dass dein Handy weg ist. Schreib trotzdem, wenn du's irgendwie kannst. Nur ein Wort."
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-17",
+     "uhrzeit": "01:02",
+     "text": "Jack schreibt, du bist zu Hause. Gut. Schlaf. Und Kyle: mach das nie wieder so."
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-17",
+     "uhrzeit": "10:40",
+     "text": "Alles okay. Ich bin zu Hause, und gestern war dumm von mir. Danke, dass du geschrieben hast. Echt."
     }
    ]
   },
@@ -668,6 +728,18 @@
      "uhrzeit": "18:32",
      "text": "Freitag 08:20. Ich mein es ernst.",
      "gelesen": true
+    },
+    {
+     "von": "natalie",
+     "datum": "2018-11-16",
+     "uhrzeit": "20:16",
+     "text": "Kyle, deine Mom hat gerade bei uns angerufen und gefragt, ob du hier bist. Wenn du das liest: Ruf sie an. Bitte."
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-17",
+     "uhrzeit": "10:41",
+     "text": "Alles okay, danke dir. Und danke fürs Mitschreiben heute."
     }
    ]
   },
@@ -694,6 +766,18 @@
      "uhrzeit": "22:15",
      "text": "ab morgen ja",
      "gelesen": true
+    },
+    {
+     "von": "tyler",
+     "datum": "2018-11-16",
+     "uhrzeit": "20:31",
+     "text": "Bro. Wo bist du. Melde dich, egal wie."
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-17",
+     "uhrzeit": "10:42",
+     "text": "Danke, Bro. Für alles. Du weisst schon."
     }
    ]
   },
@@ -1868,7 +1952,15 @@
    "server": "Reykjavík",
    "hinweis": "gleiches VPN-Konto wie früher, auf Gotham neu eingerichtet (Sa 17.11., 10:44–10:52)"
   },
-  "anrufe": [],
+  "anrufe": [
+   {
+    "mit": "naomi",
+    "datum": "2018-11-17",
+    "uhrzeit": "10:31",
+    "richtung": "aus",
+    "dauer": "7 Min."
+   }
+  ],
   "ich_bild": ""
  },
  "stundenplan": {
