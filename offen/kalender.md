@@ -155,7 +155,7 @@ SA 17.11. (Stand 11:17, Ende Kapitel 6)
 - 11:17 zu Hause (Auto vor dem Haus); Dad im Arbeitszimmer
 - nächste Hand-Kontrolle: Montag (Dr. Walker) oder sofort Notaufnahme, wenn sich die Röte ausbreitet, Fieber auftritt oder rote Streifen erscheinen
 - Abend, nach dem Arzt (Uhrzeit offen): Gespräch Kyle und Dad, Mom dabei, kein Verhör; Kyle soll zeigen, was er gefunden hat (Dad: «Wenn du etwas hast, bring es dann»). Dad: bis dahin nichts gegen «die Leute»
-- Geschichte-Wiederholung (Mo 19.11., 10:30): nicht angefangen, Dad: Küche, mit Dad in der Nähe (Zeit heute offen)
+- Geschichte-Wiederholung (Mo 19.11., 10:30): Sa 11:41–12:21 in der Küche geschrieben (Mom dabei, Dad weg), Entwurf fertig, nicht hochgeladen
 - Samstag, Küchentisch: Kyle lernt Französisch mit Mom (Zeit offen)
 - Gaming-PC bleibt in der Garage (Dad: heute nicht zurück); Zimmertür weiter in der Garage
 - Nachmittag/Abend: nur Schule und zu Hause (neue Strafe, siehe unten)
@@ -196,8 +196,8 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
 [ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11.
 [ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00
-[ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
-[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 11:17: nicht angefangen; Dad wollte es Samstag in der Küche; Zeit offen)
+[ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. (Stand Sa 12:33: Nr. 1–4 gelöst, 5–6 offen)
+[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 12:21: Entwurf fertig, ca. 330 Wörter, in der Küche geschrieben, noch nicht hochgeladen; Kyles Einschätzung 88 %)
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
