@@ -1859,10 +1859,14 @@
    "lesezeichen": [],
    "verlauf": []
   },
-  "werkzeuge": [],
+  "werkzeuge": [
+   "VPN"
+  ],
   "cloud": {},
   "vpn": {
-   "aktiv": false
+   "aktiv": true,
+   "server": "Reykjavík",
+   "hinweis": "gleiches VPN-Konto wie früher, auf Gotham neu eingerichtet (Sa 17.11., 10:44–10:52)"
   },
   "anrufe": [],
   "ich_bild": ""
