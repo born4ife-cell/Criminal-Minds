@@ -187,6 +187,8 @@ D5b. JACK (Spielerfestlegung 30.11.2026, überarbeitet in Kap. 3, hat Vorrang vo
 - KYLE WEISS ES: Kyle kennt seinen Bruder genau und weiss von Alkohol, Rauchen, Kiffen, Partys, Freundinnen und Deckgeschichten. Jeder hat etwas gegen den anderen in der Hand, beide halten dicht. Das kann trotzdem zum Konflikt werden. Kyle selbst lehnt Alkohol, Rauchen und Drogen ab (K06).
 - Die Eltern wissen davon nichts. Ob und wie etwas auffliegt, entscheidet das Spiel.
 
+- KYLES HAND (Spielerfestlegung 02.12.2026, Kap. 6): Aaron und Haley hören auf, Kyles Handwunde ständig zu erwähnen («nicht nass machen», «Verband», «zeig mal»). Kyle ist sechzehn und kann eine harmlose Wunde selbst einschätzen und versorgen. Der Arzttermin (Tetanus) bleibt; dort darf der Arzt die Wunde ansehen. Sonst nur, wenn es einen echten Anlass gibt (deutliche Entzündung, Fieber).
+
 D5a. REGIEANWEISUNGEN DES SPIELERS AUSSCHREIBEN (Spielerfestlegung 29.11.2026)
 - Der Spieler gibt oft grobe Regieanweisungen statt fertiger Sätze, zum Beispiel: «Kyle zieht Tyler wegen der Schokomilch auf und erzählt den anderen von der violetten Route.» oder «Kyle antwortet Aaron patzig und geht in sein Zimmer.»
 - Die Spielleitung schreibt das SZENISCH AUS: Kyles Worte, Gesten, Tonfall und Handlungen, so wie er klingt (jugendlich, witzig, patzig, D5), und gleich die Reaktionen der anderen dazu. Sinn, Absicht und Richtung der Anweisung bleiben genau erhalten; die Spielleitung fügt keine neuen Entscheidungen, Versprechen, Geständnisse oder Gefühle hinzu, die nicht in der Anweisung stecken.
