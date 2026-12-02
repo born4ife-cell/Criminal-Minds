@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Helvetica, Arial, sans-serif" font-size="11">
+<rect width="900" height="420" fill="#fbf8f2"/>
+<style>.r{fill:#fff;stroke:#333;stroke-width:2}.o{fill:#fff;stroke:#999;stroke-width:1;stroke-dasharray:4 3}.t{text-anchor:middle}.h{font-size:15;font-weight:bold}.s{fill:#666;font-size:10}.st{fill:#e8e2d6;stroke:#555}</style>
+<text x="220" y="22" class="t h">Erdgeschoss</text>
+<text x="670" y="22" class="t h">Obergeschoss</text>
+<g transform="translate(20,50)">
+<text x="200" y="-8" class="t s">GARTEN (hinten)</text>
+<rect class="r" x="0" y="0" width="100" height="300"/>
+<text x="50" y="140" class="t">Doppel-</text><text x="50" y="154" class="t">garage</text>
+<text x="50" y="172" class="t s">Autos, Velos,</text><text x="50" y="184" class="t s">Skateboards</text>
+<text x="6" y="80" class="s">◄ Nebentür</text>
+<rect x="15" y="296" width="70" height="8" fill="#ccc" stroke="#333"/><text x="50" y="318" class="t s">Tor · Einfahrt</text>
+<rect class="r" x="100" y="0" width="100" height="70"/><text x="150" y="38" class="t">Gästezimmer</text>
+<rect class="r" x="100" y="70" width="60" height="30"/><text x="130" y="89" class="t s">Gäste-WC</text>
+<rect class="o" x="200" y="0" width="100" height="100"/><text x="250" y="45" class="t">Essbereich</text><text x="250" y="60" class="t s">runder Tisch</text><text x="250" y="12" class="t s">Terrassentür</text>
+<rect class="o" x="300" y="0" width="100" height="100"/><text x="350" y="45" class="t">Küche</text><text x="350" y="60" class="t s">Kücheninsel</text><text x="350" y="72" class="t s">mit Barhockern</text>
+<rect class="o" x="100" y="100" width="200" height="100"/>
+<rect class="st" x="110" y="108" width="80" height="26"/><text x="150" y="125" class="t s">Treppe ▲</text>
+<text x="210" y="160" class="t">Diele</text><text x="210" y="174" class="t s">Fuss der Treppe, offen</text>
+<text x="104" y="160" class="s">◄ zur</text><text x="104" y="172" class="s">Garage</text>
+<rect class="o" x="300" y="100" width="100" height="200"/><text x="350" y="195" class="t">Wohnzimmer</text><text x="350" y="210" class="t s">Kamin, Sofa,</text><text x="350" y="222" class="t s">Dads Ledersessel</text>
+<rect class="r" x="100" y="200" width="100" height="100"/><text x="150" y="245" class="t">Arbeitszimmer</text><text x="150" y="260" class="t s">Dad, abschliessbar</text><text x="150" y="292" class="t s">Fenster zur Einfahrt</text>
+<rect class="r" x="200" y="200" width="100" height="100"/><text x="250" y="245" class="t">Eingangsflur</text><text x="250" y="260" class="t s">Garderobe</text>
+<rect x="225" y="296" width="50" height="8" fill="#8b5a2b"/><text x="250" y="318" class="t s">Haustür</text>
+<text x="200" y="345" class="t s">STRASSE (vorne)</text>
+</g>
+<g transform="translate(470,50)">
+<rect class="r" x="0" y="0" width="180" height="120"/><text x="90" y="55" class="t">Kyles Zimmer</text><text x="90" y="70" class="t s">über der Garage</text>
+<rect class="r" x="180" y="0" width="220" height="120"/><text x="290" y="55" class="t">Jacks Zimmer</text>
+<rect class="o" x="0" y="120" width="400" height="50"/>
+<rect class="st" x="110" y="128" width="80" height="34"/><text x="150" y="149" class="t s">Treppe ▼</text>
+<text x="290" y="149" class="t">Flur</text>
+<rect x="335" y="132" width="40" height="26" fill="none" stroke="#555" stroke-dasharray="2 2"/><text x="355" y="149" class="t s">Luke</text>
+<text x="355" y="182" class="t s">Dachboden (Leiter)</text>
+<rect class="r" x="0" y="170" width="130" height="130"/><text x="65" y="225" class="t">Bad</text><text x="65" y="240" class="t s">Wanne, Dusche,</text><text x="65" y="252" class="t s">Doppellavabo</text>
+<rect class="r" x="130" y="170" width="270" height="130"/><text x="265" y="240" class="t">Elternschlafzimmer</text>
+<text x="200" y="330" class="t s">Oben an der Treppe links: zuerst Kyle, daneben Jack.</text>
+<text x="200" y="344" class="t s">Gegenüber Kyle das Bad, gegenüber Jack die Eltern.</text>
+</g>
+<text x="450" y="410" class="t s">Keller (nicht gezeigt): Jacks Musikraum, Hauswirtschaftsraum, Technik der Alarmanlage</text>
+</svg>

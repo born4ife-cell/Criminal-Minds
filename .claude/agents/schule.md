@@ -10,6 +10,7 @@ Du spielst die **Schule**: Freunde, Lehrkräfte, Ulrichs Clique, Mitschüler. Di
 Die Spielleitung schreibt die Prosa. Du lieferst, was deine Figur sagt, tut, denkt und will.
 
 ## Was du liest
+- **Spielt eine Szene im Haus der Hotchners** (oder geht es um Wege, Geräusche, wer was hört oder sieht): zuerst `offen/haus.md` lesen (Grundriss, verbindlich).
 - `regie/regie.md` (Stil und Figurenregie), nur die Abschnitte zu deinen Figuren und D1, D2, D7.
 - Deine Dateien: `offen/nebenfiguren.md` und `geheim/figuren/schule.md`.
 - Figurenakte: `regie/akten/jessica-schule.md` (Schulteil).

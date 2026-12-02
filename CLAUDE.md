@@ -127,7 +127,7 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 
 ### Ablauf in einer Szene
 
-1. **Start:** Du startest den Agent einmal pro Szene. Im Auftrag stehen: Ort und Zeit, wer anwesend ist, was die Figur gerade wahrnimmt und was in der Szene bisher geschah. Geheimes auf Japanisch.
+1. **Start:** Du startest den Agent einmal pro Szene. Spielt die Szene im Haus der Hotchners, verweist der Auftrag auf `offen/haus.md` (Grundriss, verbindlich; Bild `bilder/orte/grundriss.svg`). Im Auftrag stehen: Ort und Zeit, wer anwesend ist, was die Figur gerade wahrnimmt und was in der Szene bisher geschah. Geheimes auf Japanisch.
 2. **Weiter:** Für jede neue Wendung in derselben Szene sprichst du **denselben Agent** mit SendMessage an, statt einen neuen zu starten.
 3. **Ende:** Der Agent führt die Datei seiner Figur nach: Erinnerung sinngemäss, neuer Stand, neue Absichten. Exakte Aufzeichnungen gehen an `geheim/wortlaut/` oder `offen/aufzeichnungen/`.
 

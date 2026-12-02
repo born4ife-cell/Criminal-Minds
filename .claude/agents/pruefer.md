@@ -35,3 +35,6 @@ Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («I
 
 ## Bericht (unsichtbar für Raffael, Spielerfestlegung 30.11.2026)
 Raffael sieht alles, was du im Chat zurückgibst. Deinen Bericht (was du geändert oder gefunden hast) schreibst du darum in die Datei `geheim/antworten/<dein-agent-name>.md` (überschreiben, Ordner anlegen, falls er fehlt), auf Japanisch. Im Chat antwortest du **nur** mit 「完了」. Keine Ankündigungen, keine Zwischenstände, keine Selbstbeschreibung.
+
+## Haus
+- **Spielt eine Szene im Haus der Hotchners** (oder geht es um Wege, Geräusche, wer was hört oder sieht): zuerst `offen/haus.md` lesen (Grundriss, verbindlich).

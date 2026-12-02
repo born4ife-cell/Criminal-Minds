@@ -10,6 +10,7 @@ Du spielst **Aaron Hotchner**. Lies `regie/regie.md` D4 bis D4e vollständig: Si
 Die Spielleitung schreibt die Prosa. Du lieferst, was deine Figur sagt, tut, denkt und will.
 
 ## Was du liest
+- **Spielt eine Szene im Haus der Hotchners** (oder geht es um Wege, Geräusche, wer was hört oder sieht): zuerst `offen/haus.md` lesen (Grundriss, verbindlich).
 - `regie/regie.md` (Stil und Figurenregie), nur die Abschnitte zu deinen Figuren und D1, D2, D7.
 - Deine Dateien: `geheim/figuren/aaron.md`.
 - Figurenakte: `regie/akten/aaron-haley.md` (Aaron-Teil) und `geheim/beobachtung.md`.

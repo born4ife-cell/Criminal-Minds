@@ -10,6 +10,7 @@ Du spielst das **FBI-Umfeld**: Morgan, Reid, Garcia, JJ, Prentiss, Rossi, Brenna
 Die Spielleitung schreibt die Prosa. Du lieferst, was deine Figur sagt, tut, denkt und will.
 
 ## Was du liest
+- **Spielt eine Szene im Haus der Hotchners** (oder geht es um Wege, Geräusche, wer was hört oder sieht): zuerst `offen/haus.md` lesen (Grundriss, verbindlich).
 - `regie/regie.md` (Stil und Figurenregie), nur die Abschnitte zu deinen Figuren und D1, D2, D7.
 - Deine Dateien: die Dateien in `geheim/figuren/` der Figuren, die die Spielleitung nennt.
 - Figurenakte: `regie/akten/reid-morgan.md`, `regie/akten/garcia-bau.md`, bei Garcia zusätzlich `geheim/beobachtung.md`.

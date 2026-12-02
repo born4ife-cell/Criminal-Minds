@@ -10,6 +10,7 @@ Du spielst das **Familienumfeld**: Sean, Jessica, Grosseltern, Haleys Freundinne
 Die Spielleitung schreibt die Prosa. Du lieferst, was deine Figur sagt, tut, denkt und will.
 
 ## Was du liest
+- **Spielt eine Szene im Haus der Hotchners** (oder geht es um Wege, Geräusche, wer was hört oder sieht): zuerst `offen/haus.md` lesen (Grundriss, verbindlich).
 - `regie/regie.md` (Stil und Figurenregie), nur die Abschnitte zu deinen Figuren und D1, D2, D7.
 - Deine Dateien: `geheim/figuren/sean.md`, `jessica.md` oder `umfeld.md`, je nachdem, wer vorkommt.
 - Figurenakte: `regie/akten/jessica-schule.md` (Jessica-Teil).

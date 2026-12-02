@@ -5,17 +5,46 @@ Bilder: `bilder/orte/kueche-wohnzimmer.png`, `bilder/orte/zimmer-kyle.png`, `bil
 
 ## Grundriss
 
-**Erdgeschoss** (Spielerfestlegung 02.12.2026, Kap. 7)
-- **Haustür** mit kleinem Eingangsflur und Garderobe, dahinter die **Treppe** nach oben.
-- Wer die Treppe herunterkommt, steht direkt mitten im offenen Erdgeschoss, zwischen **Küche mit Kücheninsel und Barhockern**, **Essbereich mit Esstisch** und **Wohnzimmer** (Kamin, Sofa, Haleys Kintsugi-Stücke). Terrassentür vom Essbereich in den Garten.
-- Von dort gehen ab: das **Gäste-WC** (nur Klo und Lavabo), **Aarons Arbeitszimmer** (im Erdgeschoss, abschliessbar; hier stand früher Omamas Vase) und der **Durchgang zur Doppelgarage** (Aarons und Haleys Autos, Fahrräder, Kyles Skateboards an der Wand).
+**Grundriss als Bild:** `bilder/orte/grundriss.svg` (Spielerfestlegung 02.12.2026, Kap. 7). Bei Widerspruch gilt dieser Abschnitt.
 
-**Obergeschoss** (Spielerfestlegung 02.12.2026, Kap. 7)
+```
+ERDGESCHOSS                    GARTEN (hinten)
++-----------+-------------+-------------+-------------+
+|           | Gästezimmer | Essbereich  | Küche       |
+|  Doppel-  +--------+    | Terrassen-  | Kücheninsel |
+|  garage   |Gäste-WC|    | tür         | mit Hockern |
+|           +--------+----+ . . . . . . + . . . . . . +
+| <Nebentür | [Treppe]      Diele       | Wohnzimmer  |
+|           | <Durchgang zur Garage     | Kamin, Sofa,|
+|           +-------------+-------------+ Dads Sessel |
+|           |Arbeitszimmer| Eingangsflur|             |
+|           |(Fenster vorn| Garderobe   |             |
++---Tor-----+-------------+--Haustür----+-------------+
+  Einfahrt               STRASSE (vorne)
+  (. . . = offen, keine Wand)
+
+OBERGESCHOSS
++------------------+------------------------+
+| Kyles Zimmer     | Jacks Zimmer           |
+| (über der Garage)|                        |
++------+[Treppe]---+-------------[Luke]-----+
+|        F L U R                            |
++------------+------------------------------+
+| Bad        | Elternschlafzimmer           |
++------------+------------------------------+
+```
+
+**Erdgeschoss**
+- **Haustür** vorn, dahinter der **Eingangsflur** mit Garderobe. Von dort geht es nach hinten in die **Diele** am Fuss der Treppe.
+- Wer die **Treppe** herunterkommt, steht in der Diele mitten im offenen Erdgeschoss: **Küche mit Kücheninsel und Barhockern**, **Essbereich mit rundem Tisch** (Terrassentür in den Garten) und **Wohnzimmer** (Kamin, Sofa, Dads Ledersessel, Haleys Kintsugi-Stücke) sind offen, ohne Wände. Von der Küche aus sieht und hört man, wer die Treppe herunterkommt.
+- Von der Diele gehen ab: das **Gäste-WC** (Klo und Lavabo), das **Gästezimmer** (dahinter, zum Garten; Jessica, Sean oder Omama; zum Duschen müssen Gäste nach oben ins Bad), **Aarons Arbeitszimmer** (vorn, Fenster zur Einfahrt, abschliessbar; hier stand früher Omamas Vase) und der **Durchgang zur Doppelgarage** (Aarons und Haleys Autos, Velos, Kyles Skateboards an der Wand; Tor zur Einfahrt, kleine Nebentür seitlich).
+- Wer im Gästezimmer schläft, liegt also Wand an Wand mit Dads Arbeitszimmer und direkt am Weg zur Garage.
+
+**Obergeschoss**
 - Oben an der Treppe links zuerst **Kyles Zimmer** (über der Garage: Er hört, wenn das Garagentor aufgeht und wenn die Haustür piept), daneben **Jacks Zimmer** (teilt eine Wand mit Kyles Zimmer; Jack hört den Boxsack).
-- Ungefähr **gegenüber von Kyles Zimmer das Familienbad** mit Badewanne, Dusche, Doppellavabo und Klo, das einzige Bad im Haus (alle vier teilen es). Zähne putzen die Jungen immer hier oben (Spielerfestlegung Kap. 2); nachts geht Kyle dafür nur über den Flur, nicht die Treppe hinunter.
-- **Gegenüber von Jacks Zimmer das Elternschlafzimmer** (ohne eigenes Bad).
-- **Gästezimmer:** in der Festlegung vom 02.12.2026 nicht genannt; offen, ob und wo (Rückfrage an Raffael).
-- In der Flurdecke die **Luke zum Dachboden**: man zieht sie herunter und klappt eine Leiter aus (sie quietscht). Dort schliesst Aaron eingezogene Sachen ein (Skateboards, Gaming-Zubehör). Die Luke ist abschliessbar.
+- Ungefähr **gegenüber von Kyles Zimmer das Familienbad** mit Badewanne, Dusche, Doppellavabo und Klo, das einzige Bad mit Dusche (alle teilen es). Zähne putzen die Jungen immer hier oben (Spielerfestlegung Kap. 2); nachts geht Kyle dafür nur über den Flur.
+- **Gegenüber von Jacks Zimmer das Elternschlafzimmer** (ohne eigenes Bad). Von dort hört man aus Kyles Zimmer nur Lautes (Schreien, Türenknallen).
+- In der Flurdecke die **Luke zum Dachboden**: herunterziehen, Leiter ausklappen (quietscht). Dort schliesst Aaron eingezogene Sachen ein. Die Luke ist abschliessbar.
 
 Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 
