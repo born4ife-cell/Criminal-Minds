@@ -120,7 +120,7 @@ STRAFE UND AUFLAGEN (Dad, Do 15.11., 10:42; Stand Do 15.11., 22:23, gelten bis a
 - Dads Regeln seit Di 13.11. gelten weiter (nicht allein, 22:00, raus aus dem Fall).
 
 FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
-- 06:45 Dad weckt Kyle (Deckenlicht), 07:12 Kyles Zimmertür ausgehängt (siehe Strafe unten) · erledigt
+- 06:45 Dad weckt Kyle (Deckenlicht), 07:13 Kyles Zimmertür ausgehängt (siehe Strafe unten) · erledigt
 - 07:10 Frühstück (Kyle ass nicht); Dad fuhr Kyle und Jack, Schultor 07:44, Schul-PC und Ladegerät am Tor übergeben · erledigt
 - früh: Dad rief den Schulleiter an (Laurent-Sache: Kyle am Montag nicht in ihrem Unterricht, keine Paarung mit Ulrich; im Büro 16:10 als zugesagt bestätigt); Mom sprach vor dem Unterricht mit Simon (soweit Kyle weiss) · erledigt
 - 08:20 Englisch (Parker): Gatsby Kap. 6 besprochen, Stellungnahme schon abgegeben (Do 21:57) · erledigt
@@ -184,7 +184,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 - Fr 23.11.–So 25.11.: schulfrei.
 
 ====================================================================
-4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Fr 16.11., 18:30)
+4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Sa 17.11., 11:17)
 ====================================================================
 [x] Biologie: Begriffstest Zellatmung · geschrieben Do 15.11., 08:20 (Mi Abend und im Auto gelernt), Rückgabe nächste Woche
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
