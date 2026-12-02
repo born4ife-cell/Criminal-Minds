@@ -434,6 +434,48 @@
      "uhrzeit": "21:52",
      "text": "Wenn ich den zweiten Satz noch einmal spiele, hörst du dann bitte auf, gegen deinen Boxsack zu hauen? Man hört es bis in den Keller.",
      "gelesen": false
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-18",
+     "uhrzeit": "13:55",
+     "text": "Alles okay bei dir? Teil mir bitte deinen Standort auf WhatsApp. Und wenn du dich nicht meldest, komm ich dich suchen!",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-18",
+     "uhrzeit": "13:56",
+     "text": "Ich steh drei Meter von dir entfernt im Bad, du Stalker.",
+     "gelesen": false
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-18",
+     "uhrzeit": "13:56",
+     "text": "[Live-Standort geteilt: 8 Stunden]",
+     "gelesen": false
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-18",
+     "uhrzeit": "13:56",
+     "text": "Zufrieden, Mom?",
+     "gelesen": false
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-18",
+     "uhrzeit": "13:57",
+     "text": "Dankeschön. Viel Spass, und grüss Maya von mir. Ich telefonier jetzt von deinem Zimmer aus mit Sophie. Und übrigens: Die zwei Joghurts, die fehlen, das war Mom.",
+     "gelesen": true
+    },
+    {
+     "von": "jack",
+     "datum": "2018-11-18",
+     "uhrzeit": "13:58",
+     "text": "Mom isst keinen Joghurt mit Stückchen. Netter Versuch, Ky. Grüsse richte ich aus. Viel Glück mit der heiligen Sophie 🙏",
+     "gelesen": false
     }
    ]
   },
@@ -688,6 +730,56 @@
      "datum": "2018-11-17",
      "uhrzeit": "10:40",
      "text": "Alles okay. Ich bin zu Hause, und gestern war dumm von mir. Danke, dass du geschrieben hast. Echt."
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-18",
+     "uhrzeit": "11:05",
+     "text": "Hey. Hast du später vielleicht Lust zu telefonieren? Aber nur, wenn du sowieso gerade miese Laune hast. Wenn du einen super Tag hast, geniess ihn lieber.",
+     "gelesen": true
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-18",
+     "uhrzeit": "11:09",
+     "text": "Mein Tag ist bis jetzt ein 4 von 10. Bio-Lernkarten und Regen. Also: ja. Ab zwei bin ich frei, ich geh dann raus an den Pavillon, im Zimmer hört Natalie alles mit. Passt dir das?",
+     "gelesen": false
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-18",
+     "uhrzeit": "11:14",
+     "text": "Passt perfekt. Ich freu mich drauf. Wenigstens ein Lichtblick heute.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-18",
+     "uhrzeit": "11:14",
+     "text": "[Foto: Kyles Zimmer, zerbrochener Schreibtisch, Müllsack, Kehrschaufel]",
+     "gelesen": true
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-18",
+     "uhrzeit": "11:16",
+     "text": "Kyle. Was ist da passiert?? Bist DU okay? Nicht der Tisch. Du.",
+     "gelesen": false
+    },
+    {
+     "von": "ich",
+     "datum": "2018-11-18",
+     "uhrzeit": "11:17",
+     "text": "Ich bin okay, du solltest mal den anderen sehen. Nein, Scherz. Ich erzähl's dir nachher.",
+     "gelesen": true,
+     "original": "Ich bin ok, du solltest den anderen sehn. Nein, Schwerz. Ich erzähls dir nachher."
+    },
+    {
+     "von": "sophie",
+     "datum": "2018-11-18",
+     "uhrzeit": "11:18",
+     "text": "Okay. Zwei Uhr. Ich nehm dich beim Wort mit dem okay.",
+     "gelesen": false
     }
    ]
   },
@@ -1864,6 +1956,14 @@
    "richtung": "ein",
    "verpasst": false,
    "dauer": "2:41"
+  },
+  {
+   "mit": "sophie",
+   "datum": "2018-11-18",
+   "uhrzeit": "13:59",
+   "richtung": "aus",
+   "verpasst": false,
+   "dauer": "33:12"
   }
  ],
  "benachrichtigungen": [
