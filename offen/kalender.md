@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Samstag, 17.11.2018, 00:57 (Ende Kapitel 5)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Samstag, 17.11.2018, 11:17 (Ende Kapitel 6)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -146,14 +146,27 @@ FR 16.11. ABEND (Kapitel 5, 18:30–00:57; neu)
 - 00:42–00:52 Gespräch im Wohnzimmer (Kyle, Jack, Mom, Dad, Morgan): keine neue Strafe für das Weggehen; Rest morgen
 - Kein neues Lernjournal und keine Abgaben am Freitagabend (keine Lektion)
 
-SA 17.11. (Stand 00:57)
-- 08:00 Küche: Gespräch Kyle und Dad («Die Wahrheit. Alles.»); ob Mom dabei sitzt, ist offen. Danach Geschichte (Dad: «Wiederholung») am Küchentisch, mit Dad in der Nähe
-- früh, Zeit offen: Hausarzt Dr. Walker (Samstagssprechstunde): Kyle (Tetanus, linke Hand), Mom (eigene Untersuchung, Zusage Fr 00:53)
-- 09:00–12:00 Samstagsmodule (beide). Kyle wollte hin (Tyler gibt das iPhone 6 zurück); Kollision mit 08:00-Gespräch und Arzt möglich; Dad entscheidet
-- normales Handy: Dad gibt es heute zurück (Zeit offen); kein Gaming-PC (Garage)
+SA 17.11. (Stand 11:17, Ende Kapitel 6)
+- 07:58–08:10 Küche: Gespräch Kyle und Dad, Mom dabei (Kyle wollte es so), Jack oben · erledigt. Ergebnis: neue Strafe (siehe unten)
+- 08:01 Dad gab Kyle das normale Handy zurück · erledigt
+- 08:40 Dad fuhr Kyle und Jack zur Schule (Modul 09:00–12:00); Kyle verliess das Modul um 09:48 für den Arzt (Dad hatte sich angemeldet), Jack bleibt bis 12:00 · erledigt/laufend
+- 09:51 Lernjournal Mrs Hollis (siehe Abschnitt 7)
+- 10:15 Hausarzt Dr. Walker: Kyle (Tetanus/Tdap rechter Oberarm gegeben, linke Hand gereinigt, Salbe, Pflaster), Mom (eigene Untersuchung) · erledigt (Kyle ab 10:17, Mom ab 10:28)
+- 11:17 zu Hause (Auto vor dem Haus); Dad im Arbeitszimmer
+- nächste Hand-Kontrolle: Montag (Dr. Walker) oder sofort Notaufnahme, wenn sich die Röte ausbreitet, Fieber auftritt oder rote Streifen erscheinen
+- Abend, nach dem Arzt (Uhrzeit offen): Gespräch Kyle und Dad, Mom dabei, kein Verhör; Kyle soll zeigen, was er gefunden hat (Dad: «Wenn du etwas hast, bring es dann»). Dad: bis dahin nichts gegen «die Leute»
+- Geschichte-Wiederholung (Mo 19.11., 10:30): nicht angefangen, Dad: Küche, mit Dad in der Nähe (Zeit heute offen)
 - Samstag, Küchentisch: Kyle lernt Französisch mit Mom (Zeit offen)
-- Nachmittag: für Kyle gestrichen (Strafe, kein Ausgang), soweit Dad nichts anderes sagt
-- Jack: Basketball-Training Fr 16:15–17:45 (erledigt); Mo, Mi, Fr Training, Spiele meist samstags
+- Gaming-PC bleibt in der Garage (Dad: heute nicht zurück); Zimmertür weiter in der Garage
+- Nachmittag/Abend: nur Schule und zu Hause (neue Strafe, siehe unten)
+- Mom: Montag 19.11. «Arzttermin» (nur Mom; Zeit offen)
+- Jack: Basketball-Training Fr 16:15–17:45 (erledigt); Mo, Mi, Fr Training, Spiele meist samstags; 12:00 Ende Samstagsmodul
+
+NEUE STRAFE (Dad, Sa 17.11., 08:09; gilt bis auf Weiteres, Dauer bestimmt Dad)
+- Nur noch Schule und zu Hause (Modul, Training, Arzt, Kirche). Alles andere nur, wenn Mom oder Dad davon wissen und es erlaubt haben. Abends zu Hause.
+- Handy bleibt bei Kyle; bei Dads Anruf rangehen.
+- Gaming-PC bleibt in der Garage.
+- Dads Regeln und die früheren Auflagen (Abschnitt «Strafe und Auflagen», Abholung 16:00 Haupttor usw.) gelten, soweit nichts anderes gesagt wurde.
 
 SO 18.11.
 - 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad: «Wenn ich kann, komme ich»)
@@ -184,7 +197,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11.
 [ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
-[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 00:57: nicht angefangen; Dad: Samstag nach 08:00 Küche)
+[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 11:17: nicht angefangen; Dad wollte es Samstag in der Küche; Zeit offen)
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
