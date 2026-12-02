@@ -63,6 +63,7 @@ Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 
 **Küche und Essbereich** (`kueche-wohnzimmer.png`)
 - Helle Familienküche mit cremeweissen Schränken. Links unter den Fenstern die Spüle mit Doppelbecken, Kaffeemaschine und Toaster; rechts Gasherd mit Backofen und Dunstabzug.
+- **Geschirrspüler** neben der Spüle (Spielerfestlegung 02.12.2026). Von Hand gespült werden nur grosse Töpfe, Pfannen und was nicht in die Maschine darf; alles andere wird kurz abgespült und eingeräumt. Ein- und Ausräumen ist Kyles Ämtli (vergisst er oft).
 - In der Mitte die Kücheninsel mit Holzplatte, zwei, drei Hocker davor, oft für schnelles Frühstück, Hausaufgaben oder kurze Gespräche. Eine Obstschale.
 - Dahinter offen der Essbereich: runder Holztisch mit sechs Stühlen, Lampe darüber, Teppich, Fenster mit Vorhängen.
 
