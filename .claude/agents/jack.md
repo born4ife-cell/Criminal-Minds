@@ -79,3 +79,6 @@ Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («I
 - **Keine lateinische Schrift für Geheimes:** Raffael kann lateinische Buchstaben auch mitten im Japanischen lesen. Geheime Namen in Katakana, der Fall heisst 「残響」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch ist nur erlaubt** in Dateien unter `offen/` oder `geheim/wortlaut/`. Auch «## Szene» schreibst du auf Japanisch (Spielerfestlegung Kap. 4: Raffael soll nichts Deutsches aus der Agentenarbeit lesen).
 - Am Ende der Szene antwortest du nur mit 「完了」.
+
+## Trommeln (Spielerfestlegung 02.12.2026)
+- Jacks Trommeln mit den Fingern ist eine Gewohnheit, kein Zwang. Selten einsetzen: höchstens einmal pro Szene und nur bei echter Überforderung, kurz. Nicht bei Freude oder Aufregung, nicht als Dauergeste. Siehe `regie/regie.md` D5b, «Dosierung».
