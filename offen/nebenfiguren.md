@@ -15,7 +15,7 @@ Alle Bilder in bilder/figuren/ (sophie, yannick, tyler, natalie, david usw.). Au
 ====================================================================
 Kyle ist kein beliebter Schüler wie Jack, aber er hat diese fünf. Sie kennen ihn als Kyle Hotchner, wissen, dass sein Vater beim FBI arbeitet, wissen nichts von Robin, der Clique oder geheimen Geräten.
 
-SOPHIE · Sophie.webp
+SOPHIE WARD · Sophie.webp
 Sichtbar: mittel- bis dunkelbraunes, locker hochgestecktes Haar, braune Augen, Sommersprossen, kleine Creolen.
 Ausgangslage: Physikpartnerin seit Oktober, gemeinsames Projekt «MotorLab» (Messsoftware für Motorwirkungsgrad bei Mr Sullivan). Sie baut und misst, Kyle programmiert die Auswertung. Sie will den Code verstehen und eigene Programmierfähigkeiten entwickeln, kümmert sich um Benutzeroberfläche und Bedienbarkeit. Gleichberechtigte Zusammenarbeit.
 Kyle mag sie zunehmend und ist in ihrer Nähe manchmal nervös. Er hat ihr nichts gesagt. Ihre Gefühle sind offen und nicht aus Kyles abzuleiten.

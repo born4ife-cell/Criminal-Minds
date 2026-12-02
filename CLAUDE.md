@@ -107,6 +107,7 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 | `jack` | Opus | Jack Hotchner |
 | `bau` | Sonnet | Morgan, Reid, Garcia, JJ, Prentiss, Rossi und weitere FBI-Leute |
 | `schule` | Sonnet | Freunde, Lehrkräfte, Ulrich und seine Clique, Mitschüler |
+| `sophie` | Opus | Sophie Ward (seit Kap. 8 aufgestuft, Spielerwunsch) |
 | `umfeld` | Sonnet | Sean, Jessica, Grosseltern, Haleys Freundinnen, Nachbarn |
 | `chronist` | Sonnet | Buchhaltung: Dateien nachführen, Kapitelabschluss |
 | `pruefer` | Sonnet | Widersprüche zwischen Dateien suchen |
