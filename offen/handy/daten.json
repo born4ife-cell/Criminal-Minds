@@ -1555,16 +1555,11 @@
    "erledigt": false
   },
   {
-   "fach": "Englisch (Parker)",
-   "aufgabe": "The Great Gatsby, Kapitel 7 lesen",
-   "faellig": "2018-11-19 13:00",
-   "erledigt": false
-  },
-  {
    "fach": "Chemie (Castellano)",
    "aufgabe": "Arbeitsblatt Puffersysteme, Nr. 1–4",
    "faellig": "2018-11-21 23:59",
-   "erledigt": false
+   "erledigt": false,
+   "stand": "Sa 17.11.: fertig, noch nicht hochgeladen"
   }
  ],
  "lernjournal": [
