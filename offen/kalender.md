@@ -252,3 +252,57 @@ Fr 16.11., 12:21, Mathematik, Mrs Okafor: «Logarithmengesetze vertieft. Arbeite
 Fr 16.11., 15:01, Kung-Fu, Mr Henderson: «Pünktlich. Saubere Blocktechnik, rücksichtsvoll mit einem jüngeren Partner. Einmal kurz zur Toilette (4 Min.). So weitermachen.»
 Fr 16.11., 16:01, Lernjournal und Wochenabschluss, Simon: «Wochenreflexion fristgerecht abgegeben (Fr 12:58), ehrlich und mit konkreten Zielen für nächste Woche. Im Wochenabschluss ruhig und konzentriert.»
 Sa 17.11., 09:51, Behavioral Psychology & Criminology, Mrs Hollis: «Pünktlich. Sehr aktive, sachliche Beteiligung zum Thema Zeugenaussagen und Fehlinformationseffekt; brachte ein durchdachtes Argument zu Erinnerungslücken unter Stress und ging auf Gegenargumente ein. Hat das Modul um 09:48 für einen Arzttermin verlassen (vom Vater angemeldet). Den zweiten Teil (Fallbesprechung) bitte mit Natalie nachholen.»
+
+====================================================================
+8. NOTEN HERBSTSEMESTER 2018/19 (Stand Sa 17.11., Spielerfestlegung: Semesterverlauf bis 09.11. nachträglich festgelegt)
+====================================================================
+Mathematik:
+- 06.09. Quiz «Lineare Funktionen»: A (96 %)
+- 20.09. Hausaufgabe «Quadratische Gleichungen»: B (84 %) · Zwei Aufgaben fehlten.
+- 05.10. Test «Funktionen und Gleichungen»: A (97 %)
+- 25.10. Quiz «Potenzen und Wurzeln»: A− (91 %) · Flüchtigkeitsfehler bei 3b und 5.
+- 08.11. Test «Exponentialfunktionen»: A (95 %)
+Informatik:
+- 19.09. Projekt «Textadventure in Python»: A (98 %)
+- 10.10. Test «Algorithmen und Sortierverfahren»: A (100 %)
+- 31.10. Projekt «Datenbank und SQL-Abfragen»: A− (92 %) · Dokumentation sehr knapp.
+Physik:
+- 13.09. Test «Kinematik»: A− (91 %)
+- 27.09. Laborbericht «Freier Fall»: B+ (88 %) · Einheiten in der Tabelle fehlen.
+- 18.10. Test «Kräfte und Newtonsche Gesetze»: A (94 %)
+- 31.10. Zwischenbericht «MotorLab Messreihe 1 (mit Sophie)»: A (95 %)
+Chemie:
+- 12.09. Test «Atombau und Periodensystem»: A− (90 %)
+- 03.10. Laborprotokoll «Säure-Base-Titration»: B (84 %) · Einen Tag verspätet (−5 %).
+- 24.10. Test «Säuren und Basen»: B+ (89 %)
+Biologie:
+- 14.09. Test «Zellbiologie»: B (85 %)
+- 12.10. Lernkarten-Check «Kapitel 5, Membranen»: C+ (78 %) · Lernkarten unvollständig.
+- 26.10. Referat «Enzyme (Partnerarbeit)»: B+ (87 %)
+Englisch:
+- 07.09. Aufsatz «Personal Narrative»: B+ (88 %)
+- 05.10. Quiz «The Great Gatsby, Kapitel 1–3»: A (94 %)
+- 19.10. Textanalyse «Symbolik in Gatsby, Kapitel 4»: A− (92 %)
+- 31.10. Stellungnahme «Social Media und Demokratie»: B− (81 %) · Zwei Tage verspätet (−10 %).
+Geschichte:
+- 19.09. Test «Kolonialzeit und Unabhängigkeit»: B (83 %) · Starke Argumente, Daten lückenhaft.
+- 10.10. Quellenanalyse «Federalist No. 10»: C+ (77 %) · Aufbau nach Vorgabe fehlt, Quelle nicht angegeben.
+- 31.10. Test «Verfassung und frühe Republik»: B− (81 %)
+Politik und Gesellschaft:
+- 27.09. Debatte (mündlich) «Wahlrecht ab 16»: A (95 %)
+- 25.10. Kurzaufsatz «Gewaltenteilung»: B (84 %) · Scharf argumentiert, Belege dünn.
+Religion und Ethik:
+- 10.09. Reflexion «Das Gewissen»: C (74 %) · Thema teilweise verfehlt, Ton respektlos.
+- 15.10. Test «Die Bergpredigt»: B− (80 %)
+Französisch:
+- 07.09. Vokabeltest «Unité 2»: D (62 %)
+- 21.09. Rédaction «Mes vacances»: D+ (67 %) · Verspätet abgegeben.
+- 05.10. Test «Passé composé et imparfait»: C− (71 %)
+- 19.10. Vokabeltest «Unité 3»: D (64 %)
+- 26.10. Hausaufgabe «Exercices Unité 3»: F (40 %) · Unvollständig.
+Kung-Fu:
+- 28.09. Technikprüfung «Form, 1. Teil»: A (97 %)
+- 26.10. Technikprüfung «Form, 2. Teil»: A (95 %) · Verspätet zur Prüfung erschienen.
+Französisch zusätzlich: Test Subjonctif (09.11.): F (50 %), siehe Abschnitt 4.
+Abgegeben, noch nicht bewertet: Chemie Laborprotokoll pH-Indikatoren (15.11.), Englisch Stellungnahme Gentrifizierung (15.11.), Biologie Begriffstest Zellatmung (15.11.), Mathematik S. 118 (17.11.), Geschichte Quellenanalyse Monroe-Doktrin (17.11.).
+Schnitt (ungefähr): Informatik A, Kung-Fu A, Mathematik A, Physik A−, Politik A−, Englisch B+, Chemie B+, Biologie B, Geschichte B−, Religion und Ethik C+, Französisch F.

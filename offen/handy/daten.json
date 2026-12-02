@@ -2297,6 +2297,310 @@
     "uhrzeit": "15:31",
     "ungelesen": false
    }
+  ],
+  "noten": [
+   {
+    "fach": "Mathematik",
+    "datum": "2018-09-06",
+    "art": "Quiz",
+    "titel": "Lineare Funktionen",
+    "note": "A",
+    "prozent": 96
+   },
+   {
+    "fach": "Mathematik",
+    "datum": "2018-09-20",
+    "art": "Hausaufgabe",
+    "titel": "Quadratische Gleichungen",
+    "note": "B",
+    "prozent": 84,
+    "hinweis": "Zwei Aufgaben fehlten."
+   },
+   {
+    "fach": "Mathematik",
+    "datum": "2018-10-05",
+    "art": "Test",
+    "titel": "Funktionen und Gleichungen",
+    "note": "A",
+    "prozent": 97
+   },
+   {
+    "fach": "Mathematik",
+    "datum": "2018-10-25",
+    "art": "Quiz",
+    "titel": "Potenzen und Wurzeln",
+    "note": "A−",
+    "prozent": 91,
+    "hinweis": "Flüchtigkeitsfehler bei 3b und 5."
+   },
+   {
+    "fach": "Mathematik",
+    "datum": "2018-11-08",
+    "art": "Test",
+    "titel": "Exponentialfunktionen",
+    "note": "A",
+    "prozent": 95
+   },
+   {
+    "fach": "Informatik",
+    "datum": "2018-09-19",
+    "art": "Projekt",
+    "titel": "Textadventure in Python",
+    "note": "A",
+    "prozent": 98
+   },
+   {
+    "fach": "Informatik",
+    "datum": "2018-10-10",
+    "art": "Test",
+    "titel": "Algorithmen und Sortierverfahren",
+    "note": "A",
+    "prozent": 100
+   },
+   {
+    "fach": "Informatik",
+    "datum": "2018-10-31",
+    "art": "Projekt",
+    "titel": "Datenbank und SQL-Abfragen",
+    "note": "A−",
+    "prozent": 92,
+    "hinweis": "Dokumentation sehr knapp."
+   },
+   {
+    "fach": "Physik",
+    "datum": "2018-09-13",
+    "art": "Test",
+    "titel": "Kinematik",
+    "note": "A−",
+    "prozent": 91
+   },
+   {
+    "fach": "Physik",
+    "datum": "2018-09-27",
+    "art": "Laborbericht",
+    "titel": "Freier Fall",
+    "note": "B+",
+    "prozent": 88,
+    "hinweis": "Einheiten in der Tabelle fehlen."
+   },
+   {
+    "fach": "Physik",
+    "datum": "2018-10-18",
+    "art": "Test",
+    "titel": "Kräfte und Newtonsche Gesetze",
+    "note": "A",
+    "prozent": 94
+   },
+   {
+    "fach": "Physik",
+    "datum": "2018-10-31",
+    "art": "Zwischenbericht",
+    "titel": "MotorLab Messreihe 1 (mit Sophie)",
+    "note": "A",
+    "prozent": 95
+   },
+   {
+    "fach": "Chemie",
+    "datum": "2018-09-12",
+    "art": "Test",
+    "titel": "Atombau und Periodensystem",
+    "note": "A−",
+    "prozent": 90
+   },
+   {
+    "fach": "Chemie",
+    "datum": "2018-10-03",
+    "art": "Laborprotokoll",
+    "titel": "Säure-Base-Titration",
+    "note": "B",
+    "prozent": 84,
+    "hinweis": "Einen Tag verspätet (−5 %)."
+   },
+   {
+    "fach": "Chemie",
+    "datum": "2018-10-24",
+    "art": "Test",
+    "titel": "Säuren und Basen",
+    "note": "B+",
+    "prozent": 89
+   },
+   {
+    "fach": "Biologie",
+    "datum": "2018-09-14",
+    "art": "Test",
+    "titel": "Zellbiologie",
+    "note": "B",
+    "prozent": 85
+   },
+   {
+    "fach": "Biologie",
+    "datum": "2018-10-12",
+    "art": "Lernkarten-Check",
+    "titel": "Kapitel 5, Membranen",
+    "note": "C+",
+    "prozent": 78,
+    "hinweis": "Lernkarten unvollständig."
+   },
+   {
+    "fach": "Biologie",
+    "datum": "2018-10-26",
+    "art": "Referat",
+    "titel": "Enzyme (Partnerarbeit)",
+    "note": "B+",
+    "prozent": 87
+   },
+   {
+    "fach": "Englisch",
+    "datum": "2018-09-07",
+    "art": "Aufsatz",
+    "titel": "Personal Narrative",
+    "note": "B+",
+    "prozent": 88
+   },
+   {
+    "fach": "Englisch",
+    "datum": "2018-10-05",
+    "art": "Quiz",
+    "titel": "The Great Gatsby, Kapitel 1–3",
+    "note": "A",
+    "prozent": 94
+   },
+   {
+    "fach": "Englisch",
+    "datum": "2018-10-19",
+    "art": "Textanalyse",
+    "titel": "Symbolik in Gatsby, Kapitel 4",
+    "note": "A−",
+    "prozent": 92
+   },
+   {
+    "fach": "Englisch",
+    "datum": "2018-10-31",
+    "art": "Stellungnahme",
+    "titel": "Social Media und Demokratie",
+    "note": "B−",
+    "prozent": 81,
+    "hinweis": "Zwei Tage verspätet (−10 %)."
+   },
+   {
+    "fach": "Geschichte",
+    "datum": "2018-09-19",
+    "art": "Test",
+    "titel": "Kolonialzeit und Unabhängigkeit",
+    "note": "B",
+    "prozent": 83,
+    "hinweis": "Starke Argumente, Daten lückenhaft."
+   },
+   {
+    "fach": "Geschichte",
+    "datum": "2018-10-10",
+    "art": "Quellenanalyse",
+    "titel": "Federalist No. 10",
+    "note": "C+",
+    "prozent": 77,
+    "hinweis": "Aufbau nach Vorgabe fehlt, Quelle nicht angegeben."
+   },
+   {
+    "fach": "Geschichte",
+    "datum": "2018-10-31",
+    "art": "Test",
+    "titel": "Verfassung und frühe Republik",
+    "note": "B−",
+    "prozent": 81
+   },
+   {
+    "fach": "Politik und Gesellschaft",
+    "datum": "2018-09-27",
+    "art": "Debatte (mündlich)",
+    "titel": "Wahlrecht ab 16",
+    "note": "A",
+    "prozent": 95
+   },
+   {
+    "fach": "Politik und Gesellschaft",
+    "datum": "2018-10-25",
+    "art": "Kurzaufsatz",
+    "titel": "Gewaltenteilung",
+    "note": "B",
+    "prozent": 84,
+    "hinweis": "Scharf argumentiert, Belege dünn."
+   },
+   {
+    "fach": "Religion und Ethik",
+    "datum": "2018-09-10",
+    "art": "Reflexion",
+    "titel": "Das Gewissen",
+    "note": "C",
+    "prozent": 74,
+    "hinweis": "Thema teilweise verfehlt, Ton respektlos."
+   },
+   {
+    "fach": "Religion und Ethik",
+    "datum": "2018-10-15",
+    "art": "Test",
+    "titel": "Die Bergpredigt",
+    "note": "B−",
+    "prozent": 80
+   },
+   {
+    "fach": "Französisch",
+    "datum": "2018-09-07",
+    "art": "Vokabeltest",
+    "titel": "Unité 2",
+    "note": "D",
+    "prozent": 62
+   },
+   {
+    "fach": "Französisch",
+    "datum": "2018-09-21",
+    "art": "Rédaction",
+    "titel": "Mes vacances",
+    "note": "D+",
+    "prozent": 67,
+    "hinweis": "Verspätet abgegeben."
+   },
+   {
+    "fach": "Französisch",
+    "datum": "2018-10-05",
+    "art": "Test",
+    "titel": "Passé composé et imparfait",
+    "note": "C−",
+    "prozent": 71
+   },
+   {
+    "fach": "Französisch",
+    "datum": "2018-10-19",
+    "art": "Vokabeltest",
+    "titel": "Unité 3",
+    "note": "D",
+    "prozent": 64
+   },
+   {
+    "fach": "Französisch",
+    "datum": "2018-10-26",
+    "art": "Hausaufgabe",
+    "titel": "Exercices Unité 3",
+    "note": "F",
+    "prozent": 40,
+    "hinweis": "Unvollständig."
+   },
+   {
+    "fach": "Kung-Fu",
+    "datum": "2018-09-28",
+    "art": "Technikprüfung",
+    "titel": "Form, 1. Teil",
+    "note": "A",
+    "prozent": 97
+   },
+   {
+    "fach": "Kung-Fu",
+    "datum": "2018-10-26",
+    "art": "Technikprüfung",
+    "titel": "Form, 2. Teil",
+    "note": "A",
+    "prozent": 95,
+    "hinweis": "Verspätet zur Prüfung erschienen."
+   }
   ]
  },
  "dc_alt": {
