@@ -398,3 +398,6 @@ Gemischt: Kurze Nachrichten, Anrufe und Pings als abgesetzte Textblöcke im Spie
 
 D9a. AUFGABEN IM HANDY NACHFÜHREN (Spielerfestlegung 29.11.2026)
 - Die Spielleitung hält die Aufgabenliste im Handy (daten.json) und offen/kalender.md laufend aktuell: Neue Hausaufgaben aus Lektionen sofort eintragen. Teilweise im Unterricht Erledigtes aus der Aufgabe herausnehmen. Was Kyle im Spiel erledigt, sofort abhaken und danach aus der Liste entfernen. Danach die Handy-Seite neu veröffentlichen.
+
+D7b. HINTERGRUND NICHT WIEDERHOLEN (Spielerfestlegung 02.12.2026, Kap. 8)
+- Unveränderte Zustände im Hintergrund (z. B. «die Tür des Arbeitszimmers bleibt zu») nicht in jeder Antwort erwähnen. Erst erzählen, wenn sich etwas ändert (die Tür geht auf, jemand kommt heraus).
