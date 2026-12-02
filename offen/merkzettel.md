@@ -63,7 +63,10 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
   - **Dad (Sa 08:09, Küche, Mom dabei):** Neue Strafe: nur noch Schule und zu Hause (Modul, Training, Arzt, Kirche). Alles andere nur, wenn Mom oder Dad davon wissen und es erlaubt haben. Abends zu Hause. Handy immer dabei, bei Dads Anruf rangehen («Wenn es nicht klingelt, kriegst du es nicht noch einmal zurück»). Gaming-PC bleibt in der Garage, Dauer bestimmt Dad. Dad will die Leute und deinen Spitznamen «selber rausfinden».
   - **Heute:** 08:40 fährt Dad dich zum Samstagsmodul («keine Minute zu spät»). 09:50 holt Mom dich dort ab, 10:15 Dr. Walker (du Tetanus, Mom Untersuchung). Hand: Mom soll sie neu verbinden, nicht nass machen.
   - **Jack (Sa 01:05):** Nächstes Mal Jack fragen, ob er mitkommt oder bleibt; er will selbst entscheiden.
-  - **SIM-Karte:** liegt seit Sa 07:43 in Jacks Sporttasche, Seitentasche, in der alten Socke (Jacks Angebot; Jack weiss noch nicht, dass sie schon drin ist).
+  - **Mom (Sa 10:10, Parkplatz bei Dr. Walker):** Kyle hat versprochen, niemandem zu sagen, dass Mom vielleicht schwanger ist, auch Dad nicht. Nur zwischen Kyle und Jack. Mom fragt heute die Ärztin und entscheidet selbst, wann und wie sie es sagt.
+  - **Dad und Mom (Sa morgens):** Kyle hat beiden versprochen, die Gruppe nicht zu warnen. Dad: heute nichts gegen sie, bis zum Gespräch heute Abend (nach dem Arzt, Mom dabei).
+  - **SIM-Karte (DC):** am Sa 08:32 in Jacks Zimmer zerschnitten, die Schnipsel in Kyles Hosentasche. Das iPhone 6 hat Kyle von Tyler zurück (in einem zugeklebten Schokomilchkarton im Rucksack, ausgeschaltet).
+  - **ALT – SIM-Karte:** lag seit Sa 07:43 in Jacks Sporttasche, Seitentasche, in der alten Socke (Jacks Angebot; Jack weiss noch nicht, dass sie schon drin ist).
 
 - **Neu seit Fr 16.11. abends (Kapitel 5):**
   - **Dad (Sa 00:43–00:52, Wohnzimmer):** Morgen 08:00, Küche, Kyle und Dad: «Die Wahrheit. Alles.» (Kyle hat «Ja» gesagt, ohne zu wissen, wie viel.) Für das Weggehen heute Nacht keine weitere Strafe heute; der Rest morgen. Gaming-PC bleibt in der Garage (Dauer offen). Das normale Handy gibt Dad morgen zurück. «Was ihr teilt, kann ich nicht verbieten, aber erzählt niemandem ausserhalb davon» (Kyle und Jack haben beide zugesagt).
