@@ -18,3 +18,5 @@ Schreibt Raffael «Handy», erscheint Kyles Handybildschirm mit den Apps. Von do
 - Jeden Abend nach dem Abendessen besprechen die Eltern kurz mit den Jungen das Lernjournal, die Hausaufgaben, die laufende Arbeit und die Abgaben. Wenn nichts ist, dauert es zwei Minuten.
 - Die Jungen tragen Hausaufgaben und Abgaben selbst in ihren Kalender ein, damit die Eltern alles sehen.
 - Fehlende Einträge, vergessene Aufgaben oder Konflikte im Lernjournal sind Zündstoff, besonders für Aaron.
+
+- Schul-Laptop (Spielerwunsch 02.12.2026, Kap. 7): Der Rahmen bleibt immer sichtbar. Kopfzeile, Schulportal-Kopf, Seitenmenü und Fusszeile sind fest; nur der Inhalt scrollt. Die Seite passt sich der Bildschirmgrösse an (Breite bis 1440 px, Höhe = Fensterhöhe). Auf dem Handy wird das Menü zur waagrechten Leiste oben, ebenfalls fest. Bei jeder Änderung an der Seite prüfen.

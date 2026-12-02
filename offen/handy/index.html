@@ -108,19 +108,21 @@ body{flex-direction:column;align-items:center}
 .devsw{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:3px;margin-bottom:12px}
 .devsw button{background:none;border:0;color:var(--muted);font:inherit;font-size:13px;padding:6px 14px;border-radius:16px;cursor:pointer}
 .devsw button[aria-pressed="true"]{background:var(--accent);color:#04261f}
-.laptop{display:none;width:100%;max-width:1040px}
+.laptop{display:none;width:100%;max-width:1440px}
+body.lap-on{height:100vh;height:100dvh;overflow:hidden}
 .lap-on .phone{display:none}.lap-on .laptop{display:block}
 .lid{background:#1b1f23;border:1px solid #2e353b;border-radius:16px 16px 6px 6px;padding:10px}
 .base{height:14px;margin:0 -2%;background:linear-gradient(#3a4046,#24292e);border-radius:0 0 14px 14px}
 .lscreen{--p-bg:#f4f6f8;--p-card:#fff;--p-line:#dfe4e8;--p-fg:#1d2a33;--p-muted:#5f707b;--p-acc:#7a1f2b;--p-acc2:#f3e6e8;--p-warn:#a15c00;
-  color-scheme:light;background:var(--p-bg);color:var(--p-fg);border-radius:6px;overflow:hidden;min-height:min(640px,calc(100vh - 120px));display:flex;flex-direction:column;font-size:14px}
+  color-scheme:light;background:var(--p-bg);color:var(--p-fg);border-radius:6px;overflow:hidden;height:calc(100vh - 130px);height:calc(100dvh - 130px);min-height:360px;display:flex;flex-direction:column;font-size:14px}
 .ltop{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#20262b;color:#cfd8de;font-size:12px;padding:5px 12px;font-variant-numeric:tabular-nums}
 .ltop .r{display:flex;gap:12px}
 .lhead{display:flex;align-items:center;gap:12px;background:var(--p-acc);color:#fff;padding:10px 16px}
 .lhead .crest{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--p-acc);display:grid;place-items:center;font-weight:700;font-size:13px;flex:none}
 .lhead b{font-size:15px}.lhead small{display:block;opacity:.8;font-size:12px}
-.lbody{flex:1;display:flex;min-height:0}
-.lnav{width:190px;flex:none;background:var(--p-card);border-right:1px solid var(--p-line);padding:10px 8px;display:flex;flex-direction:column;gap:2px}
+.lbody{flex:1;display:flex;min-height:0;overflow:hidden}
+.ltop,.lhead,.lnote{flex:none}
+.lnav{width:190px;flex:none;background:var(--p-card);border-right:1px solid var(--p-line);padding:10px 8px;display:flex;flex-direction:column;gap:2px;overflow-y:auto}
 .lnav button{text-align:left;background:none;border:0;font:inherit;color:var(--p-fg);padding:8px 10px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between}
 .lnav button[aria-current="page"]{background:var(--p-acc2);color:var(--p-acc);font-weight:600}
 .lnav .cnt{background:var(--p-acc);color:#fff;border-radius:9px;font-size:11px;padding:0 6px}
@@ -168,7 +170,7 @@ body{flex-direction:column;align-items:center}
 .spw .col.today{border-color:var(--p-acc)}
 .spw .l{font-size:12.5px;padding:5px 0;border-bottom:1px solid var(--p-line)}.spw .l:last-child{border:0}
 .spw .l span{display:block;color:var(--p-muted);font-size:11px;font-variant-numeric:tabular-nums}
-@media (max-width:700px){.lbody{flex-direction:column}.lnav{width:auto;flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--p-line)}.lnav button{white-space:nowrap}.lnav .cnt{margin-left:6px}.lmain{padding:14px}.base{display:none}}
+@media (max-width:700px){.lscreen{height:calc(100vh - 100px);height:calc(100dvh - 100px)}.lbody{flex-direction:column}.lnav{flex:none}.lmain{flex:1;min-height:0}.lnav{width:auto;flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--p-line)}.lnav button{white-space:nowrap}.lnav .cnt{margin-left:6px}.lmain{padding:14px}.base{display:none}}
 @media (prefers-reduced-motion:no-preference){.view{animation:fade .18s ease-out}@keyframes fade{from{opacity:.6}to{opacity:1}}}
 </style>
 
@@ -542,6 +544,7 @@ function renderLaptop(){
   const [rk,...rp]=lroute.split("-"); const r=LV[rk]?rk:"uebersicht"; const arg=rp.join("-");
   const navr={abgabe:"abgaben",pruefung:"pruefungen",arbeiten:"aufgaben"}[r]||r; const offen=offeneAufg().filter(h=>h.late||Math.round((dt(h.faellig.split(" ")[0])-dt(j.datum))/864e5)<=1).length; const um=(L().mails||[]).filter(m=>m.ungelesen).length; const neuK=live.abg.filter(a=>a.status==="korrigiert"&&!a.gesehen).length+live.pr.filter(a=>a.status==="korrigiert"&&!a.gesehen).length;
   el.innerHTML=top+`<div class="lhead"><span class="crest">CR</span><div><b>Schulportal</b><small>Covenant Ridge Academy · Kyle Hotchner, 11. Klasse</small></div></div><div class="lbody"><nav class="lnav">${LNAV.map(([k,t])=>`<button aria-current="${k===navr?"page":"false"}" onclick="lgo('${k}')">${t}${k==="aufgaben"&&offen?`<span class="cnt">${offen}</span>`:k==="mail"&&um?`<span class="cnt">${um}</span>`:k==="lernzeit"&&wartend().length?`<span class="cnt">${wartend().length}</span>`:k==="noten"&&neuK?`<span class="cnt">${neuK}</span>`:""}</button>`).join("")}</nav><main class="lmain">${live.warn?`<div class="lhint">${esc(live.warn)}</div>`:""}${LV[r](arg)}</main></div><div class="lnote">Angemeldet über das Schulnetz. Nur für schulische Zwecke.</div>`;
+  {const cur=el.querySelector('.lnav [aria-current="page"]');if(cur&&cur.parentElement.scrollWidth>cur.parentElement.clientWidth){const n=cur.parentElement;n.scrollLeft=cur.offsetLeft-n.clientWidth/2+cur.clientWidth/2;}}
 }
 
 /* ---- Routing und Rendern ---- */
