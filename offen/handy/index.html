@@ -189,6 +189,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const dt=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const dlabel=s=>{const d=dt(s);return `${WTL[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`};
 const G=()=>dc?"dc":"normal";
+const DCN=()=>(D&&D.dc&&D.dc.name)||"DC-Handy";
 const kontakte=()=>dc?D.dc.kontakte:D.kontakte;
 const kont=id=>kontakte().find(k=>k.id===id)||{name:id,bild:""};
 const ichBild=()=>dc?D.dc.ich_bild:D.ich_bild;
@@ -256,7 +257,7 @@ function home(){
     <div class="clock"><div class="t">${esc(j.uhrzeit)}</div><div class="d">${esc(dlabel(j.datum))}</div>${dc&&D.dc.ich_bild?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(D.dc.ich_bild)}" alt="">Robin</div>`:""}</div>
     ${notes.length?`<div class="notes">${notes.map(n=>`<div class="note"><b>${esc(n.app)} · ${esc(n.uhrzeit)}</b>${esc(n.text)}</div>`).join("")}</div>`:""}
     <div class="grid">${apps.map(([id,l,c,ic,b])=>`<button class="app" onclick="go('${id}')"><i style="background:${c}">${ic}${b?`<span class="badge">${b}</span>`:""}</i>${l}</button>`).join("")}</div>
-    <button class="switch" onclick="toggleDc()">${dc?"Zum normalen Handy":"DC-Handy hervorholen"}</button>
+    <button class="switch" onclick="toggleDc()">${dc?"Zum normalen Handy":(DCN()+" hervorholen")}</button>
     ${live.warn?`<div class="hint">${esc(live.warn)}</div>`:""}
   </div>`;
 }
@@ -267,7 +268,7 @@ function chats(){
     const k=kont(c.mit), m=c.nachrichten[c.nachrichten.length-1]||{}, u=unread(g,c);
     return `<button class="row" onclick="go('chat-${esc(c.mit)}')">${av(k)}<div class="mid"><div class="name">${esc(c.titel||k.name)}</div><div class="prev">${m.von==="ich"?"Du: ":""}${esc(m.text||"")}</div></div><div class="time">${esc(m.uhrzeit||"")}${u?`<div class="ubadge">${u}</div>`:""}</div></button>`}).join("")
     :`<div class="empty">Noch keine Nachrichten.</div>`;
-  return bar(dc?"DC · Nachrichten":"Nachrichten")+`<div class="scroll">${body}<button class="switch" onclick="go('kontakte')">Neuer Chat</button></div>`;
+  return bar(dc?DCN()+" · Nachrichten":"Nachrichten")+`<div class="scroll">${body}<button class="switch" onclick="go('kontakte')">Neuer Chat</button></div>`;
 }
 
 function ticks(m){
@@ -349,7 +350,7 @@ function waehlt(mit){
 }
 function eingehend(){
   const a=live.anruf, k=(a.geraet==="dc"?D.dc.kontakte:D.kontakte).find(x=>x.id===a.mit)||{name:a.mit,bild:""};
-  return `<div class="call">${av(k,"lg")}<div class="lab">Eingehender Anruf${a.geraet==="dc"?" · DC-Handy":""}</div><h2>${esc(k.name)}</h2><div class="due">Mobiltelefon</div>
+  return `<div class="call">${av(k,"lg")}<div class="lab">Eingehender Anruf${a.geraet==="dc"?(" · "+DCN()):""}</div><h2>${esc(k.name)}</h2><div class="due">Mobiltelefon</div>
   <div class="btns"><button class="cb" style="background:var(--bad)" onclick="anrufAntwort('abgelehnt')">Ablehnen</button><button class="cb" style="background:#1e9a52" onclick="anrufAntwort('angenommen')">Annehmen</button></div></div>`;
 }
 async function anrufAntwort(s){
@@ -583,13 +584,13 @@ const hat=g=>{const b=live.besitz&&live.besitz[g];return !(b&&(b.kyle===false||b
 function gesperrt(){
   const g=G(), b=(live.besitz&&live.besitz[g])||{}, other=g==="dc"?"normal":"dc";
   const wer=b.bei?esc(b.bei):"jemand anderes";
-  const name=g==="dc"?"Das DC-Handy":"Dein Handy";
-  const txt=b.kyle!==false&&b.zugriff===false?`${name} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:(g==="dc"?`Das DC-Handy ist gerade nicht bei dir.${b.bei?` (${wer})`:""}`:`Dein Handy hat gerade ${wer}.`);
+  const name=g==="dc"?DCN():"Dein Handy";
+  const txt=b.kyle!==false&&b.zugriff===false?`${name} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:(g==="dc"?`${DCN()} ist gerade nicht bei dir.${b.bei?` (${wer})`:""}`:`Dein Handy hat gerade ${wer}.`);
   const tip=b.kyle!==false&&b.zugriff===false?`<div class="hint">Wenn Kyle es hervorholt, schreib es im Spielchat.</div>`:"";
   return `<div class="call"><div class="lab">Kein Zugriff</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}${tip}
-  ${hat(other)?`<button class="switch" onclick="toggleDc()">${other==="dc"?"DC-Handy hervorholen":"Zum normalen Handy"}</button>`:andersWo(other)}</div>`;
+  ${hat(other)?`<button class="switch" onclick="toggleDc()">${other==="dc"?(DCN()+" hervorholen"):"Zum normalen Handy"}</button>`:andersWo(other)}</div>`;
 }
-function andersWo(o){const b=(live.besitz&&live.besitz[o])||{};const n=o==="dc"?"DC-Handy":"Normales Handy";const t=b.kyle===false?`${n}: bei ${esc(b.bei||"jemand anderem")}`:(b.zugriff===false?`${n}: ${esc(b.ort||"nicht griffbereit")}`:"");return t?`<div class="due" style="margin-top:14px">${t}</div>`:"";}
+function andersWo(o){const b=(live.besitz&&live.besitz[o])||{};const n=o==="dc"?DCN():"Normales Handy";const t=b.kyle===false?`${n}: bei ${esc(b.bei||"jemand anderem")}`:(b.zugriff===false?`${n}: ${esc(b.ort||"nicht griffbereit")}`:"");return t?`<div class="due" style="margin-top:14px">${t}</div>`:"";}
 function toggleDc(){dc=!dc;document.getElementById("phone").classList.toggle("dc",dc);go("")}
 function render(){
   if(!D) return;
@@ -599,13 +600,13 @@ function render(){
   const j=jetzt();
   $("#st-time").textContent=j.uhrzeit;
   {const a=akkuOf(G()), el=$("#st-batt"); el.textContent=a?(a.laedt?"⚡":"")+a.prozent+" %":"–"; el.className="batt"+(a&&a.laedt?" charge":a&&a.prozent<=15?" low":"");}
-  $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?"DC · VPN":"DC"):"";
+  $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?DCN()+" · VPN":DCN()):"";
   {const n=netzOf(G());$("#st-netz").textContent=n.wlan?"WLAN":(n.balken>0?(datenLeer(G())?BAR[n.balken]+" ✕":BAR[n.balken]):"Kein Netz");$("#st-ton").textContent=TON[tonOf(G())];}
   if(!dc&&!hat("normal")&&hat("dc")){dc=true;document.getElementById("phone").classList.add("dc");}
   const v=$("#view"); let h;
   if(!hat(G())) h=gesperrt();
   else if(gesperrtZeit(G())&&!route.startsWith("waehlt-")) h=sperrBild(gesperrtZeit(G()));
-  else if(leer(G())) h=`<div class="call"><div class="lab">Akku leer</div><h2 style="font-size:22px">${dc?"Das DC-Handy":"Dein Handy"} ist aus.</h2><div class="due">Steck es ein, um es zu laden.</div><button class="switch" onclick="laden()">Ladekabel anstecken</button></div>`;
+  else if(leer(G())) h=`<div class="call"><div class="lab">Akku leer</div><h2 style="font-size:22px">${dc?DCN():"Dein Handy"} ist aus.</h2><div class="due">Steck es ein, um es zu laden.</div><button class="switch" onclick="laden()">Ladekabel anstecken</button></div>`;
   else if(live.anruf&&live.anruf.status==="klingelt"&&(live.anruf.geraet||"normal")===G()) h=eingehend();
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
