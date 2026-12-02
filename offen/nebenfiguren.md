@@ -87,6 +87,7 @@ SIEZEN (und werden gesiezt):
 - REVEREND COLLINS · hält die Morgenandacht, ruhig, nah am Mikrofon.
 - **Mr Lindqvist** (Biologie): ruhig, sachlich, mag gute Fragen. Kap. 2 eingeführt.
 - **Mrs Delgado** (Politik und Gesellschaft): Kap. 2 eingeführt.
+- MRS HOLLIS · Samstagsmodul Behavioral Psychology & Criminology (neu, Kap. 6). Externe Lehrkraft, früher Bewährungshelferin, heute Psychologin. Ruhig, neugierig, lässt Schüler streiten, Lesebrille ins Haar geschoben. Siezt und wird gesiezt.
 - Weitere Lehrkräfte (Religion): Namen erst bei Bedarf festlegen und dann hier eintragen.
 
 ====================================================================
