@@ -58,6 +58,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - Dad will selbst mit Jack reden (wann, ist offen; Kyle hat Dad nichts versprochen, Jack gegenüber hat er Fr 14:08 nur angedeutet: «es geht um die ganze Familie, Dad spricht es zu Hause an»). Mom will heute Abend ruhig mit Dad über das Wecken am Morgen und die Tür reden.
 
 ## Versprechen und Abmachungen
+- **Mom (Sa 17.11., 08:20, Kap. 6):** Ihr Verdacht, vielleicht schwanger zu sein, bleibt unter uns, bis sie es sicher weiss (nur heute). Kein Wort zu Dad. Jack weiss Kyles Vermutung schon seit der Nacht; Mom weiss das jetzt. Wenn sie es weiss, sagt sie es selbst allen.
 
 - **Neu seit Fr 16.11. abends (Kapitel 5):**
   - **Dad (Sa 00:43–00:52, Wohnzimmer):** Morgen 08:00, Küche, Kyle und Dad: «Die Wahrheit. Alles.» (Kyle hat «Ja» gesagt, ohne zu wissen, wie viel.) Für das Weggehen heute Nacht keine weitere Strafe heute; der Rest morgen. Gaming-PC bleibt in der Garage (Dauer offen). Das normale Handy gibt Dad morgen zurück. «Was ihr teilt, kann ich nicht verbieten, aber erzählt niemandem ausserhalb davon» (Kyle und Jack haben beide zugesagt).
