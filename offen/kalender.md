@@ -170,6 +170,7 @@ NEUE STRAFE (Dad, Sa 17.11., 08:09; gilt bis auf Weiteres, Dauer bestimmt Dad)
 
 SO 18.11.
 - 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad: «Wenn ich kann, komme ich»)
+- 15:00 Tante Jessica kommt zum Kaffee, Thanksgiving planen (Mom, Sa 17.11. beim Mittagessen)
 - danach frei
 
 DI 20.11.
