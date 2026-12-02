@@ -1546,7 +1546,8 @@
    "fach": "Physik",
    "aufgabe": "MotorLab-Messreihe 2 auswerten (mit Sophie)",
    "faellig": "2018-11-20 10:50",
-   "erledigt": false
+   "erledigt": false,
+   "stand": "Sa 17.11.: fertig, Sophie schlägt vor, Mo nach dem Mittag zusammen hochzuladen"
   },
   {
    "fach": "Samstagsmodul",
@@ -2222,8 +2223,8 @@
    {
     "name": "MotorLab – Messreihe 2",
     "fach": "Physik",
-    "stand": "Tabellen und Grafik fertig; Fehlerbetrachtung von Kyle inkl. Abschnitt 4 «Knick bei 2400» und korrigierter Spalte, 72 %; Einheiten und Schluss: Sophie",
-    "geaendert": "Sa 17.11., 13:12",
+    "stand": "Tabellen, Grafiken mit Einheiten, Fehlerbetrachtung (Kyle, inkl. Abschnitt 4) und Schluss (Sophie): fertig zum Hochladen, 95 %",
+    "geaendert": "Sa 17.11., 16:45",
     "geteilt": "Sophie"
    },
    {
@@ -2291,6 +2292,15 @@
     "text": "Danke!! Den Knick bei 2400 seh ich auch. Einheiten mach ich am Wochenende, den Schluss schreib ich. Deine Fehlerbetrachtung ist super 🙂 S.",
     "datum": "2018-11-16",
     "uhrzeit": "15:31",
+    "ungelesen": false
+   },
+   {
+    "von": "Sophie",
+    "an": "Kyle",
+    "betreff": "Re: MotorLab – Fehlerbetrachtung Messreihe 2",
+    "text": "Hi Kyle,\n\nEinheiten sind jetzt in allen Grafiken drin, und den Schluss hab ich geschrieben (Abschnitt 5). Dein Abschnitt 4 mit dem Knick ist richtig gut, ich hab im Schluss darauf verwiesen. Schau's dir an, wenn du magst. Wenn nichts mehr ist, laden wir Montag nach der Mittagspause zusammen hoch?\n\nSchön, dass du wieder da bist.\nS.",
+    "datum": "2018-11-17",
+    "uhrzeit": "16:48",
     "ungelesen": false
    }
   ],
