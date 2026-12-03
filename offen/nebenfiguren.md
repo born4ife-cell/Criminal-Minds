@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 6 (Sonntag, 18.11.2018, 07:15; neu: Dr. Okafor, Notärztin; Tyler hat weiter Kyles iPhone, Rückgabe frühestens Mo 19.11.) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 6 (Sonntag, 18.11.2018, 07:15; neu: Dr. Brandt, Notärztin; Tyler hat weiter Kyles iPhone, Rückgabe frühestens Mo 19.11.) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -194,7 +194,7 @@ KAPITEL 4 (15.11., 22:23, bis 16.11.2018, 18:30), was Kyle erlebt hat
 - ULRICH WEBER: im Unterricht und am Tor nicht gesehen (keine neuen Fakten).
 
 KAPITEL 5 (16.11., 18:30, bis 17.11.2018, 14:10) und KAPITEL 6 (17.11., 14:10, bis 18.11., 07:15), was Kyle erlebt hat
-- DR. OKAFOR (Notärztin, Stafford Hospital, Sa 17.11. abends, neu; Frau, Mitte vierzig): sprach um 20:20 mit Mom über den Test (Kyle war im Röntgen), danach beim Röntgenbefund (feiner Riss im Kahnbein) sachlich-freundlich zu Kyle: «Den Tisch kannst du jetzt in Ruhe lassen.» Hat Überweisung und Schulattest ausgestellt. Kyle kennt sie nur von diesem Abend. (Nicht mit Mrs Okafor, Mathe, verwechseln; Kyle hat keinen Anlass, beide zu verbinden.)
+- DR. BRANDT (Notärztin, Stafford Hospital, Sa 17.11. abends, neu; Frau, Mitte vierzig): sprach um 20:20 mit Mom über den Test (Kyle war im Röntgen), danach beim Röntgenbefund (feiner Riss im Kahnbein) sachlich-freundlich zu Kyle: «Den Tisch kannst du jetzt in Ruhe lassen.» Hat Überweisung und Schulattest ausgestellt. Kyle kennt sie nur von diesem Abend.)
 - TRIAGE-PFLEGERIN und RÖNTGEN-TECHNIKER (Stafford Hospital): ohne Namen, nur Routine (Schmerz 6, Schiene, Aufnahme).
 - DR. DAVIES (Moms Hausarzt): Mom wollte Kyle im Auto versprechen, am Mo 19.11. anzurufen; durch die Untersuchung im Krankenhaus erledigt. Kyle kennt nur den Namen.
 - MAYA (Jacks Freundin): schrieb Jack Sa 17.11. kurz nach 14:00 zweimal: Maddie möchte mit jemandem in ihrem Alter reden, der wirklich zuhört; sie habe das Gefühl, die Polizei glaube ihr nicht; ob Jack das könne; niemand dürfe es wissen. Jack antwortete nur «bis morgen warten, nicht vergessen, sage es niemandem». Kyle erfuhr es Sa 21:58 von Jack. Mom hat Mayas Besuch bei ihnen erlaubt (Kapitel 1).
