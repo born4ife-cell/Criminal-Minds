@@ -317,7 +317,7 @@ STAND ZUM KAPITELENDE (Fr 16.11., 18:30)
 - Pinnwand: Zettel mit fünf Strichen (drei von Kyle).
 - Konto am Kapitelende: unverändert 49.27 USD (Kyle hat mit Bargeld gezahlt).
 
-KAPITEL 5 · Fr 16.11.2018, 18:30, läuft (zurückgespult auf 19:16, siehe unten)
+KAPITEL 5 · Fr 16.11.2018, 18:30, bis Sa 17.11.2018, 14:10
 --------------------------------------------------------------------
 FREITAGABEND, ERSTER TEIL: DC-HANDY UND JACK
 - 18:30 Jack geht zum Abendessen hinunter; Kyle bleibt allein in Jacks Zimmer. 18:31 Er nimmt das DC-Handy aus Jacks Tasche und schliesst sich im Familienbad ein (Dad aus der Küche: «Fünf Minuten»). 18:33 Er liest Harleys Nachrichten von 16:02 (Ort: alte Textilfabrik an der Brooke Road, hinter den Gleisen, Loch im Zaun beim Wasserturm, 21:30) und 17:30 sowie Jokers von 18:19 («Tick, tack»). 18:34 Er antwortet Harley: heute unmöglich, Familiensache, er könne auf keinen Fall. Mom kommt aus dem Schlafzimmer (ihr ist übel), Kyle macht Platz; 18:36 legt er das DC-Handy in Jacks Tasche zurück.
@@ -330,13 +330,28 @@ FREITAGABEND, ERSTER TEIL: DC-HANDY UND JACK
 FREITAGABEND, ZWEITER TEIL: DIE GARAGE
 - 19:12–19:16 Kyle trägt in drei Gängen Monitore und PC in die Garage (direkt vom Flur, nicht durch die Küche) und stellt alles neben die Tür. Die Garage hat eine Aussentür mit Fingerabdruck-Schloss (leise). 19:14 hat er das DC-Handy aus Jacks Tasche genommen und Jack einen Zettel umgedreht aufs Bett gelegt (Wortlaut: `offen/aufzeichnungen/zettel-an-jack-2018-11-16.md`). 19:16 steht Kyle in der Garage, der PC ist abgestellt, das DC-Handy in der Tasche, die Wange noch rot.
 
-ZURÜCKGESPULT (Spielerentscheid 03.12.2026)
-- Was nach 19:16 kam (Kyle geht durch die Seitentür, der Abend mit der Gang, Kapitel 6 bis 9), gilt nicht mehr. Die alte Fassung liegt in `archiv/kapitel-5-9-verworfen/` und wird im Spiel nicht verwendet.
-- Das Spiel geht genau hier weiter: Fr 16.11., 19:16, Kyle in der Garage.
+FREITAGABEND, DRITTER TEIL: GARAGE, KYLES ZIMMER
+- 19:16–19:18 Kyle zieht in der Garage Laufschuhe und Jacke an, nimmt das Skateboard von der Wand und legt die Hand auf die Klinke der Seitentür. Er denkt an Mom und Jack, zieht Schuhe und Jacke wieder aus und hängt das Skateboard zurück. Er sagt laut, dass er Dad hasst, wirklich hasst. Die Seitentür hat er nicht geöffnet.
+- 19:19 Jack öffnet die Tür vom Flur zur Garage, sieht Schuhe, Jacke, das Skateboard und Kyles rote Wange. Kyle sagt ihm: «Jetzt ist so ein Moment.» (die alte Familienabmachung seit der ersten Klasse). Jack nickt, tritt an die Wand zurück und lässt ihn vorbei, ohne ihn anzusprechen. Kyle geht an der Küche vorbei die Treppe hinauf. Dad ruft ihm nach («Kyle. Küche. Jetzt.»), Kyle reagiert nicht.
+- 19:20 Kyle legt das DC-Handy in Jacks Zimmer in die Seitentasche von Jacks grauer Tasche (nicht in die Socke) und geht in sein Zimmer. Er sieht den leeren Schreibtisch (kein PC, keine Monitore, kein Laptop, kein Handy), nimmt den alten Baseballschläger aus dem Schrank und schlägt mehrfach auf den Schreibtisch. Die Platte ist gesprungen und eingedellt, Lampe und Stiftebecher liegen am Boden.
+- 19:21–19:27 Dad kommt, hält Kyle von hinten mit beiden Armen fest und nimmt ihm den Schläger aus der Hand. Kyle wehrt sich heftig, schreit, Dad sei ihm verhasst, und wünscht sich zeitweilig tot. Dad sagt wenig, «Ich bin hier», einmal «Nein». Die beiden sitzen am Ende auf dem Boden, Dad hinter ihm. Mom steht an der Tür, später sitzt sie davor auf dem Flur. Kyle hört Mom einmal «Ich bin da» sagen. Jack sehen oder hören kann er nicht.
+- 19:27–19:38 Kyle sinkt in Dads Arme und weint laut, bis nichts mehr kommt. Dad hält ihn, mit einer Hand am Hinterkopf, und schweigt. Mom kniet vor ihm, wischt ihm mit dem Finger die Tränen von der Wange und legt die Hand aufs Knie; Kyle ergreift ihre Hand, bis er aufsteht.
+- 19:38 Kyle holt seine Bettdecke, geht in Jacks Zimmer, legt sich in Jacks Bett und schläft mit der Decke eingerollt ein. Dad und Mom lassen ihn. Die graue Tasche mit dem DC-Handy steht unter dem Bett.
 
-STAND (Fr 16.11., 19:16)
-- Ort: Garage. Kyle neben dem abgestellten PC, vor ihm die Seitentür. Dad wartet seit 19:15 an der Kücheninsel mit dem Schul-Laptop (Geschichte). Jack kocht in der Küche Ingwersuppe. Mom liegt im Schlafzimmer.
-- Heute Abend: 18:53 Dad hob die Hand und hielt inne, packte Kyle am Oberarm und schickte ihn hoch. 19:09 Gaming-PC in die Garage. 19:10 Ohrfeige auf die linke Wange («Sag das noch einmal zu mir»).
-- Handys: offizielles Handy im Arbeitszimmer (eingeschlossen, Akku leer). DC-Handy in Kyles Tasche (lautlos, ca. 62 %), ungelesen: Harley 18:37 und 18:52, Joker 19:14. An Harley ging um 18:34: kann heute auf keinen Fall.
-- Zettel an Jack: umgedreht auf Jacks Bett, Jack hat ihn noch nicht gesehen.
-- Bargeld 20 USD, Konto 49.27 USD.
+NACHT UND MORGEN
+- Jack kommt später ins Bett und liegt dicht hinter ihm, ohne etwas zu sagen. Mitten in der Nacht hört Kyle, wie Jack Papier zerreisst. Der Zettel auf Jacks Bett ist danach nicht mehr da.
+- Sa 17.11., früh: Kyle wird mehrmals halb wach (Jack bewegt sich auf dem Stuhl, gegen 07:00 steht Jack auf und zieht sich an) und schläft jedes Mal unter der Decke weiter.
+- 08:15 Dad kommt ohne Deckenlicht, «Kyle. Aufstehen. In zwanzig Minuten fahren wir.» Kyle: «Ich geh nicht.» Dad bleibt kurz stehen, legt eine Hand auf Kyles Schulter und nimmt sie gleich wieder weg: «Gut. Heute musst du nicht. Das entscheide ich. Ich bin unten. Die Tür bleibt offen.» Jack fährt ohne Kyle zum Samstagsmodul.
+- 08:20–13:40 Kyle schläft durch.
+
+SAMSTAGMITTAG
+- 13:40 Kyle geht durstig und hungrig in die Küche. Mom sitzt am Tisch. Sie steht nicht auf, nickt nur, dimmt das Deckenlicht und lässt die Jalousie halb herunter, stellt ein Glas Wasser und einen Teller Cracker an sein Ende der Kücheninsel und sagt leise, er solle sich setzen, sie mache Eier und Toast, er brauche nur zu nicken. Kyle schüttelt den Kopf (der Geruch ist ihm zu viel), trinkt den Rest Orangensaft aus dem Kühlschrank in wenigen Schlucken direkt aus der Flasche und lässt die Kühlschranktür offen. Er geht ins Wohnzimmer, legt sich aufs Sofa und zieht eine Decke über den Kopf.
+- 13:42–14:10 Mom schliesst den Kühlschrank, stellt ein frisches Glas Orangensaft und eine Tüte Salzbrezelstangen auf den Couchtisch und setzt sich ans Fussende des Sofas. Sie legt die Hand durch die Decke auf seinen Knöchel und sagt nichts. Kyle isst unter der Decke die Brezelstangen, bis der Teller leer ist, und trinkt den Saft. Dad kommt einmal aus dem Arbeitszimmer bis zum Rand des Wohnzimmers und fragt leise, ob er gegessen habe. Mom: «Brezeln.» Dad: «…Gut.» Dann geht er zurück ins Arbeitszimmer. Mom füllt den Teller einmal nach.
+- Seit gestern Abend ist von Strafe, Schreibtisch, Tür oder Gaming-PC nicht mehr die Rede gewesen. Das Samstagsmodul hat Kyle verpasst (Dad hat ihn nach Kyles Wissen wegen Unwohlsein abgemeldet). Das iPhone bei Tyler kann er nicht abholen.
+
+STAND ZUM KAPITELENDE (Sa 17.11., 14:10)
+- Ort: Wohnzimmer. Kyle liegt auf dem Sofa unter der Decke, Teller mit Brezelstangen und Saft vor ihm. Mom sitzt am Fussende, die Hand auf seinem Knöchel. Dad ist im Arbeitszimmer (Tür war zu hören). Jack übt im Keller Cello (Schubert für Sonntag), Kyle hört es durch den Boden.
+- Handys: Das offizielle Handy liegt im Arbeitszimmer (eingeschlossen, Akku leer). Das DC-Handy steckt wieder in Jacks grauer Tasche, im Seitenfach, ohne Socke, neben dem Fach mit Jacks Socke; Akku zuletzt gesehen ca. 62 %. Ungelesen sind mindestens Harley 18:37 und 18:52 sowie Joker 19:14. Kyle hat Harley um 18:34 geschrieben, er könne heute auf keinen Fall. Das iPhone 6 liegt bei Tyler (Rückgabe frühestens Montag). Die SIM im Geheimfach des Rucksacks.
+- Strafen und Auflagen: Die Strafen vom Donnerstag und Freitag sind nicht aufgehoben und im Moment kein Thema (Handy bei Dad, Schul-PC nur Küche, Abholung nach der Schule, Wochenende gestrichen, Aufsicht). Gaming-PC, beide Monitore und die Zimmertür stehen in der Garage neben der Tür; Kyles Schreibtisch ist gesprungen und eingedellt (so liegen lassen).
+- Heute Abend 19:15 Küche, Geschichte (Wiederholungsarbeit zur Quellenanalyse): wurde nicht gemacht, niemand hat es erwähnt.
+- Mom ist weiter übel (Magen); sie sagt, Anspannung. Bargeld 20 USD, Konto 49.27 USD.

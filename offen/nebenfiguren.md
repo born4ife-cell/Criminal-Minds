@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 4 (Freitag, 16.11.2018, 18:30) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 5 (Samstag, 17.11.2018, 14:10; keine neuen Nebenfiguren; Tyler hat weiter Kyles iPhone, Rückgabe frühestens Mo 19.11.) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 

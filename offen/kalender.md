@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Freitag, 16.11.2018, 18:30 (Ende Kapitel 4)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Samstag, 17.11.2018, 14:10 (Ende Kapitel 5)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -139,10 +139,15 @@ FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
 - ca. 21:30 DC-Handy: Harley wollte Fr nachmittag den Ort schicken (Kyle hat zugesagt, ist aber unentschieden; Wochenendstrafe gilt ab Freitag; Kyle hat das DC-Handy seit 14:27 nicht in der Hand)
 - Wochenendstrafe gilt ab Freitag (siehe oben)
 
-SA 17.11.
-- 09:00–12:00 Samstagsmodule (beide)
-- Samstag, Küchentisch: Kyle lernt Französisch mit Mom (ohne Ausgang; Zeit offen)
-- Nachmittag: für Kyle gestrichen (Strafe, kein Ausgang)
+FR 16.11., ABEND (Kapitel 5)
+- 19:15 Küche, Geschichte (Quellenanalyse-Wiederholung, Dad am Kücheninsel): nicht gemacht, niemand hat es danach erwähnt · offen
+- 19:45 Jam im Keller (Jack, Ethan, Maya): Jack hat abgesagt, nicht gespielt · erledigt
+
+SA 17.11. (Stand 14:10)
+- 09:00–12:00 Samstagsmodule: Jack war dort. Kyle hat gefehlt (Dad hat ihn wegen Unwohlsein abgemeldet) · erledigt. Das iPhone bei Tyler konnte Kyle nicht holen; Tyler ist übers Wochenende zu Hause, frühestens Mo 19.11.
+- Samstag, Küchentisch: Kyle lernt Französisch mit Mom: heute nicht (Kyle schläft bis 13:40, danach Sofa); Nachholtermin offen
+- Nachmittag: für Kyle gestrichen (Strafe, kein Ausgang); im Moment liegt er auf dem Sofa
+- Hausaufgaben: bis Mo 19.11. sind fällig: Gatsby Kap. 7 (13:00), Mathe S. 118 Nr. 1–6, Geschichte-Quellenanalyse Monroe-Doktrin (10:30)
 - Jack: Basketball-Training Fr 16:15–17:45 (erledigt); Mo, Mi, Fr Training, Spiele meist samstags
 
 SO 18.11.
@@ -174,7 +179,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11.
 [ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00
 [ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
-[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
+[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 17.11., 14:10: unberührt; die für Fr 19:15 am Küchentisch vorgesehene Arbeit fand nicht statt)
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
