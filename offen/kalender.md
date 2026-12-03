@@ -193,10 +193,10 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · hochgeladen Do 15.11., 21:48 · fällig Fr 16.11., 10:30
 [x] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung (hochgeladen Do 15.11., 21:57, Kyle allein; Mieterschutz-Quelle Nr. 5 aus Natalies Liste eingetragen, Kyles Einschätzung 88 %), Stellungnahme 400 Wörter, eigener Anteil: Do 15.11. abends vier Gegenargumente und Schluss geschrieben (ca. 390 Wörter, ca. 90 %); Quelle zum Mieterschutz fehlt (Natalie); Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
-[ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11.
-[ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00
-[ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
-[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 17.11., 14:10: unberührt; die für Fr 19:15 am Küchentisch vorgesehene Arbeit fand nicht statt)
+[ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11. · So 18.11.: Nr. 1–2 erledigt
+[x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen So 18.11. mittags am Laptop
+[x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · erledigt So 18.11. (am Laptop, Einschätzung 97 %)
+[x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 17.11., 14:10: unberührt; die für Fr 19:15 am Küchentisch vorgesehene Arbeit fand nicht statt) · So 18.11. fertig geschrieben (Entwurf, noch nicht hochgeladen; Einschätzung 88 %)
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
