@@ -455,3 +455,6 @@ D5d. KYLE REAGIERT MIT (Spielerfestlegung 03.12.2026, Kap. 6)
 
 D7d. KAPITELENDE ANKÜNDIGEN (Spielerfestlegung 03.12.2026, Kap. 6)
 - Bevor die Spielleitung ein Kapitel abschliesst oder sonst etwas Längeres im Hintergrund macht (Abschluss mit dem Chronisten, Prüfung, Bildauftrag), sagt sie es Raffael zuerst in einer kurzen Zeile, z. B.: «Ich würde Kapitel 6 hier schliessen und dann Kapitel 7 starten. Einverstanden?» Erst nach seinem Ja wird abgeschlossen. Nicht minutenlang still arbeiten.
+
+D7e. WIEDERKEHRENDE GERÄUSCHE UND DETAILS (Spielerfestlegung 03.12.2026, Kap. 7)
+- Die knarrende Treppenstufe (und ähnliche feste Hausdetails) höchstens einmal pro Spieltag erwähnen, nicht bei jedem Treppengang. Gilt sinngemäss für alle wiederkehrenden Kulissendetails (siehe D7a, D7b).
