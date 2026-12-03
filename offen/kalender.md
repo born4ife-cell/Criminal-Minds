@@ -170,13 +170,28 @@ NEUE STRAFE (Dad, Sa 17.11., 08:09; gilt bis auf Weiteres, Dauer bestimmt Dad)
 - Gaming-PC bleibt in der Garage.
 - Dads Regeln und die früheren Auflagen (Abschnitt «Strafe und Auflagen», Abholung 16:00 Haupttor usw.) gelten, soweit nichts anderes gesagt wurde.
 
+NEUE LOCKERUNG (Dad, So 18.11., 13:26; gilt bis Mi 21.11., Mittwochabend neu besprochen)
+- Mittagessen und Pausen: nicht mehr bei Simon, Kyle darf mit Freunden essen und in den Pausen mit ihnen sein.
+- Bedingungen: Schulgelände nicht verlassen, nicht allein sein, Handy eingeschaltet dabei, 16:00 Haupttor (Dad oder Mom).
+- Kein Lehrer geht Kyle nach («niemand läuft hinter dir»); Dad: «Was ich sehen kann, sehe ich.»
+- Nachts nicht allein aus dem Haus (Sicherheit, nicht Strafe); wenn jemand Kyle anspricht, nach seinem Namen fragt oder er sich verfolgt fühlt: am selben Tag Dad sagen.
+- Dad sagt Mom die Regel am Montag früh selbst. Kyle schläft einige Nächte bei Jack (wenn Jack und Mom einverstanden sind: erfüllt).
+- Unverändert: Tür und Gaming-PC bleiben in der Garage (Überprüfung ca. Sa 01.12.); Strafe vom Fr/Sa gilt.
+
 SO 18.11.
 - 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad, Sa 17.11. Mittag: «Ich komme mit in die Kirche, wenn nichts dazwischenkommt. Hemd. Keine Jogginghose.»)
 - 15:00 Tante Jessica kommt zum Kaffee, Thanksgiving planen (Mom, Sa 17.11. beim Mittagessen); sie bringt Kuchen mit
 - Dad: Gottesdienst in Hemd (weisses Hemd hängt gebügelt am Haken vor Kyles Zimmer), keine Jogginghose; Jack spielt mit dem Quartett den langsamen Satz von Schubert; Jacks Freundin Maya kommt zum Gottesdienst (Dad will ihren Nachnamen von Jack; Jack: «morgen»)
 - danach frei (Strafe gilt: nur Schule und zu Hause)
+- Stand So 18.11., 15:06 (Kapitel 8): Gottesdienst und Brunch: Dad ging allein; Mom blieb zu Hause; Kyle und Jack blieben (Jack sagte dem Quartett ab). 15:00 Jessica: fand nicht statt. 14:36–15:06 Wohnzimmer-Gespräch (Kyle, Dad, Mom, Jack), siehe Chronik Kapitel 8. 13:59–14:32 Kyle telefonierte mit Sophie. Jack: 14:49–bis 18:00 im Park am Willow-Creek-Weg mit Maya (Dad: «Bis sechs. Und der Nachname»), Live-Standort 8 Std. bei Kyle. Keine Lektion, kein Lernjournal-Eintrag am Sonntag.
+- Kyle schläft seit Sa 17.11. (Nacht) im Zimmer von Jack; Matratze neben Jacks Bett seit So 10:55; sein Schreibtisch ist zerlegt und in der Garage.
 
-MO 19.11. (Kalender, Stand Sa 20:17)
+MO 19.11. (Kalender, Stand So 18.11., 15:06)
+- Kyle geht zur Schule (Kyle: «Sophie, Natalie, Tyler, die anderen»); Mittagessen und Pausen mit Freunden (nicht bei Simon), Dads neue Regel vom So 13:26: Gelände nicht verlassen, nie allein, Handy eingeschaltet dabei, 16:00 Haupttor (Dad oder Mom), gilt bis Mittwoch, Mittwochabend wird neu besprochen. Dad sagt es Mom morgen früh selbst (Dad zu Kyle, So 13:26).
+- Physik MotorLab mit Sophie nach dem Mittagessen hochladen, hinterer Tisch an der Bibliothek (Sophie bringt Karottenmuffins); Frist Di 20.11., 10:50
+- Mom: Arzttermin (Frauenärztin, nur Mom; Zeit offen); Mom spricht mit der Schulberaterin (ohne Namen)
+- Jack: Basketball-Training ab Mo (16:15–17:45)
+- Pinnwand-Zettel (Spinde Elftklässler): Kyle geht nicht hin, bleibt dort nicht stehen, fasst nichts an, macht kein Foto (Dad, So 14:51)
 - 10:30 Geschichte Mr Mitchell: Quellenanalyse Monroe-Doktrin · bereits hochgeladen (Sa 12:48)
 - 13:00 Englisch: Gatsby Kapitel 7 · gelesen (Sa 13:40–14:20)
 - Mathematik S. 118 Nr. 1–6 · hochgeladen (Sa 12:40)
@@ -196,7 +211,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 - Fr 23.11.–So 25.11.: schulfrei.
 
 ====================================================================
-4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Sa 17.11., 20:17)
+4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand So 18.11., 15:06; So keine neuen Aufgaben, nichts erledigt ausser Aufschrieb für Dad: Prüfungen/Daten/Pinnwand-Zettel, So 14:47–14:51)
 ====================================================================
 [x] Biologie: Begriffstest Zellatmung · geschrieben Do 15.11., 08:20 (Mi Abend und im Auto gelernt), Rückgabe nächste Woche
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
@@ -210,7 +225,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen Sa 17.11., 13:40–14:20
 [x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · hochgeladen Sa 17.11., 12:40 (Kyles Einschätzung 100 %)
 [x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · hochgeladen Sa 17.11., 12:48 (ca. 390 Wörter, mit Quellenzitat; Kyles Einschätzung 90 %)
-[ ] Physik (Sullivan): MotorLab-Messreihe 2 (Stand Sa 20:17: Kyles Teil fertig, Sophie hat Einheiten und Schluss (Abschnitt 5) fertig und fragt, ob man Mo nach dem Mittag zusammen hochlädt; noch nicht hochgeladen). Verlauf: auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter; Sa 17.11. 12:50–13:12 Abschnitt 4 «Knick bei 2400» und korrigierte Spalte ergänzt; Sa 16:45 Sophie: Einheiten und Schluss fertig (Mail 16:48), Vorschlag Mo nach dem Mittag zusammen hochladen; Kyles Einschätzung 92 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 (Stand So 18.11., 15:06: unverändert, Mo nach dem Mittagessen mit Sophie hochladen, hinterer Tisch an der Bibliothek; Stand Sa 20:17: Kyles Teil fertig, Sophie hat Einheiten und Schluss (Abschnitt 5) fertig und fragt, ob man Mo nach dem Mittag zusammen hochlädt; noch nicht hochgeladen). Verlauf: auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter; Sa 17.11. 12:50–13:12 Abschnitt 4 «Knick bei 2400» und korrigierte Spalte ergänzt; Sa 16:45 Sophie: Einheiten und Schluss fertig (Mail 16:48), Vorschlag Mo nach dem Mittag zusammen hochladen; Kyles Einschätzung 92 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
 [x] Lernjournal: Wochenreflexion · hochgeladen Fr 16.11., 12:58 bei Simon (238 Wörter, Kyles Einschätzung 85 %) · fällig Fr 16.11., 15:10

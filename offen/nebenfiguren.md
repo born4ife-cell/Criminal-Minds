@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 5 (Samstag, 17.11.2018, 00:57) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 8 (Sonntag, 18.11.2018, 15:06) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -18,7 +18,8 @@ Kyle ist kein beliebter Schüler wie Jack, aber er hat diese fünf. Sie kennen i
 SOPHIE WARD · Sophie.webp
 Sichtbar: mittel- bis dunkelbraunes, locker hochgestecktes Haar, braune Augen, Sommersprossen, kleine Creolen.
 Ausgangslage: Physikpartnerin seit Oktober, gemeinsames Projekt «MotorLab» (Messsoftware für Motorwirkungsgrad bei Mr Sullivan). Sie baut und misst, Kyle programmiert die Auswertung. Sie will den Code verstehen und eigene Programmierfähigkeiten entwickeln, kümmert sich um Benutzeroberfläche und Bedienbarkeit. Gleichberechtigte Zusammenarbeit.
-Kyle mag sie zunehmend und ist in ihrer Nähe manchmal nervös. Er hat ihr nichts gesagt. Ihre Gefühle sind offen und nicht aus Kyles abzuleiten.
+Kyle mag sie zunehmend und ist in ihrer Nähe manchmal nervös. (Stand So 18.11.: Am Telefon hat er ihr gesagt, dass er sie sehr mag; sie: «Ich auch. Schon länger.» Mehr ist nicht ausgesprochen.) Ihre Gefühle sind seit So 14:09 teilweise ausgesprochen.
+Seit So 18.11. (Kapitel 8) weiss Kyle über sie: Sie kommt aus Norfolk (alles dort flach), ihr Vater ist bei der Marine und oft lange auf See; er sagt beim Abschied «Besser, du weisst es nicht» und «alles in Ordnung», und sie hasst das. Sie wohnt im Internat mit Natalie. Sie weiss seit So 14:11, dass Kyle «Robin» ist, dass der Zettel von ihm war, dass jemand Schülerdaten verkauft, jemand sein Konto benutzte und dass er drei Prüfungen weitergab (ohne Namen), und sie hat versprochen, es niemandem zu sagen (auch Natalie nicht). Abmachung zwischen Kyle und Sophie: gleichberechtigt, in beide Richtungen sagt man, wenn man in Gefahr ist; sie handelt nicht hinter seinem Rücken, sagt ihm aber ins Gesicht, wenn sie Hilfe für nötig hält; keine Lügen («nichts», «alles gut»); sie backt Karottenmuffins; Montag nach dem Mittag hinterer Tisch der Bibliothek.
 Stimme: analytisch, direkt, trockener Humor, lässt sich nicht beeindrucken, sagt Kyle auch, wenn er Mist redet.
 Kyle hat ihr irgendwann von seinem ADHS erzählt.
 Sophie liebt Karottenmuffins mit Zuckerguss (Kyle weiss das; Spielerfestlegung Kap. 1).
@@ -229,6 +230,14 @@ KAPITEL 7 (17.11.2018, 11:17–20:17), was Kyle erlebt hat
 - DAD (Aaron): Las Kyles Geschichtstext über die Schulter («…1904. Stimmt.»). Sagte 13:17 «…Danke», als Kyle den Laptop in die Küche stellte. Kam 16:06–16:07 in Kyles Zimmerrahmen (Boxsack). Stellte 19:48 das Programm der Konferenz 2015 hin (Panel mit Dr. Keane): Kyle hatte recht, Dad sagt, das heisse nicht, dass das Nachschauen richtig war. Regeln: sagt, was er kann; sagt, wenn er etwas nicht sagen kann; lügt nicht; Kyle soll alles sagen. Zur Julifrage und zu Garcia: «Das kann ich nicht sagen.» Nahm 20:15 alle Bruchstücke des zerstörten Handys mit und sagte 20:16: «Ich schlag dich nicht. Heute nicht. Und nie wieder.»
 - SOPHIE: Schrieb Sa 16:48 (Schul-Mail, sinngemäss): Einheiten und Schluss (MotorLab Abschnitt 5) sind fertig, Abschnitt 4 gefällt ihr, Vorschlag: Montag nach dem Mittag gemeinsam hochladen (Frist Di 20.11., 10:50).
 - ULRICH, PRESTON, LAURENT, MAYA (als Name), ETHAN, MASON: keine neuen Fakten für Kyle.
+
+KAPITEL 8 (17.11.2018, 20:17 bis 18.11.2018, 15:06), was Kyle erlebt hat
+- SOPHIE WARD: siehe oben. So 11:05–11:18 SMS (4 von 10, Biokarten, Regen, Pavillon), 13:59–14:32 Telefonat (33 Minuten).
+- JARED (neu): Kyle nannte ihn im Wohnzimmer als dritten der drei Prüfungsfälle (März 2018, US-Geschichte-Zwischenprüfung, damals Kyles Jahrgang, 10. Klasse). Jared versuchte im April 2018, sich das Leben zu nehmen, und ist seit rund sieben Monaten in einer psychiatrischen Klinik. Jack kannte ihn aus dem Chemiekurs (hat mit ihm im Labor gearbeitet); Mom kannte den Fall von der Personalkonferenz im April und hat mit allen Lehrkräften eine Karte unterschrieben. Dad: «Jared wird behandelt, er ist nicht allein.» Zwei andere Schülerinnen (Mai 2017 Geometrie, Januar 2018 Chemie) hat Kyle nicht beim Namen genannt.
+- JACK: Schwänzte So den Gottesdienst und das Quartett (Ethan spielte Klavier), spielte leise Schubert im Zimmer, blieb bei Kyle, schlief Sa Nacht Rücken an Rücken über Kyles Decke. Trug mit Kyle die Matratze in sein Zimmer; mit Kyle Gespräch über Dad, Mom, Maya (15:00 im Park, Dad: «Bis sechs. Und der Nachname»). Erfuhr So um 14:39 bis 14:44 im Wohnzimmer, dass Kyle Robin ist, die Prüfungen und Jared. Teilte um 13:56 seinen Live-Standort für 8 Stunden.
+- MOM (Haley): Weckte Kyle So 06:40, blieb zu Hause, fragte nach «Ich wünschte, ich wäre tot». Umarmung in der Küche 10:41. Laptop («bevor Papa es merkt») und Joghurt. Sagte Kyle So 15:03: erste Bedingung für alles Weitere: ab heute keine weiteren Dinge, die man niemandem sagen kann; Dad heute nichts vom FBI-Wunsch sagen. Spricht morgen ohne Namen mit der Schulberaterin. Kyle weiss: Übelkeit, Arzt Montag.
+- DAD (Aaron): So 07:35 allein zum Gottesdienst, danach im Arbeitszimmer. 12:57–13:30 Boden vor dem Arbeitszimmer mit Kyle (Gespräch siehe Chronik), Neue Regeln, Entschuldigung für die Ohrfeige («Das hätte nicht sein dürfen»). 14:35–14:51 Wohnzimmer. 15:06 am Telefon.
+- ULRICH, PRESTON, LAURENT, MAYA, ETHAN, MASON, NATALIE, TYLER, DAVID, YANNICK: keine neuen Fakten für Kyle ausser Sophies Aussagen zu Freitagabend im Internat (Appell, Kyles Name im Flur).
 
 ## Jack, wie Kyle ihn kennt (Spielerfestlegung 30.11.2026)
 - Sunnyboy, beliebt, ein kleiner Anführer; seine Freunde tun fast alles für ihn und decken ihn.
