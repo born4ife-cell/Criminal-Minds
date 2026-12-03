@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 6 (Sonntag, 18.11.2018, 07:15; neu: Dr. Brandt, Notärztin; Tyler hat weiter Kyles iPhone, Rückgabe frühestens Mo 19.11.) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 7 (Sonntag, 18.11.2018, ca. 21:40; neu: Caleb, Ehrenamtlicher der Kirche; Maddie Keane per Telefon; Mayas Nachname Torres; Tyler hat weiter Kyles iPhone, Rückgabe frühestens Mo 19.11.) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -202,6 +202,15 @@ KAPITEL 5 (16.11., 18:30, bis 17.11.2018, 14:10) und KAPITEL 6 (17.11., 14:10, b
 - DR. LAURA KEANE (Maddies Mutter, Verhaltensanalytikerin der Staatspolizei): nur wie in Kapitel 3 bekannt.
 - JACK: jetzt noch näher; siehe Merkzettel (nicht ohne den anderen, zu zweit oder keiner).
 - Alle anderen Figuren (Schule, Freunde, Lehrkräfte, Sean, Harley, Joker, morrigan, Tyler, Silas): im Kapitel 6 nicht aufgetreten, keine neuen Fakten.
+
+KAPITEL 7 (So 18.11.2018, 07:15–21:40), was Kyle erlebt hat
+- CALEB (Ehrenamtlicher der Grace Community Church, Waffeln beim Brunch; neu, Nachname unbekannt): junger Mann, wohl Mitte zwanzig, freundlich. So 07:24 hielt er Jack am Seiteneingang die Tür; 07:30 fragte er nach Kyles Schiene (Kyle: «Schreibtisch, 1:0 für den Tisch»), stellte sich vor. 09:40 brachte er Kyle eine Waffel mit extra Honig, lobte Jacks Schubert, bot Mom Toast an, gab Dad die Hand und erwähnte vor ihm Kyles Scherz. Beim Weggehen sprach er Kyle mit «Kyle» an, ohne dass Kyle seinen Namen genannt hatte (Jack hatte morgens nur «Kai» gesagt). Jack kennt ihn vom Sehen aus den Sonntagsbrunches seit dem Spätsommer. Kyle weiss sonst nichts über ihn; die Frist bis Mi (Mrs Gardner, Gemeinde-Website) gilt.
+- MADDIE KEANE: Kyle hat So 20:00–20:27 erstmals mit ihr telefoniert (Lautsprecher, über Mayas Handy). Klingt leise, müde, höflich, vorsichtig. Erzählt (siehe Chronik Kapitel 7); bat um Verschwiegenheit: «Sagt es bitte niemandem.» Ihre Mutter (Dr. Laura Keane) war im Haus (unten).
+- MAYA TORRES (Nachname jetzt Kyle bekannt: Jack schrieb ihn Dad So 21:00 auf einen Zettel; Kyle sah es): sass bei Maddie (Alexandria), wählte Jacks Handy per WhatsApp. Hat Jack morgens zweimal geschrieben (aufzeichnungen/maya-an-jack-2018-11-18.md).
+- MRS GARDNER (Musik): leitete das Einspielen So 07:28–07:48; Jack soll sie am Mi beiläufig nach den Freiwilligen der Kirche fragen.
+- HANNAH und zwei weitere Quartett-Mitglieder: nur beim Einspielen und im Gottesdienst gesehen, keine neuen Fakten.
+- DAD (Kyles Sicht): hängte die Tür ein, fragte Kyle nach Caleb und nach der Autoszene (Kyle belog ihn zu Mayas Nachrichten); Wutausbruch 13:59 im Arbeitszimmer, danach sachlich.
+- Alle anderen (Schule, Freunde, Lehrkräfte, Sean, Harley, Joker, morrigan, Tyler, Silas): im Kapitel 7 nicht aufgetreten.
 
 ## Jack, wie Kyle ihn kennt (Spielerfestlegung 30.11.2026)
 - Sunnyboy, beliebt, ein kleiner Anführer; seine Freunde tun fast alles für ihn und decken ihn.
