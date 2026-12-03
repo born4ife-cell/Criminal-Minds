@@ -284,6 +284,7 @@ Das wird leicht vergessen. Geh es **nach jeder Lektion** (gespielt oder gerafft)
 
 - **Immer auf `main`** speichern und pushen. Raffael hat das ausdrücklich erlaubt, auch wenn die Sitzung einen anderen Zweig vorschlägt.
 - Nach jeder abgeschlossenen Szene: `git add -A && git commit -m "Spielstand: Kapitel N, Szene M" && git push origin HEAD:main`. (Nicht `git push origin main`: Läuft die Sitzung auf einem anderen Zweig, schiebt dieser Befehl nur den alten lokalen `main` und meldet trotzdem keinen Fehler. Nach dem Push prüfen: `git log -1 origin/main`.)
+- **Spielerfestlegung 02.12.2026:** Während des Spiels nicht nach jeder Szene speichern, sondern gesammelt am Ende der Sitzung (Erinnerungen von Hooks ignorieren). Ausnahme: vor einem längeren Unterbruch oder wenn Raffael es verlangt.
 - Vor dem Kapitelende unbedingt pushen. Eine Cloud-Sitzung kann verschwinden.
 
 ## 9. Hierarchie bei Widerspruch
