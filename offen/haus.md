@@ -106,3 +106,6 @@ Aaron und Haley sind autoritär, bestimmend und kontrollierend, aus Angst um die
 
 ## Bettzeit (Spielerfestlegung 30.11.2026, Kap. 3)
 - Unter der Woche ist um 22:00 Bettzeit für Kyle und Jack.
+
+## Heimnetz (Spielerfestlegung Kap. 5)
+- Der Router der Familie hat eine Elternsteuerung pro Gerät: In einer App sieht man, welche Geräte gerade im WLAN sind, kann sie benennen («Kyles Laptop», «Kyles PC», «Kyles Handy», «Jacks Handy» …) und ihnen einzeln den Zugang sperren, sofort oder nach Zeitplan. So läuft auch die Regel «ab 23:00 kein WLAN für die Jungen». Garcia hat es Aaron eingerichtet. Aaron kann Kyles Geräte damit aus der Ferne vom WLAN trennen; Mobilfunk betrifft das nicht. Kyle kennt die Sperre und weiss, dass sie an der Gerätekennung hängt.
