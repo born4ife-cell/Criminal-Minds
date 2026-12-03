@@ -5,3 +5,6 @@
 09:47 Maya: Hab grad mit Maddie telefoniert. Sie sagt, der im Auto wusste, worüber sie mit ihrer Mom gestritten hat. Das mit dem Handy. Bevor sie ihm irgendwas erzählt hat. Die Polizei sagt, sie bringt das durcheinander, weil sie so fertig war.
 
 09:48 Maya: Sie will mit euch reden. Mit euch beiden, hat sie gesagt. Telefonieren geht nur über mein Handy, ihre Mom liest ihres mit. Heute Abend um acht, wenn ihr wollt. Bitte sagt niemandem was, sonst darf sie gar nichts mehr.
+
+09:55 Jack: Wir sind dabei. Beide. Acht Uhr, ruf auf meinem an. Und niemand erfährt was, versprochen.
+09:56 Maya: Danke. Echt. Ich sag's ihr.
