@@ -43,6 +43,9 @@ rules = [
     'say only "ZIP not possible, please download individually" and continue.',
     'If an image is refused or a usage limit is reached, write only "<ID> skipped" or "Limit reached, continue from <ID>". '
     'When the user later writes "continue from <ID>", resume there.',
+    '<b>Consistency:</b> if an entry says "same person as ..." (an earlier ID in this job or a reference image the user uploaded '
+    'with this PDF), use that image as the visual reference and keep face, age, hair, build and skin tone identical. '
+    'Only pose, clothing, setting and expression may change as described.',
     'Do not ask questions unless something is impossible. Keep every reply to one line.',
 ]
 for r in rules:
@@ -55,6 +58,7 @@ for n in range(nb):
         story.append(KeepTogether([
             Paragraph(f'<b>{it["id"]}</b>  ·  {it["format"]}  ·  {it["style"]}', b),
             Paragraph(it['prompt'].replace('&', '&amp;').replace('<', '&lt;'), pr),
+            *([Paragraph('<b>Same person as:</b> ' + it['referenz'], pr)] if it.get('referenz') else []),
             Spacer(1, 3),
         ]))
 
