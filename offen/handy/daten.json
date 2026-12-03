@@ -1525,6 +1525,12 @@
       "aufgabe": "Exponentialgleichungen, S. 121, Nr. 2–7",
       "faellig": "2018-11-21 08:20",
       "erledigt": false
+    },
+    {
+      "fach": "Informatik-Förderprogramm (Bennett)",
+      "aufgabe": "Halbe Seite: Alltagsproblem, das sich mit Sensordaten lösen liesse, und welche Daten man bräuchte",
+      "faellig": "2018-11-20 08:20",
+      "erledigt": false
     }
   ],
   "lernjournal": [
@@ -3336,6 +3342,14 @@
         "datum": "2018-11-16",
         "uhrzeit": "15:31",
         "ungelesen": false
+      },
+      {
+        "von": "Andrew Bennett",
+        "betreff": "Förderprogramm: Vorbereitung für Dienstag",
+        "text": "Hallo zusammen,\n\nbis Dienstag, 08:20, bringt bitte jede und jeder eine halbe Seite mit: ein Problem aus eurem Alltag, das sich mit Sensordaten lösen liesse, und welche Daten ihr dafür bräuchtet. Keine Lösung, nur das Problem und die Daten. Wir wählen daraus das erste gemeinsame Projekt.\n\nA. Bennett",
+        "datum": "2018-11-18",
+        "uhrzeit": "14:55",
+        "ungelesen": true
       }
     ],
     "noten": [
