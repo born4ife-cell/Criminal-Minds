@@ -579,7 +579,7 @@ function einstellungen(){
   const g=G(),n=netzOf(g),d=(live.daten&&live.daten[g])||null,s=live.sperre&&live.sperre[g];
   const pct=d&&d.limit_mb?Math.min(100,Math.round(100*d.verbraucht_mb/d.limit_mb)):null;
   return bar("Einstellungen")+`<div class="scroll">
-  <div class="card"><div class="ttl">Netz</div><div>${n.wlan?"WLAN verbunden"+(n.wlan_name?" ("+esc(n.wlan_name)+")":""):(n.balken>0?"Mobilfunk "+BAR[n.balken]:"Kein Netz")}${n.ort?` · ${esc(n.ort)}`:""}</div>${datenLeer(g)&&!n.wlan?`<div class="due soon">Datenvolumen aufgebraucht: mobil keine Daten mehr.</div>`:""}</div>
+  <div class="card"><div class="ttl">Netz</div><div>${n.balken>0?"Mobilfunk "+BAR[n.balken]+" (4G/LTE)":"Kein Mobilfunk"}${n.wlan?" · WLAN verbunden"+(n.wlan_name?" ("+esc(n.wlan_name)+")":""):""}${n.ort?` · ${esc(n.ort)}`:""}</div>${datenLeer(g)&&!n.wlan?`<div class="due soon">Datenvolumen aufgebraucht: mobil keine Daten mehr.</div>`:""}</div>
   ${d?`<div class="card"><div class="ttl">Datenvolumen ${esc(d.monat||"")}</div><div>${(d.verbraucht_mb/1024).toFixed(2)} von ${(d.limit_mb/1024).toFixed(1)} GB</div><div style="height:6px;background:var(--panel2);border-radius:3px;margin-top:6px"><div style="height:6px;width:${pct}%;background:${pct>=90?"var(--bad)":"var(--accent)"};border-radius:3px"></div></div></div>`:""}
   <div class="card"><div class="ttl">Ton</div><div class="tabs" style="padding:6px 0 0">${["laut","vibration","lautlos"].map(m=>`<button aria-pressed="${tonOf(g)===m}" onclick="DB&&DB.doc('status/modus').set({...(live.modus||{}),${JSON.stringify(g)}:'${m}'})">${TON[m]} ${m==="laut"?"Laut":m==="vibration"?"Vibration":"Lautlos"}</button>`).join("")}</div></div>
   ${g==="normal"?`<div class="card"><div class="ttl">Bildschirmzeit</div><div class="due">${s&&s.aktiv?`Gesperrt ${esc(s.von)}–${esc(s.bis)} · ${esc(s.grund||"eingestellt von deinen Eltern")}`:"Keine Sperrzeit eingestellt."}</div></div>`:""}
@@ -606,7 +606,7 @@ function render(){
   $("#st-time").textContent=j.uhrzeit;
   {const a=akkuOf(G()), el=$("#st-batt"); el.textContent=a?(a.laedt?"⚡":"")+a.prozent+" %":"–"; el.className="batt"+(a&&a.laedt?" charge":a&&a.prozent<=15?" low":"");}
   $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?DCN()+" · VPN":DCN()):"";
-  {const n=netzOf(G());$("#st-netz").textContent=n.wlan?"WLAN":(n.balken>0?(datenLeer(G())?BAR[n.balken]+" ✕":BAR[n.balken]):"Kein Netz");$("#st-ton").textContent=TON[tonOf(G())];}
+  {const n=netzOf(G());{const mob=n.balken>0?BAR[n.balken]+" LTE"+(datenLeer(G())&&!n.wlan?" ✕":""):"Kein Netz";$("#st-netz").textContent=n.wlan?(n.balken>0?BAR[n.balken]+" LTE · WLAN":"WLAN"):mob;}$("#st-ton").textContent=TON[tonOf(G())];}
   if(!dc&&!hat("normal")&&hat("dc")){dc=true;document.getElementById("phone").classList.add("dc");}
   const v=$("#view"); let h;
   if(!hat(G())) h=gesperrt();
