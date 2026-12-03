@@ -1,0 +1,62 @@
+[
+  {
+    "id": "B040",
+    "format": "square 1024x1024",
+    "style": "icon",
+    "prompt": "A simple shopping bag with a small gold coin on it, dark green background, no text. Flat vector avatar icon in a circular badge, simple bold shapes, limited palette, clean edges, suitable as a small chat profile picture."
+  },
+  {
+    "id": "B041",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A woman around 45 with shoulder-length auburn hair, freckles and green eyes, wearing a mustard cardigan and holding a paperback. Warm smile; blurred living room behind her. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B042",
+    "format": "landscape 1536x1024",
+    "style": "photo",
+    "prompt": "An indoor climbing and bouldering gym with colorful holds on angled walls, thick blue crash mats and chalk dust floating in the light, empty. Photorealistic photo, Virginia, 2018, natural light, wide shot, no people in focus, no readable text or logos."
+  },
+  {
+    "id": "B043",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A candid snapshot from around 2008 of a man about 52 with short graying brown hair and a mustache, wearing a light blue button-down shirt, standing on a house porch. Slightly faded early-digital-camera look, neutral expression. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B044",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 55 with dark brown skin and a gray mustache, wearing a dark navy security jacket with a plain patch, standing by a gate booth. Calm, polite expression. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B045",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A 16-year-old girl of South Asian descent with long black hair in a high ponytail, dark eyes and thin gold-rimmed glasses, wearing a navy sweater. Bright smile; blurred library shelves behind her. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B046",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A small black USB flash drive next to a plain white business card with nothing printed on it, on a wooden desk, soft lamp light. Photorealistic phone-camera photo, natural light, no readable text, no logos."
+  },
+  {
+    "id": "B047",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 35 with short light-brown hair, clean-shaven, wearing a black polo shirt and a plain lanyard. Tired but friendly expression; blurred server room with blinking lights behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B048",
+    "format": "square 1024x1024",
+    "style": "icon",
+    "prompt": "A grinning cartoon goblin face holding up a gold coin, green on a dark background, no text. Flat vector avatar icon in a circular badge, simple bold shapes, limited palette, clean edges, suitable as a small chat profile picture."
+  },
+  {
+    "id": "B049",
+    "format": "landscape 1536x1024",
+    "style": "photo",
+    "prompt": "An empty parking lot beside a small suburban church at dusk, sodium street lamps just coming on, scattered fallen leaves, calm and quiet. Photorealistic photo, Virginia, 2018, natural light, wide shot, no people in focus, no readable text or logos."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "B028",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 45 with dark brown skin, close-cropped hair with a little gray and thin metal-framed glasses, wearing a light gray shirt with rolled-up sleeves. Dry, slight smile; blurred computer lab behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B029",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 44 with short dark hair, clean-shaven, wearing a gray quarter-zip pullover over a collared shirt. Friendly smile; blurred office lobby behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B031",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A tall, broad-shouldered 17-year-old boy with short brown hair buzzed on the sides, wearing a plain basketball warm-up jacket. Smirking; blurred gym bleachers behind him. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B032",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A woman around 46 with dark brown skin, natural hair pulled back in a low bun, dark brown eyes and small gold stud earrings, wearing a charcoal blazer over a white blouse. Calm, serious expression; plain gray professional-headshot backdrop. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B033",
+    "format": "square 1024x1024",
+    "style": "icon",
+    "prompt": "The number \"17\" in a green monospace terminal font on a black background, like a line number in a code editor, a thin blinking-cursor bar after it. Text: \"17\" only. Flat vector avatar icon in a circular badge, simple bold shapes, limited palette, clean edges, suitable as a small chat profile picture."
+  },
+  {
+    "id": "B034",
+    "format": "square 1024x1024",
+    "style": "document",
+    "prompt": "A small plain white card, slightly larger than a business card, a little creased, lying on dark fabric. Completely blank, no writing. Photorealistic phone-camera photo, natural light, no readable text, no logos."
+  },
+  {
+    "id": "B035",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 60 with neatly combed silver hair, wearing a gray knit vest under a navy tweed jacket and a burgundy tie. Soft, careful smile; blurred wood-paneled office behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B037",
+    "format": "landscape 1536x1024",
+    "style": "photo",
+    "prompt": "An abandoned red-brick factory with broken windows and a tall chimney, an overgrown lot and a chain-link fence, November twilight. Photorealistic photo, Virginia, 2018, natural light, wide shot, no people in focus, no readable text or logos."
+  },
+  {
+    "id": "B038",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A tall 16-year-old boy with dark brown skin and a short fade haircut, wearing a plain dark-red team warm-up jacket. Wide grin; blurred gym behind him. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B039",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A woman around 21 with a straight black chin-length bob, gray eyes and a small silver nose stud, wearing an olive bomber jacket. Guarded, neutral expression; blurred city street at dusk. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  }
+]

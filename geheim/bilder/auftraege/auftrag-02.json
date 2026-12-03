@@ -1,0 +1,62 @@
+[
+  {
+    "id": "B003",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 28 with dark brown skin, short twists and a neatly trimmed mustache and beard, wearing a denim jacket over a gray hoodie. Relaxed, easy smile; blurred coffee-shop window behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B005",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 43 with short dark-blond hair graying at the temples, a neatly trimmed short beard and blue-gray eyes, wearing a navy quarter-zip sweater over a light blue collared shirt. Friendly, open smile; blurred office corridor behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B006",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "Overhead shot of a carrot muffin with white cream-cheese icing on a paper napkin on a cafeteria table, a plastic tray edge visible. Photorealistic phone-camera photo, natural light, no readable text, no logos."
+  },
+  {
+    "id": "B007",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A 16-year-old boy with neatly side-parted light-brown hair and gray-green eyes, clean-cut, wearing a navy crewneck sweater over a white collared shirt. Polite, closed-mouth smile; blurred campus lawn behind him. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B009",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A 17-year-old boy with short dark-blond hair and blue eyes, wearing a navy crewneck sweater. Plain gray studio backdrop, neutral, slight smile. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B010",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 40 with light brown skin and short black hair, clean-shaven, wearing a dark navy police-style uniform shirt with plain, unreadable patches. Calm, professional expression; blurred parking lot behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B011",
+    "format": "square 1024x1024",
+    "style": "icon",
+    "prompt": "A geometric black crow head in profile on a deep purple background, thin teal outline, no text. Flat vector avatar icon in a circular badge, simple bold shapes, limited palette, clean edges, suitable as a small chat profile picture."
+  },
+  {
+    "id": "B012",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A man around 50 with short salt-and-pepper hair, a full neatly trimmed gray beard and kind eyes, wearing a brown cardigan over a checked shirt. Warm, attentive expression; blurred bright classroom behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  },
+  {
+    "id": "B013",
+    "format": "landscape 1536x1024",
+    "style": "photo",
+    "prompt": "A decommissioned rusty water tower on steel legs beside an overgrown field, a sagging chain-link fence, bare November trees, late-afternoon light. Photorealistic photo, Virginia, 2018, natural light, wide shot, no people in focus, no readable text or logos."
+  },
+  {
+    "id": "B014",
+    "format": "square 1024x1024",
+    "style": "photo",
+    "prompt": "A woman around 58 with a chin-length silver-blond bob, light gray eyes and thin tortoiseshell glasses, wearing a charcoal turtleneck and small pearl earrings. Composed, attentive expression with a faint smile; blurred bookshelves behind her. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+  }
+]
