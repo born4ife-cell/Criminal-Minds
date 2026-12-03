@@ -59,6 +59,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 
 ## Versprechen und Abmachungen
+- Mom (Kap. 8, Mo 19.11., 07:58, vor dem Schultor): Heute Abend nach dem Essen sitzt die ganze Familie zusammen am Tisch (Dad, Mom, Jack, Kyle). Kyle will dort erzählen, was er Dad noch nicht gesagt hat, und Dad sagen, dass er nie wieder verlangen darf, Jack etwas zu verheimlichen. Mom sagt Dad vorher nur, dass Kyle etwas erzählen will. Das Gespräch im Auto erzählt sie Dad (das hat sie Kyle offen gesagt).
 - Abmachung mit Dad (Kap. 8, Mo 19.11., ca. 01:17): Was Kyle in dieser Nacht selbst erzählt hat, wird nicht bestraft, solange es vollständig war und keine Lüge drin steckt. Dads Anweisungen: nicht mehr ins Forumskonto einloggen, von keinem Gerät aus; den Bekannten im Forum nichts mehr fragen; kommt eine Antwort, sie vor Dad öffnen; nicht an die Pinnwand gehen, nicht nachschauen, nicht herumfragen; weder Mom noch Jack von dieser Nacht erzählen (Kyle hat Jack trotzdem alles erzählt, ca. 01:30). Das DC-Handy liegt abgeschlossen in Dads rechter Schreibtischschublade. Mo 07:15, Küche: Dad sagt, welche neuen Regeln gelten.
 - Jack (Kap. 8, ca. 01:35): Er hat nichts gehört; wenn Dad fragt, hat er geschlafen.
 
