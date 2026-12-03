@@ -209,6 +209,27 @@
           "uhrzeit": "16:02",
           "text": "👍",
           "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-19",
+          "uhrzeit": "14:02",
+          "text": "Heute 18:30 Abendessen, alle. Danach setzen wir uns zusammen. Jack, nach dem Training hole ich dich ab.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-19",
+          "uhrzeit": "14:04",
+          "text": "❤️",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-19",
+          "uhrzeit": "14:09",
+          "text": "👍",
+          "gelesen": true
         }
       ]
     },
@@ -434,6 +455,76 @@
           "uhrzeit": "21:52",
           "text": "Wenn ich den zweiten Satz noch einmal spiele, hörst du dann bitte auf, gegen deinen Boxsack zu hauen? Man hört es bis in den Keller.",
           "gelesen": false
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:47",
+          "text": "Alles okay bei dir, Kumpel? Lebst du noch? Wirst du verhört? Brauchst du Hilfe? Wenn ja, ich komme.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:48",
+          "text": "Lebe. Kein Verhör. Dad telefoniert seit der Einfahrt, ich bin Deko.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:48",
+          "text": "Bleib im Auto, Held. Du hast selber Programm 😬",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:59",
+          "text": "Mit wem telefoniert der denn?",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-19",
+          "uhrzeit": "08:17",
+          "text": "Keine Ahnung. Arbeit. Viel «ja», «heute noch», «um neun». Ich war Deko, schon vergessen?",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "09:24",
+          "text": "🎤 Sprachnachricht (0:06): «Der Wetterbericht ist verschwunden. Wurde wohl abgeholt.»",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-19",
+          "uhrzeit": "10:21",
+          "text": "Wer holt bitte einen Wetterbericht ab 😂",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-19",
+          "uhrzeit": "10:21",
+          "text": "Mittag? Mensa, unser Tisch.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "10:21",
+          "text": "Ja, Mensa, unser Tisch.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-19",
+          "uhrzeit": "10:22",
+          "text": "👍",
+          "gelesen": true
         }
       ]
     },
@@ -574,6 +665,104 @@
           "uhrzeit": "07:47",
           "text": "👀 Ich steh neben Tyler. Er hat Schokomilch. Vor der Andacht. Wir werden alle sterben.",
           "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-15",
+          "uhrzeit": "20:15",
+          "text": "Messreihe 1, 40 % Last: Ich glaube, das ist ein Rundungsfehler im Zeitstempel. Genaueres Montag. Falls du das hier irgendwann liest: nichts anfassen, ich liebe das Problem.",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-15",
+          "uhrzeit": "20:31",
+          "text": "Er liest es nicht, Yannick. Er ist ein Gefangener. Wir sprechen mit der Wand.",
+          "gelesen": true
+        },
+        {
+          "von": "tyler",
+          "datum": "2018-11-15",
+          "uhrzeit": "20:33",
+          "text": "Die Wand hört zu. Die Wand hat Schokomilch.",
+          "gelesen": true
+        },
+        {
+          "von": "tyler",
+          "datum": "2018-11-17",
+          "uhrzeit": "17:36",
+          "text": "Familienfilmabend. Wir schauen einen Film, den keiner ausgesucht hat. Wer will mitleiden?",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-17",
+          "uhrzeit": "17:40",
+          "text": "Schick das Cover. Ich bewerte nur Cover.",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-17",
+          "uhrzeit": "17:42",
+          "text": "Ich bin zu Hause und lerne. Ihr tut mir nicht leid.",
+          "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-18",
+          "uhrzeit": "20:44",
+          "text": "Mathe, Logarithmen, Nr. 1 bis 6 bis morgen. Nr. 4 ist gemein. Wer hat sie?",
+          "gelesen": true
+        },
+        {
+          "von": "tyler",
+          "datum": "2018-11-18",
+          "uhrzeit": "20:49",
+          "text": "Ich mach sie morgen um 7:30. Das ist mein System.",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-18",
+          "uhrzeit": "20:50",
+          "text": "Das ist kein System, das ist eine Katastrophe mit Uhrzeit.",
+          "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:03",
+          "text": "Morgen, Serverraum. Kyle, kommst du heute? Ich hab die Lösung für den Zeitstempel.",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:06",
+          "text": "Wenn er nicht antwortet, hat er das Handy noch nicht. Ich zähl ihn trotzdem mit.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:59",
+          "text": "Habs wieder 🥳",
+          "gelesen": true
+        },
+        {
+          "von": "yannick",
+          "datum": "2018-11-19",
+          "uhrzeit": "08:16",
+          "text": "Endlich! Zeitstempel in der Mittagspause, ich zeig's dir.",
+          "gelesen": true
+        },
+        {
+          "von": "tyler",
+          "datum": "2018-11-19",
+          "uhrzeit": "08:16",
+          "text": "🥛",
+          "gelesen": true
         }
       ]
     },
@@ -628,6 +817,27 @@
           "uhrzeit": "16:20",
           "text": "Dein Design war ein grauer Kasten mit dem Wort START.",
           "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-18",
+          "uhrzeit": "19:12",
+          "text": "Schluss vom Laborbericht schreib ich heute fertig, wie abgemacht. Wenn du was ändern willst: bis Dienstag 10:50. Danach gilt meine Version.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:59",
+          "text": "Ich will bestimmt nichts ändern.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "10:24",
+          "text": "Dann gilt meine Version. Gut.",
+          "gelesen": true
         }
       ]
     },
@@ -667,6 +877,34 @@
           "datum": "2018-11-12",
           "uhrzeit": "18:32",
           "text": "Freitag 08:20. Ich mein es ernst.",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-17",
+          "uhrzeit": "10:52",
+          "text": "Du fehlst im Samstagsmodul. Ich hoffe, es ist nur das Handy-Problem und nichts Schlimmeres. Wenn du das Montag liest: ein Wort reicht.",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-19",
+          "uhrzeit": "06:48",
+          "text": "Kommst du heute? Schreib bitte nur, ob du da bist.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:59",
+          "text": "Bin da, mit Handy im Besitz, kann sich aber jederzeit wieder ändern 😅",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-19",
+          "uhrzeit": "08:19",
+          "text": "Gut. Mehr wollte ich nicht wissen. 🙂",
           "gelesen": true
         }
       ]
@@ -719,6 +957,27 @@
           "datum": "2018-11-09",
           "uhrzeit": "16:53",
           "text": "Weiss ich nicht. Ich hab nur gesagt, dass ich es sag.",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-18",
+          "uhrzeit": "15:20",
+          "text": "Bennett hat für Dienstag eine Vorbereitungsaufgabe für das Programm verschickt. Ich bring dir morgen den Ausdruck mit, falls du die Mail nicht hast.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "07:59",
+          "text": "Super, danke dir 😉 Hab mein Handy endlich wieder.",
+          "gelesen": true
+        },
+        {
+          "von": "david",
+          "datum": "2018-11-19",
+          "uhrzeit": "08:18",
+          "text": "Willkommen zurück aus dem Gefängnis. Ausdruck hab ich trotzdem dabei.",
           "gelesen": true
         }
       ]

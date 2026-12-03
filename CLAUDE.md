@@ -94,6 +94,14 @@ Jede Hintergrundentscheidung wird **sofort** aufgeschrieben, nicht erst am Kapit
 ### Wissen prüfen
 Bevor eine Figur etwas erwähnt oder danach handelt: Woher weiss sie es? Unterscheide **weiss** (belegte Quelle), **glaubt** (darf falsch sein), **vermutet** und **weiss nicht**. Ändert sich, was eine Figur weiss, kommt das mit Spielzeit und Quelle in ihre Datei und ins Logbuch. Plötzliches Wissen ohne Quelle ist ein Fehler und wird korrigiert, nicht nachträglich erklärt.
 
+### Regeln und Auflagen prüfen (Spielerfestlegung 03.12.2026, nach Kap. 8)
+Bevor im Spieltext eine Regel, Strafe oder Auflage gilt (wo Kyle sein muss, was er darf, wer ihn begleitet, wo der Laptop liegt), prüfst du in dieser Reihenfolge:
+1. **Quelle und Datum:** Wo und wann wurde sie festgelegt (Merkzettel «Versprechen und Abmachungen», Kalender, Chronik, `offen/aufzeichnungen/`)? Die neueste Festlegung ersetzt ältere, die ihr widersprechen. Ein neuer Regelzettel von Dad ersetzt frühere Auflagen zum selben Thema.
+2. **Wofür und wie lange:** War es eine Strafe oder Reaktion auf einen einzelnen Moment (ein Nachmittag, «bis ich es entscheide»)? Dann nicht stillschweigend zur Dauerregel machen. Im Zweifel gilt das normale Alltagsleben eines Sechzehnjährigen.
+3. **Wie lief es zuletzt tatsächlich?** In der Chronik nachsehen, wie die Situation beim letzten Mal gehandhabt wurde (z. B. Französisch bei Simon statt bei Laurent), und daran anknüpfen.
+4. **Ergibt es Sinn?** Würde die Figur, die die Regel gemacht hat, sie in dieser Situation wirklich so durchziehen? Eine Regel, die im Alltag nicht funktioniert (Hausaufgaben nur, wenn Dad da ist, der jederzeit wegfliegen kann), gibt es nicht, ausser sie ist ausdrücklich so festgelegt und begründet.
+Überholte Regeln markierst du im Merkzettel sofort als überholt (nicht löschen), damit sie nicht wieder auftauchen.
+
 Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv** und **privates Wissen**. Sie verfolgt ihr Ziel auch, wenn Kyle nicht hinschaut.
 
 ## 6. Subagents
