@@ -159,12 +159,36 @@ SA 17.11., NACHMITTAG UND ABEND (Kapitel 6, erledigt)
 - 21:35 Wohnzimmer: Mom erzählt der Familie von der Schwangerschaft (siehe Chronik Kapitel 6, nicht nach aussen)
 - Kyle schläft heute Nacht wieder bei Jack (Matratze)
 
-SO 18.11. (Stand 07:15)
-- 06:40 Jack weckt Kyle, 06:55 Frühstück (Jack kocht), 07:15 Abfahrt der ganzen Familie in Dads Wagen
-- 07:30 Jack: Einspielen in der Kirche; 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert; Dad kommt mit, setzt sich nach hinten. Kyle in weissem Hemd (rechter Ärmel hochgekrempelt, Schiene). Alle fahren gemeinsam
-- Dad: die Zimmertür kommt heute wieder rein (Uhrzeit offen)
-- Jack will nach dem Gottesdienst Maya fragen, worum es bei Maddie geht (Kyle erfährt es als Erster; nichts zugesagt, Dad weiss nichts davon)
-- danach frei
+SO 18.11. (erledigt, Stand Kapitelende 21:40)
+- 06:40 Jack weckt Kyle, 06:55 Frühstück (Jack kocht), 07:15 Abfahrt der ganzen Familie in Dads Wagen · erledigt
+- 07:30 Einspielen des Quartetts in der Kirche (Mrs Gardner); 07:50–09:30 Gottesdienst (Schubert, langsamer Satz, gut gelungen); ab 09:35 Gemeindebrunch (Pflicht) · erledigt. Rückfahrt 10:30
+- 10:40–10:58 Zimmertür wieder eingehängt (Dad; Kyle hielt links die Schrauben, Jack stützte unten) · erledigt
+- 09:47–09:56 Maya schrieb Jack zweimal wegen Maddie (Wortlaut: aufzeichnungen/maya-an-jack-2018-11-18.md); 20:00–20:27 Telefonat mit Maddie über Mayas Handy (WhatsApp, Musikkeller) · erledigt
+- 11:10–13:31 Hausaufgaben am Schul-Laptop (Küche, ab 13:04 im Arbeitszimmer unter Dads Augen) · siehe Abschnitt 4
+- 13:55 Geschichte-Quellenanalyse im Arbeitszimmer hochgeladen (Dad dabei)
+- 18:30 Abendessen (Jack kochte Hähnchen in Rahmsauce); 19:45–21:00 Musikkeller (Jack übte, Kyle war dabei; 20:40 schaute Dad kurz durch das Türglas); 21:00 beide hoch, Jack brachte Dad Mayas Nachnamen
+- Kyle schläft seit dem Türeinbau wieder in seinem eigenen Zimmer (Tür zu, nicht abgeschlossen); Dad: Ab 21:00 «nach oben und schlafen»
+
+MO 19.11. (Stand So 21:40)
+- 07:15 Küche: Dad gibt Kyle das Handy zurück (eingeschaltet lassen, laden, Anrufe der Eltern annehmen); danach Schule
+- 10:30 Geschichte (Mitchell): Quellenanalyse Monroe-Doktrin ist schon hochgeladen (So 13:56)
+- 13:00 Englisch (Parker): Gatsby Kap. 7 gelesen
+- Mathe S. 118 Nr. 1–6: fertig (So)
+- Kein Französisch bei Laurent (Dad/Schulleiter); keine Paarung mit Ulrich
+- Jack: Literaturwerkstatt, Kurzgeschichte Entwurf fällig (So 17:40 fertig)
+- Handy-Regeln ab Montag: eingeschaltet, laden, Anrufe der Eltern annehmen (Dad: «kein Lohn»)
+
+DI 20.11./MI 21.11. (Kyle, offen)
+- Orthopädie (Di oder Mi), Gips; Start Förderprogramm Di 08:20; Physik Di 10:50 (Sophie schreibt den Schluss)
+
+KYLES UND JACKS FRIST (Sonntagabend, nicht für Dad)
+- Bis Mi 21.11.: Jack fragt Mrs Gardner (Quartett/Orchester) beiläufig nach den freiwilligen Helfern der Kirche; er schaut auch auf die Seite der Gemeinde. Kommt etwas Komisches heraus oder spricht Caleb Kyle am nächsten Sonntag wieder an, sagt Jack es Dad (vorher Maya Bescheid).
+
+NEUE REGELN VON DAD (So 18.11., ab 10:55)
+- Zimmertür ist drin: zu ist erlaubt, abschliessen nicht; auf Klopfen antworten.
+- Handy: Mo früh zurück (eingeschaltet, Anrufe der Eltern annehmen); Gaming-PC bleibt in der Garage; Schreibtisch nächste Woche, die Hälfte zahlt Kyle; dieses und nächstes Wochenende zu Hause (kein Ausgang).
+- Mit fremden Erwachsenen nicht über das Haus reden. Wer Kyle mit Namen anspricht, ohne dass er sich vorgestellt hat: sofort Dad sagen.
+- Schul-Laptop: nur in Dads Arbeitszimmer, vor ihm (ab 13:04; vorher: Küche, wenn Mom da ist).
 
 ARZT-TERMINE (Kapitel 6)
 - Kyle: Orthopädie, Dienstag 20.11. oder Mittwoch 21.11. (Termin noch festzulegen): runder Gips, sechs bis acht Wochen. Überweisung und Schulattest (Schreiben mit links oder am PC, kein Boxen, Skateboard, Basketball) liegen bei Mom. Zwischen jetzt und dem Gips: Schiene tragen, hochlagern, kühlen, Schmerzmittel nach dem Essen (Mom hat sie)
@@ -196,15 +220,15 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11. · erledigt So 18.11., 13:31 (im Arbeitszimmer, Einschätzung 95 %)
 [x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen So 18.11. mittags am Laptop
 [x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · erledigt So 18.11. (am Laptop, Einschätzung 97 %)
-[x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 (Stand Sa 17.11., 14:10: unberührt; die für Fr 19:15 am Küchentisch vorgesehene Arbeit fand nicht statt) · So 18.11. fertig geschrieben (Entwurf, noch nicht hochgeladen; Einschätzung 88 %)
-[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
+[x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · So 18.11. am Laptop geschrieben (Sprachdiktat), So 13:55–13:56 im Arbeitszimmer hochgeladen (abgegeben, Einschätzung 88 %)
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50 · Stand So 21:40: Kyle hat nichts angefasst; wartet auf Sophies Schluss
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
 [x] Lernjournal: Wochenreflexion · hochgeladen Fr 16.11., 12:58 bei Simon (238 Wörter, Kyles Einschätzung 85 %) · fällig Fr 16.11., 15:10
 [ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
 [x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
-Hinweis Stand So 18.11., 07:15: Kyles rechte Hand (Schreibhand) ist in der Schiene. Schreiben mit links oder am PC (Schulattest bei Mom). Montag (Mo 19.11.) fällig weiterhin: Gatsby Kap. 7 (13:00), Mathe S. 118 Nr. 1–6, Geschichte-Quellenanalyse (10:30). Keine davon wurde in Kapitel 6 angefasst.
+Hinweis Stand So 18.11., 21:40: Kyles rechte Hand (Schreibhand) ist in der Schiene. Schreiben mit links oder am PC (Schulattest bei Mom). Für Montag erledigt (Kapitel 7): Geschichte-Quellenanalyse (hochgeladen So 13:56), Mathe S. 118 Nr. 1–6 (So, Tastatur/linke Hand, Einschätzung 97 %), Gatsby Kap. 7 (gelesen So mittags), dazu Chemie Puffer Nr. 1–4 (So 13:31, Einschätzung 95 %, fällig Mi 21.11.). Offen: Physik (wartet auf Sophie, Di 10:50) und Samstagsmodul-Themenvorschlag (Fr 30.11.).
 
 ====================================================================
 5. HAUSAUFGABEN UND ABGABEN – JACK (sichtbar im Familienkalender)
@@ -213,7 +237,7 @@ Hinweis Stand So 18.11., 07:15: Kyles rechte Hand (Schreibhand) ist in der Schie
 [ ] Französisch Fortgeschrittene: Dissertation courte «Faut-il interdire les portables à l'école?» · Do 15.11. (Stand für Kyle nicht bekannt)
 [ ] Mathematik: S. 112, Nr. 4–11 · Do 15.11. (Jack; Stand für Kyle nicht bekannt)
 [x] Quartett-Vorspiel (Schubert) · Do 15.11., 15:20 · Jack bekam die erste Cellostimme, Hannah die zweite
-[ ] Literaturwerkstatt: Kurzgeschichte, Entwurf · Mo 19.11.
+[x] Literaturwerkstatt: Kurzgeschichte, Entwurf · Mo 19.11. · Entwurf fertig So 17:40 (ca. 1700 Wörter, Thema «Ein Raum, in dem etwas ungesagt bleibt»; Kyle half bei Einstieg und Schluss)
 [ ] (Jack) Recht und Ethik: Fallanalyse «Tinker v. Des Moines» · Mi 21.11.
 
 ====================================================================
