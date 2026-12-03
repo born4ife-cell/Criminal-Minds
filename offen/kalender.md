@@ -188,15 +188,13 @@ SO 18.11.
 
 MO 19.11. (Kalender, Stand So 18.11., 15:06)
 - Kyle geht zur Schule (Kyle: «Sophie, Natalie, Tyler, die anderen»); Mittagessen und Pausen mit Freunden (nicht bei Simon), Dads neue Regel vom So 13:26: Gelände nicht verlassen, nie allein, Handy eingeschaltet dabei, 16:00 Haupttor (Dad oder Mom), gilt bis Mittwoch, Mittwochabend wird neu besprochen. Dad sagt es Mom morgen früh selbst (Dad zu Kyle, So 13:26).
-- Physik MotorLab mit Sophie nach dem Mittagessen hochladen, hinterer Tisch an der Bibliothek (Sophie bringt Karottenmuffins); Frist Di 20.11., 10:50
+- Physik MotorLab mit Sophie nach dem Mittagessen hochladen, hinterer Tisch beim Fenster in der Bibliothek (Sophie bringt Karottenmuffins; Sophie hat Einheiten und Schluss fertig, Mail Sa 16:48); Frist Di 20.11., 10:50
 - Mom: Arzttermin (Frauenärztin, nur Mom; Zeit offen); Mom spricht mit der Schulberaterin (ohne Namen)
 - Jack: Basketball-Training ab Mo (16:15–17:45)
 - Pinnwand-Zettel (Spinde Elftklässler): Kyle geht nicht hin, bleibt dort nicht stehen, fasst nichts an, macht kein Foto (Dad, So 14:51)
 - 10:30 Geschichte Mr Mitchell: Quellenanalyse Monroe-Doktrin · bereits hochgeladen (Sa 12:48)
 - 13:00 Englisch: Gatsby Kapitel 7 · gelesen (Sa 13:40–14:20)
 - Mathematik S. 118 Nr. 1–6 · hochgeladen (Sa 12:40)
-- Physik MotorLab: Sophie hat Einheiten und Schluss fertig (Mail Sa 16:48); Vorschlag: Mo nach dem Mittagessen gemeinsam hochladen (Frist Di 20.11., 10:50)
-- Mom: Arzttermin (nur Mom, Zeit offen)
 - Hand: Kontrolle bei Dr. Walker oder, bei Ausbreitung der Röte, Fieber, roten Streifen, sofort Notaufnahme
 
 DI 20.11.
@@ -225,7 +223,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen Sa 17.11., 13:40–14:20
 [x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · hochgeladen Sa 17.11., 12:40 (Kyles Einschätzung 100 %)
 [x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · hochgeladen Sa 17.11., 12:48 (ca. 390 Wörter, mit Quellenzitat; Kyles Einschätzung 90 %)
-[ ] Physik (Sullivan): MotorLab-Messreihe 2 (Stand So 18.11., 15:06: unverändert, Mo nach dem Mittagessen mit Sophie hochladen, hinterer Tisch an der Bibliothek; Stand Sa 20:17: Kyles Teil fertig, Sophie hat Einheiten und Schluss (Abschnitt 5) fertig und fragt, ob man Mo nach dem Mittag zusammen hochlädt; noch nicht hochgeladen). Verlauf: auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter; Sa 17.11. 12:50–13:12 Abschnitt 4 «Knick bei 2400» und korrigierte Spalte ergänzt; Sa 16:45 Sophie: Einheiten und Schluss fertig (Mail 16:48), Vorschlag Mo nach dem Mittag zusammen hochladen; Kyles Einschätzung 92 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 (Stand So 18.11., 15:06: unverändert, Mo nach dem Mittagessen mit Sophie hochladen, hinterer Tisch beim Fenster in der Bibliothek; Stand Sa 20:17: Kyles Teil fertig, Sophie hat Einheiten und Schluss (Abschnitt 5) fertig und fragt, ob man Mo nach dem Mittag zusammen hochlädt; noch nicht hochgeladen). Verlauf: auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter; Sa 17.11. 12:50–13:12 Abschnitt 4 «Knick bei 2400» und korrigierte Spalte ergänzt; Sa 16:45 Sophie: Einheiten und Schluss fertig (Mail 16:48), Vorschlag Mo nach dem Mittag zusammen hochladen; Kyles Einschätzung 92 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
 [x] Lernjournal: Wochenreflexion · hochgeladen Fr 16.11., 12:58 bei Simon (238 Wörter, Kyles Einschätzung 85 %) · fällig Fr 16.11., 15:10

@@ -38,7 +38,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Neu seit Fr 16.11. abends (Kapitel 5):**
   - **Stand Sa 17.11., 11:17 (Kapitel 6):** Dad und Mom wissen jetzt, dass Kyle mit mehreren Freunden (drei erwachsene Fahrer mit Führerschein) bei der verlassenen Textilfabrik an der Brooke Road war (Sa 08:02–08:10); Namen, Spitznamen (auch Kyles) und wessen Wagen: nicht gesagt. Dad weiss weder von DC-Handy noch Cloud. Dad hat nach «derselben Truppe wie im Juli» gefragt, Kyle hat nicht geantwortet.
   - Harley, Joker, Naomi, Tom und die Halle an der Brooke Road: Kyle war dort (19:17–23:05). Harleys Bedingung (22:57/22:59): «Du warst heute nicht hier, hast niemanden getroffen, kennst weder Jokers Wagen noch Namen, hast allein den Kopf gekühlt.» Kyle hat Ja gesagt, hat aber der Familie Sa früh vieles andere erzählt (siehe oben), nicht Namen und nicht den Wagen. Jack kennt seit Sa 08:29 den Ablauf (Bus, Freunde im Auto, Taco-Truck, Fabrik, Tankstelle, Dads Fragen), nicht Namen, nicht Wagen, nicht Naomi.
-  - Das DC-Handy ist zerstört (erledigt, siehe oben), die SIM zerschnitten (Reste in Kyles Hosentasche, noch zu entsorgen), die Prepaid-Zahlkarte zerschnitten. Dad, Morgan, Mom: wissen nichts vom DC-Handy. Jack: hat die zerschnittene SIM gesehen, kennt Naomi und das Handy nicht.
+  - Das DC-Handy ist zerstört (erledigt, siehe oben), die SIM zerschnitten (Reste in der Jeanstasche von Samstag, die Jeans liegt auf dem Stuhl in Kyles Zimmer, noch zu entsorgen), die Prepaid-Zahlkarte zerschnitten. Dad, Morgan, Mom: wissen nichts vom DC-Handy. Jack: hat die zerschnittene SIM gesehen, kennt Naomi und das Handy nicht.
   - (Überholt: Sa 20:14 von Kyle zerstört, SIM zerschnitten und hinuntergespült, Trümmer bei Dad.) Das iPhone 6 «Gotham City» (Tyler → Kyle, Sa 09:01) mit Prepaid-SIM: ausgeschaltet. **Sa 17:36–20:12 bei Jack** in der grauen Sporttasche, Seitenfach, in der alten Socke (Socken-Regel, Jack fragt nicht; er hat gemerkt, dass es ein anderes Gerät ist als gestern). Zu Hause nicht einschalten (Funkzelle); m0rrigan prüfen frühestens So nach der Kirche oder Mo in der Schule (Mobilfunk, nicht Schul-WLAN).
   - Dach-Wettkampf und Kletterei (22:14–22:37) und der Schnitt an der Hand: Kyle hat Mom und Dr. Walker Sa 10:19 gesagt, er habe sich nachts auf dem Dach einer alten Fabrik an einem Schieferstück geschnitten (Mom weiss es, Dad nicht, soweit Kyle weiss). Dad weiss nur, dass die Fabrik ein Ort war.
   - Wetterstation (anonymes Formular, DC-Handy, Cloud): niemandem gesagt, nicht verteilt (siehe `offen/aufzeichnungen/wetterstation.md`).
@@ -72,7 +72,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - Der Deputy in der Halle (Fr 22:44–22:55) hat ins Funkgerät gesprochen; was er über Jokers Wagen gemeldet hat, weiss Kyle nicht.
 - Ob Mom die Ohrfeige kennt, weiss Kyle nicht (sie hat sie nicht erwähnt).
 - Maddie: «Jemand hat mir im Auto warmen Tee gegeben. Er war nett.» Gefunden auf einem Kirchenparkplatz (siehe oben).
-- Dad will selbst mit Jack reden (wann, ist offen; Kyle hat Dad nichts versprochen, Jack gegenüber hat er Fr 14:08 nur angedeutet: «es geht um die ganze Familie, Dad spricht es zu Hause an»). Mom will heute Abend ruhig mit Dad über das Wecken am Morgen und die Tür reden.
+- Dad will selbst mit Jack reden (wann, ist offen; Kyle hat Dad nichts versprochen, Jack gegenüber hat er Fr 14:08 nur angedeutet: «es geht um die ganze Familie, Dad spricht es zu Hause an»). (Stand So 18.11.: Kyle weiss nicht, ob Dad schon mit Jack geredet hat; offen.) Mom wollte am Fr Abend ruhig mit Dad über das Wecken am Morgen und die Tür reden (überholt).
 
 ## Versprechen und Abmachungen
 
@@ -86,8 +86,9 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
   - **Mom (So 15:03):** Erste Bedingung für jeden weiteren Schritt (z. B. FBI später): ab heute keine weiteren Dinge, die Kyle niemandem sagen kann. Dad heute nicht vom FBI-Wunsch sagen. (gilt)
   - **Mom (So 14:57):** Sie spricht Montag ohne Namen mit der Schulberaterin über Bilder in Schülergruppen und nennt weder Kyle noch Robin. (offen, Montag)
   - **Mom (So 13:47/10:51):** Laptop nur leihen, wenn Dad es weiss; Kyle entschuldigt sich selbst bei Jack für den Joghurt. (offen)
-  - **Jack und Kyle (So 10:38):** Kyle tut sich nichts, versprochen; spürt er es wieder, weckt er Jack, auch um drei; Kyle schläft einige Nächte in Jacks Zimmer. Jack: «Ich bleibe.» Kyle: alle zehn Minuten melden (Jack teilt 8 Std. den Live-Standort, ab 13:56). Nicht allein weggehen, Nachrichten vorher. (gilt)
-  - **Sophie und Kyle (So 14:09–14:30):** Gleichberechtigt: Wer in Gefahr ist, sagt es dem anderen. Sophie handelt nicht hinter Kyles Rücken, sagt ihm aber ins Gesicht, wenn sie Hilfe für nötig hält; keine Lügen («nichts», «alles gut»), «nicht sagbar» ist erlaubt. Montag nach dem Mittag hinterer Tisch der Bibliothek, MotorLab hochladen (Frist Di 10:50), Sophie backt Karottenmuffins. Kyle: «Versprochen.» Sophie sagt niemandem, dass Kyle Robin ist. (gilt)
+  - **Jack und Kyle (So 10:38):** Kyle tut sich nichts, versprochen; spürt er es wieder, weckt er Jack, auch um drei; Kyle schläft einige Nächte in Jacks Zimmer. Jack: «Ich bleibe.» (gilt)
+  - **Jack und Kyle (So 13:46–13:56):** Kyle: «Melde dich alle zehn Minuten» (Scherz); Jack teilt 8 Std. den Live-Standort, ab 13:56. Nicht allein weggehen, Nachrichten vorher (gilt aus früheren Abmachungen).
+  - **Sophie und Kyle (So 14:09–14:30):** Gleichberechtigt: Wer in Gefahr ist, sagt es dem anderen. Sophie handelt nicht hinter Kyles Rücken, sagt ihm aber ins Gesicht, wenn sie Hilfe für nötig hält; keine Lügen («nichts», «alles gut»), «nicht sagbar» ist erlaubt. Montag nach dem Mittag hinterer Tisch beim Fenster in der Bibliothek, MotorLab hochladen (Frist Di 10:50), Sophie backt Karottenmuffins. Kyle: «Versprochen.» Sophie sagt niemandem, dass Kyle Robin ist. (gilt)
   - **Mom (So 06:42):** Kyle hat auf die Frage, ob er sich etwas antun wolle, mit Nein geantwortet; Mom glaubt es; sie ist heute unten. (gilt, Mom prüft abends nach, soweit Kyle weiss: unklar)
 - **Neu seit Sa 17.11. abends (Kapitel 7; Stand 20:17):**
   - **Dad (Sa 19:50):** Was heute Abend am Tisch gesagt wird, erhöht die Strafe nicht, was immer Kyle sagt («Kein Handel. Regel.»). Die Strafe gilt für Freitagnacht. Tür und Gaming-PC kommen nicht zurück; Überprüfung in zwei Wochen (ca. Sa 01.12.). (gilt)
@@ -98,7 +99,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
   - **Dad und Mom (Sa 20:09/20:15):** «Später, zu zweit» (Ohrfeige, Juli, Gesundheit). (offen)
   - **Kyle (Sa 20:16):** «Ich sage nichts mehr. Nie wieder.» (im Zorn gesagt; gilt nicht als Abmachung)
   - **Jack und Kyle (Sa 13:36):** Mom soll sich aus Angst nicht gegen die Schwangerschaft entscheiden müssen; Jack: «Wir zusammen.» Jack kocht und hilft Mom. (gilt)
-  - **Sonntag:** 8:00 Gottesdienst (weisses Hemd, keine Jogginghose), Quartett, Brunch, 15:00 Jessica. Mo: Physik MotorLab mit Sophie nach dem Mittag hochladen (Frist Di 10:50). Mom: Montag Arzttermin. Hand: Montag Kontrolle.
+  - **Sonntag (erledigt/überholt, So 18.11.: Dad ging allein zum Gottesdienst, Kyle und Mom blieben daheim, Jack sagte das Quartett ab, Jessica kam nicht):** 8:00 Gottesdienst (weisses Hemd, keine Jogginghose), Quartett, Brunch, 15:00 Jessica. Mo: Physik MotorLab mit Sophie nach dem Mittag hochladen (Frist Di 10:50). Mom: Montag Arzttermin. Hand: Montag Kontrolle.
   - **Kyle an Mom (Sa 10:00/10:55):** Mom sagt es Dad selbst; Kyle schweigt dazu. (gilt)
   - Der Plan «am Sonntag nach der Kirche m0rrigan prüfen» entfällt: Kyle hat kein Gerät mehr.
 
@@ -113,7 +114,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
   - **Jack (Sa 01:05):** Nächstes Mal Jack fragen, ob er mitkommt oder bleibt; er will selbst entscheiden.
   - **Mom (Sa 10:10, Parkplatz bei Dr. Walker; bestätigt 10:55 im Auto):** Mom ist schwanger, ganz am Anfang. Am Montag lässt sie es bei einer anderen Ärztin genau untersuchen. Kyle hat versprochen, es niemandem zu sagen, auch Dad nicht. Nur Jack darf es wissen. Mom sagt es Dad selbst, wann sie will.
   - **Dad und Mom (Sa morgens):** Kyle hat beiden versprochen, die Gruppe nicht zu warnen. Dad: heute nichts gegen sie, bis zum Gespräch heute Abend (nach dem Arzt, Mom dabei).
-  - **SIM-Karte (DC):** am Sa 08:32 in Jacks Zimmer zerschnitten, die Schnipsel in Kyles Hosentasche. Das iPhone 6 hat Kyle von Tyler zurück (in einem zugeklebten Schokomilchkarton im Rucksack, ausgeschaltet).
+  - **SIM-Karte (DC):** am Sa 08:32 in Jacks Zimmer zerschnitten, die Schnipsel in der Jeanstasche von Samstag (Jeans auf dem Stuhl in Kyles Zimmer). Das iPhone 6 hat Kyle von Tyler zurück (in einem zugeklebten Schokomilchkarton im Rucksack, ausgeschaltet).
   - **ALT – SIM-Karte (erledigt/überholt, Sa 08:32 zerschnitten, Jack hat es gesehen):** lag seit Sa 07:43 in Jacks Sporttasche, Seitentasche, in der alten Socke (Jacks Angebot; Jack weiss noch nicht, dass sie schon drin ist).
 
 - **Neu seit Fr 16.11. abends (Kapitel 5):**
