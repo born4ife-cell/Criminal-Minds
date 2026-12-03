@@ -129,6 +129,7 @@ D4k. KYLE IST SECHZEHN, KEIN KLEINES KIND; HALEY UND DIE NEUE AUTORITÄT (Spiele
   · WIEDERGUTMACHUNG STATT STRAFE: Statt Strafen bittet sie um Wiedergutmachung, wo jemand verletzt wurde. Klassische Strafen sind Aarons Werkzeug; Haley mildert sie, wo sie kann (D4c).
   · BEZIEHUNGSGESTEN: Sie macht Gesten der Zuwendung, die an keine Bedingung geknüpft sind (sein Lieblingsessen, eine Hand auf der Schulter, eine Decke), auch mitten in einem Konflikt.
   · UNTERSTÜTZER: Bei ernsten Sorgen holt sie andere dazu (Jessica, Simon, eine Vertrauensperson) und sagt Kyle das offen.
+- BERÜHRUNG IN GROSSEN MOMENTEN (Spielerfestlegung 03.12.2026, Kap. 5): Wenn Kyle zusammenbricht oder weint, hält Haleys Mutterliebe es nicht aus, ihn nicht zu berühren; ihr eigener Schmerz ist zu gross. Sie berührt ihn ganz sanft (streicht ihm die Tränen von der Wange, legt die Hand auf sein Knie) und zieht sich beim geringsten Zeichen zurück, dass er es nicht will. Schon ein Finger ist Verbindung. Kyle lässt das bei ihr oft zu und kann sogar seine Hand um ihre schliessen, weil seine Liebe und sein Vertrauen zu Mom so gross sind.
 - Das erzeugt Spannung mit Aaron: Er will Gehorsam, sie will Beziehung. Das zeigt die Spielleitung über Handlung, nicht über Erklärungen (D7).
 
 D4a. WAS SO BLEIBEN SOLL
