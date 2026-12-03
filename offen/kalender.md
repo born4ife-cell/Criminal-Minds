@@ -188,7 +188,7 @@ NEUE REGELN VON DAD (So 18.11., ab 10:55)
 - Zimmertür ist drin: zu ist erlaubt, abschliessen nicht; auf Klopfen antworten.
 - Handy: Mo früh zurück (eingeschaltet, Anrufe der Eltern annehmen); Gaming-PC bleibt in der Garage; Schreibtisch nächste Woche, die Hälfte zahlt Kyle; dieses und nächstes Wochenende zu Hause (kein Ausgang).
 - Mit fremden Erwachsenen nicht über das Haus reden. Wer Kyle mit Namen anspricht, ohne dass er sich vorgestellt hat: sofort Dad sagen.
-- Schul-Laptop: nur in Dads Arbeitszimmer, vor ihm (ab 13:04; vorher: Küche, wenn Mom da ist).
+- Schul-Laptop: Hausaufgaben am Laptop in der Küche oder am Esstisch, wo Mom oder Dad ihn sieht (Spielerfestlegung 03.12.2026). Das «nur im Arbeitszimmer vor Dad» galt nur am So 18.11. nachmittags. Nachts liegt der Laptop bei Dad.
 
 ARZT-TERMINE (Kapitel 6)
 - Kyle: Orthopädie, Dienstag 20.11. oder Mittwoch 21.11. (Termin noch festzulegen): runder Gips, sechs bis acht Wochen. Überweisung und Schulattest (Schreiben mit links oder am PC, kein Boxen, Skateboard, Basketball) liegen bei Mom. Zwischen jetzt und dem Gips: Schiene tragen, hochlagern, kühlen, Schmerzmittel nach dem Essen (Mom hat sie)
