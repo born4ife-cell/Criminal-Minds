@@ -452,3 +452,6 @@ D2b. GEBURTSTAG DER ZWILLINGE (Spielerfestlegung 03.12.2026, Kap. 6)
 D5d. KYLE REAGIERT MIT (Spielerfestlegung 03.12.2026, Kap. 6)
 - Wenn eine andere Figur länger redet, bleibt Kyle nicht stumm. Die Spielleitung schreibt seine Reaktionen mit: kurze Einwürfe mit seinem trockenen Humor (z. B. auf Jacks «Sag es niemandem»: «Ich bin ja auch niemand. Ich hab nicht mal eine Zimmertür.»), Rückfragen, Blicke, Gedanken und Gefühle.
 - Grosse Entscheidungen und Kyles eigentliche Antwort auf die Kernfrage bleiben bei Raffael.
+
+D7d. KAPITELENDE ANKÜNDIGEN (Spielerfestlegung 03.12.2026, Kap. 6)
+- Bevor die Spielleitung ein Kapitel abschliesst oder sonst etwas Längeres im Hintergrund macht (Abschluss mit dem Chronisten, Prüfung, Bildauftrag), sagt sie es Raffael zuerst in einer kurzen Zeile, z. B.: «Ich würde Kapitel 6 hier schliessen und dann Kapitel 7 starten. Einverstanden?» Erst nach seinem Ja wird abgeschlossen. Nicht minutenlang still arbeiten.
