@@ -277,6 +277,7 @@ Fr 16.11., 12:21, Mathematik, Mrs Okafor: «Logarithmengesetze vertieft. Arbeite
 Fr 16.11., 15:01, Kung-Fu, Mr Henderson: «Pünktlich. Saubere Blocktechnik, rücksichtsvoll mit einem jüngeren Partner. Einmal kurz zur Toilette (4 Min.). So weitermachen.»
 Fr 16.11., 16:01, Lernjournal und Wochenabschluss, Simon: «Wochenreflexion fristgerecht abgegeben (Fr 12:58), ehrlich und mit konkreten Zielen für nächste Woche. Im Wochenabschluss ruhig und konzentriert.»
 Mo 19.11., 09:21, Mathematik, Mrs Okafor: «Gerade noch pünktlich. Hausaufgabe S. 118 vollständig und korrekt, auch Nr. 4. Einführung Exponentialgleichungen: Kyle löste die Beispiele mit der linken Hand langsamer, aber richtig, und erklärte einer Mitschülerin den Basiswechsel. Gegen Ende sichtlich müde. Blieb bis zum Läuten, danke. Hausaufgabe: S. 121, Nr. 2–7 bis Mi 21.11.»
+Mo 19.11., 10:19, Lernbegleitung (statt Französisch), Simon: «Kyle hat mit Spracheingabe am Text «Le transport public» weitergearbeitet (jetzt ca. 110 Wörter) und die Erkennungsfehler mit der linken Hand geduldig korrigiert. Sehr müde, aber bis zum Schluss dran geblieben.»
 
 ====================================================================
 8. NOTEN HERBSTSEMESTER 2018/19 (Stand Fr 16.11., Spielerfestlegung: Semesterverlauf bis 09.11. nachträglich festgelegt)
