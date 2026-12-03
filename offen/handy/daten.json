@@ -1740,13 +1740,13 @@
       "fach": "Mathematik (Okafor)",
       "aufgabe": "Logarithmen, S. 118, Nr. 1–6",
       "faellig": "2018-11-19 08:20",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "fach": "Geschichte",
       "aufgabe": "NACHHOLEN: Quellenanalyse Monroe-Doktrin (1 Seite)",
       "faellig": "2018-11-19 10:30",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "fach": "Physik",
@@ -1777,19 +1777,21 @@
       "fach": "Chemie (Castellano)",
       "aufgabe": "Arbeitsblatt Puffersysteme, Nr. 1–4",
       "faellig": "2018-11-21 23:59",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "fach": "Mathematik (Okafor)",
       "aufgabe": "Exponentialgleichungen, S. 121, Nr. 2–7",
       "faellig": "2018-11-21 08:20",
-      "erledigt": false
+      "erledigt": false,
+      "stand": "Mo 19.11., 17:05–17:35: Nr. 2–5 gelöst (Küchentisch, Tastatur), Nr. 6–7 offen"
     },
     {
       "fach": "Informatik-Förderprogramm (Bennett)",
       "aufgabe": "Halbe Seite: Alltagsproblem, das sich mit Sensordaten lösen liesse, und welche Daten man bräuchte",
       "faellig": "2018-11-20 08:20",
-      "erledigt": false
+      "erledigt": false,
+      "stand": "Mo 19.11., 17:05: halbe Seite fertig, noch nicht hochgeladen"
     },
     {
       "fach": "Englisch (Parker)",
@@ -1807,7 +1809,8 @@
       "gelesen": {
         "mom": true,
         "dad": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-12",
@@ -1817,7 +1820,8 @@
       "gelesen": {
         "mom": true,
         "dad": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-13",
@@ -1827,7 +1831,8 @@
       "gelesen": {
         "mom": true,
         "dad": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-13",
@@ -1837,7 +1842,8 @@
       "gelesen": {
         "mom": true,
         "dad": false
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-13",
@@ -1847,7 +1853,8 @@
       "gelesen": {
         "mom": true,
         "dad": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-13",
@@ -1857,7 +1864,8 @@
       "gelesen": {
         "mom": true,
         "dad": false
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-14",
@@ -1868,7 +1876,8 @@
       "gelesen": {
         "dad": false,
         "mom": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-14",
@@ -1879,7 +1888,8 @@
       "gelesen": {
         "dad": false,
         "mom": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-14",
@@ -1890,7 +1900,8 @@
       "gelesen": {
         "dad": false,
         "mom": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-14",
@@ -1901,7 +1912,8 @@
       "gelesen": {
         "dad": false,
         "mom": false
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-14",
@@ -1912,7 +1924,8 @@
       "gelesen": {
         "dad": false,
         "mom": false
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-14",
@@ -1923,7 +1936,8 @@
       "gelesen": {
         "dad": false,
         "mom": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-14",
@@ -1934,7 +1948,8 @@
       "gelesen": {
         "dad": true,
         "mom": true
-      }
+      },
+      "neu": false
     },
     {
       "datum": "2018-11-14",
@@ -1945,7 +1960,8 @@
       "gelesen": {
         "dad": false,
         "mom": true
-      }
+      },
+      "neu": false
     }
   ],
   "konto": {
@@ -2096,7 +2112,8 @@
       "datum": "2018-11-13",
       "uhrzeit": "22:41",
       "richtung": "ein",
-      "verpasst": true
+      "verpasst": true,
+      "gesehen": true
     },
     {
       "mit": "dad",
