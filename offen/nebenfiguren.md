@@ -87,7 +87,7 @@ SIEZEN (und werden gesiezt):
 - REVEREND COLLINS · hält die Morgenandacht, ruhig, nah am Mikrofon.
 - **Mr Lindqvist** (Biologie): ruhig, sachlich, mag gute Fragen. Kap. 2 eingeführt.
 - **Mrs Delgado** (Politik und Gesellschaft): Kap. 2 eingeführt.
-- Weitere Lehrkräfte (Religion): Namen erst bei Bedarf festlegen und dann hier eintragen.
+- MR WHITAKER · Religion und Ethik (seit Kap. 8). Weitere Lehrkräfte: Namen erst bei Bedarf festlegen und dann hier eintragen.
 
 ====================================================================
 4. JACKS UMFELD

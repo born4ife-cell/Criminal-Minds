@@ -222,6 +222,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · erledigt So 18.11. (am Laptop, Einschätzung 97 %)
 [ ] Mathematik (Okafor): Exponentialgleichungen, S. 121, Nr. 2–7 · fällig Mi 21.11., 08:20
 [ ] Informatik-Förderprogramm (Bennett): halbe Seite, Alltagsproblem mit Sensordaten und welche Daten man bräuchte · fällig Di 20.11., 08:20 (Mail So 14:55)
+[ ] Englisch (Parker): The Great Gatsby, Kapitel 8 lesen · fällig Mi 21.11., 11:25
 [x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · So 18.11. am Laptop geschrieben (Sprachdiktat), So 13:55–13:56 im Arbeitszimmer hochgeladen (abgegeben, Einschätzung 88 %)
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50 · Stand So 21:40: Kyle hat nichts angefasst; wartet auf Sophies Schluss
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
@@ -281,6 +282,9 @@ Mo 19.11., 09:21, Mathematik, Mrs Okafor: «Gerade noch pünktlich. Hausaufgabe 
 Mo 19.11., 10:19, Lernbegleitung (statt Französisch), Simon: «Kyle hat mit Spracheingabe am Text «Le transport public» weitergearbeitet (jetzt ca. 110 Wörter) und die Erkennungsfehler mit der linken Hand geduldig korrigiert. Sehr müde, aber bis zum Schluss dran geblieben.»
 Mo 19.11., 11:21, Geschichte, Mr Mitchell: «Pünktlich. Quellenanalyse Monroe-Doktrin fristgerecht hochgeladen (Rückgabe nächste Woche). In der Diskussion zur Frage, wem die Doktrin nützte, ein kurzer, treffender Einwand zur Rolle Grossbritanniens, sachlich vorgetragen. Danach still.»
 Mo 19.11., 12:21, Informatik, Mr Bennett: «Debatte Datenschutz an Schulen: Kyle vertrat die Gegenposition zur flächendeckenden Protokollierung, präzise und mit Beispielen, ohne persönlich zu werden. Vorbereitungsaufgabe fürs Förderprogramm (Di 08:20) ist verschickt.»
+Mo 19.11., 14:01, Englisch, Mrs Parker: «Pünktlich. Kapitel 7 gelesen. Kyle deutete die Hitze im Plaza-Hotel als Druck, unter dem die Fassaden der Figuren reissen; knapp, aber überzeugend belegt. Hausaufgabe: Kapitel 8 bis Mi 21.11.»
+Mo 19.11., 15:01, Religion und Ethik, Mr Whitaker: «Thema Organspende (Zustimmungs- oder Widerspruchslösung). Kyle hörte zu, beteiligte sich kaum und wirkte erschöpft. Arbeitsblatt im Unterricht vollständig bearbeitet.»
+Mo 19.11., 16:01, Kung-Fu, Mr Henderson: «Wegen der Schiene (Attest) nur Beinarbeit und Stände, keine Partnerübungen. Hat sich daran gehalten und ruhig mitgemacht.»
 
 ====================================================================
 8. NOTEN HERBSTSEMESTER 2018/19 (Stand Fr 16.11., Spielerfestlegung: Semesterverlauf bis 09.11. nachträglich festgelegt)
