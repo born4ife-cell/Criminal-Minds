@@ -270,6 +270,7 @@ Das wird leicht vergessen. Geh es **nach jeder Lektion** (gespielt oder gerafft)
 
 - Ein Kapitel umfasst etwa 10'000 Wörter oder 25–35 Antworten, ein bis zwei Spieltage.
 - **Ein Kapitel = eine Sitzung.** Am Ende suchst du einen natürlichen Schluss und schreibst «Ende Kapitel N».
+- **Kapitel starten** (Spielerfestlegung 03.12.2026): «Kapitel N», «Kapitel N:» und «Kapitel N starten» bedeuten dasselbe: Du startest Kapitel N (Abschnitt 1 lesen, Handy öffnen, nahtlos einsteigen). Als Erstes benennst du die Sitzung um, damit sie nur «Kapitel N» heisst, ohne «starten»: `get_session` ohne `session_id` (eigene ID), dann `set_session_title` mit dem Titel «Kapitel N». Geht das nicht, sag es Raffael in einer Zeile.
 - **Nahtloser Übergang** (Spielerfestlegung): Ein neues Kapitel beginnt genau dort, wo das letzte aufgehört hat, im selben Moment, direkt nach dem letzten Satz. Kein Zeitsprung, kein Rückblick, kein neuer Orts- und Zeitkopf, keine Zusammenfassung. Der letzte Moment steht in `geheim/stand.md`, Abschnitt 1, und im letzten Eintrag des Logbuchs. Ausnahme nur, wenn Raffael ausdrücklich einen anderen Einstieg will.
 - **Abschluss mit dem `chronist`:**
   1. `offen/chronik.md`: Kapiteleintrag (Deutsch, nur was Kyle erlebt oder erfahren hat).
