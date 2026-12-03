@@ -47,6 +47,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - Das Foto des gefälschten Eintrags und die Bearbeitung am DC-Handy (Mi 20:48–20:55): vor allen (gelöscht, nichts verschickt).
 - Die Nacht vom 13./14.11.: Recherche auf dem DC-Handy (Maddie, CampusLog, Familie/BAU) und die Zusage an Harley und Joker für Freitag: vor allen.
 - Dad weiss seit Kap. 8 (Mo 19.11., ca. 01:17–01:25, Arbeitszimmer): Das DC-Handy existiert (im April bar gekauft, zurückgesetzt, SIM zerschnitten); der Login am Dienstag über Island war Kyle; Kyle hat am Freitag im Büro und im Auto gelogen; Kyle hat den gelben Zettel an der Pinnwand geschrieben (drei Striche von ihm); es gibt ein Forum, einen Bekannten dort und eine erwachsene Person, deren Antwort Kyle erwartet. Nicht gesagt: Robin, Jack, Maya, Maddie, die Gang, das Gerät bei Tyler, die Karte, Bitcoin, die Cloud.
+- Das iPhone 6 (ausgeschaltet, ohne SIM) ist seit Mo 19.11., 08:17 zurück bei Kyle: Tyler hat es in einer ausgewaschenen, wieder zugeklebten Schokomilchpackung übergeben. Es steht im oberen Fach von Kyles Spind zwischen den anderen Milchpackungen. Vor Dad, Mom (und allen ausser Tyler). Dads Regel 1 von heute Morgen: keine anderen Geräte, nichts ausleihen.
 
 ## Offene Fragen und Spuren
 
