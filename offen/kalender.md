@@ -141,7 +141,7 @@ FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
 
 FR 16.11., ABEND (Kapitel 5)
 - 19:15 Küche, Geschichte (Quellenanalyse-Wiederholung, Dad am Kücheninsel): nicht gemacht, niemand hat es danach erwähnt · offen
-- 19:45 Jam im Keller (Jack, Ethan, Maya): Jack hat abgesagt, nicht gespielt · erledigt
+- 19:45 Jam im Keller (Jack, Ethan, Maya): Kyle hat ab 19:38 geschlafen; ob es stattfand, weiss er nicht
 
 SA 17.11. (Stand 14:10)
 - 09:00–12:00 Samstagsmodule: Jack war dort. Kyle hat gefehlt (Dad hat ihn wegen Unwohlsein abgemeldet) · erledigt. Das iPhone bei Tyler konnte Kyle nicht holen; Tyler ist übers Wochenende zu Hause, frühestens Mo 19.11.

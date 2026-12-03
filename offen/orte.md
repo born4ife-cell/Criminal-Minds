@@ -12,7 +12,7 @@ Spielerlesbar. Damit Wege, Entfernungen und Zeiten über die Kapitel gleich blei
 | **Quantico (FBI, BAU)** | Marine Corps Base Quantico | Auto ca. 15–20 Min., ÖV ca. 25–30 Min. | Gelände zugangsbeschränkt |
 | **Fredericksburg** | Nachbarstadt im Süden | Auto ca. 20 Min. | Einkaufen, Kino, Busbahnhof |
 | **Wasserturm** | stillgelegter Wasserturm, Ort der Gang | (Kyle kennt den Weg, Lage nicht notiert) | Lost Place, Parkour Anfang November |
-| **Treffpunkt Freitag** | wird von Harley am Freitagnachmittag geschickt | offen | Zusage von Kyle für Fr ca. 21:30 |
+| **Treffpunkt Freitag** | alte Textilfabrik an der Brooke Road, hinter der Bahnlinie, Loch im Zaun beim Wasserturm (Harley, Fr 16:02) | Fr 21:30 | Kyle hat um 18:34 abgesagt und ist nicht hingegangen |
 | **Dach des Geräteschuppens** | Campus der Akademie, hinter der Kletterhalle, am Waldrand | – | Flaches Dach, nur kletternd über Regenrinne und Fenstersims erreichbar. Hinter einem Lüftungskasten von unten nicht zu sehen. Blick über den Wald. Mobilfunk ca. 3 Balken. Kyles Rückzugsort (Kap. 2). Weg vom Sporttrakt über den Seitenausgang. |
 
 ## Pinnwände und der Code der Schüler (Spielerfestlegung Kap. 4)

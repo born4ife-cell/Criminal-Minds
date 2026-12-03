@@ -4,7 +4,7 @@
     "datum": "2018-11-16",
     "uhrzeit": "19:16",
     "wochentag": "Freitag",
-    "akku": 2
+    "akku": 0
   },
   "kontakte": [
     {
@@ -2081,14 +2081,14 @@
             "datum": "2018-11-16",
             "uhrzeit": "16:02",
             "text": "Okay, Vogel. Die alte Textilfabrik an der Brooke Road, hinter der Bahnlinie. Nicht der Haupteingang, das Loch im Zaun beim Wasserturm. 21:30. Ja oder Nein?",
-            "gelesen": false
+            "gelesen": true
           },
           {
             "von": "harley",
             "datum": "2018-11-16",
             "uhrzeit": "17:30",
             "text": "Keine Haken? Robin. Ich mag's nicht, wenn man mich warten lässt. 🖤",
-            "gelesen": false
+            "gelesen": true
           },
           {
             "von": "ich",
