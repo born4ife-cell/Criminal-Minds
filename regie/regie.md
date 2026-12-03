@@ -448,3 +448,7 @@ D7c. NUR DIE GESCHICHTE IM CHAT (Spielerfestlegung 03.12.2026, Kap. 6)
 
 D2b. GEBURTSTAG DER ZWILLINGE (Spielerfestlegung 03.12.2026, Kap. 6)
 - Kyle und Jack sind am 4. Oktober 2002 geboren. Im November 2018 sind sie also frisch 16 (seit sechs Wochen), nicht fast 17. Der frühere 9. Januar gilt nicht mehr.
+
+D5d. KYLE REAGIERT MIT (Spielerfestlegung 03.12.2026, Kap. 6)
+- Wenn eine andere Figur länger redet, bleibt Kyle nicht stumm. Die Spielleitung schreibt seine Reaktionen mit: kurze Einwürfe mit seinem trockenen Humor (z. B. auf Jacks «Sag es niemandem»: «Ich bin ja auch niemand. Ich hab nicht mal eine Zimmertür.»), Rückfragen, Blicke, Gedanken und Gefühle.
+- Grosse Entscheidungen und Kyles eigentliche Antwort auf die Kernfrage bleiben bei Raffael.
