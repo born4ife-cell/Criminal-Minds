@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Sonntag, 18.11.2018, 07:15 (Ende Kapitel 6)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Montag, 19.11.2018, 16:26 (Ende Kapitel 8)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -169,20 +169,38 @@ SO 18.11. (erledigt, Stand Kapitelende 21:40)
 - 18:30 Abendessen (Jack kochte Hähnchen in Rahmsauce); 19:45–21:00 Musikkeller (Jack übte, Kyle war dabei; 20:40 schaute Dad kurz durch das Türglas); 21:00 beide hoch, Jack brachte Dad Mayas Nachnamen
 - Kyle schläft seit dem Türeinbau wieder in seinem eigenen Zimmer (Tür zu, nicht abgeschlossen); Dad: Ab 21:00 «nach oben und schlafen»
 
-MO 19.11. (Stand So 21:40)
-- 07:15 Küche: Dad gibt Kyle das Handy zurück (eingeschaltet lassen, laden, Anrufe der Eltern annehmen); danach Schule
-- 10:30 Geschichte (Mitchell): Quellenanalyse Monroe-Doktrin ist schon hochgeladen (So 13:56)
-- 13:00 Englisch (Parker): Gatsby Kap. 7 gelesen
-- Mathe S. 118 Nr. 1–6: fertig (So)
+MO 19.11. (erledigt bis 16:26; Stand Ende Kapitel 8)
+- 07:15 Küche: Dad gibt Kyle das Handy zurück und legt den handschriftlichen Regelzettel vor (Kyle unterschreibt, Wortlaut: aufzeichnungen/regeln-dad-2018-11-19.md); Schul-PC am Tor/in der Küche übergeben · erledigt
+- 07:45 Mom fährt Kyle (Volvo), Gespräch im Auto bis zum Schultor 07:59 · erledigt
+- 07:55 Morgenandacht: Kyle kam um ca. 08:01 und stand hinten · erledigt; 08:16 Tyler gibt das iPhone 6 zurück (Schokomilchpackung, im Spind oben)
+- 08:20 Mathematik (Okafor) · erledigt (Hausaufgabe S. 118 vollständig)
+- 09:30 Französisch (Gesamtklasse Laurent): Kyle nicht dort, stattdessen 09:22–10:18 bei Simon, Text «Le transport public» auf ca. 110 Wörter · erledigt
+- 10:30 Geschichte (Mitchell): Quellenanalyse Monroe-Doktrin war schon hochgeladen (So 13:56), Rückgabe nächste Woche · erledigt
+- 11:30 Informatik (Bennett): Debatte Datenschutz an Schulen; Vorbereitungsaufgabe fürs Förderprogramm ist verschickt · erledigt
+- 12:22–12:44 Mittagessen mit Jack in der Mensa · erledigt
+- 13:00 Englisch (Parker): Gatsby Kap. 7 gelesen · erledigt
+- 14:10 Religion und Ethik (neu: Mr Whitaker, Organspende) · erledigt
+- 15:10 Kung-Fu (Henderson): wegen der Schiene nur Beinarbeit und Stände · erledigt
+- 16:00 Mom holt Kyle am Haupttor ab, 16:25 zu Hause · erledigt
 - Kein Französisch bei Laurent (Dad/Schulleiter); keine Paarung mit Ulrich
-- Jack: Literaturwerkstatt, Kurzgeschichte Entwurf fällig (So 17:40 fertig)
-- Handy-Regeln ab Montag: eingeschaltet, laden, Anrufe der Eltern annehmen (Dad: «kein Lohn»)
+- Jack: Literaturwerkstatt, Kurzgeschichte Entwurf abgegeben; Basketball-Training 16:15–17:45 (Saisonstart), Dad holt ihn nach dem Training ab (Familiengruppe, 14:02)
+- Handy-Regeln seit Montag: eingeschaltet, laden, Anrufe der Eltern annehmen (Dad: «kein Lohn»)
+- 14:02 Dad in der Familiengruppe: 18:30 Abendessen, alle; danach setzen sich alle zusammen
+
+MO 19.11., ABEND (offen)
+- 18:30 Abendessen zu Hause (alle vier), danach Familientisch: Kyle will erzählen, was Dad noch nicht weiss (Mom hat Dad nur gesagt, dass Kyle etwas erzählen will); Jack will sagen, dass er in der Nacht bei Kyle war
+- Forumskonto: nach Dads Regel 2 heute Abend einmal öffnen, vor Dad
+- Maddie: Maya meldete über Jack, Maddie habe nachmittags einen Termin, ein Anruf sei eher abends möglich; Zeit offen, Jack stimmt sie ab
 
 DI 20.11./MI 21.11. (Kyle, offen)
 - Orthopädie (Di oder Mi), Gips; Start Förderprogramm Di 08:20; Physik Di 10:50 (Sophie schreibt den Schluss)
+- Di 08:20: Förderprogramm Informatik, halbe Seite zu Sensordaten mitbringen (David: Ausdruck)
+- Mi 08:20: Mathe S. 121 Nr. 2–7; Mi 11:25: Gatsby Kap. 8 (Parker)
 
 KYLES UND JACKS FRIST (Sonntagabend, nicht für Dad)
 - Bis Mi 21.11.: Jack fragt Mrs Gardner (Quartett/Orchester) beiläufig nach den freiwilligen Helfern der Kirche; er schaut auch auf die Seite der Gemeinde. Kommt etwas Komisches heraus oder spricht Caleb Kyle am nächsten Sonntag wieder an, sagt Jack es Dad (vorher Maya Bescheid).
+
+REGELN VON DAD, MO 19.11., 07:15 (handschriftlicher Zettel, von Kyle unterschrieben; Wortlaut aufzeichnungen/regeln-dad-2018-11-19.md): nur Kyles Handy und Schul-Laptop, auf keinem anderen Gerät anmelden, nichts ausleihen; Forumskonto nicht einloggen, heute Abend einmal vor Dad öffnen; nicht zur Pinnwand der Elften; Schulweg morgens Mom oder Dad, nachmittags Abholung, in den Pausen dort bleiben, wo Leute sind, im Schulhaus nirgends allein hin; fremde Erwachsene/Leute ohne Namen/Erwachsene aus dem Netz nicht antworten, sofort Dad; über die Nacht mit niemandem reden; keine Strafe. Es gibt keine Pausenaufsicht mehr; Französisch verbringt Kyle weiter bei Simon. Schul-Laptop zu Hause in Küche oder am Esstisch (Mom oder Dad sieht ihn), nachts bei Dad.
 
 NEUE REGELN VON DAD (So 18.11., ab 10:55)
 - Zimmertür ist drin: zu ist erlaubt, abschliessen nicht; auf Klopfen antworten.
@@ -231,6 +249,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
 [x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
+Stand Mo 19.11., 16:26 (Ende Kapitel 8): Mo-Aufgaben alle erledigt bzw. abgegeben. Offen: Bennett halbe Seite (Di 08:20), Physik (Di 10:50, Sophie schreibt Schluss; Sophie Mo 07:59 gelesen: «Änderungen bis Di 10:50»), Mathe S. 121 Nr. 2–7 und Gatsby Kap. 8 (Mi), Samstagsmodul-Themenvorschlag (Fr 30.11.). Kyle hat am Mo nicht an den offenen Aufgaben gearbeitet; neue Hausaufgabe aus Religion und Ethik: keine (Arbeitsblatt im Unterricht erledigt).
 Hinweis Stand So 18.11., 21:40: Kyles rechte Hand (Schreibhand) ist in der Schiene. Schreiben mit links oder am PC (Schulattest bei Mom). Für Montag erledigt (Kapitel 7): Geschichte-Quellenanalyse (hochgeladen So 13:56), Mathe S. 118 Nr. 1–6 (So, Tastatur/linke Hand, Einschätzung 97 %), Gatsby Kap. 7 (gelesen So mittags), dazu Chemie Puffer Nr. 1–4 (So 13:31, Einschätzung 95 %, fällig Mi 21.11.). Offen: Physik (wartet auf Sophie, Di 10:50) und Samstagsmodul-Themenvorschlag (Fr 30.11.).
 
 ====================================================================

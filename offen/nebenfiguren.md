@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 7 (Sonntag, 18.11.2018, ca. 21:40; neu: Caleb, Ehrenamtlicher der Kirche; Maddie Keane per Telefon; Mayas Nachname Torres; Tyler hat weiter Kyles iPhone, Rückgabe frühestens Mo 19.11.) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 8 (Montag, 19.11.2018, 16:26; neu: Mr Whitaker, Denise in der Mensa; Tyler hat das iPhone zurückgegeben). Davor: Ende Kapitel 7 (Sonntag, 18.11.2018, ca. 21:40; neu: Caleb, Ehrenamtlicher der Kirche; Maddie Keane per Telefon; Mayas Nachname Torres; Tyler hat weiter Kyles iPhone, Rückgabe frühestens Mo 19.11.) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -211,6 +211,17 @@ KAPITEL 7 (So 18.11.2018, 07:15–21:40), was Kyle erlebt hat
 - HANNAH und zwei weitere Quartett-Mitglieder: nur beim Einspielen und im Gottesdienst gesehen, keine neuen Fakten.
 - DAD (Kyles Sicht): hängte die Tür ein, fragte Kyle nach Caleb und nach der Autoszene (Kyle belog ihn zu Mayas Nachrichten); Wutausbruch 13:59 im Arbeitszimmer, danach sachlich.
 - Alle anderen (Schule, Freunde, Lehrkräfte, Sean, Harley, Joker, morrigan, Tyler, Silas): im Kapitel 7 nicht aufgetreten.
+
+KAPITEL 8 (So 18.11., 21:40, bis Mo 19.11.2018, 16:26), was Kyle erlebt hat
+- MR WHITAKER (Religion und Ethik, neu; wird gesiezt): Mo 14:10–15:00, Thema Organspende (Zustimmungs- oder Widerspruchslösung). Kyle hörte zu, beteiligte sich kaum und war erschöpft; Arbeitsblatt in der Stunde fertig. Mehr kennt Kyle von ihm nicht.
+- DENISE (Mensa, Kasse; neu, nur Vorname): gibt Jack an der Kasse Pudding (zwei Stück), Kyle kennt sie nur vom Sehen und aus Jacks Erwähnung.
+- TYLER: sprach Kyle Mo 08:16 nach der Morgenandacht an und gab das iPhone 6 zurück (ausgeschaltet, in einer ausgewaschenen und wieder zugeklebten Schokomilchpackung). Er hat nichts weiter dazu gesagt. Zuvor schrieb er (Handy, Mi bis Mo) nur Harmloses («Die Wand ist Schokomilch» u. a.).
+- NATALIE: schrieb Sa (Samstagsmodul, Kyle fehlte; eine Zeile genügt) und Mo 06:48 («Kommst du?»); Kyle las, antwortete nicht. DAVID: Mo-Nachrichten wegen Bennetts Vorbereitungsaufgabe (Ausdruck mitbringen); Serverraum-Messungen mit Yannick. SOPHIE: So 19:12: Schluss schreibt sie heute, Änderungen bis Di 10:50 möglich. Kyle hat noch keinem geantwortet.
+- SIMON: Mo 09:22–10:18 Lernraum, Kyle bearbeitet «Le transport public» (ca. 110 Wörter) mit Spracheingabe; fragt nicht nach der Nacht, rät zu Schlaf am Mittag. Die Pausenaufsicht ist weggefallen, Französisch bleibt bei Simon.
+- MRS OKAFOR (Mathematik): Mo Exponentialgleichungen, Kyle gerade noch pünktlich, Hausaufgabe S. 121 Nr. 2–7 bis Mi. MR MITCHELL, MR BENNETT, MRS PARKER, MR HENDERSON: Routine, Einträge in aufzeichnungen und Kalender; Henderson erlaubt wegen der Schiene nur Beinarbeit.
+- MAYA: Jack zeigte Kyle in der Mensa unter dem Tisch Mayas Antwort (Maddie hat nachmittags einen Termin, ein Gespräch eher abends). MADDIE: Gespräch mit ihr offen, Zeit nicht festgelegt; sie bleibt aus dem Familientisch heraus (Kyle und Jack so abgemacht).
+- MOM: Mo 07:47–07:59 im Volvo ein langes Gespräch (siehe Chronik Kapitel 8): kein Vorwurf, keine Strafe, Tisch heute Abend. DAD: gibt das Handy zurück, legt Regelzettel vor; siehe Chronik. Kyle weiss, dass der gelbe Pinnwandzettel nicht mehr hängt; er nimmt an, Dad habe ihn holen lassen.
+- Alle anderen (Laurent, Ulrich, Caleb, Kessler, Harley, Joker, morrigan, Sean): im Kapitel 8 nicht aufgetreten; Ulrich und Laurent hat Kyle montags nicht gesehen (Französisch bei Simon).
 
 ## Jack, wie Kyle ihn kennt (Spielerfestlegung 30.11.2026)
 - Sunnyboy, beliebt, ein kleiner Anführer; seine Freunde tun fast alles für ihn und decken ihn.
