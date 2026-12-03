@@ -103,15 +103,15 @@ DO 15.11. (erledigt)
 
 NEU SEIT FR 16.11. (Dad, 07:09–07:15 und 09:33; Stand Fr 18:30)
 - Abholung nach der Schule: Dad oder Mom, 16:00 am Haupttor, drinnen warten, kein Bus, kein Fussweg, keine Umwege; eine Minute zu spät, und Dad sucht Kyle im Schulhaus.
-- Schul-PC zu Hause nur in der Küche, wenn ein Erwachsener da ist; nachts bei Dad (Arbeitszimmer). Wochenende und Handy wie bisher.
+- Schul-PC zu Hause nur in der Küche, wenn ein Erwachsener da ist; nachts bei Dad (Arbeitszimmer). Wochenende und Handy wie bisher. (überholt seit So 18.11., 10:55: Küche oder Esstisch, wo Mom oder Dad ihn sieht; nachts bei Dad.)
 - Kyles Zimmertür ist ausgehängt (Fr 07:13, nach dem zweiten Türknallen) und steht in der Garage; Dad gibt sie zurück, «wenn ich es entscheide».
 - Dads Ansage Fr 09:33: Schulgelände nicht verlassen; nur mit Dad oder Mom mitgehen, auch wenn jemand sagt, Dad habe ihn geschickt; bei etwas Komischem Simon und Dad anrufen; Jack nichts sagen.
 - Passwort Campus-Log: Fr 16:13 geändert (Kyle, mit IT-Mitarbeiter Hargrove, alle Sitzungen beendet); Dad hat das neue Passwort auf einem Zettel.
 
 STRAFE UND AUFLAGEN (Dad, Do 15.11., 10:42; Stand Do 15.11., 22:23, gelten bis auf Weiteres)
-- Alle Pausen und Freistunden bei Simon oder vor Erwachsenen. Kein unbeaufsichtigtes Herumgehen. (gilt weiter)
-- Wochenende gestrichen (Fr 16.11. bis So 18.11.: kein Ausgang; Schule, Samstagsmodule und Gottesdienst bleiben). Dad hat nach dem Wohnzimmer gesagt: Wochenende und Handy werden mit Mom besprochen, Stand 22:23 weiter gültig.
-- Handy und Powerbank bleiben bei Dad, bis er etwas anderes sagt.
+- Alle Pausen und Freistunden bei Simon oder vor Erwachsenen. Kein unbeaufsichtigtes Herumgehen. (gilt weiter; überholt seit Mo 19.11., 07:15: Pausenaufsicht abgeschafft, es gilt Regel 4 auf Dads Zettel: dort bleiben, wo Leute sind; Französisch weiter bei Simon)
+- Wochenende gestrichen (Fr 16.11. bis So 18.11.: kein Ausgang; Schule, Samstagsmodule und Gottesdienst bleiben). Dad hat nach dem Wohnzimmer gesagt: Wochenende und Handy werden mit Mom besprochen, Stand 22:23 weiter gültig. (überholt: Vergangenheit; seit So 18.11., 10:55 gilt: dieses und nächstes Wochenende zu Hause, also bis So 25.11.)
+- Handy und Powerbank bleiben bei Dad, bis er etwas anderes sagt. (überholt seit Mo 19.11., 07:15: Handy und Powerbank sind bei Kyle zurück.)
 - Schul-PC ab Schulschluss am Küchentisch (neu, Do 19:35).
 - Dach: nie wieder. Wenn es zu viel wird: Simon, sein Zimmer, oder Dad anrufen (auch in einer Besprechung). Jemand muss wissen, wo Kyle ist. (neu, Do 19:47)
 - Aufgehoben (Do 19:39 und 19:49): Dads Anruf bei Laurent am Freitag; tägliches Französisch-Zeigen für die Eltern (stattdessen Samstag mit Mom am Küchentisch).
@@ -170,7 +170,7 @@ SO 18.11. (erledigt, Stand Kapitelende 21:40)
 - Kyle schläft seit dem Türeinbau wieder in seinem eigenen Zimmer (Tür zu, nicht abgeschlossen); Dad: Ab 21:00 «nach oben und schlafen»
 
 MO 19.11. (erledigt bis 16:26; Stand Ende Kapitel 8)
-- 07:15 Küche: Dad gibt Kyle das Handy zurück und legt den handschriftlichen Regelzettel vor (Kyle unterschreibt, Wortlaut: aufzeichnungen/regeln-dad-2018-11-19.md); Schul-PC am Tor/in der Küche übergeben · erledigt
+- 07:15 Küche: Dad gibt Kyle das Handy zurück und legt den handschriftlichen Regelzettel vor (Kyle unterschreibt, Wortlaut: aufzeichnungen/regeln-dad-2018-11-19.md); Schul-PC in der Küche übergeben · erledigt
 - 07:45 Mom fährt Kyle (Volvo), Gespräch im Auto bis zum Schultor 07:59 · erledigt
 - 07:55 Morgenandacht: Kyle kam um ca. 08:01 und stand hinten · erledigt; 08:16 Tyler gibt das iPhone 6 zurück (Schokomilchpackung, im Spind oben)
 - 08:20 Mathematik (Okafor) · erledigt (Hausaufgabe S. 118 vollständig)

@@ -25,12 +25,12 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 
 ## Zustand und Körper (Stand So 18.11.2018, 07:15)
 - **Rechte Hand (Schreibhand):** feiner Riss im Kahnbein (Taille), nicht verschoben (Röntgen Sa 17.11., 20:50, Stafford Hospital). Daumenschiene. Orthopädie Di 20.11. oder Mi 21.11. für einen runden Gips (sechs bis acht Wochen). Kyle ist Rechtshänder: schreiben mit links oder am PC (Schulattest liegt bei Mom). Verboten: Boxen, Skateboard, Basketball (Klettern und Kung-Fu nicht ausdrücklich besprochen). Hochlagern, kühlen, Schmerzmittel nach dem Essen (Mom hat sie). Ursache: Fr 16.11., 19:21 der Baseballschläger auf dem Schreibtisch (Dr. Brandt: «Den Tisch kannst du jetzt in Ruhe lassen»).
-- **Schlafplatz:** seit Sa 17.11. auf einer Matratze in Jacks Zimmer (Fensterseite ist Jacks). Sein eigenes Zimmer hat keine Tür (Zimmertür in der Garage, Dad: kommt So 18.11. wieder), Schreibtisch kaputt (Platte und Beine in der Garage), Lampe ohne Schirm, Gaming-PC und Monitore in der Garage.
+- **Schlafplatz:** seit Sa 17.11. auf einer Matratze in Jacks Zimmer (Fensterseite ist Jacks). (überholt: Seit So 18.11., 21:05 schläft Kyle wieder im eigenen Zimmer, die Tür ist wieder eingesetzt.) Früher: Sein eigenes Zimmer hatte keine Tür (Zimmertür in der Garage), Schreibtisch kaputt (Platte und Beine in der Garage), Lampe ohne Schirm, Gaming-PC und Monitore in der Garage.
 - **Mom ist schwanger** (Kyle hat es als Erster gemerkt; sechs bis sieben Wochen, bisher alles in Ordnung); nur die Familie weiss es.
 - **Dad zu Kyle (Sa 17.11.):** «Ich liebe dich, Kyle. Es hat nicht aufgehört.» Kyle hat ihm gesagt, er habe weggehen wollen und liebe ihn auch.
 
 ## Geräte
-- **Handy:** offizielles Familienhandy (seit Mi 14.11., 16:49 bei Dad, lädt; Stand So 07:15 immer noch bei Dad; aktuelle Strafen siehe Merkzettel). Kontakte: Familienchat, Mom, Dad, Jack, Gruppe «Serverraum», Sophie, Natalie, Tyler, David, Yannick, Derek, Penelope, Spencer, JJ, Emily, Dave Rossi, Tante Jess, «Miyagi» (Onkel Sean).
+- **Handy:** offizielles Familienhandy (seit Mo 19.11., 07:15 wieder bei Kyle, eingeschaltet, lädt; Dad hatte es seit Mi 14.11., 16:49; aktuelle Regeln siehe Merkzettel). Kontakte: Familienchat, Mom, Dad, Jack, Gruppe «Serverraum», Sophie, Natalie, Tyler, David, Yannick, Derek, Penelope, Spencer, JJ, Emily, Dave Rossi, Tante Jess, «Miyagi» (Onkel Sean).
 - **Stand Kap. 8 (Mo 19.11., 16:26):** Das DC-Handy hat Kyle in der Nacht auf Mo vor Jacks Augen auf Werkseinstellung zurückgesetzt und die SIM zerschnitten (Schnipsel im SIM-Fach); um 01:23 hat Dad es in seiner rechten Schreibtischschublade eingeschlossen. Die Daten liegen in Kyles Cloud. Die Prepaid-Zahlkarte steckt in Kyles Mathebuch in seinem Zimmer. Das iPhone 6 (aus, ohne SIM) steht seit Mo 08:17 in einer zugeklebten Schokomilchpackung im oberen Fach seines Spinds; die SIM liegt weiter im Geheimfach. Das normale Handy hat Kyle seit Mo 07:15 zurück. Was unten über das DC-Handy steht, beschreibt den Zustand vor dieser Nacht.
 - **DC-Handy:** einziges geheimes Gerät und einziges Hacker-Gerät. Nur für Robin, die DC-Gang und Hacker-Kontakte. Immer lautlos, ohne Vibration.
   - Versteck: Geheimfach im Rucksack (Spielerfestlegung Kap. 1). Seit Fr 16.11., 14:27 in Jacks grauer Basketballtasche, Seitenfach; seit Fr 19:20 dort ohne Socke (Stand So 18.11., 07:15: unverändert, Tasche unter Jacks Bett; Kyle schläft im selben Zimmer; seit Fr 18:36 nicht angeschaut).
@@ -48,7 +48,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - **Nummern im Kopf** (Spielerfestlegung Kap. 6): Kyle kennt die Nummern von Joker, Harley, Naomi und Tom auswendig.
 - **Ersatz-Powerbank** (Spielerfestlegung Kap. 3): liegt sonst unter einem Stapel Hosen im Schrank; seit Do 15.11., 22:00 mit Kabel im Geheimfach von Kyles Rucksack (das DC-Handy selbst liegt seit Fr 16.11., 14:27 in Jacks Sporttasche). Dad weiss nichts davon (seine Powerbank hat Dad).
 - **Zweites geheimes Handy (seit Fr 16.11., 12:26):** altes iPhone 6, iOS 11, gejailbreakt, kleiner Sprung oben rechts im Display, Akku hält etwa einen halben Tag. Dazu eine Prepaid-SIM, bar gekauft, ohne Registrierung, 10 USD Guthaben (noch nicht eingelegt). Gekauft bei Silas Rourke für 100 USD bar. Gedacht als Notfallhandy, damit Kyle das DC-Handy nicht zeigen muss. Seit Fr 16.11., 13:04 bei Tyler (im Gemeinschaftsprojekt übergeben, ausgeschaltet); Kyle holt es frühestens Mo 19.11. zurück (das Samstagsmodul hat er verpasst). Die SIM-Karte liegt im Geheimfach des Rucksacks.
-- **Bargeld:** Kyle hatte 120 USD bar in seinem Zimmer versteckt (Spielerfestlegung Kap. 4); nach dem Kauf noch 20 USD.
+- **Bargeld:** Kyle hatte 120 USD bar in seinem Zimmer versteckt (Spielerfestlegung Kap. 4); nach dem Kauf noch 20 USD (Mo 19.11., 12:22 Mittagessen in der Mensa bar 5.75 USD, danach 14.25 USD).
 - **Kein geheimer Laptop.**
 - **Schul-Laptop** und **Gaming-PC** (stationär, zwei Bildschirme, im Zimmer). Counter-Strike und andere Shooter, ohne feste Online-Freunde, nur zum Abschalten.
 - **Wasserflasche:** immer im Rucksack. In der Schule an den Trinkwasserstationen jederzeit auffüllbar (Spielerfestlegung Kap. 1).
@@ -61,7 +61,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Kyle hat Angst, dass sich Mom und Dad trennen. Mit niemandem hat er je darüber gesprochen, auch nicht mit Jack.
 - Kyle ist ein bisschen in Sophie verliebt (gesagt hat er es ihr nicht). Zu Hause ist Jack sein allerbester Freund; in der Schule sind sie eher humorvolle Rivalen mit eigenem Leben (etwa dreimal pro Woche zusammen Mittagessen, bei Debatten gern auf Gegenseiten). Um die beiden gibt es eine grosse Clique (Ethan, Mason, dazu David und Yannick aus dem Förderprogramm).
 - Kyle kennt Jacks Fassade, sagt nie etwas und spielt mit. Dad sagt oft «Zieh Jack da nicht rein, du sagst ihm nichts, ich informiere ihn»; Kyle teilt trotzdem fast alles mit Jack und umgekehrt. Mom liebt das Band der Zwillinge: Will Kyle während einer Strafe Zeit mit Jack verbringen, lockert sie die Strafe dafür.
-- Jack weiss nicht, dass Kyle hacken kann. Seit Fr 16.11., 18:26 weiss er nur, dass in seiner Sporttasche «etwas wie ein Handy» von Kyle liegt, von dem Dad nichts weiss (Inhalt und Zweck kennt er nicht, Socken-Regel).
+- (überholt seit Mo 19.11., 00:58: Kyle hat Jack gesagt, dass er Robin ist und hacken kann; Jack weiss es als Einziger.) Früher: Jack wusste nicht, dass Kyle hacken kann. Seit Fr 16.11., 18:26 wusste er nur, dass in seiner Sporttasche «etwas wie ein Handy» von Kyle liegt, von dem Dad nichts weiss (Inhalt und Zweck kennt er nicht, Socken-Regel).
 - Kyle deckt Jack bedingungslos, auch vor Mädchen (Sienna Cole, Lily Park und andere). Lügen ist ihm ziemlich egal, nur Jack lügt er nicht gern an. Kyle merkt, dass Maya für Jack etwas ganz Besonderes ist.
 - Jack leiht Kyle sein Handy, wenn Kyle verspricht, dass Dad ihn nicht damit erwischt.
 
@@ -98,6 +98,6 @@ Kyle sagte, er sei bei Ben Carter, war aber mit Joker und der Gang unterwegs. Da
 Siehe `offen/chronik.md`, Abschnitt 3: die Vase, die Zimmertür, das Muster.
 
 ## Strafen und Regeln
-- Zu Spielbeginn keine laufenden Strafen. Stand seit Mi 14.11., 16:49: Handy bei Dad; aktuelle Strafen siehe Merkzettel.
+- Zu Spielbeginn keine laufenden Strafen. Stand seit Mo 19.11., 07:15: Handy wieder bei Kyle; aktuelle Regeln siehe Merkzettel.
 - Hausregeln: Gaming unter der Woche bis 22:00, ab 23:00 kein WLAN, Ausgang unter der Woche bis 22:00. Ämtli: Müll und Spülmaschine.
 - Taschengeld: 50 USD pro Monat. Extrageld: Mom überweist Kyle für sehr gutes Feedback in einem Fach manchmal etwas, auch wenn es anderswo Kritik gab; Dad findet, solange es auch nur eine Kritik gibt, gibt es nichts, und ärgert sich masslos über Moms Überweisungen. Wegnehmen würde Dad Moms Geld nie. Gibt Kyle es aber für etwas aus, mit dem er Dad verhöhnen will, kann Dad die ganze Karte sperren. Meistens will Kyle das gar nicht, Dad glaubt es nur. Davon zahlt Kyle Mensa, die Bus-Monatskarte (19.99 USD) und Freizeit. Strafe: Taschengeld gestrichen (ausser Buskarte). Belohnung: 5 bis 50 USD extra.
