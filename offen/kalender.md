@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Samstag, 17.11.2018, 14:10 (Ende Kapitel 5)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Sonntag, 18.11.2018, 07:15 (Ende Kapitel 6)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -118,6 +118,7 @@ STRAFE UND AUFLAGEN (Dad, Do 15.11., 10:42; Stand Do 15.11., 22:23, gelten bis a
 - Laurent: Kyle geht nicht mehr in ihren Unterricht, bis Dad mit dem Schulleiter gesprochen hat; keine Zusammenarbeit mit Ulrich Weber. (neu, Do 19:44)
 - Die Frage nach dem Aufenthalt von 10:05–10:25 ist beantwortet (Dach des Schuppens, allein).
 - Dads Regeln seit Di 13.11. gelten weiter (nicht allein, 22:00, raus aus dem Fall).
+- Stand Sa 17.11., 17:00 / So 18.11., 07:15: Dad hat Strafen nicht aufgehoben und nicht verschärft. Zimmertür kommt So wieder rein (Dad zugesagt); PC, Handy, Wochenende, Tisch: noch nicht entschieden («der Rest: heute nicht»). Kyles Handy hat weiter Dad (lädt). Gaming-PC und Monitore bleiben in der Garage.
 
 FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
 - 06:45 Dad weckt Kyle (Deckenlicht), 07:12 Kyles Zimmertür ausgehängt (siehe Strafe unten) · erledigt
@@ -150,9 +151,25 @@ SA 17.11. (Stand 14:10)
 - Hausaufgaben: bis Mo 19.11. sind fällig: Gatsby Kap. 7 (13:00), Mathe S. 118 Nr. 1–6, Geschichte-Quellenanalyse Monroe-Doktrin (10:30)
 - Jack: Basketball-Training Fr 16:15–17:45 (erledigt); Mo, Mi, Fr Training, Spiele meist samstags
 
-SO 18.11.
-- 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad: «Wenn ich kann, komme ich»)
+SA 17.11., NACHMITTAG UND ABEND (Kapitel 6, erledigt)
+- 14:26–15:10 Zimmer aufgeräumt (Scherben, Stifte, Schirm der Lampe gesprungen), Tischplatte, Beine und Müllsack in die Garage (Platte neben das Fahrrad; Sack geht Mo raus) · erledigt
+- seit Sa: Kyle schläft auf einer Matratze in Jacks Zimmer (Fensterseite ist Jacks); Dad: «Die Tür kommt morgen trotzdem rein» (Zimmertür, jetzt in der Garage)
+- 16:35–17:06 Dad und Kyle im Flur vor dem Arbeitszimmer; Dad: Die Tür kommt am So wieder rein, der Rest (PC, Handy, Wochenende, Tisch) wird nicht heute entschieden; wenn Kyle gehen will: zur Arbeitszimmertür, klopfen, wenn sie zu ist
+- 19:52 Stafford Hospital, Notaufnahme, mit Mom (Dad und Jack zu Hause): Röntgen rechtes Handgelenk, feiner Riss im Kahnbein (Taille), nichts verschoben; Daumenschiene (Thumb Spica). Heimfahrt 21:10, zu Hause 21:32 · erledigt
+- 21:35 Wohnzimmer: Mom erzählt der Familie von der Schwangerschaft (siehe Chronik Kapitel 6, nicht nach aussen)
+- Kyle schläft heute Nacht wieder bei Jack (Matratze)
+
+SO 18.11. (Stand 07:15)
+- 06:40 Jack weckt Kyle, 06:55 Frühstück (Jack kocht), 07:15 Abfahrt der ganzen Familie in Dads Wagen
+- 07:30 Jack: Einspielen in der Kirche; 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert; Dad kommt mit, setzt sich nach hinten. Kyle in weissem Hemd (rechter Ärmel hochgekrempelt, Schiene). Alle fahren gemeinsam
+- Dad: die Zimmertür kommt heute wieder rein (Uhrzeit offen)
+- Jack will nach dem Gottesdienst Maya fragen, worum es bei Maddie geht (Kyle erfährt es als Erster; nichts zugesagt, Dad weiss nichts davon)
 - danach frei
+
+ARZT-TERMINE (Kapitel 6)
+- Kyle: Orthopädie, Dienstag 20.11. oder Mittwoch 21.11. (Termin noch festzulegen): runder Gips, sechs bis acht Wochen. Überweisung und Schulattest (Schreiben mit links oder am PC, kein Boxen, Skateboard, Basketball) liegen bei Mom. Zwischen jetzt und dem Gips: Schiene tragen, hochlagern, kühlen, Schmerzmittel nach dem Essen (Mom hat sie)
+- Mom: Frauenarzt nächste Woche (Termin noch offen, Kyle kennt ihn nicht); Folsäure ab sofort. Der Besuch beim Hausarzt Dr. Davies am Mo 19.11. (Kyle im Auto Sa 19:45 zugesagt, Kyle als Zeuge) ist nicht mehr nötig: erledigt durch die Untersuchung im Krankenhaus
+- Nichts nach aussen: Schwangerschaft ist bis auf Weiteres Familiensache
 
 DI 20.11.
 - 08:20 Kyle: Start Förderprogramm Informatik (Bennett)
@@ -187,6 +204,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
 [x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
+Hinweis Stand So 18.11., 07:15: Kyles rechte Hand (Schreibhand) ist in der Schiene. Schreiben mit links oder am PC (Schulattest bei Mom). Montag (Mo 19.11.) fällig weiterhin: Gatsby Kap. 7 (13:00), Mathe S. 118 Nr. 1–6, Geschichte-Quellenanalyse (10:30). Keine davon wurde in Kapitel 6 angefasst.
 
 ====================================================================
 5. HAUSAUFGABEN UND ABGABEN – JACK (sichtbar im Familienkalender)
