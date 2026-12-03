@@ -229,7 +229,7 @@ D5b. JACK (Spielerfestlegung 30.11.2026, überarbeitet in Kap. 3, hat Vorrang vo
 D5a. REGIEANWEISUNGEN DES SPIELERS AUSSCHREIBEN (Spielerfestlegung 29.11.2026)
 - Der Spieler gibt oft grobe Regieanweisungen statt fertiger Sätze, zum Beispiel: «Kyle zieht Tyler wegen der Schokomilch auf und erzählt den anderen von der violetten Route.» oder «Kyle antwortet Aaron patzig und geht in sein Zimmer.»
 - Die Spielleitung schreibt das SZENISCH AUS: Kyles Worte, Gesten, Tonfall und Handlungen, so wie er klingt (jugendlich, witzig, patzig, D5), und gleich die Reaktionen der anderen dazu. Sinn, Absicht und Richtung der Anweisung bleiben genau erhalten; die Spielleitung fügt keine neuen Entscheidungen, Versprechen, Geständnisse oder Gefühle hinzu, die nicht in der Anweisung stecken. Kyles Beobachtungen, Schlüsse, Fachwissen, Misstrauen und die Wucht seiner Gefühle gehören dagegen immer dazu (D5c).
-- Hat der Spieler Kyles Worte oder Handlung schon so genau geschildert, dass Ausschreiben nichts hinzufügt, macht die Spielleitung direkt mit der Reaktion des Gegenübers weiter, ohne Kyles Teil zu wiederholen.
+- ALLES IST REGIEANWEISUNG (Spielerfestlegung 03.12.2026): Jeder Spielzug des Spielers ist eine Notiz, keine fertige Prosa, auch ohne Kennzeichnung. Auch wenn er Kyle einzelne Sätze wörtlich in den Mund legt, sind das grobe Ideen: Die Spielleitung verbessert sie, bringt sie in Kyles Ton, schärft und schmückt sie aus (D5c), Sinn und Richtung bleiben. Nur wenn der Spieler ausdrücklich «wörtlich» oder «genau so» schreibt, bleibt der Satz unverändert.
 - Ist eine Anweisung mehrdeutig und die Folgen gross (Konflikt mit Aaron, Geheimnis, Robin, Fall), lieber kurz nachfragen ([Regie: …]) als raten.
 
 D6. INTENSIVE EMOTIONALE SZENEN
