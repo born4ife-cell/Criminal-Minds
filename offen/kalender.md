@@ -158,7 +158,7 @@ DI 20.11.
 - 08:20 Kyle: Start Förderprogramm Informatik (Bennett)
 - 10:50 Kyle: Physik, MotorLab-Messreihe 2 abgeben (Sullivan)
 
-GEBURTSTAG DER ZWILLINGE: Mittwoch, 9. Januar 2019 (17).
+GEBURTSTAG DER ZWILLINGE: 4. Oktober (16 geworden am Do 4.10.2018; 17 am Fr 4.10.2019).
 
 THANKSGIVING-WOCHE (fest eingeplant)
 - Mi 21.11.: letzter Schultag vor den Ferien, Unterricht bis 12:00.

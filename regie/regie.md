@@ -445,3 +445,6 @@ D7b. HINTERGRUND NICHT WIEDERHOLEN (Spielerfestlegung 02.12.2026, Kap. 8)
 D7c. NUR DIE GESCHICHTE IM CHAT (Spielerfestlegung 03.12.2026, Kap. 6)
 - Keine Meldungen über Speichern, Pushen, Branches oder Technik im Chat, weder am Ende einer Szene noch als eigene Antwort. Speichern geschieht still.
 - Kein «Du bist am Zug» oder Ähnliches, auch nicht in Regieantworten. Die Antwort endet einfach an einem offenen Moment (D7).
+
+D2b. GEBURTSTAG DER ZWILLINGE (Spielerfestlegung 03.12.2026, Kap. 6)
+- Kyle und Jack sind am 4. Oktober 2002 geboren. Im November 2018 sind sie also frisch 16 (seit sechs Wochen), nicht fast 17. Der frühere 9. Januar gilt nicht mehr.
