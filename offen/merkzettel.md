@@ -46,17 +46,21 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - Do 15.11., 10:05–10:25: das DC-Handy auf dem Dach: vor Dad und Mom. (Das Dach selbst: erledigt, Do 19:34 gesagt.)
 - Das Foto des gefälschten Eintrags und die Bearbeitung am DC-Handy (Mi 20:48–20:55): vor allen (gelöscht, nichts verschickt).
 - Die Nacht vom 13./14.11.: Recherche auf dem DC-Handy (Maddie, CampusLog, Familie/BAU) und die Zusage an Harley und Joker für Freitag: vor allen.
+- Dad weiss seit Kap. 8 (Mo 19.11., ca. 01:17–01:25, Arbeitszimmer): Das DC-Handy existiert (im April bar gekauft, zurückgesetzt, SIM zerschnitten); der Login am Dienstag über Island war Kyle; Kyle hat am Freitag im Büro und im Auto gelogen; Kyle hat den gelben Zettel an der Pinnwand geschrieben (drei Striche von ihm); es gibt ein Forum, einen Bekannten dort und eine erwachsene Person, deren Antwort Kyle erwartet. Nicht gesagt: Robin, Jack, Maya, Maddie, die Gang, das Gerät bei Tyler, die Karte, Bitcoin, die Cloud.
 
 ## Offene Fragen und Spuren
 
 - **Fr 16.11., 16:04–16:10 (Büro des Schulleiters):** Kessler (Meridian) sagt, der Eintrag vom Mi 15:58 stamme aus einer Sitzung in Kyles Konto; dasselbe Konto sei Di 23:27 über VPN aus Island eingeloggt gewesen (das war Kyles eigenes Login). Mi 15:58: Desktop-Browser, kein Schul-PC; Di 23:27: Smartphone-Browser. Passwort seit Ende August unverändert, Admin-Zugriff «normalerweise» im Protokoll, im Zeitraum nichts. Die Schule bestätigt schriftlich, dass der Eintrag nicht von Kyle ist; das Passwort wurde Fr 16:13 geändert, Dad hat es auf einem Zettel und eine Kopie des Logs.
 - Mom hatte Di Abend Kyles normales Handy (sagte sie Fr 16:11); Dad fragte Kyle Fr 16:02 direkt nach dem Login am Dienstagabend. Kyle hat es abgestritten.
-- Harley/Joker: Kyle hat den Ort gelesen und um 18:34 abgesagt; seither hat er nicht mehr nachgesehen. Das DC-Handy liegt in Jacks Tasche.
+- Harley/Joker: Kyle hat den Ort gelesen und um 18:34 abgesagt; seither hat er nicht mehr nachgesehen. Das DC-Handy liegt seit Mo 01:23 zurückgesetzt und ohne SIM in Dads abgeschlossener Schublade.
 - m0rrigans Bekannter: weiter keine Antwort (Kyle hat seit Fr 18:34 nicht nachgesehen).
 - Maddie: «Jemand hat mir im Auto warmen Tee gegeben. Er war nett.» Gefunden auf einem Kirchenparkplatz (siehe oben).
 - Dad will selbst mit Jack reden (wann, ist offen; Kyle hat Dad nichts versprochen, Jack gegenüber hat er Fr 14:08 nur angedeutet: «es geht um die ganze Familie, Dad spricht es zu Hause an»). Mom will heute Abend ruhig mit Dad über das Wecken am Morgen und die Tür reden.
 
+
 ## Versprechen und Abmachungen
+- Abmachung mit Dad (Kap. 8, Mo 19.11., ca. 01:17): Was Kyle in dieser Nacht selbst erzählt hat, wird nicht bestraft, solange es vollständig war und keine Lüge drin steckt. Dads Anweisungen: nicht mehr ins Forumskonto einloggen, von keinem Gerät aus; den Bekannten im Forum nichts mehr fragen; kommt eine Antwort, sie vor Dad öffnen; nicht an die Pinnwand gehen, nicht nachschauen, nicht herumfragen; weder Mom noch Jack von dieser Nacht erzählen (Kyle hat Jack trotzdem alles erzählt, ca. 01:30). Das DC-Handy liegt abgeschlossen in Dads rechter Schreibtischschublade. Mo 07:15, Küche: Dad sagt, welche neuen Regeln gelten.
+- Jack (Kap. 8, ca. 01:35): Er hat nichts gehört; wenn Dad fragt, hat er geschlafen.
 
 - **Maddie (So 18.11., 20:27):** Kyle und Jack sagen niemandem von dem Gespräch («Sagt es bitte niemandem»). Gilt vorerst auch für Dad.
 - **Jack und Kyle (So 18.11., 20:33):** Frist bis Mi 21.11.: Jack fragt Mrs Gardner beiläufig nach den freiwilligen Helfern der Kirche und schaut auf die Website der Gemeinde. Kommt etwas Komisches heraus, oder spricht Caleb am nächsten Sonntag wieder Kyle an, sagt Jack es Dad (vorher Maya Bescheid). Jack geht notfalls allein. Weiter gilt: zu zweit oder keiner.
