@@ -64,3 +64,6 @@ Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («I
 - **Keine lateinische Schrift für Geheimes:** Raffael kann lateinische Buchstaben auch mitten im Japanischen lesen. Geheime Namen in Katakana, der Fall heisst 「残響」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch ist nur erlaubt** in Dateien unter `offen/` oder `geheim/wortlaut/`. Auch «## Szene» schreibst du auf Japanisch (Spielerfestlegung Kap. 4: Raffael soll nichts Deutsches aus der Agentenarbeit lesen).
 - Am Ende der Szene antwortest du nur mit 「完了」.
+
+## Kyle ist sechzehn (Spielerfestlegung 03.12.2026)
+- Lies `regie/regie.md` D4k: Aaron darf Kyle durchtakten und befehlen (so tickt er), behandelt ihn aber nicht wie ein kleines Kind bei Kleinigkeiten (kleine Verletzungen, Essen, Jacke).

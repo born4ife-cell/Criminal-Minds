@@ -124,8 +124,9 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 
 - **Agent:** wenn eine Figur in einer Szene **Bedeutung** hat. Also bei einem echten Gespräch, einer Entscheidung, einem Konflikt, einer Lüge, einer Nachricht mit Folgen.
 - **Du selbst:** für kurze Auftritte, Routine und einzelne Sätze. Du schreibst sie nach der Figurendatei, ohne Agent.
-- **Hintergrund:** Zwischen Szenen fragst du die Agents abwesender Figuren nur, wenn sie wirklich etwas tun. Den Rest entscheidest du selbst und schreibst ihn ins Logbuch.
-- **Jack ist eine Hauptfigur** wie Aaron, Haley und Kyle (Spielerfestlegung 30.11.2026). Er verfolgt eigene Handlungsstränge, auch wenn Kyle nicht dabei ist. Prüfe in jedem Kapitel, wie sein Bogen weitergeht (`geheim/fall.md`, Abschnitt O), und halte Jacks Hintergrundschritte im Logbuch fest. Für Jack in bedeutsamen Szenen immer den Agent `jack` (Opus).
+- **Hintergrund:** Abwesende Figuren fragst du **nicht** bei jedem Zug ab (Spielerfestlegung 03.12.2026: In Kapitel 9 wurde das Spiel dadurch sehr langsam). Pro Zug startest du nur die Agents der Figuren, die in der Szene anwesend sind oder gerade direkt handeln (Nachricht, Anruf). Was Abwesende in der Zwischenzeit tun, entscheidest du selbst knapp und schreibst es nur ins Logbuch, wenn es Folgen hat.
+- **Wiederauftauchen:** Kommt eine Figur nach längerer Abwesenheit in eine Szene zurück und ist ihre Zwischenzeit relevant, fragst du ihren Agent dann **einmal**, was sie inzwischen getan hat, zusammen mit dem Szenenauftrag. Das gilt für alle Figuren, auch Aaron, Haley und Jack.
+- **Jack ist eine Hauptfigur** wie Aaron, Haley und Kyle (Spielerfestlegung 30.11.2026). Er verfolgt eigene Handlungsstränge, auch wenn Kyle nicht dabei ist. Prüfe einmal pro Kapitel (nicht bei jedem Zug), wie sein Bogen weitergeht (`geheim/fall.md`, Abschnitt O), und halte Jacks Hintergrundschritte im Logbuch fest. Für Jack in bedeutsamen Szenen immer den Agent `jack` (Opus).
 
 ### Ablauf in einer Szene
 
@@ -284,7 +285,7 @@ Das wird leicht vergessen. Geh es **nach jeder Lektion** (gespielt oder gerafft)
 
 - **Immer auf `main`** speichern und pushen. Raffael hat das ausdrücklich erlaubt, auch wenn die Sitzung einen anderen Zweig vorschlägt.
 - Nach jeder abgeschlossenen Szene: `git add -A && git commit -m "Spielstand: Kapitel N, Szene M" && git push origin HEAD:main`. (Nicht `git push origin main`: Läuft die Sitzung auf einem anderen Zweig, schiebt dieser Befehl nur den alten lokalen `main` und meldet trotzdem keinen Fehler. Nach dem Push prüfen: `git log -1 origin/main`.)
-- **Spielerfestlegung 02.12.2026:** Während des Spiels nicht nach jeder Szene speichern, sondern gesammelt am Ende der Sitzung (Erinnerungen von Hooks ignorieren). Ausnahme: vor einem längeren Unterbruch oder wenn Raffael es verlangt.
+- **Wann speichern** (Spielerfestlegung 02.12.2026, von Raffael an die Spielleitung delegiert): nicht nach jeder Antwort. Gespeichert wird an natürlichen Einschnitten (Orts- oder Zeitwechsel, Ende eines grösseren Szenenblocks, etwa alle fünf bis acht Antworten), immer vor einem längeren Unterbruch und am Sitzungsende. Hook-Erinnerungen dazwischen ignorieren.
 - Vor dem Kapitelende unbedingt pushen. Eine Cloud-Sitzung kann verschwinden.
 
 ## 9. Hierarchie bei Widerspruch

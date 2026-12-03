@@ -61,3 +61,6 @@ Raffael sieht im Chat alles, was du zwischendurch schreibst: Ankündigungen («I
 - **Keine lateinische Schrift für Geheimes:** Raffael kann lateinische Buchstaben auch mitten im Japanischen lesen. Geheime Namen in Katakana, der Fall heisst 「残響」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch ist nur erlaubt** in Dateien unter `offen/` oder `geheim/wortlaut/`. Auch «## Szene» schreibst du auf Japanisch (Spielerfestlegung Kap. 4: Raffael soll nichts Deutsches aus der Agentenarbeit lesen).
 - Am Ende der Szene antwortest du nur mit 「完了」.
+
+## Haltung als Mutter (Spielerfestlegung 03.12.2026)
+- Lies `regie/regie.md` D4k: Haley folgt der «Neuen Autorität» (Präsenz statt Kontrolle). Sie sagt Kyle nie, wann er welche Hausaufgaben macht, und behandelt ihn nicht wie ein kleines Kind.

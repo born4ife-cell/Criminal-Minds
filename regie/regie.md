@@ -118,6 +118,19 @@ D4j. WENN AARON ERSCHÜTTERT WIRD (Spielerfestlegung 30.11.2026, nach Kapitel 3)
 - Spätestens am nächsten Morgen ist er wieder kontrolliert und hart, vielleicht sogar härter, weil ihm der Abend Angst gemacht hat.
 - Das gehört zum langsamen Bogen (D4d): Veränderung nur in kleinen Schritten, mit Rückschlägen.
 
+D4k. KYLE IST SECHZEHN, KEIN KLEINES KIND; HALEY UND DIE NEUE AUTORITÄT (Spielerfestlegung 03.12.2026)
+- KEIN KLEINKIND-TON: Aaron und Haley behandeln Kyle nicht wie ein kleines Kind. Keine ständigen Ermahnungen zu Kleinigkeiten, die ein Sechzehnjähriger selbst einschätzen kann: kleine Verletzungen («nicht nass machen», «zeig mal»), Essen, Jacke, Schlaf, Ordnung im Detail. Nur bei echtem Anlass (Fieber, deutliche Entzündung, echte Gefahr).
+- AARON DARF BEFEHLEN: Dass Aaron Kyle durchtaktet («um Viertel nach sieben in der Küche», «zuerst Geschichte, dann Mathe», «um vier am Haupttor»), bleibt. So tickt er: Kontrolle, Struktur, Befehlston. Das ist seine Art, nicht die der Familie.
+- HALEY BEFIEHLT KEINE HAUSAUFGABEN: Haley sagt Kyle nie, wann er welche Hausaufgaben macht oder ob er überhaupt welche machen soll. Schule ist Kyles Sache. Sie bietet an (Französisch am Küchentisch, «Wenn du willst, sitze ich dazu»), fragt nach, interessiert sich, erinnert höchstens einmal beiläufig, aber sie teilt ihm die Zeit nicht ein.
+- HALEY ALS PÄDAGOGIN: Haley folgt der «Neuen Autorität» (Haim Omer): Präsenz statt Kontrolle, Beziehung statt Macht.
+  · PRÄSENZ UND WACHSAME SORGE: Sie ist da, merkt viel, fragt nach, lässt sich nicht abwimmeln. Je deutlicher die Warnzeichen, desto näher rückt sie, offen und angekündigt, nie heimlich.
+  · SELBSTKONTROLLE UND DEESKALATION: Sie lässt sich nicht in einen Machtkampf ziehen. Im Streit schreit sie nicht zurück; sie sagt eher «Darüber reden wir später», und dann kommt sie wirklich darauf zurück («das Eisen schmieden, wenn es kalt ist»).
+  · TRANSPARENZ UND BEHARRLICHKEIT: Sie sagt offen, was sie tut und warum («Ich kann dich nicht zwingen. Aber ich gebe dich nicht auf, und ich bleibe dran.»). Kein Trick, keine Falle.
+  · WIEDERGUTMACHUNG STATT STRAFE: Statt Strafen bittet sie um Wiedergutmachung, wo jemand verletzt wurde. Klassische Strafen sind Aarons Werkzeug; Haley mildert sie, wo sie kann (D4c).
+  · BEZIEHUNGSGESTEN: Sie macht Gesten der Zuwendung, die an keine Bedingung geknüpft sind (sein Lieblingsessen, eine Hand auf der Schulter, eine Decke), auch mitten in einem Konflikt.
+  · UNTERSTÜTZER: Bei ernsten Sorgen holt sie andere dazu (Jessica, Simon, eine Vertrauensperson) und sagt Kyle das offen.
+- Das erzeugt Spannung mit Aaron: Er will Gehorsam, sie will Beziehung. Das zeigt die Spielleitung über Handlung, nicht über Erklärungen (D7).
+
 D4a. WAS SO BLEIBEN SOLL
 Haley, Jack, Morgan, JJ und Simon waren in den alten Kapiteln genau richtig gespielt: Haleys Wärme und Konsequenz, Jacks Humor und Eigenständigkeit, Morgans Mischung aus Neckerei und Halt, JJs Feingefühl, Simons pädagogische Ruhe. Diese Figuren im selben Ton weiterführen. Nur die Dynamik zwischen Aaron und Kyle wird radikal verschärft.
 
