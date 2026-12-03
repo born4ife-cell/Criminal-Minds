@@ -1,0 +1,65 @@
+{
+  "bis": "08:40",
+  "datum": "2018-11-15",
+  "dauer_min": 20,
+  "fach": "Biologie",
+  "fragen": [
+    {
+      "antwort": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + Energie (ATP)",
+      "frage": "Nenne die Bruttogleichung der Zellatmung.",
+      "nr": 1,
+      "punkte": 2
+    },
+    {
+      "antwort": "Glykolyse: Cytoplasma. Citratzyklus: Mitochondrienmatrix. Atmungskette: innere Mitochondrienmembran.",
+      "frage": "Wo in der Zelle laufen Glykolyse, Citratzyklus und Atmungskette ab?",
+      "nr": 2,
+      "punkte": 3
+    },
+    {
+      "antwort": "2 Pyruvat, 2 NADH, netto 2 ATP (4 gebildet, 2 verbraucht).",
+      "frage": "Was entsteht bei der Glykolyse aus einem Molekül Glucose? (Produkte und Energiebilanz)",
+      "nr": 3,
+      "punkte": 3
+    },
+    {
+      "antwort": "Es wird ins Mitochondrium transportiert und zu Acetyl-CoA umgewandelt, dabei wird CO2 abgespalten.",
+      "frage": "Was passiert mit dem Pyruvat, bevor es in den Citratzyklus eintritt?",
+      "nr": 4,
+      "punkte": 2
+    },
+    {
+      "antwort": "Sie transportieren Elektronen (und Wasserstoff) zur Atmungskette.",
+      "frage": "Nenne die Funktion von NADH und FADH2 in der Zellatmung.",
+      "nr": 5,
+      "punkte": 2
+    },
+    {
+      "antwort": "Die Elektronen werden über die Komplexe I bis IV weitergegeben. Dabei werden Protonen nach aussen gepumpt. Am Ende nimmt Sauerstoff die Elektronen auf, es entsteht Wasser.",
+      "frage": "Beschreibe kurz, was in der Atmungskette mit den Elektronen geschieht und welche Rolle der Sauerstoff spielt.",
+      "nr": 6,
+      "punkte": 3
+    },
+    {
+      "antwort": "Durch das Pumpen entsteht ein Konzentrationsunterschied von Protonen. Die ATP-Synthase nutzt das, um ATP zu machen. (Die Protonen fliessen irgendwie durch sie zurück.)",
+      "frage": "Erkläre den Begriff Chemiosmose und die Funktion der ATP-Synthase.",
+      "nr": 7,
+      "punkte": 3
+    },
+    {
+      "antwort": "Ungefähr 36 ATP.",
+      "frage": "Wie viel ATP entsteht ungefähr insgesamt pro Glucose bei der vollständigen Zellatmung?",
+      "nr": 8,
+      "punkte": 2
+    }
+  ],
+  "kommentar": "",
+  "lehrkraft": "Mr Lindqvist",
+  "max": 20,
+  "note": "",
+  "prozent": null,
+  "punkte": null,
+  "status": "abgegeben",
+  "titel": "Begriffstest Zellatmung (Lernkarten Kap. 6)",
+  "von": "08:20"
+}

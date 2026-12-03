@@ -1,0 +1,21 @@
+{
+  "abgegeben_am": "2018-11-17 12:40",
+  "anmerkungen": [],
+  "einschaetzung": {
+    "prozent": 100,
+    "text": "Alles gerechnet und gegengeprüft. Bei 6 noch die Halbwertszeit dazu, war nicht gefragt, schadet aber nicht."
+  },
+  "fach": "Mathematik",
+  "fortschritt": 100,
+  "frist": "2018-11-19 08:20",
+  "gesehen": true,
+  "kommentar": "",
+  "lehrkraft": "Mrs Okafor",
+  "note": "",
+  "prozent": null,
+  "stand": "Sa 17.11., 12:22–12:40 Nr. 1–6, 12:40 hochgeladen.",
+  "status": "abgegeben",
+  "text": "Mathematik, Logarithmen, S. 118 (Kyle, Sa 17.11.)\n\nNr. 1\na) log₂ 32 = 5   b) log₃ 81 = 4   c) log₁₀ 0,001 = −3   d) log₅ 1 = 0\n\nNr. 2\na) 2^x = 64 → x = 6   b) 10^x = 0,01 → x = −2   c) 3^x = 1/27 → x = −3\n\nNr. 3\na) log(ab) = log a + log b   b) log(a/b) = log a − log b   c) log(a^n) = n · log a\nVereinfacht: log 8 + log 125 = log 1000 = 3\n\nNr. 4\n5^x = 40 → x = log 40 / log 5 ≈ 2,292\n1,5^x = 10 → x = 1 / log 1,5 ≈ 5,679\n\nNr. 5\nN(t) = 500 · 2^(t/3) (t in Stunden). Wann sind es 20 000 Bakterien?\n2^(t/3) = 40 → t/3 = log 40 / log 2 ≈ 5,322 → t ≈ 15,97 h, also nach knapp 16 Stunden.\n\nNr. 6\nEin Medikament wird pro Stunde um 12 % abgebaut: M(t) = 200 · 0,88^t. Wann sind nur noch 50 mg da?\n0,88^t = 0,25 → t = log 0,25 / log 0,88 ≈ 10,84 h, also nach knapp 11 Stunden.\nHalbwertszeit: 0,88^t = 0,5 → t ≈ 5,42 h.",
+  "titel": "Logarithmen, S. 118, Nr. 1–6",
+  "woerter": 208
+}

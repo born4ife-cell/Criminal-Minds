@@ -1,0 +1,21 @@
+{
+  "abgegeben_am": "2018-11-17 17:44",
+  "anmerkungen": [],
+  "einschaetzung": {
+    "prozent": 97,
+    "text": "Gleichung bei 4 ergänzt. Jetzt ist alles drin."
+  },
+  "fach": "Chemie",
+  "fortschritt": 100,
+  "frist": "2018-11-21 10:30",
+  "gesehen": true,
+  "kommentar": "",
+  "lehrkraft": "Mr Castellano",
+  "note": "",
+  "prozent": null,
+  "stand": "Sa 17.11., 14:20–14:55 geschrieben; 17:41–17:44 Nr. 4 um die Gleichung CO2 + H2O ⇌ H2CO3 ⇌ H⁺ + HCO3⁻ ergänzt, hochgeladen.",
+  "status": "abgegeben",
+  "text": "Arbeitsblatt Puffersysteme, Nr. 1–4 (Kyle, Sa 17.11.)\n\nNr. 1\nEin Puffer ist eine Lösung aus einer schwachen Säure und ihrer korrespondierenden Base (oder umgekehrt). Er hält den pH-Wert fast konstant, wenn man kleine Mengen Säure oder Base dazugibt.\nBeispiel: Essigsäure / Acetat (CH3COOH / CH3COO⁻).\n\nNr. 2\nGibt man HCl dazu: CH3COO⁻ + H3O⁺ → CH3COOH + H2O. Die zugegebenen H3O⁺-Ionen werden vom Acetat abgefangen.\nGibt man NaOH dazu: CH3COOH + OH⁻ → CH3COO⁻ + H2O. Die OH⁻-Ionen werden von der Essigsäure abgefangen.\nIn beiden Fällen ändert sich nur das Verhältnis Säure zu Base ein bisschen, der pH kaum.\n\nNr. 3\nHenderson-Hasselbalch: pH = pKs + log(c(A⁻) / c(HA))\na) c(HA) = c(A⁻) = 0,1 mol/L, pKs = 4,76 → pH = 4,76\nb) c(A⁻) = 0,2 mol/L, c(HA) = 0,1 mol/L → pH = 4,76 + log 2 ≈ 5,06\nc) Nach Zugabe von 0,01 mol HCl zu 1 L Puffer aus a): c(HA) = 0,11, c(A⁻) = 0,09 → pH = 4,76 + log(0,09/0,11) ≈ 4,67. Ohne Puffer (Wasser) wäre der pH 2.\n\nNr. 4\nBlutpuffer: Kohlensäure / Hydrogencarbonat. CO2 + H2O ⇌ H2CO3 ⇌ H⁺ + HCO3⁻. pH des Blutes etwa 7,4. Zu viel CO2 (z. B. wenn man zu flach atmet) → Gleichgewicht nach rechts, mehr H⁺ → pH sinkt (Azidose). Hyperventilieren → CO2 wird abgeatmet → Gleichgewicht nach links → pH steigt (Alkalose). Die Lunge und die Nieren regulieren das Verhältnis nach.",
+  "titel": "Arbeitsblatt Puffersysteme, Nr. 1–4",
+  "woerter": 236
+}

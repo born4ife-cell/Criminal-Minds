@@ -1,0 +1,67 @@
+{
+  "bis": "10:10",
+  "datum": "2018-11-09",
+  "dauer_min": 40,
+  "fach": "Französisch",
+  "fragen": [
+    {
+      "antwort": "que je finisse, que nous prenons, qu'ils viennent, que tu sois",
+      "erreicht": 3,
+      "frage": "Conjuguez au subjonctif présent : que je (finir), que nous (prendre), qu'ils (venir), que tu (être).",
+      "kommentar": "prenions !",
+      "nr": 1,
+      "punkte": 4
+    },
+    {
+      "antwort": "fais",
+      "erreicht": 0,
+      "frage": "Complétez : Il faut que tu ___ (faire) tes devoirs.",
+      "kommentar": "fasses. Subjonctif après « il faut que ».",
+      "nr": 2,
+      "punkte": 2
+    },
+    {
+      "antwort": "alliez",
+      "erreicht": 2,
+      "frage": "Complétez : Je veux que vous ___ (aller) à la gare.",
+      "kommentar": "",
+      "nr": 3,
+      "punkte": 2
+    },
+    {
+      "antwort": "arrive / arrive",
+      "erreicht": 2,
+      "frage": "Indicatif ou subjonctif ? Je pense qu'il ___ (arriver) demain. / Je doute qu'il ___ (arriver) demain.",
+      "kommentar": "La deuxième : c'est juste, mais par hasard ?",
+      "nr": 4,
+      "punkte": 4
+    },
+    {
+      "antwort": "der Bahnhof, das Gleis, das Hin- und Rückfahrticket, zu spät, (leer)",
+      "erreicht": 6,
+      "frage": "Traduisez : la gare, le quai, le billet aller-retour, en retard, la correspondance.",
+      "kommentar": "quai = Bahnsteig. Correspondance manquante.",
+      "nr": 5,
+      "punkte": 10
+    },
+    {
+      "antwort": "Bien que il pleut, je vais à l'école. Pour que tu comprends, je l'explique. Avant que nous partons, on mange.",
+      "erreicht": 2,
+      "frage": "Écrivez trois phrases avec « bien que », « pour que » et « avant que ».",
+      "kommentar": "Bien qu'il pleuve. Pour que tu comprennes. Avant que nous partions. Le subjonctif n'est pas optionnel.",
+      "nr": 6,
+      "punkte": 8
+    }
+  ],
+  "kommentar": "Insuffisant. Les bases du subjonctif ne sont pas acquises. Travail personnel nettement insuffisant.",
+  "korrigiert_am": "2018-11-15",
+  "lehrkraft": "Madame Laurent",
+  "max": 30,
+  "note": "F",
+  "prozent": 50,
+  "punkte": 15,
+  "rueckgabe": "2018-11-15 09:30",
+  "status": "korrigiert",
+  "titel": "Test Subjonctif présent et vocabulaire (Unité 4)",
+  "von": "09:30"
+}

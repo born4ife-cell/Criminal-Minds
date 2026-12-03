@@ -1,0 +1,23 @@
+{
+  "dc": {
+    "bei": "niemand (zerstört)",
+    "kyle": false,
+    "ort": "Gotham City ist zerschlagen (Sa 20:14, Kyles Zimmer), die SIM zerschnitten und im Klo hinuntergespült.",
+    "seit": "Sa 17.11., 20:14",
+    "zugriff": false
+  },
+  "laptop": {
+    "bei": "Kyle",
+    "kyle": true,
+    "ort": "Dads Arbeitszimmer, Kyle am Schreibtisch gegenüber von Dad",
+    "seit": "So 18.11., 15:37",
+    "zugriff": true
+  },
+  "normal": {
+    "bei": "Kyle",
+    "kyle": true,
+    "ort": "in Kyles Hand, Kücheninsel",
+    "seit": "Sa 17.11., 08:01",
+    "zugriff": true
+  }
+}

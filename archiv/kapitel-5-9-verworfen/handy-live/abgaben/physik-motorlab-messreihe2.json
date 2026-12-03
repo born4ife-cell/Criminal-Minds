@@ -1,0 +1,15 @@
+{
+  "einschaetzung": {
+    "prozent": 92,
+    "text": "Mit Sophies Schluss und den Einheiten rund. Sullivan wird den Knick-Abschnitt mögen."
+  },
+  "fach": "Physik",
+  "fortschritt": 95,
+  "frist": "2018-11-20 10:50",
+  "lehrkraft": "Mr Sullivan",
+  "stand": "Sa 17.11., 16:45: Sophie hat Einheiten und Schluss ergänzt (Mail 16:48). Fertig zum Hochladen, Vorschlag Mo nach dem Mittag gemeinsam.",
+  "status": "entwurf",
+  "text": "Fehlerbetrachtung (Entwurf Kyle, Fr 16.11.)\n\n1. Systematische Fehler\n- Die Drehzahl wurde zuerst mit dem optischen Sensor gemessen. Bei hohen Drehzahlen (ab ca. 2400 U/min) verpasste er einzelne Markierungen und fiel dann aus; den Rest haben wir per Zeitlupenvideo bestimmt. Die Sensorwerte kurz vor dem Ausfall liegen vermutlich 2 bis 4 % zu tief. Hinweis: In Messreihe 2 knickt die Kurve genau in diesem Bereich ab.\n- Die Spannung wurde am Netzgerät abgelesen, nicht direkt am Motor. Der Widerstand der Kabel ist nicht berücksichtigt, deshalb ist der berechnete Wirkungsgrad eher etwas zu tief.\n\n2. Zufällige Fehler\n- Die Last (Bremsklotz) wurde von Hand nachgestellt. Die Streuung zwischen den drei Wiederholungen liegt bei bis zu 6 %.\n- Temperatur des Motors nicht gemessen; nach 15 Minuten Betrieb wurden die Werte leicht schlechter.\n\n3. Was wir nächstes Mal anders machen würden\n- Sensor mit mehr Markierungen oder zweite Methode (Stroboskop) zum Vergleich.\n- Spannung direkt an den Motorklemmen messen.\n\n4. Ist der Knick bei 2400 U/min echt? (Kyle, Sa 17.11.)\nDer Knick fällt genau mit dem Bereich zusammen, in dem der Sensor zu tief misst. Korrigiert man die letzten drei Sensorwerte um +3 % (Mitte unserer Abschätzung), wird der Knick deutlich flacher, verschwindet aber nicht ganz. Die drei Werte aus dem Zeitlupenvideo liegen auf derselben flacheren Linie. Unsere Vermutung: Ein Teil des Knicks ist ein Messfehler, ein kleiner Rest ist echt (zunehmende Reibung im Lager bei hoher Drehzahl). Beweisen können wir das mit unseren Daten nicht; dazu bräuchte es eine Messreihe nur mit dem Video.\n\n[Sophie: Ich hab die korrigierten Werte in Tabelle 3 als eigene Spalte eingetragen, Original daneben. Einheiten und Schluss lasse ich dir, wie abgemacht.]\n\n5. Schluss (Sophie, Sa 17.11.)\nMessreihe 2 bestätigt den Zusammenhang aus Messreihe 1: Mit steigender Last sinkt die Drehzahl fast linear, der Wirkungsgrad hat ein Maximum bei mittlerer Last (ca. 38 % bei 1800 U/min). Der Knick bei 2400 U/min ist zum grösseren Teil ein Messfehler des Sensors (siehe Abschnitt 4), ein kleiner Rest könnte von der Lagerreibung kommen. Für Messreihe 3 schlagen wir vor, die Drehzahl nur mit dem Zeitlupenvideo zu messen und die Spannung direkt an den Motorklemmen abzulesen. Alle Grafiken haben jetzt Achsenbeschriftungen mit Einheiten (U/min, V, A, W, %).",
+  "titel": "MotorLab: Messreihe 2 auswerten (mit Sophie)",
+  "woerter": 390
+}

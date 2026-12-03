@@ -1,6 +1,6 @@
 CRIMINAL MINDS · V7 NEUSTART · NEBENFIGURENAKTE
 SCHULE, FREUNDE, LEHRKRÄFTE, UMFELD
-Stand: Ende Kapitel 8 (Sonntag, 18.11.2018, 15:06) · Spielerlesbar, keine Geheimnisse
+Stand: Ende Kapitel 4 (Freitag, 16.11.2018, 18:30) · Spielerlesbar, keine Geheimnisse
 
 SCHULE: Covenant Ridge Academy (christlich, K–12, ca. 90 % Internat), siehe offen/orte.md.
 
@@ -15,11 +15,10 @@ Alle Bilder in bilder/figuren/ (sophie, yannick, tyler, natalie, david usw.). Au
 ====================================================================
 Kyle ist kein beliebter Schüler wie Jack, aber er hat diese fünf. Sie kennen ihn als Kyle Hotchner, wissen, dass sein Vater beim FBI arbeitet, wissen nichts von Robin, der Clique oder geheimen Geräten.
 
-SOPHIE WARD · Sophie.webp
+SOPHIE · Sophie.webp
 Sichtbar: mittel- bis dunkelbraunes, locker hochgestecktes Haar, braune Augen, Sommersprossen, kleine Creolen.
 Ausgangslage: Physikpartnerin seit Oktober, gemeinsames Projekt «MotorLab» (Messsoftware für Motorwirkungsgrad bei Mr Sullivan). Sie baut und misst, Kyle programmiert die Auswertung. Sie will den Code verstehen und eigene Programmierfähigkeiten entwickeln, kümmert sich um Benutzeroberfläche und Bedienbarkeit. Gleichberechtigte Zusammenarbeit.
-Kyle mag sie zunehmend und ist in ihrer Nähe manchmal nervös. (Stand So 18.11.: Am Telefon hat er ihr gesagt, dass er sie sehr mag; sie: «Ich auch. Schon länger.» Mehr ist nicht ausgesprochen.) Ihre Gefühle sind seit So 14:09 teilweise ausgesprochen.
-Seit So 18.11. (Kapitel 8) weiss Kyle über sie: Sie kommt aus Norfolk (alles dort flach), ihr Vater ist bei der Marine und oft lange auf See; er sagt beim Abschied «Besser, du weisst es nicht» und «alles in Ordnung», und sie hasst das. Sie wohnt im Internat mit Natalie. Sie weiss seit So 14:11, dass Kyle «Robin» ist, dass der Zettel von ihm war, dass jemand Schülerdaten verkauft, jemand sein Konto benutzte und dass er drei Prüfungen weitergab (ohne Namen), und sie hat versprochen, es niemandem zu sagen (auch Natalie nicht). Abmachung zwischen Kyle und Sophie: gleichberechtigt, in beide Richtungen sagt man, wenn man in Gefahr ist; sie handelt nicht hinter seinem Rücken, sagt ihm aber ins Gesicht, wenn sie Hilfe für nötig hält; keine Lügen («nichts», «alles gut»); sie backt Karottenmuffins; Montag nach dem Mittag hinterer Tisch beim Fenster in der Bibliothek.
+Kyle mag sie zunehmend und ist in ihrer Nähe manchmal nervös. Er hat ihr nichts gesagt. Ihre Gefühle sind offen und nicht aus Kyles abzuleiten.
 Stimme: analytisch, direkt, trockener Humor, lässt sich nicht beeindrucken, sagt Kyle auch, wenn er Mist redet.
 Kyle hat ihr irgendwann von seinem ADHS erzählt.
 Sophie liebt Karottenmuffins mit Zuckerguss (Kyle weiss das; Spielerfestlegung Kap. 1).
@@ -88,7 +87,6 @@ SIEZEN (und werden gesiezt):
 - REVEREND COLLINS · hält die Morgenandacht, ruhig, nah am Mikrofon.
 - **Mr Lindqvist** (Biologie): ruhig, sachlich, mag gute Fragen. Kap. 2 eingeführt.
 - **Mrs Delgado** (Politik und Gesellschaft): Kap. 2 eingeführt.
-- MRS HOLLIS · Samstagsmodul Behavioral Psychology & Criminology (neu, Kap. 6). Externe Lehrkraft, früher Bewährungshelferin, heute Psychologin. Ruhig, neugierig, lässt Schüler streiten, Lesebrille ins Haar geschoben. Siezt und wird gesiezt.
 - Weitere Lehrkräfte (Religion): Namen erst bei Bedarf festlegen und dann hier eintragen.
 
 ====================================================================
@@ -194,50 +192,6 @@ KAPITEL 4 (15.11., 22:23, bis 16.11.2018, 18:30), was Kyle erlebt hat
 - HARLEY und JOKER: Fr 06:51 und 07:02, 07:41 und 08:12 kurze Nachrichten (Ort kommt gegen vier, Joker: pünktlich); Kyle antwortete 07:18/07:19. Danach hat er das DC-Handy nicht mehr.
 - M0RRIGAN: Fr 06:00 Thread archiviert; bis 13:41 keine Nachricht.
 - ULRICH WEBER: im Unterricht und am Tor nicht gesehen (keine neuen Fakten).
-
-KAPITEL 5 (16.11., 18:30, bis 17.11.2018, 00:57), was Kyle erlebt hat
-- NAOMI (Gang um Harley und Joker): Kyle kennt sie schon aus der Zeit vor dem Spielbeginn (3.11. Heimweg). Heute in der Halle: Decke, bemerkt die Wange, gibt Wasser, fragt «Wo schläfst du heute?», verbindet Kyles Hand (Wasser, Gaze, Tape), fragt nach der letzten Tetanusimpfung, geht mit Kyle zu Fuss bis zur Tankstelle (Brooke Road, 25 Min.), fragt nicht nach dem Vater. Verwahrt seit 23:08 das DC-Handy (aus, ohne SIM) und die Prepaid-Zahlkarte. Ruhig, vorsichtig, dem Anschein nach die Vernünftige der Gruppe.
-- TOM (Gang): in der Halle (Palette, Dosenbier, bietet Kyle keines an), deckt das Feuer mit Sand, sagt «Ich habe nichts gesehen», verabschiedet sich mit der Faust. Sagt sonst wenig.
-- HARLEY: Rote Haare in zwei Zöpfen, grosser Pelzmantel. Holt Kyle in die Halle, legt die Dachroute (Regenrinne, Träger, Nachbardach). Nach dem Deputy-Besuch verlangt sie: «Du warst heute nicht hier» (Kyle hat zugesagt: niemanden getroffen, Jokers Wagen und Namen nicht gekannt). Kyle hat mit ihr 19:44 telefoniert (Haltestelle Brooke Road). Als Kyle das DC-Handy Naomi gab, sagte sie lächelnd «Mach, was du willst, Vogel».
-- JOKER: Fährt einen alten dunkelblauen Sedan (ein Rücklicht gesprungen, Delle an der Beifahrertür). Kauft Tacos (Truck jenseits der Gleise, nur Bar), schaut die Wange an, rät: «Keine andere Karre als meine und Harleys heute», Kyle schwor, keinen Tee von niemandem zu trinken. Gibt ihm 40 USD und das Skateboard zurück («wenn dir wirklich die Hand ausrutscht, schick einen Punkt auf DC»). Hat nach dem Deputy-Besuch sein Auto heute nicht mehr bewegt und will es «wechseln».
-- DEPUTY (Stafford County Sheriff, unbekannter Name): 22:44–22:55 an der Brooke Road: leuchtet Halle und Wagen an, funkt, hebt ein blutiges Desinfektionstuch (Kyles Hand) auf. Hat Kyle nicht gefunden.
-- DEREK MORGAN: 21:30 bis 23:39 auf der Suche (hat Kyles Nummer-Anruf aus der Telefonzelle 23:39 angenommen), holte Kyle 23:58 an der Tankstelle ab, verband nichts, riet zur Tetanusimpfung und zum Hausarzt, ging mit ins Haus, ist gegen 00:52 gegangen. Kyle kennt seine Nummer auswendig (Familienfreund). Sagte, er sei kein Schiedsrichter und könne den Fall nicht erzählen.
-- DR. WALKER (Hausärztin, Samstagssprechstunde): eine Frau (Mom sagt «die Ärztin», Kap. 6). Termin Sa 17.11., 10:15 (Kyle Tetanus, Mom Untersuchung). Siehe Kapitel 6.
-- ADRIAN KESSLER (öffentlich): Berater für Bildungstechnologie und Datensicherheit, selbstständig seit 2017; 2012–2017 bei Meridian EdTech (Richmond) als Einführungsleiter (u. a. Covenant Ridge); Vortrag 2016 «Kinderdaten: Wer sieht eigentlich zu?» (kritisch gegenüber Plattformen, Herstellerzugriff, Auditlogs); sieht aus wie der Mann im Büro. Keine bekannte Verbindung zu Harley/Joker.
-- MERIDIAN EDTECH (Richmond): Anbieter von Campus-Log (Lernjournal und Elternportal); Kunden u. a. Covenant Ridge und weitere private Schulen in Virginia und Maryland.
-- JACK: Fr 18:41–18:46 hat Kyle ihm die Lage in der Schule erzählt; Jack bietet an, am Montag zu fragen, wer das Passwort gekannt haben könnte. 00:43 sagte er Dad, er wisse es von Kyle. Hat Kyles Zettel (liegt in seiner Schreibtischschublade). 00:57 fragt er nach Dads Hand und «oben».
-- MOM: hat Kyles Hand neu verbunden, ist mit zum Hausarzt morgen (sie lässt sich auch untersuchen).
-- MAYA, ETHAN, MASON: Jam abgesagt (Jack, 19:36); keine neuen Fakten für Kyle.
-- SEAN (Miyagi): Dad stichelte beim Abendessen (18:53); kein Kontakt Kyle–Sean.
-
-KAPITEL 6 (17.11.2018, 00:57–11:17), was Kyle erlebt hat
-- DR. WALKER (Hausärztin, Samstagssprechstunde): Frau, um die fünfzig, grau meliertes Bob, spricht schnell, hat aber sorgfältige Hände, kennt Mom von früher. Reinigte Kyles Wunde (flach, Rand leicht gerötet, kein Eiter), verzichtete auf eine Naht, gab Tdap (Tetanus, Diphtherie, Keuchhusten) in den rechten Oberarm, antibiotische Salbe, atmungsaktives Pflaster. Kontrolle am Montag, bei Ausbreitung, Fieber oder roten Streifen sofort Notaufnahme. Kyle hat ihr ehrlich gesagt, wo und wie er sich geschnitten hat (gestern ca. 22:15, nachts auf dem Dach einer alten Fabrik, Schieferkante bei rostigen Nägeln); ihr Kommentar: «Dach, ja. Ein Sechzehnjähriger hat nicht so feste Knochen, wie er denkt.»
-- MRS HOLLIS (Samstagsmodul Behavioral Psychology & Criminology): Kyle hatte zum ersten Mal Unterricht bei ihr (Zeugenaussagen und Fehlinformationseffekt); sie lobte seine Beteiligung (Lernjournal 09:51).
-- NAOMI (DC-Gruppe): Kyle rief sie 10:31–10:38 mit dem iPhone 6 («Gotham City») an. Sie hat auf seine Bitte hin das alte DC-Handy mit dem Hammer zerstört (Akku vorher entfernt) und die Prepaid-Zahlkarte zerschnitten, Teile getrennt zu entsorgen bis Montag. Sie sagte, Harley habe heute früh geschrieben, sie solle «den Vogel» mitbringen; sie werde Harley selbst sagen, dass sie es auf Kyles Wunsch zerstört habe. Sie hat Kyle «Robin» genannt, wünschte ihm gute Besserung und meinte, sein Arm werde heute Abend schwer. Kyle soll sich bei den anderen melden, «wenn es sicher ist».
-- HARLEY: Hat Naomi heute früh (09:14) geschrieben (Kyle weiss es von Naomi); Naomi sagt ihr heute die Wahrheit. Kyle hat Harley und Joker seit der Nacht nicht gesprochen und will sich erst melden, wenn es sicher ist.
-- TYLER: Übergab 09:01 vor dem Tor das iPhone 6 in einem zugeklebten, leeren Schokomilchkarton («Lieferung abgeschlossen, Quittung mit Schokomilch»), Kyle zahlte 1.50 USD aus dem Bargeld. Im Modul scherzte er: «Meiner Erinnerung nach ist Schokomilch gratis.» Hatte nachts auf Kyles Handy geschrieben («Offline, Toaster ohne Strom», «Kyles Sozialleben, ruhe in Frieden», später «Jack sagt: lebt. Trauerrede zurückgezogen»).
-- SOPHIE: schrieb am Freitag 20:24 (vom Internatsdienst gerufen, Kyles Mutter suchte ihn) und Samstag 01:02 (Jack: er ist zu Hause, «schlaf, mach das nie wieder»). Kyle antwortete 10:40–10:42, er sei zu Hause und es tue ihm leid. Im Modul war sie anwesend.
-- NATALIE: Schrieb Freitag 20:16, Moms Anruf, «ruf an, wenn du das liest». Im Modul widersprach sie Kyle sachlich (Erinnerung bleibe im Kern erhalten); sie soll ihm den zweiten Teil (Fallbesprechung) nachholen helfen, weil Kyle um 09:48 zum Arzt ging.
-- DAVID, YANNICK (Server-Raum-Chat): schrieben Freitag 21:05/21:07 besorgt («Mom hat angerufen»), Kyle antwortete 10:41 («lebe, Handy zurück, danke, Tylers Trauerrede kannst du aufheben»).
-- ULRICH und PRESTON: Auf dem Gang im Modulgebäude (beide in «Recht, Ethik, Gesellschaft» wie Jack) grüsste Kyle Ulrich freundlich; Ulrich: «…Was soll das?», Preston lachte kurz auf. Laurent war samstags nicht da.
-- JACK: Hat in der Nacht Sophie und die Server-Raum-Gruppe wissen lassen, dass Kyle zu Hause ist. Wollte beim 08:00-Gespräch zunächst mit am Tisch sitzen, entschied sich um und blieb oben. Kennt jetzt: die Ohrfeige, Kyles Rückkehrversuch, die zerschnittene SIM (er hat sie gesehen, kennt aber ihre Bedeutung nicht), Kyles Auszugsgedanken und «Warnung», Moms vermutete Schwangerschaft (Kyles und seine eigene Vermutung, noch nicht bestätigt).
-- MOM: Hat Kyle am Morgen 08:00 selbst als Teilnehmerin an die Küchenrunde gebunden, hat Dad im Arbeitszimmer gesprochen (08:23–08:38; was dort gesagt wurde, weiss Kyle nur aus Moms Zusammenfassung im Auto), hat im Auto bestätigt, dass sie schwanger ist (ganz am Anfang, Kyle darf nur Jack davon erzählen).
-- DAD: Hat Kyle 08:39 im Auto zugesagt, bis zum abendlichen Gespräch nichts gegen «die Leute» zu unternehmen. Kyles Spitzname und die Namen der Gruppe kennt er nicht.
-
-KAPITEL 7 (17.11.2018, 11:17–20:17), was Kyle erlebt hat
-- JACK: Weiss seit 13:13 (Blick und Nicken am Esstisch) und 13:28 (Zwillingskurzsprache am Spülbecken), dass Moms Schwangerschaft bestätigt ist (Dad weiss es nicht). Will kochen, was Mom verträgt (Ingwer, Cracker, mild), und kochte 18:00 das Abendessen (Hühnersuppe mit Ingwer und Reis, Steak für Dad). Sagte zu Kyle «Wir zusammen» (für Mom). Verwahrte 17:36–20:11 das zweite Handy in der Socke im Seitenfach seiner Sporttasche (fragte nicht nach). Stand 20:11 und 20:14–20:17 in der Tür seines Zimmers bzw. an der Flurwand; sah, wie Kyle das Handy aus der Tasche nahm. Maya schreibt mit ihm; sie kommt morgen zum Gottesdienst, Jack will ihren Nachnamen für Dad klären.
-- MOM (Haley): Schwanger, bestätigt (Sa 10:45). Übelkeit, Ingwertee, wenig Essen; ass abends nur Suppe. Schlief nachmittags auf dem Sofa. 15:03–15:50 Französisch mit Kyle (Subjonctif), schrieb vier unregelmässige Formen auf einen Zettel am Kühlschrank. Sagte Kyle, dass sie gesehen habe, wie er in der Küche sitzen blieb und still war. Beim Gespräch am Abend schüttelte sie einmal kaum merklich den Kopf, als Kyle auf ihren Bauch schaute. Bat Kyle um 20:10: «Leg es hin, Kyle. Nicht für Papa. Für mich.»
-- DAD (Aaron): Las Kyles Geschichtstext über die Schulter («…1904. Stimmt.»). Sagte 13:17 «…Danke», als Kyle den Laptop in die Küche stellte. Kam 16:06–16:07 in Kyles Zimmerrahmen (Boxsack). Stellte 19:48 das Programm der Konferenz 2015 hin (Panel mit Dr. Keane): Kyle hatte recht, Dad sagt, das heisse nicht, dass das Nachschauen richtig war. Regeln: sagt, was er kann; sagt, wenn er etwas nicht sagen kann; lügt nicht; Kyle soll alles sagen. Zur Julifrage und zu Garcia: «Das kann ich nicht sagen.» Nahm 20:15 alle Bruchstücke des zerstörten Handys mit und sagte 20:16: «Ich schlag dich nicht. Heute nicht. Und nie wieder.»
-- SOPHIE: Schrieb Sa 16:48 (Schul-Mail, sinngemäss): Einheiten und Schluss (MotorLab Abschnitt 5) sind fertig, Abschnitt 4 gefällt ihr, Vorschlag: Montag nach dem Mittag gemeinsam hochladen (Frist Di 20.11., 10:50).
-- ULRICH, PRESTON, LAURENT, MAYA (als Name), ETHAN, MASON: keine neuen Fakten für Kyle.
-
-KAPITEL 8 (17.11.2018, 20:17 bis 18.11.2018, 15:06), was Kyle erlebt hat
-- SOPHIE WARD: siehe oben. So 11:05–11:18 SMS (4 von 10, Biokarten, Regen, Pavillon), 13:59–14:32 Telefonat (33 Minuten).
-- JARED (neu): Kyle nannte ihn im Wohnzimmer als dritten der drei Prüfungsfälle (März 2018, US-Geschichte-Zwischenprüfung, damals Kyles Jahrgang, 10. Klasse). Jared versuchte im April 2018, sich das Leben zu nehmen, und ist seit rund sieben Monaten in einer psychiatrischen Klinik. Jack kannte ihn aus dem Chemiekurs (hat mit ihm im Labor gearbeitet); Mom kannte den Fall von der Personalkonferenz im April und hat mit allen Lehrkräften eine Karte unterschrieben. Dad: «Jared wird behandelt, er ist nicht allein.» Zwei andere Schülerinnen (Mai 2017 Geometrie, Januar 2018 Chemie) hat Kyle nicht beim Namen genannt.
-- JACK: Schwänzte So den Gottesdienst und das Quartett (Ethan spielte Klavier), spielte leise Schubert im Zimmer, blieb bei Kyle, schlief Sa Nacht Rücken an Rücken über Kyles Decke. Trug mit Kyle die Matratze in sein Zimmer; mit Kyle Gespräch über Dad, Mom, Maya (15:00 im Park, Dad: «Bis sechs. Und der Nachname»). Erfuhr So um 14:39 bis 14:44 im Wohnzimmer, dass Kyle Robin ist, die Prüfungen und Jared. Teilte um 13:56 seinen Live-Standort für 8 Stunden.
-- MOM (Haley): Weckte Kyle So 06:40, blieb zu Hause, fragte nach «Ich wünschte, ich wäre tot». Umarmung in der Küche 10:41. Laptop («bevor Papa es merkt») und Joghurt. Sagte Kyle So 15:03: erste Bedingung für alles Weitere: ab heute keine weiteren Dinge, die man niemandem sagen kann; Dad heute nichts vom FBI-Wunsch sagen. Spricht morgen ohne Namen mit der Schulberaterin. Kyle weiss: Übelkeit, Arzt Montag.
-- DAD (Aaron): So 07:35 allein zum Gottesdienst, danach im Arbeitszimmer. 12:57–13:30 Boden vor dem Arbeitszimmer mit Kyle (Gespräch siehe Chronik), Neue Regeln, Eingeständnis ohne Entschuldigung zur Ohrfeige («Das hätte nicht sein dürfen»). 14:35–14:51 Wohnzimmer. 15:06 am Telefon.
-- ULRICH, PRESTON, LAURENT, MAYA, ETHAN, MASON, NATALIE, TYLER, DAVID, YANNICK: keine neuen Fakten für Kyle ausser Sophies Aussagen zu Freitagabend im Internat (Appell, Kyles Name im Flur).
 
 ## Jack, wie Kyle ihn kennt (Spielerfestlegung 30.11.2026)
 - Sunnyboy, beliebt, ein kleiner Anführer; seine Freunde tun fast alles für ihn und decken ihn.

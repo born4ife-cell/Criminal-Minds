@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Samstag, 17.11.2018, 11:17 (Ende Kapitel 6)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Freitag, 16.11.2018, 18:30 (Ende Kapitel 4)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -120,7 +120,7 @@ STRAFE UND AUFLAGEN (Dad, Do 15.11., 10:42; Stand Do 15.11., 22:23, gelten bis a
 - Dads Regeln seit Di 13.11. gelten weiter (nicht allein, 22:00, raus aus dem Fall).
 
 FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
-- 06:45 Dad weckt Kyle (Deckenlicht), 07:13 Kyles Zimmertür ausgehängt (siehe Strafe unten) · erledigt
+- 06:45 Dad weckt Kyle (Deckenlicht), 07:12 Kyles Zimmertür ausgehängt (siehe Strafe unten) · erledigt
 - 07:10 Frühstück (Kyle ass nicht); Dad fuhr Kyle und Jack, Schultor 07:44, Schul-PC und Ladegerät am Tor übergeben · erledigt
 - früh: Dad rief den Schulleiter an (Laurent-Sache: Kyle am Montag nicht in ihrem Unterricht, keine Paarung mit Ulrich; im Büro 16:10 als zugesagt bestätigt); Mom sprach vor dem Unterricht mit Simon (soweit Kyle weiss) · erledigt
 - 08:20 Englisch (Parker): Gatsby Kap. 6 besprochen, Stellungnahme schon abgegeben (Do 21:57) · erledigt
@@ -139,63 +139,15 @@ FR 16.11. (erledigt bis 18:30; Stand Ende Kapitel 4)
 - ca. 21:30 DC-Handy: Harley wollte Fr nachmittag den Ort schicken (Kyle hat zugesagt, ist aber unentschieden; Wochenendstrafe gilt ab Freitag; Kyle hat das DC-Handy seit 14:27 nicht in der Hand)
 - Wochenendstrafe gilt ab Freitag (siehe oben)
 
-FR 16.11. ABEND (Kapitel 5, 18:30–00:57; neu)
-- 18:53 Streit am Esstisch; 19:09 Gaming-PC (samt Monitoren, Dads Kabel) in die Garage neben die Tür (Dauer offen); 19:10 Ohrfeige; Geschichte-Wiederholung um 19:15 Küche nicht gemacht (Kyle ging 19:17 weg)
-- 19:45 Jack: Jam-Session mit Ethan und Maya im Keller: abgesagt (Jack, 19:36)
-- 19:17–00:33 Kyle war weg; 23:42 Telefon mit Dad, Morgan holte ihn ab; 00:33 zuhause. (siehe Chronik)
-- 00:42–00:52 Gespräch im Wohnzimmer (Kyle, Jack, Mom, Dad, Morgan): keine neue Strafe für das Weggehen; Rest morgen
-- Kein neues Lernjournal und keine Abgaben am Freitagabend (keine Lektion)
-
-SA 17.11. (Stand 11:17, Ende Kapitel 6)
-- 07:58–08:10 Küche: Gespräch Kyle und Dad, Mom dabei (Kyle wollte es so), Jack oben · erledigt. Ergebnis: neue Strafe (siehe unten)
-- 08:01 Dad gab Kyle das normale Handy zurück · erledigt
-- 08:40 Dad fuhr Kyle und Jack zur Schule (Modul 09:00–12:00); Kyle verliess das Modul um 09:48 für den Arzt (Dad hatte sich angemeldet), Jack bleibt bis 12:00 · erledigt/laufend
-- 09:51 Lernjournal Mrs Hollis (siehe Abschnitt 7)
-- 10:15 Hausarzt Dr. Walker: Kyle (Tetanus/Tdap rechter Oberarm gegeben, linke Hand gereinigt, Salbe, Pflaster), Mom (eigene Untersuchung) · erledigt (Kyle ab 10:17, Mom ab 10:28)
-- 11:17 zu Hause (Auto vor dem Haus); Dad im Arbeitszimmer
-- nächste Hand-Kontrolle: Montag (Dr. Walker) oder sofort Notaufnahme, wenn sich die Röte ausbreitet, Fieber auftritt oder rote Streifen erscheinen
-- Abend, nach dem Arzt: Gespräch Kyle und Dad, Mom dabei, kein Verhör · gehalten Sa 17.11., 19:48 bis ca. 20:17 am Esstisch (Ergebnis siehe Chronik, Kapitel 7). Dad: Was heute Abend gesagt wurde, erhöht die Strafe nicht. Tür und Gaming-PC: Überprüfung in zwei Wochen (ca. Sa 01.12.)
-- Geschichte-Wiederholung (Mo 19.11., 10:30): Sa 11:41–12:21 in der Küche geschrieben, hochgeladen Sa 12:48 (Frist damit eingehalten)
-- Samstag, Küchentisch: Französisch mit Mom (Subjonctif) · erledigt Sa 15:05–15:50 (Regeln für regelmässige Verben klar, unregelmässige aille/fasse/soit/ait noch nicht; vier Beispiele auf einem Zettel am Kühlschrank)
-- Abendessen Sa 19:00 (Jack kocht: Hühnersuppe mit Ingwer und Reis, für Dad Steak) · erledigt
-- Sa 20:14: Kyle hat sein zweites Handy («Gotham City») selbst zerstört, die SIM zerschnitten und die Toilette hinuntergespült; Dad hat alle Bruchstücke eingesammelt und mitgenommen (Kyle weiss nicht, was er damit macht)
-- Gaming-PC bleibt in der Garage (Dad: heute nicht zurück); Zimmertür weiter in der Garage
-- Nachmittag/Abend: nur Schule und zu Hause (neue Strafe, siehe unten)
-- Mom: Montag 19.11. «Arzttermin» (nur Mom; Zeit offen)
-- Jack: Basketball-Training Fr 16:15–17:45 (erledigt); Mo, Mi, Fr Training, Spiele meist samstags; 12:00 Ende Samstagsmodul
-
-NEUE STRAFE (Dad, Sa 17.11., 08:09; gilt bis auf Weiteres, Dauer bestimmt Dad)
-- Nur noch Schule und zu Hause (Modul, Training, Arzt, Kirche). Alles andere nur, wenn Mom oder Dad davon wissen und es erlaubt haben. Abends zu Hause.
-- Handy bleibt bei Kyle; bei Dads Anruf rangehen.
-- Gaming-PC bleibt in der Garage.
-- Dads Regeln und die früheren Auflagen (Abschnitt «Strafe und Auflagen», Abholung 16:00 Haupttor usw.) gelten, soweit nichts anderes gesagt wurde.
-
-NEUE LOCKERUNG (Dad, So 18.11., 13:26; gilt bis Mi 21.11., Mittwochabend neu besprochen)
-- Mittagessen und Pausen: nicht mehr bei Simon, Kyle darf mit Freunden essen und in den Pausen mit ihnen sein.
-- Bedingungen: Schulgelände nicht verlassen, nicht allein sein, Handy eingeschaltet dabei, 16:00 Haupttor (Dad oder Mom).
-- Kein Lehrer geht Kyle nach («niemand läuft hinter dir»); Dad: «Was ich sehen kann, sehe ich.»
-- Nachts nicht allein aus dem Haus (Sicherheit, nicht Strafe); wenn jemand Kyle anspricht, nach seinem Namen fragt oder er sich verfolgt fühlt: am selben Tag Dad sagen.
-- Dad sagt Mom die Regel am Montag früh selbst. Kyle schläft einige Nächte bei Jack (wenn Jack und Mom einverstanden sind: erfüllt).
-- Unverändert: Tür und Gaming-PC bleiben in der Garage (Überprüfung ca. Sa 01.12.); Strafe vom Fr/Sa gilt.
+SA 17.11.
+- 09:00–12:00 Samstagsmodule (beide)
+- Samstag, Küchentisch: Kyle lernt Französisch mit Mom (ohne Ausgang; Zeit offen)
+- Nachmittag: für Kyle gestrichen (Strafe, kein Ausgang)
+- Jack: Basketball-Training Fr 16:15–17:45 (erledigt); Mo, Mi, Fr Training, Spiele meist samstags
 
 SO 18.11.
-- 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad, Sa 17.11. Mittag: «Ich komme mit in die Kirche, wenn nichts dazwischenkommt. Hemd. Keine Jogginghose.»)
-- 15:00 Tante Jessica kommt zum Kaffee, Thanksgiving planen (Mom, Sa 17.11. beim Mittagessen); sie bringt Kuchen mit
-- Dad: Gottesdienst in Hemd (weisses Hemd hängt gebügelt am Haken vor Kyles Zimmer), keine Jogginghose; Jack spielt mit dem Quartett den langsamen Satz von Schubert; Jacks Freundin Maya kommt zum Gottesdienst (Dad will ihren Nachnamen von Jack; Jack: «morgen»)
-- danach frei (Strafe gilt: nur Schule und zu Hause)
-- Stand So 18.11., 15:06 (Kapitel 8): Gottesdienst und Brunch: Dad ging allein; Mom blieb zu Hause; Kyle und Jack blieben (Jack sagte dem Quartett ab). 15:00 Jessica: fand nicht statt. 14:36–15:06 Wohnzimmer-Gespräch (Kyle, Dad, Mom, Jack), siehe Chronik Kapitel 8. 13:59–14:32 Kyle telefonierte mit Sophie. Jack: 14:49–bis 18:00 im Park am Willow-Creek-Weg mit Maya (Dad: «Bis sechs. Und der Nachname»), Live-Standort 8 Std. bei Kyle. Keine Lektion, kein Lernjournal-Eintrag am Sonntag.
-- Kyle schläft seit Sa 17.11. (Nacht) im Zimmer von Jack; Matratze neben Jacks Bett seit So 10:55; sein Schreibtisch ist zerlegt und in der Garage.
-
-MO 19.11. (Kalender, Stand So 18.11., 15:06)
-- Kyle geht zur Schule (Kyle: «Sophie, Natalie, Tyler, die anderen»); Mittagessen und Pausen mit Freunden (nicht bei Simon), Dads neue Regel vom So 13:26: Gelände nicht verlassen, nie allein, Handy eingeschaltet dabei, 16:00 Haupttor (Dad oder Mom), gilt bis Mittwoch, Mittwochabend wird neu besprochen. Dad sagt es Mom morgen früh selbst (Dad zu Kyle, So 13:26).
-- Physik MotorLab mit Sophie nach dem Mittagessen hochladen, hinterer Tisch beim Fenster in der Bibliothek (Sophie bringt Karottenmuffins; Sophie hat Einheiten und Schluss fertig, Mail Sa 16:48); Frist Di 20.11., 10:50
-- Mom: Arzttermin (Frauenärztin, nur Mom; Zeit offen); Mom spricht mit der Schulberaterin (ohne Namen)
-- Jack: Basketball-Training ab Mo (16:15–17:45)
-- Pinnwand-Zettel (Spinde Elftklässler): Kyle geht nicht hin, bleibt dort nicht stehen, fasst nichts an, macht kein Foto (Dad, So 14:51)
-- 10:30 Geschichte Mr Mitchell: Quellenanalyse Monroe-Doktrin · bereits hochgeladen (Sa 12:48)
-- 13:00 Englisch: Gatsby Kapitel 7 · gelesen (Sa 13:40–14:20)
-- Mathematik S. 118 Nr. 1–6 · hochgeladen (Sa 12:40)
-- Hand: Kontrolle bei Dr. Walker oder, bei Ausbreitung der Röte, Fieber, roten Streifen, sofort Notaufnahme
+- 08:00–09:30 Gottesdienst, danach Gemeindebrunch (violett, verpflichtend; gilt jeden Sonntag). Jacks Quartett spielt im Gottesdienst den langsamen Satz von Schubert (Dad: «Wenn ich kann, komme ich»)
+- danach frei
 
 DI 20.11.
 - 08:20 Kyle: Start Förderprogramm Informatik (Bennett)
@@ -209,7 +161,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 - Fr 23.11.–So 25.11.: schulfrei.
 
 ====================================================================
-4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand So 18.11., 15:06; So keine neuen Aufgaben, nichts erledigt ausser Aufschrieb für Dad: Prüfungen/Daten/Pinnwand-Zettel, So 14:47–14:51)
+4. HAUSAUFGABEN UND ABGABEN – KYLE (Stand Fr 16.11., 18:30)
 ====================================================================
 [x] Biologie: Begriffstest Zellatmung · geschrieben Do 15.11., 08:20 (Mi Abend und im Auto gelernt), Rückgabe nächste Woche
 [x] Französisch (Laurent): Text 120 Wörter «Le transport public dans ma ville» · fertig geschrieben Mi 14.11., ca. 16:35 (Qualität fraglich)
@@ -219,17 +171,17 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Chemie: Laborprotokoll pH-Indikatoren (Versuch vom 07.11.) · hochgeladen Do 15.11., 21:48 · fällig Fr 16.11., 10:30
 [x] Englisch (Parker): Partnerarbeit mit Natalie, Gentrifizierung (hochgeladen Do 15.11., 21:57, Kyle allein; Mieterschutz-Quelle Nr. 5 aus Natalies Liste eingetragen, Kyles Einschätzung 88 %), Stellungnahme 400 Wörter, eigener Anteil: Do 15.11. abends vier Gegenargumente und Schluss geschrieben (ca. 390 Wörter, ca. 90 %); Quelle zum Mieterschutz fehlt (Natalie); Natalie hat Gliederung und Quellen · fällig Fr 16.11., 08:20
 [x] Förderprogramm: Anmeldeformular abgegeben Do 15.11., 15:22 bei Mr Bennett · Probesitzung Do 15.11. besucht · Start Di 20.11., 08:20
-[x] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11. · hochgeladen Sa 17.11., 17:44 (Kyles Einschätzung 97 %)
-[x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen Sa 17.11., 13:40–14:20
-[x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · hochgeladen Sa 17.11., 12:40 (Kyles Einschätzung 100 %)
-[x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · hochgeladen Sa 17.11., 12:48 (ca. 390 Wörter, mit Quellenzitat; Kyles Einschätzung 90 %)
-[ ] Physik (Sullivan): MotorLab-Messreihe 2 (Stand So 18.11., 15:06: unverändert, Mo nach dem Mittagessen mit Sophie hochladen, hinterer Tisch beim Fenster in der Bibliothek; Stand Sa 20:17: Kyles Teil fertig, Sophie hat Einheiten und Schluss (Abschnitt 5) fertig und fragt, ob man Mo nach dem Mittag zusammen hochlädt; noch nicht hochgeladen). Verlauf: auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter; Sa 17.11. 12:50–13:12 Abschnitt 4 «Knick bei 2400» und korrigierte Spalte ergänzt; Sa 16:45 Sophie: Einheiten und Schluss fertig (Mail 16:48), Vorschlag Mo nach dem Mittag zusammen hochladen; Kyles Einschätzung 92 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
+[ ] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11.
+[ ] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00
+[ ] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11.
+[ ] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30
+[ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
 [x] Lernjournal: Wochenreflexion · hochgeladen Fr 16.11., 12:58 bei Simon (238 Wörter, Kyles Einschätzung 85 %) · fällig Fr 16.11., 15:10
 [ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
 [x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
-[ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11. (Stand Sa 20:17: Entwurf Sa 17:40–18:57 am Küchentresen, nicht abgegeben; Stand Sa 18:40: Entwurf «Erinnerungslücken unter Stress und Fehlinformationseffekt bei jugendlichen Zeugen», Literatur fehlt, Kyles Einschätzung 85 %)
+[ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
 
 ====================================================================
 5. HAUSAUFGABEN UND ABGABEN – JACK (sichtbar im Familienkalender)
@@ -276,10 +228,9 @@ Fr 16.11., 11:21, Chemie, Mr Castellano: «Laborprotokoll pH-Indikatoren fristge
 Fr 16.11., 12:21, Mathematik, Mrs Okafor: «Logarithmengesetze vertieft. Arbeitete zügig und fehlerfrei, packte aber schon vor dem Läuten ein. Bitte bis zum Ende der Stunde bleiben. Hausaufgabe weiterhin S. 118, Nr. 1–6 bis Mo 19.11.»
 Fr 16.11., 15:01, Kung-Fu, Mr Henderson: «Pünktlich. Saubere Blocktechnik, rücksichtsvoll mit einem jüngeren Partner. Einmal kurz zur Toilette (4 Min.). So weitermachen.»
 Fr 16.11., 16:01, Lernjournal und Wochenabschluss, Simon: «Wochenreflexion fristgerecht abgegeben (Fr 12:58), ehrlich und mit konkreten Zielen für nächste Woche. Im Wochenabschluss ruhig und konzentriert.»
-Sa 17.11., 09:51, Behavioral Psychology & Criminology, Mrs Hollis: «Pünktlich. Sehr aktive, sachliche Beteiligung zum Thema Zeugenaussagen und Fehlinformationseffekt; brachte ein durchdachtes Argument zu Erinnerungslücken unter Stress und ging auf Gegenargumente ein. Hat das Modul um 09:48 für einen Arzttermin verlassen (vom Vater angemeldet). Den zweiten Teil (Fallbesprechung) bitte mit Natalie nachholen.»
 
 ====================================================================
-8. NOTEN HERBSTSEMESTER 2018/19 (Stand Sa 17.11., Spielerfestlegung: Semesterverlauf bis 09.11. nachträglich festgelegt)
+8. NOTEN HERBSTSEMESTER 2018/19 (Stand Fr 16.11., Spielerfestlegung: Semesterverlauf bis 09.11. nachträglich festgelegt)
 ====================================================================
 Mathematik:
 - 06.09. Quiz «Lineare Funktionen»: A (96 %)
@@ -329,5 +280,5 @@ Kung-Fu:
 - 28.09. Technikprüfung «Form, 1. Teil»: A (97 %)
 - 26.10. Technikprüfung «Form, 2. Teil»: A (95 %) · Verspätet zur Prüfung erschienen.
 Französisch zusätzlich: Test Subjonctif (09.11.): F (50 %), siehe Abschnitt 4.
-Abgegeben, noch nicht bewertet: Chemie Laborprotokoll pH-Indikatoren (15.11.), Chemie Puffersysteme (17.11.), Englisch Stellungnahme Gentrifizierung (15.11.), Biologie Begriffstest Zellatmung (15.11.), Mathematik S. 118 (17.11.), Geschichte Quellenanalyse Monroe-Doktrin (17.11.).
+Abgegeben, noch nicht bewertet: Chemie Laborprotokoll pH-Indikatoren (15.11.), Englisch Stellungnahme Gentrifizierung (15.11.), Biologie Begriffstest Zellatmung (15.11.), Lernjournal Wochenreflexion (16.11.).
 Schnitt (ungefähr): Informatik A, Kung-Fu A, Mathematik A, Physik A−, Politik A−, Englisch B+, Chemie B+, Biologie B, Geschichte B−, Religion und Ethik C+, Französisch F.

@@ -1,0 +1,12 @@
+{
+  "dc": {
+    "limit_mb": 5120,
+    "monat": "November 2018",
+    "verbraucht_mb": 2413
+  },
+  "normal": {
+    "limit_mb": 2048,
+    "monat": "November 2018",
+    "verbraucht_mb": 1240
+  }
+}

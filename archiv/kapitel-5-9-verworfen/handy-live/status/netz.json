@@ -1,0 +1,17 @@
+{
+  "dc": {
+    "balken": 0,
+    "ort": "Zu Hause (ausgeschaltet)",
+    "wlan": false
+  },
+  "laptop": {
+    "wlan": true,
+    "wlan_name": "Hotchner"
+  },
+  "normal": {
+    "balken": 4,
+    "ort": "Zu Hause, Wohnzimmer",
+    "wlan": true,
+    "wlan_name": "Hotchner"
+  }
+}

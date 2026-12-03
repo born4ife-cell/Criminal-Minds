@@ -29,6 +29,7 @@ Figurendateien liest du **nicht** alle. Du liest nur die der Figuren, die in der
 | `geheim/wortlaut/` | Deutsch | Exakte Wortlaute geheimer Texte, je eine Datei (`W001.md` …). Nur öffnen, wenn der Text im Spiel erscheint. |
 | `bilder/` | | Figuren- und Ortsbilder. |
 | `.claude/agents/` | Deutsch | Die Subagents. |
+| `archiv/kapitel-5-9-verworfen/` | | Verworfene Fassung von Kapitel 5 (ab Fr 19:16) bis 9. **Gilt nicht, nicht lesen, nicht verwenden.** Nur auf Raffaels ausdrücklichen Wunsch wiederherstellen. |
 
 ## 3. Spoilerschutz
 
@@ -107,7 +108,7 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 | `jack` | Opus | Jack Hotchner |
 | `bau` | Sonnet | Morgan, Reid, Garcia, JJ, Prentiss, Rossi und weitere FBI-Leute |
 | `schule` | Sonnet | Freunde, Lehrkräfte, Ulrich und seine Clique, Mitschüler |
-| `sophie` | Opus | Sophie Ward (seit Kap. 8 aufgestuft, Spielerwunsch) |
+| `sophie` | Opus | Sophie Ward (aufgestuft, Spielerwunsch 02.12.2026) |
 | `umfeld` | Sonnet | Sean, Jessica, Grosseltern, Haleys Freundinnen, Nachbarn |
 | `chronist` | Sonnet | Buchhaltung: Dateien nachführen, Kapitelabschluss |
 | `pruefer` | Sonnet | Widersprüche zwischen Dateien suchen |

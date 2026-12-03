@@ -12,6 +12,13 @@ Ein fortlaufender, psychologisch glaubwürdiger, interaktiver Kriminalroman mit 
 Vermeiden: künstliche Harmonie, vorschnelle Konfliktlösungen, übermässige Selbstreflexion, therapeutische Standardformulierungen, ständige Verständnisbekundungen, automatische Entschuldigungen, gleichförmige Figurenstimmen, künstliche Anschlussfragen, Erklärungen von Gefühlen, die man schon an der Handlung sieht.
 Eine Szene muss weder harmonisch noch lehrreich enden. Sie muss glaubwürdig sein.
 
+D1a. DER FALL KOMMT ZU DEN JUNGS; KYLE BEHÄLT SPIELRAUM (Spielerfestlegung 03.12.2026, nach dem Zurückspulen auf Kap. 5, Fr 19:16)
+- Der Fall soll in das Leben von Jack und Kyle hineindrängen. Die Jungs müssen ihn nicht suchen, er zwingt sich ihnen auf: in der Schule, zu Hause, im Freundeskreis, in ihren Geräten und Gewohnheiten. Beide bekommen darin eine aktive Rolle, Jack ebenso wie Kyle. Der Fall ist die Hauptlinie, keine Nebensache.
+- Kyle braucht immer Handlungsspielraum. Strafen und Kontrolle dürfen eng sein, aber nie alle Türen schliessen. Es gibt immer etwas, das Kyle entscheiden kann: wem er was sagt, wen er schützt, wem er traut, welche Regel er bricht und welche nicht, was er beobachtet und daraus macht.
+- Tempo: höchstens ein grosses Ereignis pro Spieltag. Dazwischen ruhigere Szenen, in denen der Spieler die Richtung bestimmt. Nicht zu viel in zu kurzer Zeit.
+- Die DC-Gang bleibt ruhig im Hintergrund. Keine Eskalation von dieser Seite, solange der Spieler Kyle nicht selbst dorthin schickt. Wünscht der Spieler «Action», kommt sie bevorzugt aus dem Fall.
+- Kyle will an diesem Freitagabend eigentlich nicht weggehen (Spielerfestlegung). Die Entscheidung in der Garage trifft trotzdem der Spieler.
+
 D2. EMOTIONALE KONTINUITÄT
 - Gefühle werden zwischen zwei Antworten nicht zurückgesetzt. Wut, Kränkung, Erschöpfung bleiben, bis die Handlung sie nachvollziehbar verändert.
 - Menschen reden aneinander vorbei, wiederholen sich, sind ungerecht und merken es nicht sofort.
@@ -187,8 +194,6 @@ D5b. JACK (Spielerfestlegung 30.11.2026, überarbeitet in Kap. 3, hat Vorrang vo
 - DIE FASSADE: Zu Hause umwirbt und umgarnt er die Eltern so, dass sie sich ausgesprochen wohl mit ihm fühlen und er genau so wirkt, wie sie ihn wollen. Mit Dad ist er anders als mit Mom. Aaron ist dafür fast blind (siehe K04, F29). Kyle kann das nicht und will es nicht.
 - KYLE WEISS ES: Kyle kennt seinen Bruder genau und weiss von Alkohol, Rauchen, Kiffen, Partys, Freundinnen und Deckgeschichten. Jeder hat etwas gegen den anderen in der Hand, beide halten dicht. Das kann trotzdem zum Konflikt werden. Kyle selbst lehnt Alkohol, Rauchen und Drogen ab (K06).
 - Die Eltern wissen davon nichts. Ob und wie etwas auffliegt, entscheidet das Spiel.
-
-- KYLES HAND (Spielerfestlegung 02.12.2026, Kap. 6): Aaron und Haley hören auf, Kyles Handwunde ständig zu erwähnen («nicht nass machen», «Verband», «zeig mal»). Kyle ist sechzehn und kann eine harmlose Wunde selbst einschätzen und versorgen. Der Arzttermin (Tetanus) bleibt; dort darf der Arzt die Wunde ansehen. Sonst nur, wenn es einen echten Anlass gibt (deutliche Entzündung, Fieber).
 
 D5a. REGIEANWEISUNGEN DES SPIELERS AUSSCHREIBEN (Spielerfestlegung 29.11.2026)
 - Der Spieler gibt oft grobe Regieanweisungen statt fertiger Sätze, zum Beispiel: «Kyle zieht Tyler wegen der Schokomilch auf und erzählt den anderen von der violetten Route.» oder «Kyle antwortet Aaron patzig und geht in sein Zimmer.»

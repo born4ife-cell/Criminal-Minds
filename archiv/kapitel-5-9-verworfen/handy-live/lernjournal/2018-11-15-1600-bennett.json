@@ -1,0 +1,12 @@
+{
+  "datum": "2018-11-15",
+  "fach": "Informatik – Förderprogramm (Probesitzung)",
+  "gelesen": {
+    "dad": false,
+    "mom": false
+  },
+  "lehrkraft": "Mr Bennett",
+  "neu": true,
+  "text": "Anmeldeformular mit Elternunterschrift abgegeben, danke. In der Probesitzung (fünf Teilnehmende) sollte ein fehlerhafter Sensor-Datenstrom bereinigt werden. Kyle fand als Erster die Ursache (Zeitstempel doppelt gezählt), erklärte sie knapp und half danach Priya beim Filter. Willkommen im Programm. Start: Di 20.11., 08:20.",
+  "uhrzeit": "16:00"
+}

@@ -1,0 +1,24 @@
+{
+  "abgegeben_am": "2018-11-15 21:48",
+  "anmerkungen": [],
+  "einschaetzung": {
+    "prozent": 92,
+    "text": "Rechtschreibung durch, zwei Kommas ergänzt, hochgeladen. Mehr geht da nicht."
+  },
+  "eltern_gesehen": {
+    "dad": false,
+    "mom": false
+  },
+  "fach": "Chemie",
+  "fortschritt": 100,
+  "frist": "2018-11-16 10:30",
+  "gesehen": true,
+  "kommentar": "",
+  "lehrkraft": "Mr Castellano",
+  "note": "",
+  "prozent": null,
+  "status": "abgegeben",
+  "text": "Laborprotokoll: pH-Indikatoren\nDatum Versuch: 07.11.2018 · Kyle Hotchner, Natalie\n\nZiel: Den pH-Wert verschiedener Haushaltslösungen mit Indikatoren bestimmen und die Farbumschläge vergleichen.\n\nMaterial: Rotkohlsaft, Universalindikator, Phenolphthalein, Reagenzgläser (8), Pipetten, Essig, Zitronensaft, Seifenwasser, Natron-Lösung, destilliertes Wasser, Backpulverlösung, Rohrreiniger (verdünnt, Lehrer), Cola.\n\nDurchführung: In jedes Reagenzglas ca. 5 ml Lösung. Je 1 ml Rotkohlsaft dazu, Farbe notiert. Gleiche Reihe mit Universalindikator, Farbe mit Farbskala verglichen. Phenolphthalein nur bei den basischen Proben.\n\nBeobachtungen:\nEssig, Zitronensaft: Rotkohl rot/pink, Universal rot (pH ca. 2–3)\nCola: rot, pH ca. 3\nDest. Wasser: violett, grün (pH 7)\nSeifenwasser, Natron, Backpulver: blau bis grün, pH 8–9, Phenolphthalein schwach rosa\nRohrreiniger: gelb, Universal violett, pH 13–14, Phenolphthalein pink\n\nAuswertung: Rotkohlsaft enthält Anthocyane, die je nach pH-Wert die Farbe wechseln: rot im Sauren, violett im Neutralen, grün bis gelb im stark Basischen. Er zeigt also grob den ganzen Bereich an. Phenolphthalein schlägt erst ab etwa pH 8 nach pink um und ist darum nur für basische Lösungen brauchbar, im Sauren bleibt es farblos. Der Universalindikator ist eine Mischung mehrerer Indikatoren und gibt mit der Farbskala den genauesten Wert.\n\nVergleich der Indikatoren:\n| Lösung | Rotkohl | Universal | Phenolphthalein | pH (Ergebnis) |\n|---|---|---|---|---|\n| Zitronensaft | rot | rot | farblos | 2 |\n| Essig | rot | rot | farblos | 3 |\n| Cola | rot | rot-orange | farblos | 3 |\n| Dest. Wasser | violett | grün | farblos | 7 |\n| Seifenwasser | blau | grün-blau | schwach rosa | 8 |\n| Backpulverlösung | blau-grün | blau | schwach rosa | 8–9 |\n| Natron-Lösung | grün | blau | rosa | 9 |\n| Rohrreiniger (verd.) | gelb | violett | pink | 13–14 |\n\nRotkohl und Universalindikator stimmen bei allen Proben grob überein. Rotkohl unterscheidet im sauren Bereich schlecht (Zitrone, Essig und Cola sehen gleich rot aus), der Universalindikator trennt sie genauer. Phenolphthalein sagt nur «basisch oder nicht» und eignet sich nicht für eine Skala, aber gut, um den Umschlag bei Titrationen zu sehen.\n\nFehlerquellen: Die Farben wurden von Auge mit der Farbskala verglichen, das ist subjektiv (Natalie und ich waren bei Seifenwasser unterschiedlicher Meinung). Die Cola war leicht gefärbt und hat den Farbeindruck verfälscht. Die Menge Indikator war nicht immer genau 1 ml. Der Rotkohlsaft war am zweiten Tag schon etwas blasser. Besser wäre ein pH-Meter zur Kontrolle.\n\nFazit: Für eine schnelle Einteilung reicht Rotkohl, für einen genauen Wert braucht man den Universalindikator oder ein pH-Meter.",
+  "titel": "Laborprotokoll pH-Indikatoren (Versuch vom 07.11.)",
+  "woerter": 470
+}

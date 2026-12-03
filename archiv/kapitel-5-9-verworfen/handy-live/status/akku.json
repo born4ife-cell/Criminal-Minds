@@ -1,0 +1,16 @@
+{
+  "dc": {
+    "geaendert": "2018-11-17 10:52 (ausgeschaltet)",
+    "laedt": false,
+    "prozent": 58
+  },
+  "laptop": {
+    "laedt": true,
+    "prozent": 71
+  },
+  "normal": {
+    "geaendert": "2018-11-18 15:34",
+    "laedt": false,
+    "prozent": 94
+  }
+}
