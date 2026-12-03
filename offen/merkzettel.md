@@ -106,5 +106,5 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Do 15.11.:** Heimweg: Mom holt Kyle und Jack um 16:00 am Haupteingang ab (statt Mrs Marsh). Bio-Test 08:20 (geschrieben). (erledigt: Mom holte um 16:02 ab)
 - **Jack an Kyle (Do 15.11.):** Jack spielte Do 15:20 vor (erste Cellostimme, erledigt). Fr 19:45 Jam-Session im Keller.
 - **Bennett:** Formular abgegeben (erledigt), Probesitzung (erledigt), Start Di 20.11., 08:20.
-- **Dads Regeln und Strafe gelten weiter:** Pausen und Freistunden unter Aufsicht (Simon), Wochenende gestrichen. Verstoss: Kyle war Do 10:05–10:25 allein ausserhalb des Schulhauses.
+- (Überholt seit Mo 19.11., 07:15: Aufsicht in Pausen und Freistunden gilt nicht mehr, siehe Dads Zettel Nr. 4: in Pausen dort bleiben, wo Leute sind; im Schulhaus nirgends allein hin.) **Früher:** Pausen und Freistunden unter Aufsicht (Simon), Wochenende gestrichen. Verstoss: Kyle war Do 10:05–10:25 allein ausserhalb des Schulhauses.
 - **Harley und Joker:** Kyle hat für Freitag, 16.11., ca. 21:30, zugesagt («bin dabei, was immer ihr geplant habt»). Den Ort schickt Harley am Freitagnachmittag (auf das DC-Handy).
