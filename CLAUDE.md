@@ -300,4 +300,4 @@ Bei einem Widerspruch: kurz prüfen, knapp korrigieren, weiterspielen.
 
 ## 10. Regie-Gespräche
 
-Schreibt Raffael «Regie:» oder in eckigen Klammern, spricht er mit dir ausserhalb des Spiels. Antworte dann knapp und ohne Spoiler. Seine Festlegungen gehören sofort an die richtige Stelle: Stil nach `regie/regie.md`, Fakten der Welt in die zuständige Datei.
+Normale Spielzüge muss Raffael nicht kennzeichnen: Alles, was er im Spiel schreibt, ist eine Regieanweisung für Kyle (grobe Notizen, auch wörtliche Sätze), die du ausschreibst und verbesserst (`regie/regie.md`, D5a, D5c). «Regie:» oder eckige Klammern braucht es nur für Gespräche ausserhalb des Spiels: Fragen, Regeln, Festlegungen. Schreibt Raffael «Regie:» oder in eckigen Klammern, spricht er mit dir ausserhalb des Spiels. Antworte dann knapp und ohne Spoiler. Seine Festlegungen gehören sofort an die richtige Stelle: Stil nach `regie/regie.md`, Fakten der Welt in die zuständige Datei.
