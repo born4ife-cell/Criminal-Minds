@@ -1512,12 +1512,18 @@
       "fach": "Englisch (Parker)",
       "aufgabe": "The Great Gatsby, Kapitel 7 lesen",
       "faellig": "2018-11-19 13:00",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "fach": "Chemie (Castellano)",
       "aufgabe": "Arbeitsblatt Puffersysteme, Nr. 1–4",
       "faellig": "2018-11-21 23:59",
+      "erledigt": false
+    },
+    {
+      "fach": "Mathematik (Okafor)",
+      "aufgabe": "Exponentialgleichungen, S. 121, Nr. 2–7",
+      "faellig": "2018-11-21 08:20",
       "erledigt": false
     }
   ],

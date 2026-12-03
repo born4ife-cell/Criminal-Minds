@@ -220,6 +220,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Chemie (Castellano): Arbeitsblatt Puffersysteme, Nr. 1–4 · fällig Mi 21.11. · erledigt So 18.11., 13:31 (im Arbeitszimmer, Einschätzung 95 %)
 [x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen So 18.11. mittags am Laptop
 [x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · erledigt So 18.11. (am Laptop, Einschätzung 97 %)
+[ ] Mathematik (Okafor): Exponentialgleichungen, S. 121, Nr. 2–7 · fällig Mi 21.11., 08:20
 [x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · So 18.11. am Laptop geschrieben (Sprachdiktat), So 13:55–13:56 im Arbeitszimmer hochgeladen (abgegeben, Einschätzung 88 %)
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50 · Stand So 21:40: Kyle hat nichts angefasst; wartet auf Sophies Schluss
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
@@ -275,6 +276,7 @@ Fr 16.11., 11:21, Chemie, Mr Castellano: «Laborprotokoll pH-Indikatoren fristge
 Fr 16.11., 12:21, Mathematik, Mrs Okafor: «Logarithmengesetze vertieft. Arbeitete zügig und fehlerfrei, packte aber schon vor dem Läuten ein. Bitte bis zum Ende der Stunde bleiben. Hausaufgabe weiterhin S. 118, Nr. 1–6 bis Mo 19.11.»
 Fr 16.11., 15:01, Kung-Fu, Mr Henderson: «Pünktlich. Saubere Blocktechnik, rücksichtsvoll mit einem jüngeren Partner. Einmal kurz zur Toilette (4 Min.). So weitermachen.»
 Fr 16.11., 16:01, Lernjournal und Wochenabschluss, Simon: «Wochenreflexion fristgerecht abgegeben (Fr 12:58), ehrlich und mit konkreten Zielen für nächste Woche. Im Wochenabschluss ruhig und konzentriert.»
+Mo 19.11., 09:21, Mathematik, Mrs Okafor: «Gerade noch pünktlich. Hausaufgabe S. 118 vollständig und korrekt, auch Nr. 4. Einführung Exponentialgleichungen: Kyle löste die Beispiele mit der linken Hand langsamer, aber richtig, und erklärte einer Mitschülerin den Basiswechsel. Gegen Ende sichtlich müde. Blieb bis zum Läuten, danke. Hausaufgabe: S. 121, Nr. 2–7 bis Mi 21.11.»
 
 ====================================================================
 8. NOTEN HERBSTSEMESTER 2018/19 (Stand Fr 16.11., Spielerfestlegung: Semesterverlauf bis 09.11. nachträglich festgelegt)
