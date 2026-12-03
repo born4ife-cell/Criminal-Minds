@@ -57,6 +57,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - m0rrigans Bekannter: weiter keine Antwort (Kyle hat seit Fr 18:34 nicht nachgesehen).
 - Maddie: «Jemand hat mir im Auto warmen Tee gegeben. Er war nett.» Gefunden auf einem Kirchenparkplatz (siehe oben).
 - Dad will selbst mit Jack reden (wann, ist offen; Kyle hat Dad nichts versprochen, Jack gegenüber hat er Fr 14:08 nur angedeutet: «es geht um die ganze Familie, Dad spricht es zu Hause an»). Mom will heute Abend ruhig mit Dad über das Wecken am Morgen und die Tür reden.
+- Pinnwand (Mo 19.11., 08:17): Der gelbe Zettel ist weg, nur noch das Loch von der Reisszwecke. Dad hatte heute Nacht gesagt, er lasse ihn abholen.
 
 
 ## Versprechen und Abmachungen
