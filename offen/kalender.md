@@ -239,7 +239,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen So 18.11. mittags am Laptop
 [x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · erledigt So 18.11. (am Laptop, Einschätzung 97 %)
 [ ] Mathematik (Okafor): Exponentialgleichungen, S. 121, Nr. 2–7 · fällig Mi 21.11., 08:20 · Stand Mo 17:35: Nr. 2–5 gelöst, 6–7 offen
-[ ] Informatik-Förderprogramm (Bennett): halbe Seite, Alltagsproblem mit Sensordaten und welche Daten man bräuchte · fällig Di 20.11., 08:20 (Mail So 14:55) · Stand Mo 17:05: fertig geschrieben («Wann ist die Mensa voll?», 214 Wörter), noch nicht hochgeladen
+[ ] Informatik-Förderprogramm (Bennett): halbe Seite, Alltagsproblem mit Sensordaten und welche Daten man bräuchte · fällig Di 20.11., 08:20 (Mail So 14:55) · Stand Mo 17:05: fertig geschrieben («Wann ist die Mensa voll?», 214 Wörter, per Spracheingabe), noch nicht hochgeladen
 [ ] Englisch (Parker): The Great Gatsby, Kapitel 8 lesen · fällig Mi 21.11., 11:25
 [x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · So 18.11. am Laptop geschrieben (Sprachdiktat), So 13:55–13:56 im Arbeitszimmer hochgeladen (abgegeben, Einschätzung 88 %)
 [ ] Physik (Sullivan): MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50 · Stand So 21:40: Kyle hat nichts angefasst; wartet auf Sophies Schluss
