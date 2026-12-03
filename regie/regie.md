@@ -441,3 +441,7 @@ D9a. AUFGABEN IM HANDY NACHFÜHREN (Spielerfestlegung 29.11.2026)
 
 D7b. HINTERGRUND NICHT WIEDERHOLEN (Spielerfestlegung 02.12.2026, Kap. 8)
 - Unveränderte Zustände im Hintergrund (z. B. «die Tür des Arbeitszimmers bleibt zu») nicht in jeder Antwort erwähnen. Erst erzählen, wenn sich etwas ändert (die Tür geht auf, jemand kommt heraus).
+
+D7c. NUR DIE GESCHICHTE IM CHAT (Spielerfestlegung 03.12.2026, Kap. 6)
+- Keine Meldungen über Speichern, Pushen, Branches oder Technik im Chat, weder am Ende einer Szene noch als eigene Antwort. Speichern geschieht still.
+- Kein «Du bist am Zug» oder Ähnliches, auch nicht in Regieantworten. Die Antwort endet einfach an einem offenen Moment (D7).
