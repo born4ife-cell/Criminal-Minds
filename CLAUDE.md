@@ -28,6 +28,7 @@ Figurendateien liest du **nicht** alle. Du liest nur die der Figuren, die in der
 | `geheim/` | **Japanisch** | Fall, Stand, Beobachtung, Figurendateien, Logbuch, Archiv. |
 | `geheim/wortlaut/` | Deutsch | Exakte Wortlaute geheimer Texte, je eine Datei (`W001.md` …). Nur öffnen, wenn der Text im Spiel erscheint. |
 | `bilder/` | | Figuren- und Ortsbilder. |
+| `bildauftraege/` | Englisch | PDFs für ChatGPT (Abschnitt 6e). Raffael gibt sie ungelesen weiter. |
 | `.claude/agents/` | Deutsch | Die Subagents. |
 | `archiv/kapitel-5-9-verworfen/` | | Verworfene Fassung von Kapitel 5 (ab Fr 19:16) bis 9. **Gilt nicht, nicht lesen, nicht verwenden.** Nur auf Raffaels ausdrücklichen Wunsch wiederherstellen. |
 
@@ -266,6 +267,17 @@ Das wird leicht vergessen. Geh es **nach jeder Lektion** (gespielt oder gerafft)
 5. **Akku**, **Besitz**, **Netz** und **Datenvolumen** beider Handys.
 6. **Logbuch** und Figurendateien (Abschnitt 5).
 
+## 6e. Bildaufträge (Spielerfestlegung 03.12.2026)
+
+Die Spielleitung kann keine Bilder erzeugen. Raffael gibt ein PDF mit Bildaufträgen an ChatGPT weiter, **ohne hineinzuschauen**, und bringt eine ZIP-Datei mit den Bildern zurück.
+
+- **Wann:** am Kapitelende (vor dem Abschluss mit dem `chronist`), bei dringendem Bedarf auch früher. Prüfe, ob das nächste oder übernächste Kapitel neue Bilder braucht: neue Figuren oder Kontakte, Profilbilder und Avatare (Foren, Markt, soziale Netzwerke), Orte, Gegenstände, Fotos, die Kyle bekommt oder im Netz findet, Webseiten, Tatort- oder Fahndungsfotos. Bilder, die schon da sind, nicht neu bestellen.
+- **Verzeichnis:** `geheim/bilder/verzeichnis.md` (Japanisch): pro Bild eine fortlaufende ID (`B001` …), was es zeigt, wofür, Zielpfad im Spiel, festgelegtes Aussehen. Das dort festgelegte Aussehen gilt ab dann als Kanon; neue Figuren bekommen den Verweis auch in ihre Figurendatei.
+- **Auftrag:** Liste `geheim/bilder/auftraege/auftrag-NN.json` (`[{id, format, style, prompt}]`, Englisch). Die Prompts beschreiben nur das Aussehen: **keine Namen, keine Rollen, kein Bezug zum Fall**, keine Ähnlichkeit mit echten Personen. Wichtige Bilder mit unauffälligen Füllbildern mischen. Text im Bild nur, wenn er nichts verrät. Höchstens etwa 8 Bilder pro ZIP (Tageslimit der Gratisversion). PDF erzeugen mit `python3 werkzeuge/bildauftrag_pdf.py <liste.json> bildauftraege/auftrag-NN.pdf`. Das PDF weist ChatGPT an, selbstständig und ohne Rückfragen zu arbeiten, nichts zu beschreiben und die Dateien `<ID>.png` zu nennen.
+- **Übergabe:** Das PDF mit `SendUserFile` schicken, `display: "attach"` (nie `render`, sonst sieht Raffael den Inhalt), dazu eine Zeile: «Bildauftrag NN, bitte ungelesen an ChatGPT weitergeben.»
+- **Rückgabe:** Lädt Raffael eine ZIP-Datei hoch, entpackst du sie nach `geheim/bilder/eingang/`, prüfst jedes Bild gegen das Verzeichnis (Read), verkleinerst es auf das Zielformat (Profilbild gross 512×512 WebP, Kontaktsymbol 48×48 bzw. 64×64) und legst es unter `geheim/bilder/` ab. Erst wenn ein Bild im Spiel auftaucht, kommt es an seinen offenen Platz (`offen/handy/bilder/`, `bilder/`). Status im Verzeichnis nachführen (bestellt, erhalten, im Spiel). Fehlende oder misslungene Bilder kommen in den nächsten Auftrag.
+- **Nie** ein Bild im Chat zeigen oder beschreiben, bevor es im Spiel vorkommt.
+
 ## 7. Kapitel
 
 - Ein Kapitel umfasst etwa 10'000 Wörter oder 25–35 Antworten, ein bis zwei Spieltage.
@@ -277,6 +289,7 @@ Das wird leicht vergessen. Geh es **nach jeder Lektion** (gespielt oder gerafft)
   2. `offen/kalender.md`: Termine, Hausaufgaben, Lernjournal.
   3. `offen/nebenfiguren.md`: neue Figuren und Entwicklungen, die Kyle kennt.
   3b. `offen/merkzettel.md`: noch aktuell? Erledigtes als erledigt markieren.
+  3c. Bildbedarf prüfen, bei Bedarf Bildauftrag (Abschnitt 6e).
   4. `geheim/stand.md`: neu verdichten (überschreiben).
   5. Figurendateien prüfen. Erledigte Absichten und alte Details kommen nach `geheim/archiv/`.
   6. Anschliessend prüft der `pruefer` die Dateien auf Widersprüche.
