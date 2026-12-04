@@ -1910,14 +1910,50 @@
     {
       "fach": "Englisch (Parker)",
       "aufgabe": "The Great Gatsby, Kapitel 8 lesen",
+      "stand": "gelesen Mi 21.11., in der Chemiestunde",
       "faellig": "2018-11-21 11:25",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "fach": "Informatik-Förderprogramm (Bennett)",
       "aufgabe": "Team Fälschungserkennung (Kyle als Teamleitung, mit David, Yannick, Priya, Marcus): eine Seite Plan plus eine Seite «Warum diese Frage»; erste Fassung des Protokolls, wie die Testfälschungen in der Datenkopie erzeugt werden; die halbe Seite «Wann ist die Mensa voll?» um die Unsicherheit der Zahlen ergänzen. Datenfragen: Mi 15:10–16:00 bei Bennett.",
       "faellig": "2018-11-27 08:20",
       "erledigt": false
+    },
+    {
+      "fach": "Mathematik (Okafor)",
+      "aufgabe": "S. 124, Nr. 1–6 (Exponentialgleichungen)",
+      "stand": "hochgeladen Mi 21.11., 13:24",
+      "faellig": "2018-11-26 08:20",
+      "erledigt": true
+    },
+    {
+      "fach": "Chemie (Castellano)",
+      "aufgabe": "Arbeitsblatt Puffersysteme II, Nr. 1–5",
+      "stand": "hochgeladen Mi 21.11., 14:04",
+      "faellig": "2018-11-28 10:15",
+      "erledigt": true
+    },
+    {
+      "fach": "Englisch (Parker)",
+      "aufgabe": "The Great Gatsby, Kapitel 9 lesen und Reflexion (ca. 300 Wörter): Ist Gatsby gescheitert?",
+      "stand": "hochgeladen Mi 21.11., 14:56",
+      "faellig": "2018-11-26 08:20",
+      "erledigt": true
+    },
+    {
+      "fach": "Informatik-Förderprogramm (Bennett)",
+      "aufgabe": "Eine Seite ‹Warum diese Frage› (alte und neue Frage) und überarbeiteter Sechswochenplan (Team)",
+      "stand": "Entwurf Kyle Mi 21.11., 16:18, mit dem Team geteilt",
+      "faellig": "2018-11-27 08:20",
+      "erledigt": false
+    },
+    {
+      "fach": "Informatik-Förderprogramm (Bennett)",
+      "aufgabe": "Halbe Seite nachbessern: Absatz zur Unsicherheit der Zahlen",
+      "stand": "hochgeladen Mi 21.11., 15:19",
+      "faellig": "2018-11-27 08:20",
+      "erledigt": true
     }
   ],
   "lernjournal": [
