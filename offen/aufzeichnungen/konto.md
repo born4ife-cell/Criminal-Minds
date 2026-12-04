@@ -23,3 +23,4 @@ Jede Buchung wird exakt eingetragen: Datum, Uhrzeit, Ort, Betrag, neuer Stand. B
 | Mi 14.11.2018 | 07:51 | Cafeteria Akademie (Blaubeermuffin) | -2.40 | 58.77 |
 | Mi 14.11.2018 | 12:29 | Mensa Akademie | -6.90 | 51.87 |
 | Mi 14.11.2018 | 12:59 | Mensa Akademie (Karottenmuffin) | -2.60 | 49.27 |
+| Mi 21.11.2018 | 19:24 | TURKEYJAM.GG, online (Teilnahmegebühr Code-Marathon) | -19.99 | 29.28 |

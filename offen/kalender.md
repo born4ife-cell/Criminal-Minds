@@ -258,7 +258,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Chemie (Castellano): Puffersysteme II, Nr. 1–5 · fällig Mi 28.11. · hochgeladen Mi 21.11., 14:04
 [x] Englisch (Parker): Gatsby Kap. 9 + Reflexion (ca. 300 Wörter) · fällig Mo 26.11. · hochgeladen Mi 21.11., 14:56
 [x] Förderprogramm (Bennett): Absatz zur Unsicherheit · fällig Di 27.11. · hochgeladen Mi 21.11., 15:19
-[ ] Förderprogramm (Bennett): Eine Seite «Warum diese Frage» + Sechswochenplan (Team) · fällig Di 27.11., 08:20 · Entwurf Kyle Mi 16:18
+[ ] Förderprogramm (Bennett): Eine Seite «Warum diese Frage» + Sechswochenplan (Team) · fällig Di 27.11., 08:20 · Entwurf Kyle Mi 16:18, Sechswochenplan Mi 19:22 ergänzt (85 %, Einschätzung 88 %); fehlt Priya (Nutzungsbedingungen) und Marcus (Gegenargumente)
 [x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · So 18.11. am Laptop geschrieben (Sprachdiktat), So 13:55–13:56 im Arbeitszimmer hochgeladen (abgegeben, Einschätzung 88 %)
 [x] Physik (Sullivan): (Mo 19.11.: Kyle hat Sophie 20:24 Abb. 3 mit Einheit und 20:26 den Abgleich Schluss/Fehlerbetrachtung geschickt; Sophie 20:31: schreibt beides, Sensor zuerst; sie lädt vor 21:00 mit beiden Namen hoch; Kyle 20:32: damit für ihn erledigt) MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50 · Stand So 21:40: Kyle hat nichts angefasst; wartet auf Sophies Schluss
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
@@ -386,3 +386,8 @@ Kung-Fu:
 Französisch zusätzlich: Test Subjonctif (09.11.): F (50 %), siehe Abschnitt 4.
 Abgegeben, noch nicht bewertet: Chemie Laborprotokoll pH-Indikatoren (15.11.), Englisch Stellungnahme Gentrifizierung (15.11.), Biologie Begriffstest Zellatmung (15.11.), Lernjournal Wochenreflexion (16.11.).
 Schnitt (ungefähr): Informatik A, Kung-Fu A, Mathematik A, Physik A−, Politik A−, Englisch B+, Chemie B+, Biologie B, Geschichte B−, Religion und Ethik C+, Französisch F.
+
+TURKEY JAM 2018 (Kyle angemeldet Mi 21.11., 19:24, Gebühr 19.99 USD bezahlt)
+- Fr 23.11., 12:00 bis Sa 24.11., 12:00 (Ostküstenzeit), online. 24-Stunden-Code-Marathon, Thema wird zum Start live verkündet, Bildschirm wird auf Twitch übertragen (Webcam freiwillig). Wertung: Jury und Zuschauer.
+- Preise: 1. Platz 1'500 USD, 2. Platz 500 USD, 3. Platz 250 USD. Teilnahme ab 13; bei Minderjährigen geht das Preisgeld an die Erziehungsberechtigten (Einverständnis wird im Gewinnfall eingeholt).
+- Verlangt: eigener Rechner mit Bildschirmübertragung.
