@@ -838,6 +838,120 @@
           "uhrzeit": "10:24",
           "text": "Dann gilt meine Version. Gut.",
           "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:27",
+          "text": "Brauchst du noch Support bei der Abgabe? Ich sitz eh grad am Laptop und könnt's sonst übernehmen.\nLG Kyle",
+          "gelesen": true,
+          "original": "Brauchst du noch support mit der Abgabe? Ich sitz eh grad am Laptop und könnts sonst übernehmen. \nLG Kyle"
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:31",
+          "text": "Mit Unterschrift. Wie ein Brief von der Front.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:31",
+          "text": "Die Einheiten sind drin. Der Schluss auch (Sonntag, 23:40, falls es jemanden interessiert hat). Steht im geteilten Dokument.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:32",
+          "text": "Zwei Sachen bräuchte ich. 1) Lies den Schluss gegen deine Fehlerbetrachtung. Den Knick bei 2400 erkläre ich mit der Lagerreibung. Wenn dein Code was anderes sagt, will ich das heute Abend wissen. Nicht morgen um 10:49.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:33",
+          "text": "2) Abbildung 3: An der y-Achse fehlt die Einheit. Die kommt aus deinem Skript. Kannst du sie korrigieren und neu erzeugen?",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:35",
+          "text": "Und was ist mit deiner Hand?",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:35",
+          "text": "Bis 19 Uhr kann ich telefonieren. Danach ist Studierzeit.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:35",
+          "text": "19 Uhr geht bei mir leider schlecht. Wie wär's, wenn ich die Sachen mache und dir dann schicke? Dann laden wir's in deiner Studierzeit hoch.",
+          "gelesen": true,
+          "original": "19 Uhr geht bei mir leider schlecht, wie wärs wenn ich die Sachen mach und dir dann schicke, dann laden wirs in deiner studierzeit hoch?"
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:39",
+          "text": "Okay. Studierzeit ist 19 bis 21 Uhr. Schick mir beides bis 20:30. Dann lese ich noch einmal alles durch und lade es vor 21 Uhr hoch.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:39",
+          "text": "Wenn der Schluss nicht passt, ändere ich ihn. Fass den Text nicht an, schreib mir nur, wo es nicht stimmt.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "18:40",
+          "text": "Dass du die Frage mit der Hand übergangen hast, hab ich gesehen.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:24",
+          "text": "Hier ist Abb. 3 neu, die y-Achse hat jetzt eine Einheit (n in U/min). 📎 Abb3_neu.png",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:26",
+          "text": "Zum Schluss: Der Knick bei 2400 liegt genau da, wo unser optischer Sensor angefangen hat, Markierungen zu verpassen (Fehlerbetrachtung, Punkt 1). Die Werte dort sind eher 2–4 % zu tief. Lagerreibung kann mitspielen, aber als einzige Erklärung passt sie nicht zu unseren Daten. Vorschlag: beides nennen und auf die Fehlerbetrachtung verweisen. Deinen Text fass ich nicht an.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:29",
+          "text": "Vier Minuten vor der Zeit. Notiert.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:31",
+          "text": "Beim Schluss hast du recht. Mit Reibung allein lässt sich die Steigung über 2400 nicht erklären. Ich schreib beides rein, den Sensor zuerst. Mit Verweis auf die Fehlerbetrachtung.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:32",
+          "text": "Passt so. Lad's hoch, mit beiden Namen, dann ist es bei mir auch abgegeben. Danke.",
+          "gelesen": true
         }
       ]
     },
