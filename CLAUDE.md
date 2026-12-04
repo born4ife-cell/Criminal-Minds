@@ -238,7 +238,7 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 
 ## 6b1. Jacks Handy
 
-- **Teil der Handy-Seite** (Knopf «Jacks Handy» auf Kyles Startbildschirm). Daten: `daten.json` Feld `jack` (Kontakte aus Jacks Sicht, z. B. Kyle = «Kai», eigene Chats, Anrufliste). Die Chats mit Kyle und die Familiengruppe werden automatisch aus Kyles Daten gespiegelt, nicht doppelt führen.
+- **Teil der Handy-Seite** (Umschalter oben: «Kyles Handy», «Jacks Handy», «Schul-Laptop»). Daten: `daten.json` Feld `jack` (Kontakte aus Jacks Sicht, z. B. Kyle = «Kai», eigene Chats, Anrufliste). Die Chats mit Kyle und die Familiengruppe werden automatisch aus Kyles Daten gespiegelt, nicht doppelt führen.
 - **Gesperrt, ausser** `status/besitz.jack` = `{kyle: true}` (Jack zeigt es Kyle oder leiht es ihm). Fehlt der Eintrag, ist es gesperrt. Zurücksetzen auf `{kyle: false, bei: "Jack"}`, sobald Jack es wieder hat.
 - Live: Nachrichten und Anrufe mit `geraet: "jack"`; `status/akku.jack`, `status/netz.jack`, `status/modus.jack`. Neue Nachrichten anderer an Jack (Maya, Ethan …) schreibst du in den Live-Speicher, auch wenn Kyle das Handy nicht hat, damit es vollständig ist.
 - Nur, was auf Jacks Handy sichtbar ist; nichts Geheimes. Was Jack auf dem Handy verbirgt, entscheidet der Agent `jack`.

@@ -176,7 +176,7 @@ body.lap-on{height:100vh;height:100dvh;overflow:hidden}
 @media (prefers-reduced-motion:no-preference){.view{animation:fade .18s ease-out}@keyframes fade{from{opacity:.6}to{opacity:1}}}
 </style>
 
-<div class="devsw" role="group" aria-label="Gerät"><button id="sw-handy" aria-pressed="true" onclick="setLap(false)">Handy</button><button id="sw-lap" aria-pressed="false" onclick="setLap(true)">Schul-Laptop</button></div>
+<div class="devsw" role="group" aria-label="Gerät"><button id="sw-handy" aria-pressed="true" onclick="setLap(false);if(jk)setDev('normal')">Kyles Handy</button><button id="sw-jack" aria-pressed="false" onclick="setLap(false);setDev('jack')">Jacks Handy</button><button id="sw-lap" aria-pressed="false" onclick="setLap(true)">Schul-Laptop</button></div>
 <div class="laptop" id="laptop"><div class="lid"><div class="lscreen" id="lscreen"><div class="lock">Laptop startet …</div></div></div><div class="base"></div></div>
 <div class="phone" id="phone">
   <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><button class="batt" id="st-ton" onclick="tonWechsel()" aria-label="Ton umschalten" style="border:0">🔔</button><span id="st-netz">▂▄▆</span><button class="batt" id="st-batt" onclick="laden()" aria-label="Akku: zum Laden antippen">--</button></span></div>
@@ -483,7 +483,7 @@ function cloud(){
 
 /* ---- Schul-Laptop ---- */
 let LAP=false, lroute="";
-function setLap(on,r){LAP=on;lroute=r||"";document.body.classList.toggle("lap-on",on);$("#sw-handy").setAttribute("aria-pressed",String(!on));$("#sw-lap").setAttribute("aria-pressed",String(on));
+function setLap(on,r){LAP=on;lroute=r||"";document.body.classList.toggle("lap-on",on);$("#sw-handy").setAttribute("aria-pressed",String(!on&&!jk));$("#sw-jack").setAttribute("aria-pressed",String(!on&&jk));$("#sw-lap").setAttribute("aria-pressed",String(on));
   try{history.replaceState(null,"",on?"#laptop"+(lroute?"-"+lroute:""):(route?"#"+route:location.pathname+location.search))}catch(e){} render();}
 function lgo(r){setLap(true,r);const m=document.querySelector(".lmain");if(m)m.scrollTop=0;}
 const L=()=>D.laptop||{};
@@ -636,7 +636,7 @@ function gesperrt(){
   ${hat(other)?`<button class="switch" onclick="toggleDc()">${other==="dc"?(DCN()+" hervorholen"):"Zum normalen Handy"}</button>`:andersWo(other)}</div>`;
 }
 function andersWo(o){const b=(live.besitz&&live.besitz[o])||{};const n=o==="dc"?DCN():"Normales Handy";const t=b.kyle===false?`${n}: bei ${esc(b.bei||"jemand anderem")}`:(b.zugriff===false?`${n}: ${esc(b.ort||"nicht griffbereit")}`:"");return t?`<div class="due" style="margin-top:14px">${t}</div>`:"";}
-function setDev(d){dc=d==="dc";jk=d==="jack";const p=document.getElementById("phone");p.classList.toggle("dc",dc);p.classList.toggle("jk",jk);go("")}
+function setDev(d){dc=d==="dc";jk=d==="jack";const p=document.getElementById("phone");p.classList.toggle("dc",dc);p.classList.toggle("jk",jk);$("#sw-handy").setAttribute("aria-pressed",String(!LAP&&!jk));$("#sw-jack").setAttribute("aria-pressed",String(!LAP&&jk));go("")}
 function toggleDc(){setDev(dc?"normal":"dc")}
 function render(){
   if(!D) return;
