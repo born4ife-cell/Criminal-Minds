@@ -31,3 +31,21 @@ which school
 
 **m0rrigan** · 03:17
 not here. if you've got something real, DM. this thread gets archived friday.
+
+## Direktnachrichten m0rrigan → r0b1n, gelesen Mo 19.11.2018, ca. 19:36, auf Dads Laptop (vor Dad, Mom, Jack)
+(Original Englisch, klein geschrieben; hier auf Deutsch)
+
+**m0rrigan** · Sa 17.11., 23:12
+mein bekannter hat geantwortet. nur das: kein leak. ein auftrag. vorkasse, gut bezahlt. eine schule in nordvirginia. nicht die daten zum verkaufen, sondern schreibrechte. eine bestimmte familie.
+
+**m0rrigan** · Sa 17.11., 23:14
+auftraggeber nicht aus der szene. schreibt wie jemand aus einem büro, nicht wie einer von uns. wollte nichts verkaufen. wollte reaktionen sehen. «wie die eltern reagieren», so ungefähr.
+
+**m0rrigan** · Sa 17.11., 23:15
+mehr sagt er nicht. er will nicht mehr gefragt werden. ich auch nicht.
+
+**m0rrigan** · So 18.11., 21:40
+r0b1n. zwei tage nichts von dir. wenn das deine familie ist: das ist kein forumproblem. geh zu jemandem mit einer marke.
+
+**m0rrigan** · Mo 19.11., 06:02
+letzte nachricht von mir. ich hab dir schon mehr gesagt, als ich sollte.
