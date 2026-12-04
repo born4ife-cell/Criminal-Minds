@@ -1,10 +1,10 @@
 {
   "_hinweis": "Nur was auf Kyles Handys sichtbar ist. Deutsch, exakt. Geführt vom Agent 'handy'.",
   "jetzt": {
-    "datum": "2018-11-19",
-    "uhrzeit": "07:59",
-    "wochentag": "Montag",
-    "akku": 100
+    "datum": "2018-11-22",
+    "uhrzeit": "10:50",
+    "wochentag": "Donnerstag",
+    "akku": 88
   },
   "kontakte": [
     {
@@ -1138,6 +1138,104 @@
           "datum": "2018-11-20",
           "uhrzeit": "07:06",
           "text": "Versprechen brauch ich keine. Ich zähl, was du machst.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:22",
+          "text": "Morgen. Bist du heute bei deiner Familie?",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:22",
+          "text": "Falls nicht: Wir feiern bei einem Kollegen von meinem Dad. Lauter FBI-Leute, viel zu viel Essen. Willst du mitkommen? Ganz pro forma natürlich. Meine Eltern und der Gastgeber wissen noch nichts davon, aber abholen am Internat sollte gehen.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:33",
+          "text": "Internat. Mom hat heute Doppelschicht (7 bis 23 Uhr), Eli isst Truthahn bei den Nachbarn. Ich fahr morgen früh mit dem Bus nach Norfolk.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:35",
+          "text": "Auf eine Pro-forma-Einladung gibt's eine Pro-forma-Antwort: wird geprüft.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:36",
+          "text": "Frag zuerst. Wenn deine Eltern und der Gastgeber Ja sagen, lad mich richtig ein. Dann überleg ich's mir.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:45",
+          "text": "Offiziell: Dad hat Rossi angerufen (der Gastgeber, ein Kollege von ihm), es gibt einen Platz mehr. Mom ist total dafür. Dad hat drei Bedingungen: 1. Deine Mom schreibt meiner Mom die Erlaubnis (Haley Hotchner, 703 555 0148). 2. Abmeldung im Internat wie vorgeschrieben, Dad ruft selbst bei der Aufsicht an. 3. Hin und zurück fährt Dad, um 21 Uhr bist du wieder im Internat. Wir fahren um 9:45 los und sind kurz nach 10 vor dem Internat. Kommst du? (Sorry, mein Dad lebt nur mit Bedingungen.)",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:49",
+          "text": "Offizielle Einladung, offizielle Antwort: Ich komme.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:50",
+          "text": "Drei Bedingungen, verstanden. Ich frag Mom jetzt, kommt drauf an, wann sie Pause hat.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:50",
+          "text": "Und was Väter mit Bedingungen angeht: Meiner sitzt das ganze Jahr unter Wasser und lebt nur mit Bedingungen. Du musst dich nicht entschuldigen.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:51",
+          "text": "Gibt's einen Dresscode? Lauter FBI-Leute, heisst das Anzug?",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-22",
+          "uhrzeit": "07:53",
+          "text": "Anzug trägt nur mein Dad, auch an Thanksgiving. Ich muss ein Hemd anziehen, das ist schon das Höchste der Gefühle. Komm einfach so, wie du willst.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "08:22",
+          "text": "Mom hat deiner Mom direkt geschrieben. Die Antwort müsste schon da sein.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-22",
+          "uhrzeit": "08:47",
+          "text": "Ms Perez ist einverstanden. 10 Uhr vor dem Internat. Wenn ihr zu spät seid, zähl ich mit.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-22",
+          "uhrzeit": "08:48",
+          "text": "Mein Dad ist nie zu spät. Nie.",
           "gelesen": true
         }
       ]

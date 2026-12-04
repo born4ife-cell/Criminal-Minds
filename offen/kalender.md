@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand Mi 21.11., 20:35 (Ende Kapitel 10)
+V7 Neustart · Herbstsemester 2018/19 · Stand Do 22.11., 10:50 (Ende Kapitel 11)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -215,8 +215,20 @@ DI 20.11. UND MI 21.11. (erledigt, Stand Ende Kapitel 10)
 - [x] Di 20.11., 07:30 (Dad): brachte die Fotos der fünf Forumsnachrichten zu Rossi und Garcia (Kyle weiss es von Dad)
 - (Jack: Namen des Verkäufers an Dad: Stand für Kyle unklar, siehe Chronik Kapitel 10)
 
-STAND MI 21.11., 20:35 (ENDE KAPITEL 10): WAS ANSTEHT
-- Do 22.11.: THANKSGIVING bei Rossi (ganzes Team, alle vier Hotchners; Sean wohl auch). Uhrzeit offen. Mi 21.11. war letzter Schultag (Unterricht bis 12:00); Fr 23.11.–So 25.11. schulfrei.
+DO 22.11., THANKSGIVING (Kapitel 11, bis 10:50)
+- [x] Mi 21.11., ab 21:00: Kyle prüft am Schul-Laptop (Küche) die Aufgaben (Bennett-Seite Stand 85 %, Feld für das Samstagsmodul noch leer; Dad im Vorbeigehen: «Das Feld für Samstag ist leer»). Kyle schreibt die Jam-Vorbereitung als Notiz aufs Handy (Werkzeuge, Pausen, Spracheingabe, Tastenkürzel); Dad liest sie um 21:45 und legt fest: Pause alle zwei Stunden weg vom Bildschirm; Fr ist er zu Hause. · erledigt
+- [x] Do 22.11., 07:00–07:30: Jack und Mom kochen für Rossi (Stuffing, zwei Pies; Aufstehen 07:00). · läuft
+- [x] Do 22.11., 07:37 (Terrasse): Dad erlaubt Sophie als Gast bei Rossi. Bedingungen: Erlaubnis von Sophies Mutter schriftlich an Mom; Ausgangsmeldung des Internats, Dad ruft die Heimleiterin an; Hin- und Rückfahrt in Dads Wagen; Sophie spätestens 21:00 zurück im Internat; heute verlässt niemand Rossis Haus. · Erlaubnis Mutter 08:18, Ausgangsmeldung 08:30 angenommen · erledigt
+- Do 22.11., Abfahrt 09:45 (Familie), Abholung Sophie am Internat gegen 10:00, Ankunft bei Rossi gegen 10:50. Rückfahrt: Dad bringt Sophie vor 21:00 zum Internat (Dads Wagen, auch für die Familie).
+- Thanksgiving bei Rossi: ganzes Team, alle vier Hotchners, Sophie als Gast; Sean kommt wohl auch. Sophie fährt Fr 23.11. früh mit dem Bus nach Norfolk, So abends zurück ins Internat.
+
+STAND DO 22.11., 10:50 (ENDE KAPITEL 11): WAS ANSTEHT
+- Do 22.11.: Ankunft bei Rossi gegen 10:50 (siehe oben). Mi 21.11. war letzter Schultag (Unterricht bis 12:00); Fr 23.11.–So 25.11. schulfrei.
+- Fr 23.11. morgens: Jacks Blutentnahme (Mom und Dad; Zeit offen), danach bis zum Befund kein Spiel und kein Training. Fr 23.11., 12:00: Turkey Jam (Nickname «Leftovers»), Dad zu Hause und schaut zu; alle zwei Stunden Pause weg vom Bildschirm (Dad). Fr 19:00–22:00 Open Door der Gemeinde: Kyle und Jack gehen nicht. Jack möchte Fr abends Ethan und Maya zum Jam in den Keller einladen und fragt die Eltern (noch nicht entschieden).
+- Di 27.11., 08:20 Bennett: eine Seite «Warum diese Frage» plus überarbeiteter Sechswochenplan (Priya, Marcus fehlen noch). Fr 30.11.: Themenvorschlag Samstagsmodul (Feld noch leer, Dad hat es gesehen).
+- Mom: Frauenarzt nächste Woche (Termin offen). Di 4.12.: Orthopädie-Kontrolle (Uhrzeit offen). Keine Lernjournal-Einträge in Kapitel 11 (kein Unterricht).
+(Älterer Stand, Ende Kapitel 10:)
+- Do 22.11.: THANKSGIVING bei Rossi (ganzes Team, alle vier Hotchners; Sean wohl auch). Uhrzeit offen (überholt, siehe oben). Mi 21.11. war letzter Schultag (Unterricht bis 12:00); Fr 23.11.–So 25.11. schulfrei.
 - Fr 23.11. früh: Dad trägt den Gaming-PC aus der Garage hoch (nur für das Jam). 12:00 Beginn Turkey Jam (Nickname «Leftovers»), Dad ist Fr abends zu Hause und schaut zu. WLAN Fr auf Sa nicht um 23:00 aus. Sa 24.11. 12:00 Ende, PC zurück in die Garage.
 - Fr 23.11.: Jacks Blutentnahme (Mom und Dad; Zeit offen); Jack bis Fr kein Spiel. Fr 19:00–22:00 «Open Door» der Gemeinde (läuft Di und Fr); Kyle und Jack gehen nicht.
 - Dieses und nächstes Wochenende (bis So 25.11.) zu Hause. Nachts Handy und Schul-Laptop in der Küche.
@@ -282,6 +294,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
 [x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
+Stand Do 22.11., 10:50 (Ende Kapitel 11): unverändert gegenüber Ende Kapitel 10; Kyle hat in Kapitel 11 nichts abgegeben (Feiertag). Offen: Bennett «Warum diese Frage» plus Sechswochenplan (Di 27.11., 08:20) und Samstagsmodul-Themenvorschlag (Fr 30.11.).
 Stand Mi 21.11., 20:35 (Ende Kapitel 10): Offen ist nur noch: Bennett «Warum diese Frage» + Sechswochenplan (Di 27.11., 08:20; Kyles Teil ca. 85 %, Priya und Marcus fehlen) und der Samstagsmodul-Themenvorschlag (Fr 30.11.). Abgegeben in Kapitel 10: Physik Messreihe 2 (Sophie, Mo 20:49), Bennett halbe Seite zur Unsicherheit (Mi 15:19), Mathe S. 124 (Mi 13:24), Chemie Puffer II (Mi 14:04), Gatsby Kap. 9 samt Reflexion (Mi 14:56). Lernjournal Di 20.11. und Mi 21.11.: siehe Abschnitt 7 (alle Einträge nachgeführt).
 Stand Mo 19.11., 20:41 (Ende Kapitel 9): Bennett halbe Seite (Mo 18:24) und Mathe S. 121 Nr. 2–7 (Mo 18:23) hochgeladen; Physik-Beitrag an Sophie geschickt (Sophie lädt hoch). Offen: Gatsby Kap. 8 (Mi 11:25), Samstagsmodul-Themenvorschlag (Fr 30.11.). Kein neuer Lernjournal-Eintrag (kein Unterricht seit 16:01).
 Stand Mo 19.11., 16:26 (Ende Kapitel 8): Mo-Aufgaben alle erledigt bzw. abgegeben. Offen: Bennett halbe Seite (Di 08:20), Physik (Di 10:50, Sophie schreibt Schluss; Sophie Mo 07:59 gelesen: «Änderungen bis Di 10:50»), Mathe S. 121 Nr. 2–7 und Gatsby Kap. 8 (Mi), Samstagsmodul-Themenvorschlag (Fr 30.11.). Kyle hat am Mo nicht an den offenen Aufgaben gearbeitet; neue Hausaufgabe aus Religion und Ethik: keine (Arbeitsblatt im Unterricht erledigt).
