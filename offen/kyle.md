@@ -22,6 +22,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Ordnung: Kyle lässt alles liegen wie Dad (Haare im Lavabo nach dem Rasieren, obwohl er sagt, er habe gewischt; Kleider am Boden, Krümel, Geschirr stehen lassen, leere Milch zurück in den Kühlschrank, Abgelaufenes zurückstellen). Jack und Mom sind extrem ordentlich, fast mit Putzfimmel; im gemeinsamen Bad gibt es darüber ständig Reibereien mit Jack.
 - Scham: In der Familie hat Kyle beim Umziehen keine Hemmungen (Spielerfestlegung Kap. 4). Auch ohne Zimmertür zieht er sich in seinem Zimmer um, notfalls mit dem Rücken zur Tür.
 - Kleidung: Jogginghosen, schwarze oder weisse T-Shirts, Hoodies, Sneakers. Dad passt das gar nicht. Für die Kirche muss Kyle sich jeden Sonntag umziehen, das gibt jede Woche Streit. Jack (gleich gross, schlank, dunkelblond, Bild `bilder/figuren/jack-portrait.webp`) sieht dagegen immer aus wie aus dem Ei gepellt: Polohemd, Pullover, Sakko, Gilet, Lederschuhe.
+- **Albträume und Dad** (Spielerfestlegung 04.12.2026, Kap. 11): Nach dem Foto von 2014 (Kyle war elf) kam Kyle nachts nach Albträumen halb im Schlaf zu Dad ins Bett, über Monate. In der Nacht auf Do 22.11.2018, ca. 03:10, nach Jahren wieder: Albtraum, Kyle ging hinunter zu Dad aufs Wohnzimmersofa.
 - Zimmerbild: `bilder/orte/zimmer-kyle.png`. Auf dem Nachttisch eine Lavalampe, nachts immer an (seit dem Vorfall von 2014).
 
 ## Zustand und Körper (Stand So 18.11.2018, 07:15)
