@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Montag, 19.11.2018, 16:26 (Ende Kapitel 8)
+V7 Neustart · Herbstsemester 2018/19 · Stand: Montag, 19.11.2018, 20:41 (Ende Kapitel 9)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -187,15 +187,25 @@ MO 19.11. (erledigt bis 16:26; Stand Ende Kapitel 8)
 - Handy-Regeln seit Montag: eingeschaltet, laden, Anrufe der Eltern annehmen (Dad: «kein Lohn»)
 - 14:02 Dad in der Familiengruppe: 18:30 Abendessen, alle; danach setzen sich alle zusammen
 
-MO 19.11., ABEND (offen)
-- 18:30 Abendessen zu Hause (alle vier), danach Familientisch: Kyle will erzählen, was Dad noch nicht weiss (Mom hat Dad nur gesagt, dass Kyle etwas erzählen will); Jack will sagen, dass er in der Nacht bei Kyle war
-- Forumskonto: nach Dads Regel 2 heute Abend einmal öffnen, vor Dad
-- Maddie: Maya meldete über Jack, Maddie habe nachmittags einen Termin, ein Anruf sei eher abends möglich; Zeit offen, Jack stimmt sie ab
+MO 19.11., ABEND (erledigt bis 20:41; Stand Ende Kapitel 9)
+- 16:35–18:24 Küche: Bennett-Aufsatz (248 Wörter, hochgeladen 18:24), Mathe S. 121 Nr. 2–7 (hochgeladen 18:23) · erledigt
+- 18:27–18:40 Chat mit Sophie: Kyle schickt bis 20:30 den Abgleich ihres Schlusses mit seiner Fehlerbetrachtung und Abbildung 3 mit Einheit · erledigt 20:24/20:26 (Schul-Laptop, Küchentisch); Sophie lädt vor 21:00 mit beiden Namen hoch
+- 18:30 Abendessen zu Hause (alle vier); Dad: Thanksgiving bei Rossi · erledigt
+- 19:00–19:44 Familientisch (Kyle erzählt von Robin, Sam, Johann, den drei Prüfungen; Jack sagt, dass er in der Nacht bei Kyle war, und später seine Tabletten) · erledigt
+- 19:32–19:40 Forumskonto einmal vor Dad geöffnet (fünf Nachrichten von m0rrigan, von Dad fotografiert) · erledigt
+- 19:46–20:12 Arbeitszimmer: Kyle schreibt die Liste (nur Robin-Teil) von Hand für Dad · erledigt
+- 20:13–20:45 Schul-Laptop am Küchentisch bei Mom (Sophie); danach Laptop auf dem Küchentisch, Handy unten am Ladegerät (20:39, 48 %), nichts mit nach oben · erledigt
+- 20:34 Kyles Matratze liegt neben Jacks Matratze auf dem Boden in Jacks Zimmer (Kyles Bett bleibt im eigenen Zimmer; Rahmen bleibt stehen)
+- Offen am Abend: ca. 20:45 Dad kontrolliert in der Küche Laptop und Handy; Dad will heute Abend Rossi anrufen (hat er Kyle angekündigt); später, wenn die Kinder schlafen: Dad und Mom reden allein; 23:00 WLAN der Jungen aus
+- Maddie: Maya meldete über Jack, Maddie habe nachmittags einen Termin, ein Anruf sei eher abends möglich; heute Abend kein Anruf zustande gekommen, Zeit offen (Jack stimmt sie ab)
 
 DI 20.11./MI 21.11. (Kyle, offen)
-- Orthopädie (Di oder Mi), Gips; Start Förderprogramm Di 08:20; Physik Di 10:50 (Sophie schreibt den Schluss)
-- Di 08:20: Förderprogramm Informatik, halbe Seite zu Sensordaten mitbringen (David: Ausdruck)
-- Mi 08:20: Mathe S. 121 Nr. 2–7; Mi 11:25: Gatsby Kap. 8 (Parker)
+- Orthopädie (Di oder Mi), Gips; Start Förderprogramm Di 08:20; Physik Di 10:50 (Sophie schreibt den Schluss, lädt Mo vor 21:00 hoch)
+- Di 08:20: Förderprogramm Informatik, halbe Seite zu Sensordaten (schon hochgeladen Mo 18:24; Ausdruck mitbringen, David)
+- Mi 08:20: Mathe S. 121 Nr. 2–7 (schon hochgeladen Mo 18:23); Mi 11:25: Gatsby Kap. 8 (Parker)
+- Di 20.11. (Jack): Arzt, Zeit und Praxis entscheiden Mom und Dad
+- Di 20.11., 07:30 (Dad): bringt die Fotos der fünf Forumsnachrichten zu Rossi und Garcia (Kyle weiss es von Dad)
+- Di morgens (Jack, offen): entscheidet, ob er Dad den Namen des Verkäufers sagt
 
 KYLES UND JACKS FRIST (Sonntagabend, nicht für Dad)
 - Bis Mi 21.11.: Jack fragt Mrs Gardner (Quartett/Orchester) beiläufig nach den freiwilligen Helfern der Kirche; er schaut auch auf die Seite der Gemeinde. Kommt etwas Komisches heraus oder spricht Caleb Kyle am nächsten Sonntag wieder an, sagt Jack es Dad (vorher Maya Bescheid).
@@ -221,7 +231,7 @@ GEBURTSTAG DER ZWILLINGE: 4. Oktober (16 geworden am Do 4.10.2018; 17 am Fr 4.10
 
 THANKSGIVING-WOCHE (fest eingeplant)
 - Mi 21.11.: letzter Schultag vor den Ferien, Unterricht bis 12:00.
-- Do 22.11.: THANKSGIVING. Familienessen bei den Hotchners gegen 15:00 (Truthahn; Haley und Jack kochen und backen ab dem Morgen, Kürbiskuchen von Jack). Gäste: Jessica sicher, Sean sehr wahrscheinlich; weitere Gäste (z. B. Haleys Mutter, BAU-Freunde) entscheidet die Spielleitung passend zur Lage. Aarons Anwesenheit hängt vom Fall ab.
+- Do 22.11.: THANKSGIVING. (Neu seit Mo 19.11., 18:30, Dad beim Abendessen:) bei Rossi zu Hause, das ganze BAU-Team, alle vier Hotchners sind eingeladen, Rossi kocht. (Überholt: Familienessen bei den Hotchners gegen 15:00 mit Truthahn.) Sean kommt wahrscheinlich ebenfalls zu Rossi. Uhrzeit offen.
 - Fr 23.11.–So 25.11.: schulfrei.
 
 ====================================================================
@@ -239,16 +249,17 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [x] Englisch (Parker): The Great Gatsby, Kapitel 7 lesen · fällig Mo 19.11., 13:00 · gelesen So 18.11. mittags am Laptop
 [x] Mathematik (Okafor): Logarithmen, S. 118, Nr. 1–6 · fällig Mo 19.11. · erledigt So 18.11. (am Laptop, Einschätzung 97 %)
 [x] Mathematik (Okafor): Exponentialgleichungen, S. 121, Nr. 2–7 · fällig Mi 21.11., 08:20 · hochgeladen Mo 19.11., 18:23
-[x] Informatik-Förderprogramm (Bennett): halbe Seite, Alltagsproblem mit Sensordaten und welche Daten man bräuchte · fällig Di 20.11., 08:20 (Mail So 14:55) · hochgeladen Mo 19.11., 18:24 («Wann ist die Mensa voll?», 248 Wörter), noch nicht hochgeladen
+[x] Informatik-Förderprogramm (Bennett): halbe Seite, Alltagsproblem mit Sensordaten und welche Daten man bräuchte · fällig Di 20.11., 08:20 (Mail So 14:55) · hochgeladen Mo 19.11., 18:24 («Wann ist die Mensa voll?», 248 Wörter, Einschätzung 94 %)
 [ ] Englisch (Parker): The Great Gatsby, Kapitel 8 lesen · fällig Mi 21.11., 11:25
 [x] Geschichte (Mitchell): NACHHOLEN Quellenanalyse Monroe-Doktrin (1 Seite), war fällig Mo 12.11. · neue Frist Mo 19.11., 10:30 · So 18.11. am Laptop geschrieben (Sprachdiktat), So 13:55–13:56 im Arbeitszimmer hochgeladen (abgegeben, Einschätzung 88 %)
-[ ] Physik (Sullivan): (Mo 19.11., 18:39: Kyle schickt Sophie bis 20:30 den Abgleich Schluss/Fehlerbetrachtung und Abb. 3 mit Einheit; Sophie lädt vor 21:00 hoch) MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50 · Stand So 21:40: Kyle hat nichts angefasst; wartet auf Sophies Schluss
+[x] Physik (Sullivan): (Mo 19.11.: Kyle hat Sophie 20:24 Abb. 3 mit Einheit und 20:26 den Abgleich Schluss/Fehlerbetrachtung geschickt; Sophie 20:31: schreibt beides, Sensor zuerst; sie lädt vor 21:00 mit beiden Namen hoch; Kyle 20:32: damit für ihn erledigt) MotorLab-Messreihe 2 auswerten (mit Sophie; Do 15.11. Tabellen und erste Grafik fertig; Fr 16.11. Fehlerbetrachtung als Entwurf geschrieben, ca. 190 Wörter, Kyles Einschätzung 85 %, nach Sensorausfall/Zeitlupenvideo angepasst; Sophie antwortete Fr 15:31: Knick bei 2400 sieht sie auch, Einheiten am Wochenende, Schluss schreibt sie) · fällig Di 20.11., 10:50 · Stand So 21:40: Kyle hat nichts angefasst; wartet auf Sophies Schluss
 [x] Englisch (Parker): Endfassung der Stellungnahme per Schulmail an Natalie Fr 16.11., ca. 09:58 (Natalie wollte sie mittags sehen)
 [x] Französisch (bei Simon, keine Note): Arbeitsblatt Subjonctif, Fr 16.11. bearbeitet, 11 von 20 richtig
 [x] Lernjournal: Wochenreflexion · hochgeladen Fr 16.11., 12:58 bei Simon (238 Wörter, Kyles Einschätzung 85 %) · fällig Fr 16.11., 15:10
 [ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
 [x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
+Stand Mo 19.11., 20:41 (Ende Kapitel 9): Bennett halbe Seite (Mo 18:24) und Mathe S. 121 Nr. 2–7 (Mo 18:23) hochgeladen; Physik-Beitrag an Sophie geschickt (Sophie lädt hoch). Offen: Gatsby Kap. 8 (Mi 11:25), Samstagsmodul-Themenvorschlag (Fr 30.11.). Kein neuer Lernjournal-Eintrag (kein Unterricht seit 16:01).
 Stand Mo 19.11., 16:26 (Ende Kapitel 8): Mo-Aufgaben alle erledigt bzw. abgegeben. Offen: Bennett halbe Seite (Di 08:20), Physik (Di 10:50, Sophie schreibt Schluss; Sophie Mo 07:59 gelesen: «Änderungen bis Di 10:50»), Mathe S. 121 Nr. 2–7 und Gatsby Kap. 8 (Mi), Samstagsmodul-Themenvorschlag (Fr 30.11.). Kyle hat am Mo nicht an den offenen Aufgaben gearbeitet; neue Hausaufgabe aus Religion und Ethik: keine (Arbeitsblatt im Unterricht erledigt).
 Hinweis Stand So 18.11., 21:40: Kyles rechte Hand (Schreibhand) ist in der Schiene. Schreiben mit links oder am PC (Schulattest bei Mom). Für Montag erledigt (Kapitel 7): Geschichte-Quellenanalyse (hochgeladen So 13:56), Mathe S. 118 Nr. 1–6 (So, Tastatur/linke Hand, Einschätzung 97 %), Gatsby Kap. 7 (gelesen So mittags), dazu Chemie Puffer Nr. 1–4 (So 13:31, Einschätzung 95 %, fällig Mi 21.11.). Offen: Physik (wartet auf Sophie, Di 10:50) und Samstagsmodul-Themenvorschlag (Fr 30.11.).
 
