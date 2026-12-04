@@ -63,7 +63,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 ## Versprechen und Abmachungen
 - **Sophie (Mo 19.11., 18:39):** Kyle schickt ihr bis 20:30 zwei Sachen: (1) ihren Schluss gegen seine Fehlerbetrachtung lesen (Knick bei 2400, sie erklärt ihn mit Lagerreibung) und nur melden, wo es nicht passt; (2) Abbildung 3 mit Einheit an der y-Achse neu erzeugen. Sophie lädt vor 21:00 hoch.
-- **Dad (Mo 19.11., 20:13, Arbeitszimmer):** Heute Abend kein Computer und kein Handy mehr, das Handy ans Ladekabel legen. Der Regelverstoss (Jack alles erzählt) ist «noch nicht erledigt, aber nicht heute».
+- **Dad (Mo 19.11., 20:13, Arbeitszimmer):** Für Sophie: Schul-Laptop am Küchentisch, wo Mom ist, bis 20:45. Danach bleibt der Laptop auf dem Tisch, das Handy kommt unten ans Ladekabel, nichts davon mit nach oben. Jack: «Was zwischen euch zwei ist, ist eure Sache, da rede ich nicht rein. Was meine Arbeit betrifft, ist etwas anderes, da gebe ich nicht nach.» Der Regelverstoss (Jack alles erzählt) ist «noch nicht erledigt, aber nicht heute».
 - **Dad (Mo 19.11., 19:40):** relay//null nicht beantworten, nichts löschen, nichts ändern. Dad nimmt die Fotos der Nachrichten morgen zu Rossi und Garcia. Kyles Liste liegt in Dads abgeschlossener Schublade.
 - **Jack (Mo 19.11., 19:44):** Kyles Bett kommt heute Abend in Jacks Zimmer, nebeneinander (Bettwäsche von Jack). Jack sagt Kyle oben, von wem er die Tabletten hatte. Den Eltern sagt Jack es selbst, Kyle sagt nichts für ihn. Jack geht morgen zum Arzt (Mom und Dad entscheiden).
 - **Thanksgiving (Do 22.11.):** Dad beim Abendessen (Mo 19.11.): bei Rossi, das ganze Team, alle vier sind eingeladen, Rossi kocht.
