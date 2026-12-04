@@ -86,13 +86,13 @@
     {
       "id": "sean",
       "name": "Miyagi",
-      "bild": "",
+      "bild": "miyagi.png",
       "loeschen_min": 480
     },
     {
       "id": "serverraum",
       "name": "Serverraum",
-      "bild": ""
+      "bild": "serverraum.png"
     },
     {
       "id": "jj",
