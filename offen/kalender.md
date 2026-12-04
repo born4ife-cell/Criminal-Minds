@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand: Montag, 19.11.2018, 20:41 (Ende Kapitel 9)
+V7 Neustart · Herbstsemester 2018/19 · Stand Mi 21.11., 20:35 (Ende Kapitel 10)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -199,36 +199,51 @@ MO 19.11., ABEND (erledigt bis 20:41; Stand Ende Kapitel 9)
 - Offen am Abend: ca. 20:45 Dad kontrolliert in der Küche Laptop und Handy; Dad will heute Abend Rossi anrufen (hat er Kyle angekündigt); später, wenn die Kinder schlafen: Dad und Mom reden allein; 23:00 WLAN der Jungen aus
 - Maddie: Maya meldete über Jack, Maddie habe nachmittags einen Termin, ein Anruf sei eher abends möglich; heute Abend kein Anruf zustande gekommen, Zeit offen (Jack stimmt sie ab)
 
-DI 20.11./MI 21.11. (Kyle, offen)
-- [x] Di 20.11., 15:30 Orthopädie Fredericksburg (Dr. Alvarez): Kahnbein-Haarriss bestätigt, schwarzer Unterarmgips mit Daumen, 6 Wochen; Kontrolle Di 4.12., Mom holt Kyle um 14:50 am Haupteingang ab (Mom, 10:13)
-- Mi 21.11., 17:00 Physiklabor mit Sophie (sie fragt, Kyle sagt zu; Mi ist um 12:00 Schluss)
-- Mi 21.11. Englisch: Gatsby Kap. 8
-- Orthopädie (Di oder Mi), Gips; Start Förderprogramm Di 08:20; Physik Di 10:50 (Sophie schreibt den Schluss, lädt Mo vor 21:00 hoch)
-- Di 08:20: Förderprogramm Informatik, halbe Seite zu Sensordaten (schon hochgeladen Mo 18:24; Ausdruck mitbringen, David)
-- Mi 08:20: Mathe S. 121 Nr. 2–7 (schon hochgeladen Mo 18:23); Mi 11:25: Gatsby Kap. 8 (Parker)
-- Di 20.11. (Jack): Arzt, Zeit und Praxis entscheiden Mom und Dad
-- Di 20.11., 07:30 (Dad): bringt die Fotos der fünf Forumsnachrichten zu Rossi und Garcia (Kyle weiss es von Dad)
-- Di morgens (Jack, offen): entscheidet, ob er Dad den Namen des Verkäufers sagt
+DI 20.11. UND MI 21.11. (erledigt, Stand Ende Kapitel 10)
+- [x] Di 20.11., 06:40–07:00 Frühstück: Kyle und Jack erzählen Dad von Maddie, Caleb und dem Panel (Aufnahme, Regeln für den Tag) · erledigt
+- [x] Di 20.11., 08:20 Förderprogramm Informatik: Start (Ausnahme für Kyle, Team A, Frage «Fälschungen in Zeitreihen erkennen») · erledigt
+- [x] Di 20.11., 10:50 Physik: MotorLab Messreihe 2 (Sophie hat Mo 20:49 mit beiden Namen hochgeladen) · erledigt
+- [x] Di 20.11., 08:00–09:12 Jack beim Arzt (EKG normal, Blutentnahme Fr, bis Fr kein Spiel) · erledigt
+- [x] Di 20.11., 12:58 Sekretariat: Brief «ECHO 3» (Wortlaut: aufzeichnungen/brief-echo-3-2018-11-20.md); 13:56 Dad und Morgan holen die Originale; Heimfahrt früh (kein Bouldern) · erledigt
+- [x] Di 20.11., 15:30 Orthopädie Fredericksburg (Dr. Alvarez): Kahnbein-Haarriss bestätigt, schwarzer Unterarmgips mit Daumen, 6 Wochen; Kontrolle Di 4.12. (Uhrzeit offen); Mom holte Kyle am 20.11. um 14:50 am Haupteingang ab ab (Mom, 10:13)
+- [x] Di 20.11., 17:15–18:20 Karottenmuffins mit Jack; 20:45–21:30 Küchentisch: Dad erklärt «Echo» und die sieben neuen Regeln · erledigt
+- [x] Mi 21.11., 06:40 Frühstück: Mom und Dad: Frage bis Fr 23.11. ändern, sonst Mo Abmeldung · erledigt (Kyle hat es Mi 07:40 selbst Bennett gesagt; Dad Mi 20:04: «Montag ist vom Tisch»)
+- [x] Mi 21.11., 09:30 Lernzeit: Team A in der Bibliothek (alle bleiben bei der neuen Frage) · erledigt
+- [x] Mi 21.11., 17:00–18:25 Physiklabor mit Sophie (Mom brachte, Jack wartete in der Internatsbibliothek, Mom holte beide 18:40) · erledigt
+- [x] Mi 21.11., 19:24 Anmeldung Turkey Jam (siehe unten); 20:15–20:28 Arbeitszimmer mit Dad (drei Linien, Jam erlaubt) · erledigt
+- [x] Mi 21.11. Englisch: Gatsby Kap. 8 (gelesen in der Chemiestunde, 11:25 besprochen)
+- [x] Di 20.11., 07:30 (Dad): brachte die Fotos der fünf Forumsnachrichten zu Rossi und Garcia (Kyle weiss es von Dad)
+- (Jack: Namen des Verkäufers an Dad: Stand für Kyle unklar, siehe Chronik Kapitel 10)
+
+STAND MI 21.11., 20:35 (ENDE KAPITEL 10): WAS ANSTEHT
+- Do 22.11.: THANKSGIVING bei Rossi (ganzes Team, alle vier Hotchners; Sean wohl auch). Uhrzeit offen. Mi 21.11. war letzter Schultag (Unterricht bis 12:00); Fr 23.11.–So 25.11. schulfrei.
+- Fr 23.11. früh: Dad trägt den Gaming-PC aus der Garage hoch (nur für das Jam). 12:00 Beginn Turkey Jam (Nickname «Leftovers»), Dad ist Fr abends zu Hause und schaut zu. WLAN Fr auf Sa nicht um 23:00 aus. Sa 24.11. 12:00 Ende, PC zurück in die Garage.
+- Fr 23.11.: Jacks Blutentnahme (Mom und Dad; Zeit offen); Jack bis Fr kein Spiel. Fr 19:00–22:00 «Open Door» der Gemeinde (läuft Di und Fr); Kyle und Jack gehen nicht.
+- Dieses und nächstes Wochenende (bis So 25.11.) zu Hause. Nachts Handy und Schul-Laptop in der Küche.
+- Mo 26.11.: Gatsby und Mathe sind schon abgegeben (Mi 21.11.). Di 27.11., 08:20: Bennett: Seite «Warum diese Frage» plus überarbeiteter Sechswochenplan (Team A: Priya Nutzungsbedingungen, Marcus Gegenargumente); Mi 28.11.: Chemie Puffer II (schon abgegeben).
+- Fr 30.11.: Samstagsmodul, Themenvorschlag Semesterarbeit (noch nicht angefangen).
+- Mom: Frauenarzt nächste Woche (Termin offen). Di 4.12.: Kontrolle Orthopädie (Uhrzeit offen).
+- Sophie: «der zweite» Teil (Skript-Training in Raten); Mi 21.11. erledigt: erste Stunde im Labor.
 
 KYLES UND JACKS FRIST (Sonntagabend, nicht für Dad)
 - Bis Mi 21.11.: Jack fragt Mrs Gardner (Quartett/Orchester) beiläufig nach den freiwilligen Helfern der Kirche; er schaut auch auf die Seite der Gemeinde. Kommt etwas Komisches heraus oder spricht Caleb Kyle am nächsten Sonntag wieder an, sagt Jack es Dad (vorher Maya Bescheid).
 
-REGELN VON DAD, MO 19.11., 07:15 (handschriftlicher Zettel, von Kyle unterschrieben; Wortlaut aufzeichnungen/regeln-dad-2018-11-19.md): nur Kyles Handy und Schul-Laptop, auf keinem anderen Gerät anmelden, nichts ausleihen; Forumskonto nicht einloggen, heute Abend einmal vor Dad öffnen; nicht zur Pinnwand der Elften; Schulweg morgens Mom oder Dad, nachmittags Abholung, in den Pausen dort bleiben, wo Leute sind, im Schulhaus nirgends allein hin; fremde Erwachsene/Leute ohne Namen/Erwachsene aus dem Netz nicht antworten, sofort Dad; über die Nacht mit niemandem reden; keine Strafe. Es gibt keine Pausenaufsicht mehr; Französisch verbringt Kyle weiter bei Simon. Schul-Laptop zu Hause in Küche oder am Esstisch (Mom oder Dad sieht ihn), nachts bei Dad.
+REGELN VON DAD, MO 19.11., 07:15 (handschriftlicher Zettel, von Kyle unterschrieben; Wortlaut aufzeichnungen/regeln-dad-2018-11-19.md): nur Kyles Handy und Schul-Laptop, auf keinem anderen Gerät anmelden, nichts ausleihen; Forumskonto nicht einloggen, heute Abend einmal vor Dad öffnen; nicht zur Pinnwand der Zehnten; Schulweg morgens Mom oder Dad, nachmittags Abholung, in den Pausen dort bleiben, wo Leute sind, im Schulhaus nirgends allein hin; fremde Erwachsene/Leute ohne Namen/Erwachsene aus dem Netz nicht antworten, sofort Dad; über die Nacht mit niemandem reden; keine Strafe. Es gibt keine Pausenaufsicht mehr; Französisch verbringt Kyle weiter bei Simon. Schul-Laptop zu Hause in Küche oder am Esstisch (Mom oder Dad sieht ihn), nachts bei Dad. (Nachts: überholt seit Di 20.11., ca. 21:25: Handy am Ladekabel und Laptop auf dem Tisch in der Küche.)
 
 NEUE REGELN VON DAD (So 18.11., ab 10:55)
 - Zimmertür ist drin: zu ist erlaubt, abschliessen nicht; auf Klopfen antworten.
 - Handy: Mo früh zurück (eingeschaltet, Anrufe der Eltern annehmen); Gaming-PC bleibt in der Garage; Schreibtisch nächste Woche, die Hälfte zahlt Kyle; dieses und nächstes Wochenende zu Hause (kein Ausgang).
 - Mit fremden Erwachsenen nicht über das Haus reden. Wer Kyle mit Namen anspricht, ohne dass er sich vorgestellt hat: sofort Dad sagen.
-- Schul-Laptop: Hausaufgaben am Laptop in der Küche oder am Esstisch, wo Mom oder Dad ihn sieht (Spielerfestlegung 03.12.2026). Das «nur im Arbeitszimmer vor Dad» galt nur am So 18.11. nachmittags. Nachts liegt der Laptop bei Dad.
+- Schul-Laptop: Hausaufgaben am Laptop in der Küche oder am Esstisch, wo Mom oder Dad ihn sieht (Spielerfestlegung 03.12.2026). Das «nur im Arbeitszimmer vor Dad» galt nur am So 18.11. nachmittags. Nachts liegt der Laptop bei Dad. (Nachts: überholt seit Di 20.11., ca. 21:25: Handy am Ladekabel und Laptop auf dem Tisch in der Küche.)
 
 ARZT-TERMINE (Kapitel 6)
 - Kyle: Orthopädie, Dienstag 20.11. oder Mittwoch 21.11. (Termin noch festzulegen): runder Gips, sechs bis acht Wochen. Überweisung und Schulattest (Schreiben mit links oder am PC, kein Boxen, Skateboard, Basketball) liegen bei Mom. Zwischen jetzt und dem Gips: Schiene tragen, hochlagern, kühlen, Schmerzmittel nach dem Essen (Mom hat sie)
 - Mom: Frauenarzt nächste Woche (Termin noch offen, Kyle kennt ihn nicht); Folsäure ab sofort. Der Besuch beim Hausarzt Dr. Davies am Mo 19.11. (Kyle im Auto Sa 19:45 zugesagt, Kyle als Zeuge) ist nicht mehr nötig: erledigt durch die Untersuchung im Krankenhaus
 - Nichts nach aussen: Schwangerschaft ist bis auf Weiteres Familiensache
 
-DI 20.11.
-- 08:20 Kyle: Start Förderprogramm Informatik (Bennett)
-- 10:50 Kyle: Physik, MotorLab-Messreihe 2 abgeben (Sullivan)
+DI 20.11. (erledigt)
+- 08:20 Kyle: Start Förderprogramm Informatik (Bennett) · erledigt
+- 10:50 Kyle: Physik, MotorLab-Messreihe 2 abgeben (Sullivan) · erledigt
 
 GEBURTSTAG DER ZWILLINGE: 4. Oktober (16 geworden am Do 4.10.2018; 17 am Fr 4.10.2019).
 
@@ -267,6 +282,7 @@ THANKSGIVING-WOCHE (fest eingeplant)
 [ ] Gerüchte-/Zeugenliste: Jack schreibt Dad die Namen der Zeugen (Laurent), kein Kyle-Eintrag
 [x] Französisch (Laurent): Test vom 09.11. zurückgegeben Do 15.11. (15/30, 50 %, F), Kyle hat Mom und Dad davon erzählt
 [ ] Samstagsmodul: Themenvorschlag Semesterarbeit · fällig Fr 30.11.
+Stand Mi 21.11., 20:35 (Ende Kapitel 10): Offen ist nur noch: Bennett «Warum diese Frage» + Sechswochenplan (Di 27.11., 08:20; Kyles Teil ca. 85 %, Priya und Marcus fehlen) und der Samstagsmodul-Themenvorschlag (Fr 30.11.). Abgegeben in Kapitel 10: Physik Messreihe 2 (Sophie, Mo 20:49), Bennett halbe Seite zur Unsicherheit (Mi 15:19), Mathe S. 124 (Mi 13:24), Chemie Puffer II (Mi 14:04), Gatsby Kap. 9 samt Reflexion (Mi 14:56). Lernjournal Di 20.11. und Mi 21.11.: siehe Abschnitt 7 (alle Einträge nachgeführt).
 Stand Mo 19.11., 20:41 (Ende Kapitel 9): Bennett halbe Seite (Mo 18:24) und Mathe S. 121 Nr. 2–7 (Mo 18:23) hochgeladen; Physik-Beitrag an Sophie geschickt (Sophie lädt hoch). Offen: Gatsby Kap. 8 (Mi 11:25), Samstagsmodul-Themenvorschlag (Fr 30.11.). Kein neuer Lernjournal-Eintrag (kein Unterricht seit 16:01).
 Stand Mo 19.11., 16:26 (Ende Kapitel 8): Mo-Aufgaben alle erledigt bzw. abgegeben. Offen: Bennett halbe Seite (Di 08:20), Physik (Di 10:50, Sophie schreibt Schluss; Sophie Mo 07:59 gelesen: «Änderungen bis Di 10:50»), Mathe S. 121 Nr. 2–7 und Gatsby Kap. 8 (Mi), Samstagsmodul-Themenvorschlag (Fr 30.11.). Kyle hat am Mo nicht an den offenen Aufgaben gearbeitet; neue Hausaufgabe aus Religion und Ethik: keine (Arbeitsblatt im Unterricht erledigt).
 Hinweis Stand So 18.11., 21:40: Kyles rechte Hand (Schreibhand) ist in der Schiene. Schreiben mit links oder am PC (Schulattest bei Mom). Für Montag erledigt (Kapitel 7): Geschichte-Quellenanalyse (hochgeladen So 13:56), Mathe S. 118 Nr. 1–6 (So, Tastatur/linke Hand, Einschätzung 97 %), Gatsby Kap. 7 (gelesen So mittags), dazu Chemie Puffer Nr. 1–4 (So 13:31, Einschätzung 95 %, fällig Mi 21.11.). Offen: Physik (wartet auf Sophie, Di 10:50) und Samstagsmodul-Themenvorschlag (Fr 30.11.).

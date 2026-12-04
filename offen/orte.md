@@ -5,7 +5,7 @@ Spielerlesbar. Damit Wege, Entfernungen und Zeiten über die Kapitel gleich blei
 | Ort | Wo | Wie weit von zu Hause | Notizen |
 |---|---|---|---|
 | **Zuhause** | 1847 Willow Creek Drive, Stafford | – | Grundriss: `offen/haus.md` |
-| **Covenant Ridge Academy** | ausserhalb von Stafford, Richtung Fredericksburg, hinter einem eigenen Waldstück | Auto ca. 20 Min., Bus ca. 35 Min. mit Umsteigen | Grosser umzäunter Campus, Sicherheitsdienst am Tor, Kapelle, Internatshäuser, gesponserte Kletter- und Boulderhalle, Übungsräume (z. B. Übungsraum 4). Kameras nur an den Eingängen, Toren und Aussentüren (z. B. Nebeneingang beim Sporttrakt), nicht in den Gängen; im Gang mit den Spinden der Elften hängt keine (das weiss Kyle, darum hat er die Pinnwand dort gewählt; Spielerfestlegung 03.12.2026) |
+| **Covenant Ridge Academy** | ausserhalb von Stafford, Richtung Fredericksburg, hinter einem eigenen Waldstück | Auto ca. 20 Min., Bus ca. 35 Min. mit Umsteigen | Grosser umzäunter Campus, Sicherheitsdienst am Tor, Kapelle, Internatshäuser, gesponserte Kletter- und Boulderhalle, Übungsräume (z. B. Übungsraum 4). Kameras nur an den Eingängen, Toren und Aussentüren (z. B. Nebeneingang beim Sporttrakt), nicht in den Gängen; im Gang mit den Spinden der Zehnten hängt keine (das weiss Kyle, darum hat er die Pinnwand dort gewählt; Spielerfestlegung 03.12.2026) |
 | **Bushaltestelle** | Ecke Willow Creek Drive / Hauptstrasse, 6 Min. zu Fuss | – | Umsteigen am Busbahnhof in Stafford |
 | **Familie Carter** | Nachbarhaus, zwei Häuser weiter | 2 Min. zu Fuss | Linda Carter, Sohn Ben (18) |
 | **Kirche** | Grace Community Church, Stafford | Auto ca. 10 Min. | Sonntags 08:00–09:30, danach Gemeindebrunch im Gemeindesaal |
