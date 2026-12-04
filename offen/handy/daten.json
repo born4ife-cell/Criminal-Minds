@@ -4052,5 +4052,342 @@
         "hinweis": "Verspätet zur Prüfung erschienen."
       }
     ]
+  },
+  "jack": {
+    "_hinweis": "Jacks Handy. Kyle sieht es nur, wenn Jack es ihm zeigt oder ausleiht (status/besitz.jack). Chats mit Kyle und der Familiengruppe werden aus Kyles Daten gespiegelt, nicht hier doppelt führen.",
+    "name": "Jacks Handy",
+    "ich_bild": "jack.png",
+    "kontakte": [
+      {
+        "id": "mom",
+        "name": "Maman ❤",
+        "bild": "haley.png",
+        "gross": "gross/haley.webp"
+      },
+      {
+        "id": "dad",
+        "name": "Dad",
+        "bild": "aaron.png",
+        "gross": "gross/aaron.webp"
+      },
+      {
+        "id": "kyle",
+        "name": "Kai",
+        "bild": "kyle.png",
+        "gross": "gross/kyle.webp"
+      },
+      {
+        "id": "familie",
+        "name": "Familie",
+        "bild": "familie-hotchner.webp"
+      },
+      {
+        "id": "maya",
+        "name": "Maya 🎻",
+        "bild": ""
+      },
+      {
+        "id": "ethan",
+        "name": "Ethan",
+        "bild": ""
+      },
+      {
+        "id": "mason",
+        "name": "Mason",
+        "bild": ""
+      },
+      {
+        "id": "quartett",
+        "name": "Quartett",
+        "bild": ""
+      },
+      {
+        "id": "sienna",
+        "name": "Sienna",
+        "bild": ""
+      },
+      {
+        "id": "lily",
+        "name": "Lily (Chemie)",
+        "bild": ""
+      },
+      {
+        "id": "hannah",
+        "name": "Hannah",
+        "bild": ""
+      }
+    ],
+    "chats": [
+      {
+        "mit": "maya",
+        "nachrichten": [
+          {
+            "von": "maya",
+            "datum": "2018-11-16",
+            "uhrzeit": "18:52",
+            "text": "Bin Viertel vor acht da. Mit Bratsche oder nur ich? 😄",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-16",
+            "uhrzeit": "18:54",
+            "text": "Mit Bratsche. Ohne dich klingt Ethan wie ein Fahrstuhl.",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-17",
+            "uhrzeit": "14:02",
+            "text": "Kann ich dich was fragen? Wegen Maddie.",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-17",
+            "uhrzeit": "14:04",
+            "text": "Sie möchte mit jemandem in unserem Alter reden, der wirklich zuhört. Sie hat das Gefühl, die Polizei glaubt ihr nicht. Kannst du das? Aber niemand darf es wissen.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-17",
+            "uhrzeit": "14:31",
+            "text": "Kann das bis morgen warten? Ich vergess es nicht. Sag's niemandem.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-18",
+            "uhrzeit": "09:36",
+            "text": "Bin nach der Kirche. Was genau glaubt man ihr nicht? Und will sie überhaupt mit uns reden?",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-18",
+            "uhrzeit": "09:47",
+            "text": "Hab grad mit Maddie telefoniert. Sie sagt, der im Auto wusste, worüber sie mit ihrer Mom gestritten hat. Das mit dem Handy. Bevor sie ihm irgendwas erzählt hat. Die Polizei sagt, sie bringt das durcheinander, weil sie so fertig war.",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-18",
+            "uhrzeit": "09:48",
+            "text": "Sie will mit euch reden. Mit euch beiden, hat sie gesagt. Telefonieren geht nur über mein Handy, ihre Mom liest ihres mit. Heute Abend um acht, wenn ihr wollt. Bitte sagt niemandem was, sonst darf sie gar nichts mehr.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-18",
+            "uhrzeit": "09:55",
+            "text": "Wir sind dabei. Beide. Acht Uhr, ruf auf meinem an. Und niemand erfährt was, versprochen.",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-18",
+            "uhrzeit": "09:56",
+            "text": "Danke. Echt. Ich sag's ihr.",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-19",
+            "uhrzeit": "20:43",
+            "text": "Maddie kann nicht schlafen. Sie fragt, ob ihr heute noch könnt. 21:15? Gleiche Nummer wie gestern. Sie sagt, es ist ihr noch was eingefallen.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-19",
+            "uhrzeit": "20:44",
+            "text": "Uns beiden geht's gut. 21:15, gleiche Nummer. Sag Maddie, sie soll sich Zeit lassen.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-19",
+            "uhrzeit": "20:44",
+            "text": "Du auch.",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-19",
+            "uhrzeit": "20:54",
+            "text": "Okay, 21:15. Sie ist froh. Danke, ihr zwei.",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "ethan",
+        "nachrichten": [
+          {
+            "von": "ethan",
+            "datum": "2018-11-16",
+            "uhrzeit": "17:20",
+            "text": "Jam heute bei euch im Keller, oder hat dein Dad wieder Ausgangssperre verhängt?",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-16",
+            "uhrzeit": "17:22",
+            "text": "Keller. 19:45. Bring Noten mit, nicht nur Ausreden.",
+            "gelesen": true
+          },
+          {
+            "von": "ethan",
+            "datum": "2018-11-18",
+            "uhrzeit": "13:05",
+            "text": "Und, Gottesdienst überlebt? Wie lief das Schubert-Ding?",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-18",
+            "uhrzeit": "13:40",
+            "text": "Überlebt. Die Bratschen-Stelle war wackelig, meine nicht 😌",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "mason",
+        "nachrichten": [
+          {
+            "von": "mason",
+            "datum": "2018-11-19",
+            "uhrzeit": "16:48",
+            "text": "Training morgen normal?",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-19",
+            "uhrzeit": "17:02",
+            "text": "Normal. Und bring den Ball zurück, den du «ausgeliehen» hast.",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "quartett",
+        "titel": "Quartett",
+        "gruppe": true,
+        "nachrichten": [
+          {
+            "von": "hannah",
+            "datum": "2018-11-14",
+            "uhrzeit": "19:10",
+            "text": "Morgen 15:00 einspielen in Übungsraum 4, ja? Gardner kommt um 15:20.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-14",
+            "uhrzeit": "19:12",
+            "text": "Ja. Ich bring Kolophonium für alle mit, ihr klingt wie Schleifpapier.",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "sienna",
+        "nachrichten": [
+          {
+            "von": "sienna",
+            "datum": "2018-11-17",
+            "uhrzeit": "22:41",
+            "text": "Nächstes Wochenende? Du schuldest mir noch einen Abend 😘",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-18",
+            "uhrzeit": "08:15",
+            "text": "Gerade schlecht, Familienkram. Ich meld mich.",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "lily",
+        "nachrichten": [
+          {
+            "von": "lily",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:30",
+            "text": "Hast du die Stöchiometrie-Aufgaben schon?",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:47",
+            "text": "Fast. Rettest du mich vor dem Test? Kaffee geht auf mich ☕",
+            "gelesen": true
+          },
+          {
+            "von": "lily",
+            "datum": "2018-11-15",
+            "uhrzeit": "20:49",
+            "text": "Nur Kaffee? 😏",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "dad",
+        "nachrichten": [
+          {
+            "von": "dad",
+            "datum": "2018-11-14",
+            "uhrzeit": "16:03",
+            "text": "Hey Kumpel, Planänderung: Ich hole euch heute selbst ab, gegen 16:40. Bitte nicht den Bus nehmen, bleibt zusammen im Schulhaus. Alles in Ordnung, ich erklär's dir im Auto.",
+            "gelesen": true
+          }
+        ]
+      },
+      {
+        "mit": "mom",
+        "nachrichten": [
+          {
+            "von": "mom",
+            "datum": "2018-11-16",
+            "uhrzeit": "07:05",
+            "text": "Bonne chance pour la répétition, mon cœur ❤",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-16",
+            "uhrzeit": "07:06",
+            "text": "Merci Maman 🎻",
+            "gelesen": true
+          }
+        ]
+      }
+    ],
+    "anrufe": [
+      {
+        "mit": "maya",
+        "datum": "2018-11-18",
+        "uhrzeit": "20:00",
+        "richtung": "ein",
+        "verpasst": false,
+        "dauer": "27:12"
+      },
+      {
+        "mit": "maya",
+        "datum": "2018-11-19",
+        "uhrzeit": "21:15",
+        "richtung": "ein",
+        "verpasst": false,
+        "dauer": "14:06"
+      }
+    ]
   }
 }

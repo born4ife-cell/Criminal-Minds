@@ -236,6 +236,13 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 - **Kontaktnamen** sind Kyles Namen im Handy. Onkel Sean heisst dort «Miyagi» (Tarnung vor Aaron).
 - **Nichts Geheimes** aufs Handy. Es zeigt nur, was Kyle sieht.
 
+## 6b1. Jacks Handy
+
+- **Teil der Handy-Seite** (Knopf «Jacks Handy» auf Kyles Startbildschirm). Daten: `daten.json` Feld `jack` (Kontakte aus Jacks Sicht, z. B. Kyle = «Kai», eigene Chats, Anrufliste). Die Chats mit Kyle und die Familiengruppe werden automatisch aus Kyles Daten gespiegelt, nicht doppelt führen.
+- **Gesperrt, ausser** `status/besitz.jack` = `{kyle: true}` (Jack zeigt es Kyle oder leiht es ihm). Fehlt der Eintrag, ist es gesperrt. Zurücksetzen auf `{kyle: false, bei: "Jack"}`, sobald Jack es wieder hat.
+- Live: Nachrichten und Anrufe mit `geraet: "jack"`; `status/akku.jack`, `status/netz.jack`, `status/modus.jack`. Neue Nachrichten anderer an Jack (Maya, Ethan …) schreibst du in den Live-Speicher, auch wenn Kyle das Handy nicht hat, damit es vollständig ist.
+- Nur, was auf Jacks Handy sichtbar ist; nichts Geheimes. Was Jack auf dem Handy verbirgt, entscheidet der Agent `jack`.
+
 ## 6b2. Kyles Schul-Laptop
 
 - **Teil der Handy-Seite**, gleiche Daten und gleicher Live-Speicher. Link: **[Kyles Schul-Laptop](https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV#laptop)**. Oben auf der Seite schaltet Raffael zwischen «Handy» und «Schul-Laptop» um.
