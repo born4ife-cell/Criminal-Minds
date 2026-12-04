@@ -249,3 +249,5 @@ KAPITEL 9 (Mo 19.11.2018, 16:26, bis 20:41), was Kyle erlebt hat
 
 ## Dr. Graham Whitfield (Kap. 4 eingeführt)
 - Schulleiter von Covenant Ridge. Um die sechzig, silbernes Haar, Strickweste unter dem Jackett, spricht leise und gewählt, vermeidet Konflikte mit Eltern, besonders mit wichtigen. Wird gesiezt.
+
+**Nachtrag Kapitel 10 (Di 20.11., Förderprogramm Bennett):** Das Förderprogramm ist eigentlich für die 12. Klasse und das PG-Jahr (Postgraduates, 18–19) gedacht, zwölf Plätze, voll. Mr Bennett hat für Kyle bei Gremium und Schulleitung eine Ausnahme geholt (jetzt 13 Teilnehmende); David, Yannick und Priya sind seit dem Herbst mit derselben Ausnahme dabei. Neu: GRANT PRUITT (PG-Jahr, laut, ehrgeizig, spottete «Zu schwer für dich?»), TESSA BOYD (12. Klasse, genau, skeptisch, fragte nach dem Zeitplan), MARCUS BELL (12. Klasse, still, mathematisch; stellte die schärfste Gegenfrage und will als «Zweifler» in Kyles Team). Kyles Team: Kyle (Leitung), David, Yannick, Priya, Marcus; Frage: Fälschungen in Zeitreihen- und Sensordaten erkennen und Datenbestände davor schützen.
