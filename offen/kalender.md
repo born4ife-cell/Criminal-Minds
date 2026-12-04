@@ -217,7 +217,7 @@ DI 20.11. UND MI 21.11. (erledigt, Stand Ende Kapitel 10)
 
 DO 22.11., THANKSGIVING (Kapitel 11, bis 10:50)
 - [x] Mi 21.11., ab 21:00: Kyle prüft am Schul-Laptop (Küche) die Aufgaben (Bennett-Seite Stand 85 %, Feld für das Samstagsmodul noch leer; Dad im Vorbeigehen: «Das Feld für Samstag ist leer»). Kyle schreibt die Jam-Vorbereitung als Notiz aufs Handy (Werkzeuge, Pausen, Spracheingabe, Tastenkürzel); Dad liest sie um 21:45 und legt fest: Pause alle zwei Stunden weg vom Bildschirm; Fr ist er zu Hause. · erledigt
-- [x] Do 22.11., 07:00–07:30: Jack und Mom kochen für Rossi (Stuffing, zwei Pies; Aufstehen 07:00). · läuft
+- [x] Do 22.11., 07:00–07:30: Jack und Mom kochen für Rossi (Stuffing, zwei Pies; Aufstehen 07:00). · erledigt
 - [x] Do 22.11., 07:37 (Terrasse): Dad erlaubt Sophie als Gast bei Rossi. Bedingungen: Erlaubnis von Sophies Mutter schriftlich an Mom; Ausgangsmeldung des Internats, Dad ruft die Heimleiterin an; Hin- und Rückfahrt in Dads Wagen; Sophie spätestens 21:00 zurück im Internat; heute verlässt niemand Rossis Haus. · Erlaubnis Mutter 08:18, Ausgangsmeldung 08:30 angenommen · erledigt
 - Do 22.11., Abfahrt 09:45 (Familie), Abholung Sophie am Internat gegen 10:00, Ankunft bei Rossi gegen 10:50. Rückfahrt: Dad bringt Sophie vor 21:00 zum Internat (Dads Wagen, auch für die Familie).
 - Thanksgiving bei Rossi: ganzes Team, alle vier Hotchners, Sophie als Gast; Sean kommt wohl auch. Sophie fährt Fr 23.11. früh mit dem Bus nach Norfolk, So abends zurück ins Internat.
