@@ -1,62 +1,62 @@
 [
-  {
-    "id": "B050",
-    "format": "square 1024x1024",
-    "style": "photo",
-    "prompt": "A slim, pale 16-year-old boy with straight black hair falling over his forehead and dark eyes, wearing a charcoal hoodie. Quiet, neutral expression; blurred hallway behind him. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
-  },
-  {
-    "id": "B051",
-    "format": "square 1024x1024",
-    "style": "photo",
-    "prompt": "A man around 60 with a neatly trimmed gray beard, wearing a gray flat cap, a dark wool overcoat and a scarf. Calm expression; blurred winter city street behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
-  },
-  {
-    "id": "B052",
-    "format": "square 1024x1024",
-    "style": "photo",
-    "prompt": "A 16-year-old girl of East Asian descent with straight shoulder-length black hair and bangs, wearing a light blue sweater. Friendly smile; blurred school hallway behind her. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
-  },
-  {
-    "id": "B053",
-    "format": "landscape 1536x1024",
-    "style": "photo",
-    "prompt": "A two-story suburban colonial house with light gray siding and white trim, an attached two-car garage with a room above it, a small front lawn with fallen leaves, a quiet residential street, November afternoon. Photorealistic photo, Virginia, 2018, natural light, wide shot, no people in focus, no readable text or logos."
-  },
-  {
-    "id": "B054",
-    "format": "square 1024x1024",
-    "style": "photo",
-    "prompt": "A woman around 55 with dark brown skin and short natural black hair streaked with gray, reading glasses hanging on a beaded chain around her neck, wearing a burgundy blouse. Focused, strict-but-fair expression; blurred whiteboard behind her. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
-  },
-  {
-    "id": "B055",
-    "format": "square 1024x1024",
-    "style": "icon",
-    "prompt": "A generic default contact avatar: a plain gray person silhouette on a light gray circle, neutral, no text. Flat vector avatar icon in a circular badge, simple bold shapes, limited palette, clean edges, suitable as a small chat profile picture."
-  },
-  {
-    "id": "B056",
-    "format": "square 1024x1024",
-    "style": "photo",
-    "prompt": "A 16-year-old girl with straight platinum-blond hair past her shoulders and blue eyes, wearing a soft pink sweater. Polished, bright smile; blurred campus behind her. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
-  },
-  {
-    "id": "B057",
-    "format": "square 1024x1024",
-    "style": "photo",
-    "prompt": "Overhead shot of a small bowl of salted pretzel sticks and a glass of orange juice on a coffee table, the edge of a cozy blanket, afternoon light. Photorealistic phone-camera photo, natural light, no readable text, no logos."
-  },
-  {
-    "id": "B058",
-    "format": "square 1024x1024",
-    "style": "photo",
-    "prompt": "A woman around 50 with short curly blond hair and a round face, wearing an apron over a sweater and holding a pie dish. Warm smile; blurred kitchen behind her. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
-  },
-  {
-    "id": "B059",
-    "format": "landscape 1536x1024",
-    "style": "photo",
-    "prompt": "An open-plan government office with rows of desks and computer monitors, glass-walled offices on a raised level and a round conference room, evening lighting, empty, no logos. Photorealistic photo, Virginia, 2018, natural light, wide shot, no people in focus, no readable text or logos."
-  }
+ {
+  "id": "B050",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A slim, pale 16-year-old boy with straight black hair falling over his forehead and dark eyes, wearing a charcoal hoodie. Quiet, neutral expression; blurred hallway behind him. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B054",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A woman around 55 with dark brown skin and short natural black hair streaked with gray, reading glasses hanging on a beaded chain around her neck, wearing a burgundy blouse. Focused, strict-but-fair expression; blurred whiteboard behind her. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B056",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A 16-year-old girl with straight platinum-blond hair past her shoulders and blue eyes, wearing a soft pink sweater. Cool, appraising look, lips pressed together; blurred campus behind her. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B060",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A tall, athletic 17-year-old boy of East Asian descent with a short buzz cut and a sharp jaw, wearing a black team hoodie. Unimpressed stare, chin slightly raised; blurred gym behind him. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B061",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A man around 45 with a shaved head and an athletic build, wearing a navy track jacket with a whistle on a lanyard. Stern but friendly expression; blurred gym behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B063",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A 16-year-old girl with long glossy chestnut hair and light, neat makeup, one eyebrow raised in a half smile, wearing a white knit sweater and holding a phone. Blurred dormitory common room behind her. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B067",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "An 18-year-old young man with light brown skin, short dark curly hair and sharp, watchful eyes, wearing a black puffer vest over a gray hoodie. Neutral, half-amused expression; blurred brick wall behind him. Photorealistic, ordinary school-portrait style photo of a fictional teenager who does not resemble any real person; fully clothed, friendly and wholesome, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B070",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A lean, muscular man around 33 with light brown skin, short black hair and a short beard, wearing a plain gray T-shirt, chalk on his hands. Calm, serious expression; blurred climbing wall behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B051",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A man around 60 with a neatly trimmed gray beard, wearing a gray flat cap, a dark wool overcoat and a scarf. Calm expression; blurred winter city street behind him. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ },
+ {
+  "id": "B058",
+  "format": "square 1024x1024",
+  "style": "photo",
+  "prompt": "A woman around 50 with short curly blond hair and a round face, wearing an apron over a sweater and holding a pie dish. Curious expression, glancing past the camera, mid-sentence; blurred kitchen behind her. Photorealistic portrait photo of a fictional person who does not resemble any real person, actor or celebrity. Suburban Virginia, 2018, natural daylight, shallow depth of field, head and shoulders, centered for a round profile crop."
+ }
 ]
