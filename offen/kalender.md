@@ -391,3 +391,4 @@ TURKEY JAM 2018 (Kyle angemeldet Mi 21.11., 19:24, Gebühr 19.99 USD bezahlt)
 - Fr 23.11., 12:00 bis Sa 24.11., 12:00 (Ostküstenzeit), online. 24-Stunden-Code-Marathon, Thema wird zum Start live verkündet, Bildschirm wird auf Twitch übertragen (Webcam freiwillig). Wertung: Jury und Zuschauer.
 - Preise: 1. Platz 1'500 USD, 2. Platz 500 USD, 3. Platz 250 USD. Teilnahme ab 13; bei Minderjährigen geht das Preisgeld an die Erziehungsberechtigten (Einverständnis wird im Gewinnfall eingeholt).
 - Verlangt: eigener Rechner mit Bildschirmübertragung.
+- Nickname: «Leftovers» (Dad, Mi 21.11., ca. 20:28). Erlaubt mit Bedingungen (siehe Merkzettel). Gaming-PC Fr früh hoch, Sa Mittag zurück in die Garage.
