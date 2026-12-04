@@ -280,7 +280,7 @@ function home(){
     ["konto","Konto","#2d7d4f","$",0],
     ["einstellungen","Einstellungen","#55606a","⚙",0],
   ];
-  const bg=!dc&&D.hintergrund?` style="background:linear-gradient(rgba(13,21,26,.45),rgba(13,21,26,.88)),url('bilder/${esc(D.hintergrund)}') center 20%/cover no-repeat"`:"";
+  const HG=jk?JD().hintergrund:(!dc&&D.hintergrund);const bg=HG?` style="background:linear-gradient(rgba(13,21,26,.45),rgba(13,21,26,.88)),url('bilder/${esc(HG)}') center 20%/cover no-repeat"`:"";
   return `<div class="scroll ${dc?"screen-tint":""}"${bg}>
     <div class="clock"><div class="t">${esc(j.uhrzeit)}</div><div class="d">${esc(dlabel(j.datum))}</div>${jk?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(JD().ich_bild||"jack.png")}" alt="">${esc(JN())}</div>`:""}${dc&&D.dc.ich_bild?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(D.dc.ich_bild)}" alt="">Robin</div>`:""}</div>
     ${notes.length?`<div class="notes">${notes.map(n=>`<div class="note"><b>${esc(n.app)} · ${esc(n.uhrzeit)}</b>${esc(n.text)}</div>`).join("")}</div>`:""}

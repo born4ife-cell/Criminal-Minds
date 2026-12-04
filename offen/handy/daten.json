@@ -4084,17 +4084,20 @@
       {
         "id": "maya",
         "name": "Maya 🎻",
-        "bild": ""
+        "bild": "maya.webp",
+        "gross": "gross/maya.webp"
       },
       {
         "id": "ethan",
         "name": "Ethan",
-        "bild": ""
+        "bild": "ethan.webp",
+        "gross": "gross/ethan.webp"
       },
       {
         "id": "mason",
         "name": "Mason",
-        "bild": ""
+        "bild": "mason.webp",
+        "gross": "gross/mason.webp"
       },
       {
         "id": "quartett",
@@ -4388,6 +4391,7 @@
         "verpasst": false,
         "dauer": "14:06"
       }
-    ]
+    ],
+    "hintergrund": "hintergrund-jack.webp"
   }
 }
