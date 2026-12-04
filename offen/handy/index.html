@@ -103,6 +103,8 @@ td.r{text-align:right}
 .cb{flex:1;padding:14px;border-radius:30px;font-weight:600;border:0;color:#fff;font:inherit;font-weight:600;cursor:pointer}
 .dc{--accent:#c94a7a;--out:#5a1f37}
 .dc .screen-tint{color:#e9a6c1}
+.jk{--accent:#4a8fd9;--out:#1f3a5a}
+.jk .screen-tint{color:#a9c9ee}
 /* ---- Schul-Laptop ---- */
 body{flex-direction:column;align-items:center}
 .devsw{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:3px;margin-bottom:12px}
@@ -174,7 +176,7 @@ body.lap-on{height:100vh;height:100dvh;overflow:hidden}
 @media (prefers-reduced-motion:no-preference){.view{animation:fade .18s ease-out}@keyframes fade{from{opacity:.6}to{opacity:1}}}
 </style>
 
-<div class="devsw" role="group" aria-label="Gerät"><button id="sw-handy" aria-pressed="true" onclick="setLap(false)">Handy</button><button id="sw-lap" aria-pressed="false" onclick="setLap(true)">Schul-Laptop</button></div>
+<div class="devsw" role="group" aria-label="Gerät"><button id="sw-handy" aria-pressed="true" onclick="setLap(false);if(jk)setDev('normal')">Kyles Handy</button><button id="sw-jack" aria-pressed="false" onclick="setLap(false);setDev('jack')">Jacks Handy</button><button id="sw-lap" aria-pressed="false" onclick="setLap(true)">Schul-Laptop</button></div>
 <div class="laptop" id="laptop"><div class="lid"><div class="lscreen" id="lscreen"><div class="lock">Laptop startet …</div></div></div><div class="base"></div></div>
 <div class="phone" id="phone">
   <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><button class="batt" id="st-ton" onclick="tonWechsel()" aria-label="Ton umschalten" style="border:0">🔔</button><span id="st-netz">▂▄▆</span><button class="batt" id="st-batt" onclick="laden()" aria-label="Akku: zum Laden antippen">--</button></span></div>
@@ -183,18 +185,35 @@ body.lap-on{height:100vh;height:100dvh;overflow:hidden}
 
 <script>
 const $=s=>document.querySelector(s);
-let D=null, dc=false, DB=null;
+let D=null, dc=false, jk=false, DB=null;
 const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,lj:[],netz:{},sperre:{},modus:{},daten:{},btc:[],abg:[],pr:[],arbeit:[],ok:false,warn:""};
 const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const dt=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const dlabel=s=>{const d=dt(s);return `${WTL[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`};
-const G=()=>dc?"dc":"normal";
+const G=()=>jk?"jack":dc?"dc":"normal";
+const JN=()=>(D&&D.jack&&D.jack.name)||"Jacks Handy";
+/* Jacks Handy: eigene Daten + gespiegelte Chats mit Kyle und Familie */
+const OWNER={normal:"kyle",jack:"jack"}, PEER={normal:{jack:"kyle",familie:"familie"},jack:{kyle:"jack",familie:"familie"}};
+const swapVon=(von,from,to)=>von==="ich"?OWNER[from]:(von===OWNER[to]?"ich":von);
+let JDc=null;
+function JD(){
+  if(JDc) return JDc;
+  const J=D.jack||{kontakte:[],chats:[],anrufe:[]};
+  const chats=J.chats.map(c=>({...c,nachrichten:c.nachrichten.slice()}));
+  for(const c of D.chats){const to=PEER.normal[c.mit];if(!to)continue;
+    const m=c.nachrichten.map(x=>({...x,von:swapVon(x.von,"normal","jack"),gelesen:true}));
+    const ex=chats.find(x=>x.mit===to);
+    if(ex){ex.nachrichten=ex.nachrichten.concat(m).sort((a,b)=>(a.datum+a.uhrzeit).localeCompare(b.datum+b.uhrzeit));}
+    else chats.push({...c,mit:to,nachrichten:m});}
+  JDc={...J,chats}; return JDc;
+}
+const SRC=g=>g==="dc"?D.dc:g==="jack"?JD():D;
 const DCN=()=>(D&&D.dc&&D.dc.name)||"DC-Handy";
-const kontakte=()=>dc?D.dc.kontakte:D.kontakte;
+const kontakte=()=>SRC(G()).kontakte;
 const kont=id=>kontakte().find(k=>k.id===id)||{name:id,bild:""};
-const ichBild=()=>dc?D.dc.ich_bild:D.ich_bild;
+const ichBild=()=>SRC(G()).ich_bild;
 const mav=von=>{const src=von==="ich"?ichBild():(kont(von).bild||kont(von).gross);return src?`<img class="mav" src="bilder/${esc(src)}" alt="">`:`<div class="mav">${esc(((von==="ich"?"Ich":kont(von).name)||"?")[0])}</div>`};
 const av=(k,cls="")=>{const src=k.gross||k.bild;return src?`<img class="av ${cls}" src="bilder/${esc(src)}" alt="">`:`<div class="av ${cls}">${esc((k.name||"?")[0])}</div>`};
 const COL={kyle:"var(--kyle)",jack:"var(--jack)",gemeinsam:"var(--fam)",eltern:"var(--eltern)"};
@@ -206,9 +225,12 @@ function bar(title,sub="",img="",back=""){return `<header class="bar"><button cl
 
 /* ---- Chats: Grunddaten + Live-Nachrichten ---- */
 function allChats(g){
-  const base=(g==="dc"?D.dc.chats:D.chats).map(c=>({...c,nachrichten:c.nachrichten.slice()}));
-  for(const m of live.msgs){
-    if((m.geraet||"normal")!==g||SPECIAL(m.mit)) continue;
+  const base=SRC(g).chats.map(c=>({...c,nachrichten:c.nachrichten.slice()}));
+  const pair=g==="jack"?"normal":g==="normal"?"jack":null;
+  for(const m0 of live.msgs){
+    let m=m0; const mg=m.geraet||"normal";
+    if(SPECIAL(m.mit)) continue;
+    if(mg!==g){ if(mg!==pair||!PEER[pair][m.mit]) continue; m={...m,mit:PEER[pair][m.mit],von:swapVon(m.von,pair,g)}; }
     let c=base.find(x=>x.mit===m.mit);
     if(!c){c={mit:m.mit,nachrichten:[]};base.push(c);}
     c.nachrichten.push(m);
@@ -216,7 +238,7 @@ function allChats(g){
   return base.map(c=>ablauf(g,c));
 }
 const minOf=(d,t)=>{const [y,m,dd]=d.split("-").map(Number);const [h,mi]=(t||"00:00").split(":").map(Number);return Date.UTC(y,m-1,dd,h,mi)/60000};
-function ablauf(g,c){const k=(g==="dc"?D.dc.kontakte:D.kontakte).find(x=>x.id===c.mit);const lim=k&&k.loeschen_min;if(!lim)return c;const j=jetzt(),now=minOf(j.datum,j.uhrzeit);return {...c,loeschen_min:lim,nachrichten:c.nachrichten.filter(m=>now-minOf(m.datum,m.uhrzeit)<lim)};}
+function ablauf(g,c){const k=SRC(g).kontakte.find(x=>x.id===c.mit);const lim=k&&k.loeschen_min;if(!lim)return c;const j=jetzt(),now=minOf(j.datum,j.uhrzeit);return {...c,loeschen_min:lim,nachrichten:c.nachrichten.filter(m=>now-minOf(m.datum,m.uhrzeit)<lim)};}
 const key=(g,mit)=>g+":"+mit;
 function unread(g,c){
   const others=c.nachrichten.map((m,i)=>({m,i})).filter(x=>x.m.von!=="ich");
@@ -229,9 +251,14 @@ const lastOf=c=>{const m=c.nachrichten[c.nachrichten.length-1];return m?`${m.dat
 function home(){
   const j=jetzt(), g=G();
   const unreadAll=allChats(g).reduce((n,c)=>n+unread(g,c),0);
-  const notes=(dc?[]:D.benachrichtigungen||[]).slice(-4).reverse();
+  const notes=(dc||jk?[]:D.benachrichtigungen||[]).slice(-4).reverse();
   const offenBK=(D.dc.briefkasten||[]).filter(b=>b.status==="offen").length+live.msgs.filter(m=>m.mit==="briefkasten"&&m.von!=="ich"&&m.status==="neu").length;
-  const apps=dc?[
+  const apps=jk?[
+    ["chats","Nachrichten","#2f6fb8","✉",unreadAll],
+    ["anrufe","Telefon","#2a8f5c","✆",0],
+    ["kontakte","Kontakte","#3a7d8c","☺",0],
+    ["einstellungen","Einstellungen","#55606a","⚙",0],
+  ]:dc?[
     ["chats","Nachrichten","#7a2a4a","✉",unreadAll],
     ["anrufe","Telefon","#5a2f4a","✆",0],
     ["foren","Foren","#4b3a7a","#",0],
@@ -253,12 +280,13 @@ function home(){
     ["konto","Konto","#2d7d4f","$",0],
     ["einstellungen","Einstellungen","#55606a","⚙",0],
   ];
-  const bg=!dc&&D.hintergrund?` style="background:linear-gradient(rgba(13,21,26,.45),rgba(13,21,26,.88)),url('bilder/${esc(D.hintergrund)}') center 20%/cover no-repeat"`:"";
+  const HG=jk?JD().hintergrund:(!dc&&D.hintergrund);const bg=HG?` style="background:linear-gradient(rgba(13,21,26,.45),rgba(13,21,26,.88)),url('bilder/${esc(HG)}') center 20%/cover no-repeat"`:"";
   return `<div class="scroll ${dc?"screen-tint":""}"${bg}>
-    <div class="clock"><div class="t">${esc(j.uhrzeit)}</div><div class="d">${esc(dlabel(j.datum))}</div>${dc&&D.dc.ich_bild?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(D.dc.ich_bild)}" alt="">Robin</div>`:""}</div>
+    <div class="clock"><div class="t">${esc(j.uhrzeit)}</div><div class="d">${esc(dlabel(j.datum))}</div>${jk?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(JD().ich_bild||"jack.png")}" alt="">${esc(JN())}</div>`:""}${dc&&D.dc.ich_bild?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(D.dc.ich_bild)}" alt="">Robin</div>`:""}</div>
     ${notes.length?`<div class="notes">${notes.map(n=>`<div class="note"><b>${esc(n.app)} · ${esc(n.uhrzeit)}</b>${esc(n.text)}</div>`).join("")}</div>`:""}
     <div class="grid">${apps.map(([id,l,c,ic,b])=>`<button class="app" onclick="go('${id}')"><i style="background:${c}">${ic}${b?`<span class="badge">${b}</span>`:""}</i>${l}</button>`).join("")}</div>
-    <button class="switch" onclick="toggleDc()">${dc?"Zum normalen Handy":(DCN()+" hervorholen")}</button>
+    ${jk?`<button class="switch" onclick="setDev('normal')">Zurück zu meinem Handy</button>`:`<button class="switch" onclick="toggleDc()">${dc?"Zum normalen Handy":(DCN()+" hervorholen")}</button>`}
+    ${!dc&&!jk?`<button class="switch" style="margin-top:6px;opacity:.8" onclick="setDev('jack')">${esc(JN())}</button>`:""}
     ${live.warn?`<div class="hint">${esc(live.warn)}</div>`:""}
   </div>`;
 }
@@ -269,7 +297,7 @@ function chats(){
     const k=kont(c.mit), m=c.nachrichten[c.nachrichten.length-1]||{}, u=unread(g,c);
     return `<button class="row" onclick="go('chat-${esc(c.mit)}')">${av(k)}<div class="mid"><div class="name">${esc(c.titel||k.name)}</div><div class="prev">${m.von==="ich"?"Du: ":""}${esc(m.text||"")}</div></div><div class="time">${esc(m.uhrzeit||"")}${u?`<div class="ubadge">${u}</div>`:""}</div></button>`}).join("")
     :`<div class="empty">Noch keine Nachrichten.</div>`;
-  return bar(dc?DCN()+" · Nachrichten":"Nachrichten")+`<div class="scroll">${body}<button class="switch" onclick="go('kontakte')">Neuer Chat</button></div>`;
+  return bar(jk?JN()+" · Nachrichten":dc?DCN()+" · Nachrichten":"Nachrichten")+`<div class="scroll">${body}<button class="switch" onclick="go('kontakte')">Neuer Chat</button></div>`;
 }
 
 function ticks(m){
@@ -332,7 +360,7 @@ async function senden(mit,form){
 
 /* ---- Kontakte und Anrufe ---- */
 function anrufListe(g){
-  const base=(g==="dc"?(D.dc.anrufe||[]):(D.anrufe||[])).map(a=>({...a}));
+  const base=(SRC(g).anrufe||[]).map(a=>({...a}));
   for(const a of live.anrufe){ if((a.geraet||"normal")===g) base.push(a); }
   return base.sort((a,b)=>(`${a.datum} ${a.uhrzeit}`).localeCompare(`${b.datum} ${b.uhrzeit}`));
 }
@@ -360,8 +388,8 @@ function waehlt(mit){
   <div class="btns"><button class="cb" style="background:var(--bad)" onclick="go('anrufe')">Auflegen</button></div></div>`;
 }
 function eingehend(){
-  const a=live.anruf, k=(a.geraet==="dc"?D.dc.kontakte:D.kontakte).find(x=>x.id===a.mit)||{name:a.mit,bild:""};
-  return `<div class="call">${av(k,"lg")}<div class="lab">Eingehender Anruf${a.geraet==="dc"?(" · "+DCN()):""}</div><h2>${esc(k.name)}</h2><div class="due">Mobiltelefon</div>
+  const a=live.anruf, k=SRC(a.geraet||"normal").kontakte.find(x=>x.id===a.mit)||{name:a.mit,bild:""};
+  return `<div class="call">${av(k,"lg")}<div class="lab">Eingehender Anruf${a.geraet==="dc"?(" · "+DCN()):a.geraet==="jack"?(" · "+JN()):""}</div><h2>${esc(k.name)}</h2><div class="due">Mobiltelefon</div>
   <div class="btns"><button class="cb" style="background:var(--bad)" onclick="anrufAntwort('abgelehnt')">Ablehnen</button><button class="cb" style="background:#1e9a52" onclick="anrufAntwort('angenommen')">Annehmen</button></div></div>`;
 }
 async function anrufAntwort(s){
@@ -455,7 +483,7 @@ function cloud(){
 
 /* ---- Schul-Laptop ---- */
 let LAP=false, lroute="";
-function setLap(on,r){LAP=on;lroute=r||"";document.body.classList.toggle("lap-on",on);$("#sw-handy").setAttribute("aria-pressed",String(!on));$("#sw-lap").setAttribute("aria-pressed",String(on));
+function setLap(on,r){LAP=on;lroute=r||"";document.body.classList.toggle("lap-on",on);$("#sw-handy").setAttribute("aria-pressed",String(!on&&!jk));$("#sw-jack").setAttribute("aria-pressed",String(!on&&jk));$("#sw-lap").setAttribute("aria-pressed",String(on));
   try{history.replaceState(null,"",on?"#laptop"+(lroute?"-"+lroute:""):(route?"#"+route:location.pathname+location.search))}catch(e){} render();}
 function lgo(r){setLap(true,r);const m=document.querySelector(".lmain");if(m)m.scrollTop=0;}
 const L=()=>D.laptop||{};
@@ -595,8 +623,10 @@ function einstellungen(){
   ${g==="normal"?`<div class="card"><div class="ttl">Bildschirmzeit</div><div class="due">${s&&s.aktiv?`Gesperrt ${esc(s.von)}–${esc(s.bis)} · ${esc(s.grund||"eingestellt von deinen Eltern")}`:"Keine Sperrzeit eingestellt."}</div></div>`:""}
   </div>`;
 }
-const hat=g=>{const b=live.besitz&&live.besitz[g];return !(b&&(b.kyle===false||b.zugriff===false))};
+const hat=g=>{const b=live.besitz&&live.besitz[g];if(g==="jack")return !!(b&&b.kyle===true&&b.zugriff!==false);return !(b&&(b.kyle===false||b.zugriff===false))};
 function gesperrt(){
+  if(jk){const b=(live.besitz&&live.besitz.jack)||{};const txt=b.kyle===true?`${esc(JN())} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:`Das ist ${esc(JN())}. ${b.bei&&b.bei!=="Jack"?"Gerade hat es "+esc(b.bei)+".":"Jack hat es bei sich."}`;
+    return `<div class="call"><div class="lab">Gesperrt</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}<div class="hint">Wenn Jack es dir zeigt oder ausleiht, schreib es im Spielchat.</div><button class="switch" onclick="setDev('normal')">Zurück zu meinem Handy</button></div>`;}
   const g=G(), b=(live.besitz&&live.besitz[g])||{}, other=g==="dc"?"normal":"dc";
   const wer=b.bei?esc(b.bei):"jemand anderes";
   const name=g==="dc"?DCN():"Dein Handy";
@@ -606,7 +636,8 @@ function gesperrt(){
   ${hat(other)?`<button class="switch" onclick="toggleDc()">${other==="dc"?(DCN()+" hervorholen"):"Zum normalen Handy"}</button>`:andersWo(other)}</div>`;
 }
 function andersWo(o){const b=(live.besitz&&live.besitz[o])||{};const n=o==="dc"?DCN():"Normales Handy";const t=b.kyle===false?`${n}: bei ${esc(b.bei||"jemand anderem")}`:(b.zugriff===false?`${n}: ${esc(b.ort||"nicht griffbereit")}`:"");return t?`<div class="due" style="margin-top:14px">${t}</div>`:"";}
-function toggleDc(){dc=!dc;document.getElementById("phone").classList.toggle("dc",dc);go("")}
+function setDev(d){dc=d==="dc";jk=d==="jack";const p=document.getElementById("phone");p.classList.toggle("dc",dc);p.classList.toggle("jk",jk);$("#sw-handy").setAttribute("aria-pressed",String(!LAP&&!jk));$("#sw-jack").setAttribute("aria-pressed",String(!LAP&&jk));go("")}
+function toggleDc(){setDev(dc?"normal":"dc")}
 function render(){
   if(!D) return;
   if(LAP){renderLaptop();return;}
@@ -615,13 +646,13 @@ function render(){
   const j=jetzt();
   $("#st-time").textContent=j.uhrzeit;
   {const a=akkuOf(G()), el=$("#st-batt"); el.textContent=a?(a.laedt?"⚡":"")+a.prozent+" %":"–"; el.className="batt"+(a&&a.laedt?" charge":a&&a.prozent<=15?" low":"");}
-  $("#st-mode").textContent=dc?(D.dc.vpn?.aktiv?DCN()+" · VPN":DCN()):"";
+  $("#st-mode").textContent=jk?JN():dc?(D.dc.vpn?.aktiv?DCN()+" · VPN":DCN()):"";
   {const n=netzOf(G());{const mob=n.balken>0?BAR[n.balken]+" LTE"+(datenLeer(G())&&!n.wlan?" ✕":""):"Kein Netz";$("#st-netz").textContent=n.wlan?(n.balken>0?BAR[n.balken]+" LTE · WLAN":"WLAN"):mob;}$("#st-ton").textContent=TON[tonOf(G())];}
-  if(!dc&&!hat("normal")&&hat("dc")){dc=true;document.getElementById("phone").classList.add("dc");}
+  if(!dc&&!jk&&!hat("normal")&&hat("dc")){dc=true;document.getElementById("phone").classList.add("dc");}
   const v=$("#view"); let h;
   if(!hat(G())) h=gesperrt();
   else if(gesperrtZeit(G())&&!route.startsWith("waehlt-")) h=sperrBild(gesperrtZeit(G()));
-  else if(leer(G())) h=`<div class="call"><div class="lab">Akku leer</div><h2 style="font-size:22px">${dc?DCN():"Dein Handy"} ist aus.</h2><div class="due">Steck es ein, um es zu laden.</div><button class="switch" onclick="laden()">Ladekabel anstecken</button></div>`;
+  else if(leer(G())) h=`<div class="call"><div class="lab">Akku leer</div><h2 style="font-size:22px">${jk?JN():dc?DCN():"Dein Handy"} ist aus.</h2><div class="due">Steck es ein, um es zu laden.</div><button class="switch" onclick="laden()">Ladekabel anstecken</button></div>`;
   else if(live.anruf&&live.anruf.status==="klingelt"&&(live.anruf.geraet||"normal")===G()) h=eingehend();
   else if(route.startsWith("chat-")) h=chat(route.slice(5));
   else if(route.startsWith("mail-")) h=mailOne(route.slice(5));

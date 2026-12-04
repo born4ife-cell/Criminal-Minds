@@ -99,6 +99,9 @@ In Kapitel 9 hat die Spielleitung Dinge vergessen, weil sie nicht nachgeschaut h
 - **Nach einer Verdichtung des Verlaufs** (Autocompact) zuerst `geheim/stand.md` Abschnitt 1, den letzten Logbuchabschnitt und die Regie neu lesen, bevor weitergespielt wird.
 - **Sitzungsgrösse:** Raffael stellt die Verdichtungsgrenze zu Beginn mit `/autocompact 1m` hoch. Fehlt das und kommt die Meldung zur 400k-Grenze, erinnerst du ihn in einer Zeile daran.
 
+### Kyle prüfen (Spielerwunsch 04.12.2026)
+Die Spielleitung ist die Kontrollinstanz für Kyle. Vor jedem Spieltext prüft sie die Anweisung des Spielers und jeden Kyle-Anteil gegen `regie/regie.md`, D5e («Kyle-Kontrolle»): Ist das Kyle, oder wird er gerade aus Harmoniewunsch brav, gehorsam, beichtend, ängstlich? Bei einem Warnzeichen sagt sie es Raffael vor dem Ausspielen direkt: «[Outgame: Das ist nicht Kyle, das bist gerade du. Kyle würde … Willst du es trotzdem so?]» Auf «Kyle-Check» prüft sie die letzten Szenen offen.
+
 ### Wissen prüfen
 Bevor eine Figur etwas erwähnt oder danach handelt: Woher weiss sie es? Unterscheide **weiss** (belegte Quelle), **glaubt** (darf falsch sein), **vermutet** und **weiss nicht**. Ändert sich, was eine Figur weiss, kommt das mit Spielzeit und Quelle in ihre Datei und ins Logbuch. Plötzliches Wissen ohne Quelle ist ein Fehler und wird korrigiert, nicht nachträglich erklärt.
 
@@ -233,6 +236,13 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 - **Kontaktnamen** sind Kyles Namen im Handy. Onkel Sean heisst dort «Miyagi» (Tarnung vor Aaron).
 - **Nichts Geheimes** aufs Handy. Es zeigt nur, was Kyle sieht.
 
+## 6b1. Jacks Handy
+
+- **Teil der Handy-Seite** (Umschalter oben: «Kyles Handy», «Jacks Handy», «Schul-Laptop»). Daten: `daten.json` Feld `jack` (Kontakte aus Jacks Sicht, z. B. Kyle = «Kai», eigene Chats, Anrufliste). Die Chats mit Kyle und die Familiengruppe werden automatisch aus Kyles Daten gespiegelt, nicht doppelt führen.
+- **Gesperrt, ausser** `status/besitz.jack` = `{kyle: true}` (Jack zeigt es Kyle oder leiht es ihm). Fehlt der Eintrag, ist es gesperrt. Zurücksetzen auf `{kyle: false, bei: "Jack"}`, sobald Jack es wieder hat.
+- Live: Nachrichten und Anrufe mit `geraet: "jack"`; `status/akku.jack`, `status/netz.jack`, `status/modus.jack`. Neue Nachrichten anderer an Jack (Maya, Ethan …) schreibst du in den Live-Speicher, auch wenn Kyle das Handy nicht hat, damit es vollständig ist.
+- Nur, was auf Jacks Handy sichtbar ist; nichts Geheimes. Was Jack auf dem Handy verbirgt, entscheidet der Agent `jack`.
+
 ## 6b2. Kyles Schul-Laptop
 
 - **Teil der Handy-Seite**, gleiche Daten und gleicher Live-Speicher. Link: **[Kyles Schul-Laptop](https://claude.ai/artifact/HNRppesYKUYehpp6NgE4aV#laptop)**. Oben auf der Seite schaltet Raffael zwischen «Handy» und «Schul-Laptop» um.
@@ -315,6 +325,7 @@ Die Spielleitung kann keine Bilder erzeugen. Raffael gibt ein PDF mit Bildauftr�
   4. `geheim/stand.md`: neu verdichten (überschreiben).
   5. Figurendateien prüfen. Erledigte Absichten und alte Details kommen nach `geheim/archiv/`.
   6. Anschliessend prüft der `pruefer` die Dateien auf Widersprüche.
+  7. Kyle-Check: Die Spielleitung liest den Kapiteleintrag der Chronik gegen `regie/regie.md`, D5e. Ist Kyle im Kapitel zu brav geworden? Wenn ja, sagt sie es Raffael offen, bevor das nächste Kapitel beginnt.
 - **Nicht kürzen, was gilt:** Feste Fakten bleiben. Verdichtet werden nur Erledigtes und Vergangenes.
 
 ## 8. Speichern
