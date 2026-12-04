@@ -13,6 +13,7 @@ Spielerlesbar. Damit Wege, Entfernungen und Zeiten über die Kapitel gleich blei
 | **Fredericksburg** | Nachbarstadt im Süden | Auto ca. 20 Min. | Einkaufen, Kino, Busbahnhof |
 | **Wasserturm** | stillgelegter Wasserturm, Ort der Gang | (Kyle kennt den Weg, Lage nicht notiert) | Lost Place, Parkour Anfang November |
 | **Treffpunkt Freitag** | alte Textilfabrik an der Brooke Road, hinter der Bahnlinie, Loch im Zaun beim Wasserturm (Harley, Fr 16:02) | Fr 21:30 | Kyle hat um 18:34 abgesagt und ist nicht hingegangen |
+| **Rossis Haus** | auf dem Land westlich von Quantico, Richtung Nokesville; langer Kiesweg, Vorplatz | Auto ca. 45 Min. ab der Akademie | Grosses Steinhaus. Erdgeschoss: Eingangshalle mit Garderobe, links Rossis Arbeitszimmer, rechts hinten die grosse Küche (Kochinsel), offen zum Esszimmer mit langem Tisch, Wohnzimmer mit Kamin zum Garten, hinten Terrasse mit Weinlaube (im Winter Heizpilze). Thanksgiving 2018 mit dem ganzen Team. |
 | **Dach des Geräteschuppens** | Campus der Akademie, hinter der Kletterhalle, am Waldrand | – | Flaches Dach, nur kletternd über Regenrinne und Fenstersims erreichbar. Hinter einem Lüftungskasten von unten nicht zu sehen. Blick über den Wald. Mobilfunk ca. 3 Balken. Kyles Rückzugsort (Kap. 2). Weg vom Sporttrakt über den Seitenausgang. |
 
 ## Pinnwände und der Code der Schüler (Spielerfestlegung Kap. 4)
