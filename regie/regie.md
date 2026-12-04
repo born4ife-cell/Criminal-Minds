@@ -85,6 +85,7 @@ D4d. LANGZEITBOGEN (ZIEL FÜR DAS ROMANENDE, NICHT VORZEITIG)
 - Diese Momente entstehen aus dem Fall, langsam, mit Rückschlägen.
 - JACK IST KEINE NEBENFIGUR (Spielerfestlegung 30.11.2026): Er ist so wichtig wie Aaron, Haley und Kyle und hat einen eigenen Langzeitbogen: echt werden, Nein sagen lernen, und irgendwann bricht seine Fassade. Er ist der Spiegel zu Kyle: Kyle zeigt alles und wird geliebt, Jack zeigt nichts und fürchtet, nur deshalb geliebt zu werden. Die Einzelheiten plant die Spielleitung im Hintergrund; sie entstehen aus dem Spiel, langsam, mit Rückschlägen, ohne zu harmonisches Ende.
 - KEIN ZU HARMONISCHES ENDE: Der Spieler plant möglicherweise mehrere aufeinander aufbauende Fälle mit der Familie. Am Ende des ersten Falls soll ein guter Weg sichtbar sein, aber nicht alles gelöst. Aarons Kontrollzwang und viele alte Konflikte dürfen bestehen bleiben.
+- STAFFELN (Spielerfestlegung 04.12.2026): Der jetzige Fall ist Staffel 1. Der Spieler will danach unbedingt weitere Staffeln mit derselben Familie und Welt spielen. Darum: Die Welt, die Figuren und ihre Entwicklung bleiben nach dem Fall vollständig erhalten (nichts schliessen, nichts «zu Ende erzählen»). Das Staffelende löst den Fall, lässt aber persönliche Fäden offen (Aaron und Kyle, Jack, die Gang, Robin, das Baby, Freundschaften), an die eine Staffel 2 anknüpfen kann.
 
 D4e. AARONS HERKUNFT UND SELBSTRECHTFERTIGUNG (SPIELERSETZUNG)
 - Aarons Vater war gewalttätig (wie in der Serie). Aaron hat sich geschworen, nie so zu werden, und wiederholt Teile des Musters bei Kyle.
