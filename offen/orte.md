@@ -20,3 +20,5 @@ Spielerlesbar. Damit Wege, Entfernungen und Zeiten über die Kapitel gleich blei
   - «Sonnig» = alles okay. «Gewitter» = Ärger zu Hause. «Nebel» = etwas ist komisch, jemand lügt oder etwas stimmt nicht. «Wind von draussen» = jemand Fremdes meldet sich oder will etwas. «Tagebuch» = Lernjournal. «Schauen wir nach dem Wetter» = Treffen.
   - Antwort mit Strichen unter dem Zettel: Ein Strich heisst «bei mir auch».
 - Wo: die grosse Pinnwand vor der Mensa und die kleinere im Gang bei den Spinden der Elftklässler.
+
+**Covenant Ridge Academy, Kurssystem (Spielerfestlegung 04.12.2026, Kap. 10):** Es gibt Altersstufen und Themen je Stufe, aber keine starren Klassen. Wer in einem Fach weiter ist, besucht den Kurs einer höheren Stufe (z. B. Mathematik eine Stufe höher). Ausnahme: Förderprogramme sind für bestimmte Altersstufen reserviert, damit jede Stufe eigene hat; dort braucht es für Jüngere eine Sonderbewilligung (Gremium, Schulleitung). Das Informatik-Förderprogramm bei Mr Bennett ist für die 12. Klasse und das PG-Jahr (18–19), zwölf Plätze; Kyle ist mit Ausnahme der dreizehnte. David, Yannick und Priya sind 12. Klasse und besuchen trotzdem Kurse mit Kyle und Jack.
