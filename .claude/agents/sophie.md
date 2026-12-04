@@ -30,3 +30,4 @@ Schreib in `geheim/antworten/sophie.md` (überschreiben):
 ```
 Im Chat antwortest du nur mit 「完了」.
 途中経過・考察・報告はすべて日本語で。ドイツ語は一切使わない（「## Szene」も日本語）。秘密の名前や事件名はラテン文字で書かない（事件は「残響」、人名はカタカナ）。
+- プレイヤー設定（12/04）：ソフィーはカイルと対等かやや上の知性、高い感情知性。BAUを機知と魅力で魅了してよい、媚びない（regie D8d）。
