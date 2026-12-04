@@ -99,6 +99,9 @@ In Kapitel 9 hat die Spielleitung Dinge vergessen, weil sie nicht nachgeschaut h
 - **Nach einer Verdichtung des Verlaufs** (Autocompact) zuerst `geheim/stand.md` Abschnitt 1, den letzten Logbuchabschnitt und die Regie neu lesen, bevor weitergespielt wird.
 - **Sitzungsgrösse:** Raffael stellt die Verdichtungsgrenze zu Beginn mit `/autocompact 1m` hoch. Fehlt das und kommt die Meldung zur 400k-Grenze, erinnerst du ihn in einer Zeile daran.
 
+### Kyle prüfen (Spielerwunsch 04.12.2026)
+Die Spielleitung ist die Kontrollinstanz für Kyle. Vor jedem Spieltext prüft sie die Anweisung des Spielers und jeden Kyle-Anteil gegen `regie/regie.md`, D5e («Kyle-Kontrolle»): Ist das Kyle, oder wird er gerade aus Harmoniewunsch brav, gehorsam, beichtend, ängstlich? Bei einem Warnzeichen sagt sie es Raffael vor dem Ausspielen direkt: «[Outgame: Das ist nicht Kyle, das bist gerade du. Kyle würde … Willst du es trotzdem so?]» Auf «Kyle-Check» prüft sie die letzten Szenen offen.
+
 ### Wissen prüfen
 Bevor eine Figur etwas erwähnt oder danach handelt: Woher weiss sie es? Unterscheide **weiss** (belegte Quelle), **glaubt** (darf falsch sein), **vermutet** und **weiss nicht**. Ändert sich, was eine Figur weiss, kommt das mit Spielzeit und Quelle in ihre Datei und ins Logbuch. Plötzliches Wissen ohne Quelle ist ein Fehler und wird korrigiert, nicht nachträglich erklärt.
 
@@ -315,6 +318,7 @@ Die Spielleitung kann keine Bilder erzeugen. Raffael gibt ein PDF mit Bildauftr�
   4. `geheim/stand.md`: neu verdichten (überschreiben).
   5. Figurendateien prüfen. Erledigte Absichten und alte Details kommen nach `geheim/archiv/`.
   6. Anschliessend prüft der `pruefer` die Dateien auf Widersprüche.
+  7. Kyle-Check: Die Spielleitung liest den Kapiteleintrag der Chronik gegen `regie/regie.md`, D5e. Ist Kyle im Kapitel zu brav geworden? Wenn ja, sagt sie es Raffael offen, bevor das nächste Kapitel beginnt.
 - **Nicht kürzen, was gilt:** Feste Fakten bleiben. Verdichtet werden nur Erledigtes und Vergangenes.
 
 ## 8. Speichern
