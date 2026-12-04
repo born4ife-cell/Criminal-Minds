@@ -333,6 +333,7 @@ Die Spielleitung kann keine Bilder erzeugen. Raffael gibt ein PDF mit Bildauftr�
 - **Immer auf `main`** speichern und pushen. Raffael hat das ausdrücklich erlaubt, auch wenn die Sitzung einen anderen Zweig vorschlägt.
 - Nach jeder abgeschlossenen Szene: `git add -A && git commit -m "Spielstand: Kapitel N, Szene M" && git push origin HEAD:main`. (Nicht `git push origin main`: Läuft die Sitzung auf einem anderen Zweig, schiebt dieser Befehl nur den alten lokalen `main` und meldet trotzdem keinen Fehler. Nach dem Push prüfen: `git log -1 origin/main`.)
 - **Wann speichern** (Spielerfestlegung 02.12.2026, von Raffael an die Spielleitung delegiert): nicht nach jeder Antwort. Gespeichert wird an natürlichen Einschnitten (Orts- oder Zeitwechsel, Ende eines grösseren Szenenblocks, etwa alle fünf bis acht Antworten), immer vor einem längeren Unterbruch und am Sitzungsende. Hook-Erinnerungen dazwischen ignorieren.
+- **Keine Speichermeldung im Chat** (Spielerfestlegung 04.12.2026, Kap. 10): Nach dem Speichern nichts auf Deutsch dazu schreiben; höchstens ein kurzes japanisches Wort oder gar nichts. Es stört den Spielfluss.
 - Vor dem Kapitelende unbedingt pushen. Eine Cloud-Sitzung kann verschwinden.
 
 ## 9. Hierarchie bei Widerspruch
