@@ -72,6 +72,7 @@ Ausführliche Regie zu Kyle: `regie/regie.md`, D5, D11a–D11c.
 - Laurent unterrichtet Kyle seit Spätsommer 2017 und stellt ihn seither bloss. Sie ist Ulrichs Tante. Locker vierzig Vorfälle. Kyle hat es den Eltern lange nicht gesagt, aus Stolz: Er wollte es allein regeln und kein Papasöhnchen sein. Laurent wollte den beliebten Französischkurs für Begabte, den jetzt Mom gibt; seither hat sie Kyle auf dem Kieker. Jack weiss alles, hat vieles selbst gesehen und Kyle immer wieder gedrängt, es den Eltern zu sagen. Am Do 15.11. abends hat Jack es den Eltern erzählt (19:37), danach Kyle selbst, was an diesem Tag in der Stunde passiert ist (19:40).
 
 ## Ulrich
+- **Das Video an den Rektor** (Spielerfestlegung 04.12.2026, Kap. 11): Als Ulrich Kyle 2016 vorwarf, er habe das Originalvideo anonym an den Rektor geschickt, hat Kyle nachgeschaut, woher es kam: vom Anschluss der Familie zu Hause, also Jack. Kyle weiss es seit damals und hat nie etwas gesagt. Am Mi 21.11.2018, 20:43 hat Jack es ihm selbst gestanden; Kyle: «Weiss ich längst. Bruder ist Bruder.»
 - Seit Herbst 2016: Ulrichs Clique sperrte den Siebtklässler Noah Fisher im Geräteraum ein und verbreitete ein Video davon. Kyle holte Noah raus, schlug Ulrich am nächsten Morgen vor allen ins Gesicht und wurde drei Tage suspendiert; Ulrich kam davon, Dad glaubte der Schule. Noah verliess die Akademie. Seitdem hasst Kyle Ulrich.
 
 ## Jack und Dads Zorn
