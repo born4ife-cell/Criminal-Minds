@@ -111,6 +111,11 @@
       "name": "Dave Rossi",
       "bild": "",
       "gross": "gross/rossi.webp"
+    },
+    {
+      "id": "team-a",
+      "name": "Team A",
+      "bild": ""
     }
   ],
   "chats": [
@@ -305,6 +310,34 @@
           "uhrzeit": "16:41",
           "text": "Er denkt das nicht, Schatz. Er hat mir selbst gesagt, dass du's nicht warst. Und sie heisst Madame Laurent, auch wenn du wütend bist. Bis heute Abend. ❤️",
           "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-20",
+          "uhrzeit": "10:12",
+          "text": "Mon cœur, ich hab Mr Bennetts Eintrag gelesen. Zehnte Klasse zwischen lauter Zwölften, und gleich die Teamleitung. Ich bin so stolz auf dich, du hast keine Ahnung. Heute Nachmittag erzählst du mir alles, ja? 💛",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-20",
+          "uhrzeit": "10:13",
+          "text": "Orthopädie heute 15:30 in Fredericksburg, Dr. Alvarez. Ich hol dich um 14:50 am Haupteingang ab. Bis dahin beim Bouldern bei Coach Reyes zuschauen, nicht klettern. Frischkäse ist auch schon besorgt.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-20",
+          "uhrzeit": "12:24",
+          "text": "Danke, Mom ❤️ Erzähl ich dir alles. 14:50 Haupteingang, bin da.",
+          "gelesen": true
+        },
+        {
+          "von": "mom",
+          "datum": "2018-11-20",
+          "uhrzeit": "13:20",
+          "text": "Ich weiss Bescheid. Ich liebe euch beide. Bleibt, wo ihr seid, Dad ist gleich da. ❤️",
+          "gelesen": true
         }
       ]
     },
@@ -393,6 +426,62 @@
           "datum": "2018-11-13",
           "uhrzeit": "22:37",
           "text": "Wenn du nicht über deine Fälle redest, kann ich ja auch nicht mit dir über deine Fälle reden, über die du nicht mit mir redest. Ich kenne keinen, der jemanden kennt. Handyzeit ist vorbei, ist nach 22 Uhr. Bis irgendwann.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-20",
+          "uhrzeit": "13:08",
+          "text": "📷 Foto: Aussenumschlag (Etikett, Poststempel)",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-20",
+          "uhrzeit": "13:08",
+          "text": "📷 Foto: Innenumschlag, Etikett «ECHO 3»",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-20",
+          "uhrzeit": "13:08",
+          "text": "📷 Foto: Brief, ganzes Blatt und Nahaufnahme",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-21",
+          "uhrzeit": "16:59",
+          "text": "Hab's Bennett heute früh persönlich gesagt, wie du wolltest. Neue Frage, von ihm genehmigt, das ganze Team ist dabei: «Macht Strenge kriminell? Erziehungsstil und Jugenddelinquenz – eine Vorhersage aus Langzeitdaten.» Nichts mit gefälschten Einträgen. 😇",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-21",
+          "uhrzeit": "16:59",
+          "text": "Falls du Lust hast: Wir suchen noch einen externen Berater mit Praxiserfahrung. Am liebsten jemanden, der beide Seiten der Frage kennt.",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-21",
+          "uhrzeit": "17:05",
+          "text": "Gelesen. Heute Abend.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-21",
+          "uhrzeit": "18:25",
+          "text": "Klappt das mit der Beratung? Ich frage für einen Freund.",
+          "gelesen": true
+        },
+        {
+          "von": "dad",
+          "datum": "2018-11-21",
+          "uhrzeit": "18:27",
+          "text": "Sag deinem Freund: Die Antwort kam um 17:05. Lies sie.",
           "gelesen": true
         }
       ]
@@ -524,6 +613,55 @@
           "datum": "2018-11-19",
           "uhrzeit": "10:22",
           "text": "👍",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-20",
+          "uhrzeit": "08:17",
+          "text": "Und? Sieht alles gut aus bei dir?",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-20",
+          "uhrzeit": "08:18",
+          "text": "Noch im Wartezimmer. Mom liest einen Elternratgeber über Jugendliche und Stress und unterstreicht Sachen. Mit Bleistift. Hilfe.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-20",
+          "uhrzeit": "08:18",
+          "text": "Ich meld mich, wenn ich durch bin. Grüne Schüssel nicht vergessen.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-20",
+          "uhrzeit": "08:19",
+          "text": "Soll ich ihr was Schlimmes schreiben, dann vergisst sie sicher den Ratgeber. Die arme, muss in ihrem hohen Alter alles nochmal von vorne beginnen, eyeyey...",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-20",
+          "uhrzeit": "09:14",
+          "text": "Herz läuft, Hirn vermutlich auch. EKG sauber, Blutwerte kommen Freitag. Bis Freitag kein Spiel, heisst: Ich sitz mit dir auf der Bank. Mom hat geweint. Vor Erleichterung.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-20",
+          "uhrzeit": "09:15",
+          "text": "Und lass den Ratgeber in Ruhe. Der ist bis Kapitel 7 durchunterstrichen. In der nächsten Auflage stehen wir drin.",
+          "gelesen": true
+        },
+        {
+          "von": "jack",
+          "datum": "2018-11-20",
+          "uhrzeit": "09:39",
+          "text": "Bin da. Schaff's noch zum Sport. Halt mir nen Platz frei, König der Bank.",
           "gelesen": true
         }
       ]
@@ -952,6 +1090,55 @@
           "uhrzeit": "20:32",
           "text": "Passt so. Lad's hoch, mit beiden Namen, dann ist es bei mir auch abgegeben. Danke.",
           "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:50",
+          "text": "20:49 hochgeladen, beide Namen.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:51",
+          "text": "Nach der Hand frag ich nicht mehr. Telefonieren kann ich morgen in der Pause. Mehr nicht.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:51",
+          "text": "Super, danke dir <3 Wir sehen uns morgen doch eh in der Schule, Mittagessen in der Mensa?",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:58",
+          "text": "Mensa mit Natalie. Am Fenster, wie immer. Wenn du willst, komm halt.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-19",
+          "uhrzeit": "20:58",
+          "text": "Und ein Herz macht fünf Tage nicht wett.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-20",
+          "uhrzeit": "07:00",
+          "text": "Ich machs wieder gut, versprochen.",
+          "gelesen": true
+        },
+        {
+          "von": "sophie",
+          "datum": "2018-11-20",
+          "uhrzeit": "07:06",
+          "text": "Versprechen brauch ich keine. Ich zähl, was du machst.",
+          "gelesen": true
         }
       ]
     },
@@ -1019,6 +1206,20 @@
           "datum": "2018-11-19",
           "uhrzeit": "08:19",
           "text": "Gut. Mehr wollte ich nicht wissen. 🙂",
+          "gelesen": true
+        },
+        {
+          "von": "natalie",
+          "datum": "2018-11-20",
+          "uhrzeit": "14:10",
+          "text": "Hey. Alles okay? Du sahst hinter der Scheibe aus wie ein Aquariumfisch.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2018-11-20",
+          "uhrzeit": "14:12",
+          "text": "Familienkram, alles gut. Ich geh heute früher. Sag Sophie: Die echten Muffins kommen morgen.",
           "gelesen": true
         }
       ]
@@ -1249,6 +1450,12 @@
     },
     {
       "mit": "sean",
+      "nachrichten": []
+    },
+    {
+      "mit": "team-a",
+      "titel": "Team A",
+      "gruppe": true,
       "nachrichten": []
     }
   ],
@@ -1810,10 +2017,18 @@
     },
     {
       "datum": "2018-11-22",
-      "von": "15:00",
+      "von": "",
       "bis": "",
-      "titel": "Thanksgiving-Essen",
+      "titel": "Thanksgiving bei Rossi (BAU-Team, Uhrzeit offen)",
       "wer": "gemeinsam"
+    },
+    {
+      "datum": "2018-11-23",
+      "von": "12:00",
+      "bis": "12:00",
+      "bis_datum": "2018-11-24",
+      "titel": "Turkey Jam 2018 (Code-Marathon, online, Nickname Leftovers)",
+      "wer": "kyle"
     },
     {
       "datum": "2019-10-04",
@@ -1865,8 +2080,9 @@
     {
       "fach": "Physik",
       "aufgabe": "MotorLab-Messreihe 2 auswerten (mit Sophie)",
+      "stand": "Mo 19.11., 20:32: Abgleich Schluss und Abbildung 3 an Sophie geschickt, Sophie lädt mit beiden Namen hoch (für Kyle erledigt)",
       "faellig": "2018-11-20 10:50",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "fach": "Lernjournal",
@@ -1918,7 +2134,8 @@
       "fach": "Informatik-Förderprogramm (Bennett)",
       "aufgabe": "Team Fälschungserkennung (Kyle als Teamleitung, mit David, Yannick, Priya, Marcus): eine Seite Plan plus eine Seite «Warum diese Frage»; erste Fassung des Protokolls, wie die Testfälschungen in der Datenkopie erzeugt werden; die halbe Seite «Wann ist die Mensa voll?» um die Unsicherheit der Zahlen ergänzen. Datenfragen: Mi 15:10–16:00 bei Bennett.",
       "faellig": "2018-11-27 08:20",
-      "erledigt": false
+      "erledigt": true,
+      "stand": "Überholt Mi 21.11., 07:52: Fragestellung gewechselt, ersetzt durch «Warum diese Frage» + Sechswochenplan (neue Frage)."
     },
     {
       "fach": "Mathematik (Okafor)",
@@ -1944,7 +2161,7 @@
     {
       "fach": "Informatik-Förderprogramm (Bennett)",
       "aufgabe": "Eine Seite ‹Warum diese Frage› (alte und neue Frage) und überarbeiteter Sechswochenplan (Team)",
-      "stand": "Entwurf Kyle Mi 21.11., 16:18, mit dem Team geteilt",
+      "stand": "Entwurf Kyle Mi 16:18, Sechswochenplan Mi 19:22 ergänzt (85 %, Einschätzung 88 %); fehlt Priya (Nutzungsbedingungen) und Marcus (Gegenargumente)",
       "faellig": "2018-11-27 08:20",
       "erledigt": false
     },
@@ -2122,7 +2339,7 @@
   ],
   "konto": {
     "karte": "Junior Family Card ••• 4417",
-    "stand": 49.27,
+    "stand": 29.28,
     "buchungen": [
       {
         "datum": "2018-11-01",
@@ -2219,6 +2436,12 @@
         "uhrzeit": "12:59",
         "ort": "Mensa Akademie (Karottenmuffin)",
         "betrag": -2.6
+      },
+      {
+        "datum": "2018-11-21",
+        "uhrzeit": "19:24",
+        "ort": "TURKEYJAM.GG, online (Teilnahmegebühr Code-Marathon)",
+        "betrag": -19.99
       }
     ]
   },
@@ -2278,6 +2501,22 @@
       "richtung": "ein",
       "verpasst": false,
       "dauer": "2:41"
+    },
+    {
+      "mit": "dad",
+      "datum": "2018-11-20",
+      "uhrzeit": "13:05",
+      "richtung": "aus",
+      "verpasst": false,
+      "dauer": "7:12"
+    },
+    {
+      "mit": "mom",
+      "datum": "2018-11-21",
+      "uhrzeit": "18:30",
+      "richtung": "aus",
+      "verpasst": false,
+      "dauer": "0:52"
     }
   ],
   "benachrichtigungen": [
@@ -4262,6 +4501,34 @@
             "datum": "2018-11-19",
             "uhrzeit": "20:54",
             "text": "Okay, 21:15. Sie ist froh. Danke, ihr zwei.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-19",
+            "uhrzeit": "21:48",
+            "text": "Kein brauchbares Foto. Auf der Gemeindeseite steht nur sein Vorname, Caleb, bei der Jugendarbeit am Abend, auf dem Gruppenbild ist er verdeckt.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2018-11-19",
+            "uhrzeit": "21:48",
+            "text": "Du hast recht. Wir sagen es morgen früh unserem Dad, Kai und ich zusammen. Bitte frag Maddie, ob wir dabei sagen dürfen, dass sie es uns erzählt hat. Ohne ihr Okay nennen wir sie nicht.",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-19",
+            "uhrzeit": "22:16",
+            "text": "Maddie sagt ja. Sie will nur, dass ihre Mom es zuerst von ihr hört. Sie sagt es ihr morgen früh vor der Schule.",
+            "gelesen": true
+          },
+          {
+            "von": "maya",
+            "datum": "2018-11-19",
+            "uhrzeit": "22:17",
+            "text": "Danke, dass ihr fragt.",
             "gelesen": true
           }
         ]
