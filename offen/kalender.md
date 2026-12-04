@@ -200,7 +200,7 @@ MO 19.11., ABEND (erledigt bis 20:41; Stand Ende Kapitel 9)
 - Maddie: Maya meldete über Jack, Maddie habe nachmittags einen Termin, ein Anruf sei eher abends möglich; heute Abend kein Anruf zustande gekommen, Zeit offen (Jack stimmt sie ab)
 
 DI 20.11./MI 21.11. (Kyle, offen)
-- Di 20.11., 15:30 Orthopädie Fredericksburg (Dr. Alvarez), Mom holt Kyle um 14:50 am Haupteingang ab (Mom, 10:13)
+- [x] Di 20.11., 15:30 Orthopädie Fredericksburg (Dr. Alvarez): Kahnbein-Haarriss bestätigt, schwarzer Unterarmgips mit Daumen, 6 Wochen; Kontrolle Di 4.12., Mom holt Kyle um 14:50 am Haupteingang ab (Mom, 10:13)
 - Mi 21.11., 17:00 Physiklabor mit Sophie (sie fragt, Kyle sagt zu; Mi ist um 12:00 Schluss)
 - Mi 21.11. Englisch: Gatsby Kap. 8
 - Orthopädie (Di oder Mi), Gips; Start Förderprogramm Di 08:20; Physik Di 10:50 (Sophie schreibt den Schluss, lädt Mo vor 21:00 hoch)
