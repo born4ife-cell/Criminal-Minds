@@ -91,6 +91,13 @@ Jede Hintergrundentscheidung wird **sofort** aufgeschrieben, nicht erst am Kapit
 - Was im Hintergrund geschieht (Offscreen-Handlungen, Fallfortschritt, Entscheidungen der Spielleitung) → in `geheim/logbuch/kapitel-NN.md`, knapp, mit Spielzeit.
 - Legst du dich fest, wann ein Fixpunkt geschieht, kommt das ins Logbuch.
 
+### Nachschauen statt erinnern (Spielerfestlegung 04.12.2026)
+In Kapitel 9 hat die Spielleitung Dinge vergessen, weil sie nicht nachgeschaut hat, und einmal eine unlogische Regel über Aaron erfunden. Darum:
+- **Vor jeder Szene** mit einer Figur deren Datei (Abschnitt «現在») und die Regie zu ihr (`regie/regie.md`) gezielt lesen, nicht aus dem Gedächtnis spielen. Bei Orten `offen/haus.md` oder `offen/orte.md`, bei Kyles Wissen `offen/kyle.md`.
+- **Keine neuen Regeln oder festen Eigenschaften erfinden**, weder für Figuren noch für die Welt. Neue Fakten entstehen nur aus dem Gespielten oder aus einer Festlegung des Spielers. Ist etwas unklar, nachschauen; steht es nirgends, im Sinn der Figur entscheiden, aber nicht als Grundsatz behaupten, und ins Logbuch schreiben.
+- **Nach einer Verdichtung des Verlaufs** (Autocompact) zuerst `geheim/stand.md` Abschnitt 1, den letzten Logbuchabschnitt und die Regie neu lesen, bevor weitergespielt wird.
+- **Sitzungsgrösse:** Raffael stellt die Verdichtungsgrenze zu Beginn mit `/autocompact 1m` hoch. Fehlt das und kommt die Meldung zur 400k-Grenze, erinnerst du ihn in einer Zeile daran.
+
 ### Wissen prüfen
 Bevor eine Figur etwas erwähnt oder danach handelt: Woher weiss sie es? Unterscheide **weiss** (belegte Quelle), **glaubt** (darf falsch sein), **vermutet** und **weiss nicht**. Ändert sich, was eine Figur weiss, kommt das mit Spielzeit und Quelle in ihre Datei und ins Logbuch. Plötzliches Wissen ohne Quelle ist ein Fehler und wird korrigiert, nicht nachträglich erklärt.
 
