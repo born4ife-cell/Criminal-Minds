@@ -200,6 +200,9 @@ MO 19.11., ABEND (erledigt bis 20:41; Stand Ende Kapitel 9)
 - Maddie: Maya meldete über Jack, Maddie habe nachmittags einen Termin, ein Anruf sei eher abends möglich; heute Abend kein Anruf zustande gekommen, Zeit offen (Jack stimmt sie ab)
 
 DI 20.11./MI 21.11. (Kyle, offen)
+- Di 20.11., 15:30 Orthopädie Fredericksburg (Dr. Alvarez), Mom holt Kyle um 14:50 am Haupteingang ab (Mom, 10:13)
+- Mi 21.11., 17:00 Physiklabor mit Sophie (sie fragt, Kyle sagt zu; Mi ist um 12:00 Schluss)
+- Mi 21.11. Englisch: Gatsby Kap. 8
 - Orthopädie (Di oder Mi), Gips; Start Förderprogramm Di 08:20; Physik Di 10:50 (Sophie schreibt den Schluss, lädt Mo vor 21:00 hoch)
 - Di 08:20: Förderprogramm Informatik, halbe Seite zu Sensordaten (schon hochgeladen Mo 18:24; Ausdruck mitbringen, David)
 - Mi 08:20: Mathe S. 121 Nr. 2–7 (schon hochgeladen Mo 18:23); Mi 11:25: Gatsby Kap. 8 (Parker)
@@ -316,6 +319,10 @@ Mo 19.11., 14:01, Englisch, Mrs Parker: «Pünktlich. Kapitel 7 gelesen. Kyle de
 Mo 19.11., 15:01, Religion und Ethik, Mr Whitaker: «Thema Organspende (Zustimmungs- oder Widerspruchslösung). Kyle hörte zu, beteiligte sich kaum und wirkte erschöpft. Arbeitsblatt im Unterricht vollständig bearbeitet.»
 Mo 19.11., 16:01, Kung-Fu, Mr Henderson: «Wegen der Schiene (Attest) nur Beinarbeit und Stände, keine Partnerübungen. Hat sich daran gehalten und ruhig mitgemacht.»
 Di 20.11., 08:55, Informatik – Förderprogramm, Mr Bennett: «Kyle hat die Hausaufgabe pünktlich abgegeben: analytisch stark, die Unsicherheit der Zahlen fehlte. Nachbessern bis Dienstag. In der Gruppenarbeit hat er von sich aus eine eigene Fragestellung vorgeschlagen und vor der Gruppe begründet, auch gegen Zwischenfragen der Älteren. Ich habe sie zugelassen, mit Auflagen: Daten nur in der Kopie, alles protokolliert, realistischer Zeitplan, eine Seite «Warum diese Frage». Teamleitung bei Kyle; fünf Personen sind viel. Handverletzung berücksichtigt, Attest liegt bei den Eltern. Keine Beanstandung. Hohe Erwartung.»
+Di 20.11., 09:50, Englisch, Mrs Parker: «Kapitel 7 gründlich gelesen. Präziser Beitrag zu Nick als unzuverlässigem Erzähler, mit zwei passenden Belegstellen. Notizen per Diktat, ordentlich. Hausaufgabe: Kapitel 8 bis Mittwoch.»
+Di 20.11., 10:40, Sport – Basketball, Mr Henderson: «Pünktlich. Wegen der Handverletzung vom Spiel befreit (Attest bitte nachreichen). Hat das Spiel aufmerksam verfolgt und auf Nachfrage eine treffende taktische Beobachtung beigesteuert.»
+Di 20.11., 11:30, Physik, Mr Sullivan: «MotorLab-Auswertung zusammen mit Sophie Ward fristgerecht eingereicht. Einstieg ins neue Thema Impuls und Stösse: aufmerksam, schnelle Überschlagsrechnungen im Kopf. Handverletzung berücksichtigt.»
+Di 20.11., 12:20, Französisch – Lernzeit, Simon: «Französisch bei mir statt in der Grundgruppe. Subjonctif-Übungen am Laptop per Diktat, zehn von vierzehn richtig. Lange konzentriert, gegen Ende abgelenkt und gut gelaunt. Weiter so.»
 
 ====================================================================
 8. NOTEN HERBSTSEMESTER 2018/19 (Stand Fr 16.11., Spielerfestlegung: Semesterverlauf bis 09.11. nachträglich festgelegt)
