@@ -66,7 +66,7 @@ Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 - **Geschirrspüler** neben der Spüle (Spielerfestlegung 02.12.2026). Von Hand gespült werden nur grosse Töpfe, Pfannen und was nicht in die Maschine darf; alles andere wird kurz abgespült und eingeräumt. Ein- und Ausräumen ist Kyles Ämtli (vergisst er oft).
 - In der Mitte die Kücheninsel mit Holzplatte, zwei, drei Hocker davor, oft für schnelles Frühstück, Hausaufgaben oder kurze Gespräche. Eine Obstschale.
 - Dahinter offen der Essbereich: runder Holztisch mit sechs Stühlen, Lampe darüber, Teppich, Fenster mit Vorhängen.
-> **AKTUELLER ZUSTAND, VERBINDLICH (seit Fr 23.11.2018, ca. 06:50, bis Sa 24.11., ca. 12:00):** Auf dem Esstisch, Fensterseite, steht Kyles Gaming-PC für das Turkey Jam (Dads Entscheidung; Steckerleiste und Netzkabel liegen dort, zwei Bildschirme bringt Dad aus der Garage, Tastatur und Maus Kyle). Gegessen wird bis Samstag an der Kücheninsel. Danach kommt der PC zurück in die Garage.
+> **AKTUELLER ZUSTAND, VERBINDLICH (seit Fr 23.11.2018, ca. 06:50, bis Sa 24.11., ca. 12:00):** Auf dem Esstisch, Fensterseite, steht Kyles Gaming-PC für das Turkey Jam (Dads Entscheidung; Steckerleiste und Netzkabel liegen dort, zwei Bildschirme hat Dad aufgestellt; Tastatur, Maus, Makropad, Notizblock von Kyle; Schul-Laptop daneben). Gegessen wird bis Samstag an der Kücheninsel. Danach kommt der PC zurück in die Garage.
 
 **Wohnzimmer** (`kueche-wohnzimmer.png`)
 - Grosses beiges Dreiersofa mit Kissen und Wolldecke; rechts ein dunkelbrauner Ledersessel (Aarons Platz), links ein heller Stoffsessel.
@@ -81,7 +81,7 @@ Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 > - KEIN Schreibtisch (Platte gesprungen und eingedellt, mit den Beinen in der Garage, neuer Schreibtisch «nächste Woche», die Hälfte zahlt Kyle; noch nicht gekauft).
 > - KEINE Schreibtischlampe (kaputt).
 > - KEIN Gaming-PC, keine Monitore, KEIN Schul-Laptop und KEIN Handy (nachts in der Küche). (Überholt: «wohin der PC fürs Jam kommt, ist offen». Seit Fr 23.11., ca. 06:50 entschieden, siehe Essbereich.)
-> - Noch da: der Boxsack, der Schrank, der Gaming-Stuhl (unbeschädigt). Die Tür hängt wieder (seit So 18.11.; zu ja, abschliessen nein).
+> - Noch da: der Boxsack, der Schrank, der Gaming-Stuhl (unbeschädigt). (Seit Fr 23.11., 08:12: Kyles Makropad, drei Drehräder, zwölf Tasten, ist aus dem Schrank geholt und steht unten am Esstisch beim PC.) Die Tür hängt wieder (seit So 18.11.; zu ja, abschliessen nein).
 > - Niemand setzt sich auf «Kyles Bett» in Kyles Zimmer und niemand stellt dort etwas auf «den Schreibtisch»: beides gibt es nicht.
 - Dunkelgraue Wände, dunkle Vorhänge, gedämpftes Licht, blaue LED-Leiste hinter dem Fernseher.
 - Boxsack an einer Kette von der Decke, rote Boxhandschuhe an der Wand.
