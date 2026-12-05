@@ -99,6 +99,13 @@ In Kapitel 9 hat die Spielleitung Dinge vergessen, weil sie nicht nachgeschaut h
 - **Nach einer Verdichtung des Verlaufs** (Autocompact) zuerst `geheim/stand.md` Abschnitt 1, den letzten Logbuchabschnitt und die Regie neu lesen, bevor weitergespielt wird.
 - **Sitzungsgrösse:** Raffael stellt die Verdichtungsgrenze zu Beginn mit `/autocompact 1m` hoch. Fehlt das und kommt die Meldung zur 400k-Grenze, erinnerst du ihn in einer Zeile daran.
 
+### Zustände nachführen (Spielerfestlegung 05.12.2026, Kap. 12)
+Ändert sich im Spiel ein physischer Zustand (wer wo schläft, Möbel, Zimmer, Geräte, Gegenstände, kaputte oder ersetzte Dinge, wo etwas liegt), wird das **sofort** nachgetragen, nicht erst am Kapitelende:
+- im Abschnitt «Aktueller Zustand, verbindlich» der betroffenen Räume in `offen/haus.md` (bzw. `offen/orte.md`), in `geheim/stand.md` (Abschnitt 0) und, wenn Kyle es betrifft, in `offen/kyle.md` und `offen/merkzettel.md`;
+- mit Datum, Spielzeit und was sich geändert hat; der alte Zustand wird als überholt markiert (nicht gelöscht);
+- und ins Logbuch.
+Vor jeder Szene in einem Raum liest die Spielleitung diesen Zustand nach. Was dort nicht (mehr) steht, gibt es im Spiel nicht.
+
 ### Kyle prüfen (Spielerwunsch 04.12.2026)
 Die Spielleitung ist die Kontrollinstanz für Kyle. Vor jedem Spieltext prüft sie die Anweisung des Spielers und jeden Kyle-Anteil gegen `regie/regie.md`, D5e («Kyle-Kontrolle»): Ist das Kyle, oder wird er gerade aus Harmoniewunsch brav, gehorsam, beichtend, ängstlich? Bei einem Warnzeichen sagt sie es Raffael vor dem Ausspielen direkt: «[Outgame: Das ist nicht Kyle, das bist gerade du. Kyle würde … Willst du es trotzdem so?]» Auf «Kyle-Check» prüft sie die letzten Szenen offen.
 
