@@ -13,7 +13,6 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Sophie, Hinweise fürs Internat (von Kyle und Dad):** keinem Fremden den Namen nennen, wer sie beim Namen nennt, ohne dass sie sich vorgestellt hat, dem entziehen, Angebote zu fahren ablehnen, abends nicht allein hinausgehen. Mrs Perez hat Dads Karte. Sophie fährt Fr früh mit dem Bus nach Norfolk, So abends zurück.
 - **Ab jetzt wie bisher:** Handy am Körper, Dads Regeln vom Di 20.11., Jam-Bedingungen (Fr 12:00 bis Sa 12:00, «Leftovers»).
 - **Dad, Mi 21.11., 21:45:** Beim Jam alle zwei Stunden Pause weg vom Bildschirm; Dad ist am Freitag zu Hause.
-- **Dad, Do 22.11., ca. 16:30 (Rossis Arbeitszimmer), nachdem Kyle ihm gesagt hat, was er Sophie erzählt hat:** (1) Sophie ab heute nichts Neues erzählen; fragt sie, soll sie Dad fragen. (2) Dad redet vor der Abfahrt fünf Minuten mit Sophie (Kyle darf dabei sein), gibt ihr seine Nummer. (3) Dad bringt sie heute Abend selbst ins Internat, Morgan kommt mit, Dad geht bis zum Eingang und spricht mit Mrs Perez. (4) Dad sagt Rossi und Morgan heute, was Sophie weiss (mit Kyles Namen). Strafe für den Regelbruch: «Heute nicht. Vergessen hab ich's nicht.» Kyle hat Sophie und Dad versprochen: bei allem zuerst Dad anrufen, «vor dem Schläger».
 - **Samstagsmodul-Themenvorschlag (Fr 30.11.):** Feld noch leer, Dad hat es gesehen.
 - **Jack:** hat Dad den Namen Preston (Di 06:35) gesagt; will Fr abends Ethan und Maya zum Jam in den Keller (fragt die Eltern); Blutentnahme Fr früh.
 
@@ -22,7 +21,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Nicht selbst suchen:** kein Kontakt zu Maddie oder Maya von uns aus (Nachrichten von dort zuerst an Dad), nichts recherchieren, Post nicht öffnen; über den Brief nur in der Familie reden.
 - **Förderprogramm:** neue Frage ist genehmigt (Bennett, Mi 07:40; Dad: «Montag ist vom Tisch»). Drei Linien von Dad (Mi 20:15): nichts aus dem Brief, Dad/Fälle/Haus kein Beispiel, Berater nicht selbst suchen (Bennett schlägt vor, Dad sieht den Namen zuerst). Fällig Di 27.11., 08:20: Seite «Warum diese Frage» und überarbeiteter Sechswochenplan.
 - **Turkey Jam:** Fr 23.11., 12:00 bis Sa 24.11., 12:00; Nickname «Leftovers»; Bedingungen siehe «Versprechen und Abmachungen».
-- **Thanksgiving:** Do 22.11. bei Rossi (ganzes Team, alle vier). (Siehe oben, Kapitel 11: Sophie als Gast, Ankunft gegen 10:50.)
+- **Thanksgiving (erledigt):** Do 22.11. bei Rossi (ganzes Team, alle vier). (Siehe oben, Kapitel 11: Sophie als Gast, Ankunft gegen 10:50.)
 - **Gips:** schwarz, Unterarm bis Daumen, sechs Wochen, Kontrolle Di 4.12. (Uhrzeit offen).
 - **Sophie:** Mi 17:00 war die erste Labor-Stunde; offen: das Skript in Raten («der zweite») und dass er ihr bei einer Antwort von Dad etwas Wahres sagt statt «Ätsch».
 - **Brief «ECHO 3»:** Wortlaut `offen/aufzeichnungen/brief-echo-3-2018-11-20.md`; Originale bei Dad (Beweisbeutel).
