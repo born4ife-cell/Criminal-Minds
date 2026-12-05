@@ -233,6 +233,7 @@ NEU AB FR 23.11. (Stand Ende Kapitel 12)
 - Fr 23.11., 12:00: Turkey Jam (Nickname «Leftovers»). Dad zu Hause, alle zwei Stunden Pause. Sophie schaut mit Eli den Stream und stimmt ab; Kyle schickt ihr das Thema in einer Zeile, sie löst es parallel im Kopf, Abgleich am Sonntag. Garcia schaut ebenfalls zu (Kyle hat es versprochen).
 - Fr 23.11. abends: Ethan und Maya im Keller (Musikraum) bis 23:00 (Mom ja, Dad zugestimmt); Kyle darf mitkommen. 19:00–22:00 Open Door der Gemeinde: Kyle und Jack gehen nicht.
 - Fr 23.11. früh: Sophie fährt mit dem Bus nach Norfolk (Mutter, Eli); So 25.11. abends zurück ins Internat. Dad hat ihr seine Nummer gegeben; Rossi hat Gruppenfotos, Sophie bestellt zwei Abzüge (für ihre Mutter und den Internatstisch).
+- So 25.11., 20:00: Turkey Jam, Siegerehrung im Stream (Kyle hat am Sa 14:22 einen Wecker gestellt). «Leftovers» abgegeben Sa 11:46. Thema war «Du bist nicht allein», Bedingungen: kein Text im Spiel, eine einzige Taste.
 - So 25.11.: Sophie und Kyle gleichen das Jam-Thema ab (Kyle schickt das Thema in einer Zeile, sobald es verkündet ist; Sophie antwortet am Sonntag).
 - Dad: Strafe für den Regelbruch (Brief gegenüber Sophie) offen: «Heute nicht. Vergessen hab ich es nicht.»
 
