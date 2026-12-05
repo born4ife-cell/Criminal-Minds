@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand Do 22.11., 10:50 (Ende Kapitel 11)
+V7 Neustart · Herbstsemester 2018/19 · Stand Do 22.11., 23:50 (Ende Kapitel 12)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -221,6 +221,20 @@ DO 22.11., THANKSGIVING (Kapitel 11, bis 10:50)
 - [x] Do 22.11., 07:37 (Terrasse): Dad erlaubt Sophie als Gast bei Rossi. Bedingungen: Erlaubnis von Sophies Mutter schriftlich an Mom; Ausgangsmeldung des Internats, Dad ruft die Heimleiterin an; Hin- und Rückfahrt in Dads Wagen; Sophie spätestens 21:00 zurück im Internat; heute verlässt niemand Rossis Haus. · Erlaubnis Mutter 08:18, Ausgangsmeldung 08:30 angenommen · erledigt
 - Do 22.11., Abfahrt 09:45 (Familie), Abholung Sophie am Internat gegen 10:00, Ankunft bei Rossi gegen 10:50. Rückfahrt: Dad bringt Sophie vor 21:00 zum Internat (Dads Wagen, auch für die Familie).
 - Thanksgiving bei Rossi: ganzes Team, alle vier Hotchners, Sophie als Gast; Sean kommt wohl auch. Sophie fährt Fr 23.11. früh mit dem Bus nach Norfolk, So abends zurück ins Internat.
+
+DO 22.11., THANKSGIVING BEI ROSSI (Kapitel 12, 10:50–23:50, erledigt)
+- [x] 10:50–20:05 Rossis Haus (Team, Sean ab 15:30, Sophie); 16:25–16:35 Kyle und Dad in Rossis Arbeitszimmer; 19:40 Dad und Sophie fünf Minuten, Kyle dabei · erledigt
+- [x] 20:05–20:58 Rückfahrt, Internat (Dad bis zur Tür, Mrs Perez; Morgan ums Gebäude); Sophie 20:58 drin (vor 21:00) · erledigt
+- [x] 21:40 Jack: Freitagabend Ethan und Maya im Keller bis 23:00 (Mom ja, Dad «Wenn deine Mutter ja sagt») · erledigt, siehe unten
+- Keine Lernjournal-Einträge (Feiertag), keine Hausaufgaben abgegeben.
+
+NEU AB FR 23.11. (Stand Ende Kapitel 12)
+- Fr 23.11. früh: Jacks Blutentnahme (Mom und Dad; Zeit offen); Jack hat ab Mitternacht nichts gegessen. Bis zum Befund kein Spiel, kein Training. Der Lieferdienst um drei Uhr nachts fällt aus; Sandwich im Kühlschrank, zweites Fach.
+- Fr 23.11., 12:00: Turkey Jam (Nickname «Leftovers»). Dad zu Hause, alle zwei Stunden Pause. Sophie schaut mit Eli den Stream und stimmt ab; Kyle schickt ihr das Thema in einer Zeile, sie löst es parallel im Kopf, Abgleich am Sonntag. Garcia schaut ebenfalls zu (Kyle hat es versprochen).
+- Fr 23.11. abends: Ethan und Maya im Keller (Musikraum) bis 23:00 (Mom ja, Dad zugestimmt); Kyle darf mitkommen. 19:00–22:00 Open Door der Gemeinde: Kyle und Jack gehen nicht.
+- Fr 23.11. früh: Sophie fährt mit dem Bus nach Norfolk (Mutter, Eli); So 25.11. abends zurück ins Internat. Dad hat ihr seine Nummer gegeben; Rossi hat Gruppenfotos, Sophie bestellt zwei Abzüge (für ihre Mutter und den Internatstisch).
+- So 25.11.: Sophie und Kyle gleichen das Jam-Thema ab (Kyle schickt das Thema in einer Zeile, sobald es verkündet ist; Sophie antwortet am Sonntag).
+- Dad: Strafe für den Regelbruch (Brief gegenüber Sophie) offen: «Heute nicht. Vergessen hab ich es nicht.»
 
 STAND DO 22.11., 10:50 (ENDE KAPITEL 11): WAS ANSTEHT
 - Do 22.11.: Ankunft bei Rossi gegen 10:50 (siehe oben). Mi 21.11. war letzter Schultag (Unterricht bis 12:00); Fr 23.11.–So 25.11. schulfrei.
