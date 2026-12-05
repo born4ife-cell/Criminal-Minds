@@ -11,3 +11,13 @@ Standort: Liste normal. «System» – Pfeil, zuletzt benutzt. Immer? Wieso nach
 → 1 Tag = nix. Basis. 3 Tage.
 
 Köder: etwas NUR aufs Grüne. Was keiner sonst weiss. Wer's dann weiss, hat gelesen.
+
+---
+
+Zweiter Eintrag, gleiche Rückseite, So 21:50 (Jacks Zimmer):
+
+Grün, So 21:50. Akku 32.
+Akku/App seit 19:15: Messenger ↑ (klar), Stream/Browser 0 (lief auf Laptop). Rest gleich.
+Mobil-MB: immer noch ~0.
+«System» – Pfeil wieder. 21:40. Ich hab nichts mit Karte gemacht.
+→ Notiert. Kein Beweis. Mo Schule: WLAN Schule loggt → mobil vergleichen? Nein, Schule = WLAN auch. Bus/Auto-Strecke = mobil. 20 Min.
