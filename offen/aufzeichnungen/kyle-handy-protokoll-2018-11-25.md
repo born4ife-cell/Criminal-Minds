@@ -30,3 +30,6 @@ Grün, Mo 07:07 → 07:34 (Auto, mobil, nicht angefasst): +0,4 MB.
 Normal? Messenger/Mail-Sync = ja, möglich. Zu wenig für Bild/Video. Genug für Ort.
 → Kein Beweis. Aber Zahl. Heute Nachmittag Rückweg = 2. Messung.
 Schoko: da. Packung zu. Aus lassen. Letzte Karte.
+
+**Mo 26.11., 16:43 (Chemieheft, zu Hause, Auffahrt):**
+Schule → Haus, 16:21–16:42. Nicht angefasst nach 16:17. Mobil +0,3 MB. Morgen +0,4. Immer ein bisschen. Nie null.
