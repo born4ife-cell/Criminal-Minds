@@ -113,4 +113,4 @@ Siehe `offen/chronik.md`, Abschnitt 3: die Vase, die Zimmertür, das Muster.
 
 ## Zimmer, aktueller Zustand (Spielerfestlegung 05.12.2026, gilt bis Kyle und Jack es ändern)
 - Kyle schläft in Jacks Zimmer; sein Bett (Gestell, Lattenrost, Matratze) steht dort neben Jacks Bett.
-- In Kyles Zimmer: kein Bett, kein Schreibtisch, keine Schreibtischlampe, kein PC, kein Laptop, kein Handy. Da sind der Boxsack, der Schrank und der Gaming-Stuhl. Die Tür hängt wieder. Wohin der PC am Freitag fürs Jam kommt, ist offen (Details: offen/haus.md).
+- In Kyles Zimmer: kein Bett, kein Schreibtisch, keine Schreibtischlampe, kein PC, kein Laptop, kein Handy. Da sind der Boxsack, der Schrank und der Gaming-Stuhl. Die Tür hängt wieder. Der PC steht seit Fr 23.11., ca. 06:50 für das Jam unten auf dem Esstisch, Fensterseite (Dads Entscheidung; bis Sa Mittag, dann Garage). (Überholt: «wohin, ist offen».) Details: offen/haus.md.
