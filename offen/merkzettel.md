@@ -6,6 +6,8 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 
 ## Gilt jetzt (Stand Do 22.11., 23:50, Ende Kapitel 12)
 
+- **Neu Fr 23.11., ca. 08:00 (Arbeitszimmer):** Dads Zettel «Was in der Familie bleibt» (Wortlaut `offen/aufzeichnungen/regeln-dad-2018-11-23.md`), ersetzt Regel 6 vom Di 20.11.; Unterschrift verlangt (offen). Strafe für Do (Sophie): ein Wochenende mehr zu Hause, also auch Sa 1.12. und So 2.12.; Jam bleibt. Das Auto um 23:47 (Rücklichter, Dad lässt es überprüfen): Kyle hat es Dad gesagt; Dad: «Dass du es gesagt hast, war richtig.» Mom erfährt es heute von Dad; Jack darf es erfahren, aber nur so, wie es ist.
+
 - **Zimmer (verbindlich bis Kyle und Jack es ändern):** Kyle schläft bei Jack, Bett neben Bett. In Kyles Zimmer: kein Bett, kein Schreibtisch, keine Lampe, kein PC; nur Boxsack, Schrank, Gaming-Stuhl, Tür. PC fürs Jam: seit Fr 23.11., ca. 06:50 unten auf dem Esstisch (Fensterseite), Essen an der Kücheninsel, bis Sa Mittag (Dad). (Überholt: «offen».)
 - **Dad, Fr 23.11., ca. 06:50:** «Um acht kommst du ins Arbeitszimmer. Bevor deine Mutter zurück ist. Wir haben noch etwas offen von gestern.»
 - **Thanksgiving bei Rossi (Do 22.11., Kapitel 11/12): erledigt.** Sophie war als Gast dabei, 20:58 im Internat (vor 21:00), Rückfahrt in Dads Wagen, niemand hat Rossis Haus verlassen.
@@ -19,7 +21,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Jack:** hat Dad den Namen Preston (Di 06:35) gesagt; will Fr abends Ethan und Maya zum Jam in den Keller (fragt die Eltern); Blutentnahme Fr früh.
 
 - **Wohin mit Handy und Laptop:** nachts bleiben Handy (am Kabel) und Schul-Laptop in der Küche; tagsüber Handy an und am Körper (Dads Regeln Di 20.11., 21:00, und Zusatz 21:25). Gaming-PC bleibt in der Garage, nur Fr früh bis Sa Mittag für das Turkey Jam.
-- **Wege:** nur mit Erwachsenen (Mom, Dad oder jemand, den Dad nennt), kein Bus, nicht zu Fuss. Nachts verlässt niemand das Haus. Dieses und nächstes Wochenende (bis So 25.11.) zu Hause.
+- **Wege:** nur mit Erwachsenen (Mom, Dad oder jemand, den Dad nennt), kein Bus, nicht zu Fuss. Nachts verlässt niemand das Haus. Dieses und nächstes Wochenende (bis So 25.11.) zu Hause. Seit Fr 23.11., 08:05 auch Sa 1.12. und So 2.12. (Strafe für Do).
 - **Nicht selbst suchen:** kein Kontakt zu Maddie oder Maya von uns aus (Nachrichten von dort zuerst an Dad), nichts recherchieren, Post nicht öffnen; über den Brief nur in der Familie reden.
 - **Förderprogramm:** neue Frage ist genehmigt (Bennett, Mi 07:40; Dad: «Montag ist vom Tisch»). Drei Linien von Dad (Mi 20:15): nichts aus dem Brief, Dad/Fälle/Haus kein Beispiel, Berater nicht selbst suchen (Bennett schlägt vor, Dad sieht den Namen zuerst). Fällig Di 27.11., 08:20: Seite «Warum diese Frage» und überarbeiteter Sechswochenplan.
 - **Turkey Jam:** Fr 23.11., 12:00 bis Sa 24.11., 12:00; Nickname «Leftovers»; Bedingungen siehe «Versprechen und Abmachungen».
