@@ -74,6 +74,14 @@ Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 - Offen zum Flur und zur Treppe: Wer runterkommt, wird gesehen.
 
 **Kyles Zimmer** (`zimmer-kyle.png`)
+> **AKTUELLER ZUSTAND, VERBINDLICH (Spielerfestlegung 05.12.2026, gilt ab Do 22.11.2018, bis die Jungen es im Spiel ändern; hat Vorrang vor der Grundbeschreibung darunter):**
+> - Kyle schläft NICHT in seinem Zimmer, sondern bei Jack (siehe Jacks Zimmer).
+> - In Kyles Zimmer gibt es zurzeit KEIN Bett: kein Bettgestell, keinen Lattenrost, keine Matratze (alles steht in Jacks Zimmer).
+> - KEIN Schreibtisch (Platte gesprungen und eingedellt, mit den Beinen in der Garage, neuer Schreibtisch «nächste Woche», die Hälfte zahlt Kyle; noch nicht gekauft).
+> - KEINE Schreibtischlampe (kaputt).
+> - KEIN Gaming-PC, keine Monitore (Garage; Dad trägt den PC nur für das Turkey Jam Fr früh hoch, wohin genau ist offen, weil es keinen Schreibtisch gibt), KEIN Schul-Laptop und KEIN Handy (nachts in der Küche).
+> - Noch da: der Boxsack, der Schrank, der Gaming-Stuhl (unbeschädigt). Die Tür hängt wieder (seit So 18.11.; zu ja, abschliessen nein).
+> - Niemand setzt sich auf «Kyles Bett» in Kyles Zimmer und niemand stellt dort etwas auf «den Schreibtisch»: beides gibt es nicht.
 - Dunkelgraue Wände, dunkle Vorhänge, gedämpftes Licht, blaue LED-Leiste hinter dem Fernseher.
 - Boxsack an einer Kette von der Decke, rote Boxhandschuhe an der Wand.
 - Breiter Holzschreibtisch mit Lampe und Stiftebecher; darauf der **Gaming-PC mit zwei Bildschirmen** (das Bild zeigt noch einen Laptop, gültig ist der PC) und der Schul-Laptop; ein schwarzer Gaming-Stuhl.
@@ -83,6 +91,7 @@ Das Haus hat zwei Stockwerke (Erdgeschoss, Obergeschoss) und einen Keller.
 - Fenster nur kippbar (siehe oben).
 
 **Jacks Zimmer** (`zimmer-jack.png`)
+> **AKTUELLER ZUSTAND, VERBINDLICH (Spielerfestlegung 05.12.2026, bis die Jungen es ändern):** Kyle und Jack schlafen zusammen in Jacks Zimmer: Kyles Bett (Gestell, Lattenrost, Matratze) steht direkt neben Jacks Bett, Gestell an Gestell, Matratze an Matratze.
 - Hell und warm, viele Pflanzen. Ein Regal mit Kochbüchern, Noten und Basketball-Pokalen, in der Ecke ein Basketball (Bücherwand, Globus und Schachbrett auf dem Bild gelten nicht, wie die Kette bei Kyle).
 - Ein Ohrensessel mit Decke.
 - Digitalpiano unter dem Fenster, der Cellokasten in der Ecke, mehrere Cellobögen an einer Wandleiste, ein Notenständer, ein E-Schlagzeug mit Kopfhörern (das grosse Schlagzeug steht im Keller).

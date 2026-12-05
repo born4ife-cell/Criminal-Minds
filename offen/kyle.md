@@ -110,3 +110,7 @@ Siehe `offen/chronik.md`, Abschnitt 3: die Vase, die Zimmertür, das Muster.
 - Taschengeld: 50 USD pro Monat. Extrageld: Mom überweist Kyle für sehr gutes Feedback in einem Fach manchmal etwas, auch wenn es anderswo Kritik gab; Dad findet, solange es auch nur eine Kritik gibt, gibt es nichts, und ärgert sich masslos über Moms Überweisungen. Wegnehmen würde Dad Moms Geld nie. Gibt Kyle es aber für etwas aus, mit dem er Dad verhöhnen will, kann Dad die ganze Karte sperren. Meistens will Kyle das gar nicht, Dad glaubt es nur. Davon zahlt Kyle Mensa, die Bus-Monatskarte (19.99 USD) und Freizeit. Strafe: Taschengeld gestrichen (ausser Buskarte). Belohnung: 5 bis 50 USD extra.
 
 - **Ulrich und Preston (Spielerfestlegung Kap. 9):** Kyle weiss, dass Ulrich Weber und Preston Hale an der Schule Adderall verkaufen und auch härtere Sachen. (Mo 19.11., 20:36: Jack hat ihm gesagt, dass er sein Adderall seit dem Frühling bei Preston gekauft hat und dass Ulrich das weiss.)
+
+## Zimmer, aktueller Zustand (Spielerfestlegung 05.12.2026, gilt bis Kyle und Jack es ändern)
+- Kyle schläft in Jacks Zimmer; sein Bett (Gestell, Lattenrost, Matratze) steht dort neben Jacks Bett.
+- In Kyles Zimmer: kein Bett, kein Schreibtisch, keine Schreibtischlampe, kein PC, kein Laptop, kein Handy. Da sind der Boxsack, der Schrank und der Gaming-Stuhl. Die Tür hängt wieder. Wohin der PC am Freitag fürs Jam kommt, ist offen (Details: offen/haus.md).
