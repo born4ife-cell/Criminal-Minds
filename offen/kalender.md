@@ -454,6 +454,7 @@ Schnitt (ungefähr): Informatik A, Kung-Fu A, Mathematik A, Physik A−, Politik
 
 TURKEY JAM 2018 (Kyle angemeldet Mi 21.11., 19:24, Gebühr 19.99 USD bezahlt)
 - Fr 23.11., 12:00 bis Sa 24.11., 12:00 (Ostküstenzeit), online. 24-Stunden-Code-Marathon, Thema wird zum Start live verkündet, Bildschirm wird auf Twitch übertragen (Webcam freiwillig). Wertung: Jury und Zuschauer.
+- ERGEBNIS (So 25.11., 20:00): «Leftovers» Platz 2 von rund 180, höchste Jurywertung, im Zuschauervoting von einem Streamer abgefangen. Preisgeld 500 USD an die Eltern (Dad unterschreibt und regelt den Kontakt mit den Veranstaltern).
 - Preise: 1. Platz 1'500 USD, 2. Platz 500 USD, 3. Platz 250 USD. Teilnahme ab 13; bei Minderjährigen geht das Preisgeld an die Erziehungsberechtigten (Einverständnis wird im Gewinnfall eingeholt).
 - Verlangt: eigener Rechner mit Bildschirmübertragung.
 - Nickname: «Leftovers» (Dad, Mi 21.11., ca. 20:28). Erlaubt mit Bedingungen (siehe Merkzettel). Gaming-PC Fr früh hoch, Sa Mittag zurück in die Garage.
