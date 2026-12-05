@@ -398,6 +398,13 @@ Di 20.11., 10:40, Sport – Basketball, Mr Henderson: «Pünktlich. Wegen der Ha
 Di 20.11., 11:30, Physik, Mr Sullivan: «MotorLab-Auswertung zusammen mit Sophie Ward fristgerecht eingereicht. Einstieg ins neue Thema Impuls und Stösse: aufmerksam, schnelle Überschlagsrechnungen im Kopf. Handverletzung berücksichtigt.»
 Di 20.11., 12:20, Französisch – Lernzeit, Simon: «Französisch bei mir statt in der Grundgruppe. Subjonctif-Übungen am Laptop per Diktat, zehn von vierzehn richtig. Lange konzentriert, gegen Ende abgelenkt und gut gelaunt. Weiter so.»
 
+Mo 26.11., 09:21, Mathematik, Mrs Okafor: «Wiederholung Logarithmengesetze. Kyle löste Aufgabe 3 an der Tafel mit der linken Hand, korrekt, Schrift abenteuerlich. Hausaufgabe S. 124 lag vor. Neu: S. 127, Nr. 1–8 bis Mittwoch.»
+Mo 26.11., 10:21, Französisch – Lernzeit, Simon: «Statt der Gesamtklasse Lernzeit. Kyle hat auf eigenen Wunsch im hinteren Lesesaal der Bibliothek gearbeitet (Projekt Förderprogramm, danach 20 Minuten Wortschatz Kapitel 4). Bei meinem Rundgang um 10:00 konzentriert. Für die Montage halten wir es bis auf Weiteres so: 09:30–10:20, Bibliothek, hinterer Lesesaal.»
+Mo 26.11., 11:21, Geschichte, Mr Mitchell: «Quellenarbeit zur Reconstruction. Kyle widersprach der Lesart der Gruppe scharf und mit einem nachvollziehbaren Argument; Belege nachgereicht erst auf Nachfrage. Ton an der Grenze. Hausaufgabe: Quelle 4 zusammenfassen bis Do.»
+Mo 26.11., 12:21, Informatik, Mr Bennett: «Kyle hat zwei Mitschülern beim Debugging geholfen und seine eigene Aufgabe vor der Zeit erledigt. Die Seite für morgen liegt als Entwurf vor; die Teile von Priya und Marcus fehlen noch. Ein Satz im Abschnitt «Was wir nicht tun» liest sich eher wie ein Essay als wie ein Projektplan. Besprechen wir morgen um 08:20.»
+Mo 26.11., 14:01, Englisch, Mrs Parker: «Abschlussdiskussion The Great Gatsby. Kyle deutete den Schlusssatz ("boats against the current") knapp und eigenständig: Gatsby schaue nur nach hinten, weil vorne niemand auf ihn warte. Reflexion zu Kapitel 9 abgegeben. Neu: Kurzessay «Der unzuverlässige Erzähler» (ca. 500 Wörter) bis Mo 3.12.»
+Mo 26.11., 15:01, Religion und Ethik, Mr Whitaker: «Gleichnis vom verlorenen Sohn. Kyle fragte mitten in der Auslegung, warum alle den älteren Sohn für den einfachen halten, nur weil er nie Ärger macht, und ob ihn der Vater je gefragt hat, wie es ihm geht. Berechtigte Frage, aber in einem Ton, der die Klasse unterbrach. Bitte um mehr Zurückhaltung.»
+
 ====================================================================
 8. NOTEN HERBSTSEMESTER 2018/19 (Stand Fr 16.11., Spielerfestlegung: Semesterverlauf bis 09.11. nachträglich festgelegt)
 ====================================================================

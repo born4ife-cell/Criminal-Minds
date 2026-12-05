@@ -21,3 +21,12 @@ Akku/App seit 19:15: Messenger ↑ (klar), Stream/Browser 0 (lief auf Laptop). R
 Mobil-MB: immer noch ~0.
 «System» – Pfeil wieder. 21:40. Ich hab nichts mit Karte gemacht.
 → Notiert. Kein Beweis. Mo Schule: WLAN Schule loggt → mobil vergleichen? Nein, Schule = WLAN auch. Bus/Auto-Strecke = mobil. 20 Min.
+
+---
+
+Dritter Eintrag, neue Seite aus dem Chemieheft (Mo 26.11., 07:36, Treppenhaus Ostflügel; danach im Rucksack, Innenfach):
+
+Grün, Mo 07:07 → 07:34 (Auto, mobil, nicht angefasst): +0,4 MB.
+Normal? Messenger/Mail-Sync = ja, möglich. Zu wenig für Bild/Video. Genug für Ort.
+→ Kein Beweis. Aber Zahl. Heute Nachmittag Rückweg = 2. Messung.
+Schoko: da. Packung zu. Aus lassen. Letzte Karte.
