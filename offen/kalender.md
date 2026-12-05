@@ -1,5 +1,5 @@
 FAMILIENKALENDER HOTCHNER – STUNDENPLAN, TERMINE UND HAUSAUFGABEN
-V7 Neustart · Herbstsemester 2018/19 · Stand Do 22.11., 23:50 (Ende Kapitel 12)
+V7 Neustart · Herbstsemester 2018/19 · Stand So 25.11., 03:40 (Ende Kapitel 13)
 Fiktiver gemeinsamer Familienkalender (für Aaron, Haley, Kyle, Jack sichtbar). Keine echte Synchronisierung mit externen Diensten.
 Farben: Kyle blau, Jack grün, gemeinsam violett, Eltern grau.
 Zeiten Ortszeit Nordvirginia. Unterricht Mo–Fr bis 16:00, Sa 09:00–12:00, So frei.
@@ -235,7 +235,28 @@ NEU AB FR 23.11. (Stand Ende Kapitel 12)
 - Fr 23.11. früh: Sophie fährt mit dem Bus nach Norfolk (Mutter, Eli); So 25.11. abends zurück ins Internat. Dad hat ihr seine Nummer gegeben; Rossi hat Gruppenfotos, Sophie bestellt zwei Abzüge (für ihre Mutter und den Internatstisch).
 - So 25.11., 20:00: Turkey Jam, Siegerehrung im Stream (Kyle hat am Sa 14:22 einen Wecker gestellt). «Leftovers» abgegeben Sa 11:46. Thema war «Du bist nicht allein», Bedingungen: kein Text im Spiel, eine einzige Taste.
 - So 25.11.: Sophie und Kyle gleichen das Jam-Thema ab (Kyle schickt das Thema in einer Zeile, sobald es verkündet ist; Sophie antwortet am Sonntag).
-- Dad: Strafe für den Regelbruch (Brief gegenüber Sophie) offen: «Heute nicht. Vergessen hab ich es nicht.»
+- Dad: Strafe für den Regelbruch (Brief gegenüber Sophie) offen: «Heute nicht. Vergessen hab ich es nicht.» (erledigt Fr 23.11., 08:06: ein weiteres Wochenende zu Hause, siehe unten)
+
+FR 23.11. BIS SO 25.11., 03:40 (Kapitel 13, erledigt bis So 03:40)
+- [x] Fr 23.11., 06:55–08:30: Jacks Blutentnahme (Mom und Jack; Dad blieb bei Kyle) · erledigt
+- [x] Fr 23.11., 08:00–08:10 Arbeitszimmer: Dads Zettel «Was in der Familie bleibt» (Wortlaut aufzeichnungen/regeln-dad-2018-11-23.md), Kyle unterschrieben 08:06; Strafe für Do: auch Sa 1.12. und So 2.12. zu Hause · erledigt
+- [x] Fr 23.11., 09:35–10:40: Bennett «Warum diese Frage» per Diktat am Schul-PC (Stand 95 %, Schluss fehlt, Überarbeitungsplan nicht begonnen) · noch offen bis Di 27.11., 08:20
+- [x] Fr 23.11., 12:00 – Sa 24.11., 11:46: Turkey Jam, Abgabe «Leftovers» (Thema «Du bist nicht allein»; kein Text im Spiel, ein Knopf); Ende 12:00 · erledigt
+- [x] Fr 23.11., 18:58–22:30: Ethan und Maya im Keller (Eltern brachten und holten an der Haustür, Dad öffnete; Zeit 22:30 abgemacht) · erledigt
+- [x] Sa 24.11., 14:07–14:12: Kyle und Jack tragen den Gaming-PC zurück in die Garage · erledigt
+- [x] Sa 24.11., 14:18–14:33 Kücheninsel (alle vier): Brief an Jack, Regeln für beide, Dad «zurückgenommen» (siehe Merkzettel) · erledigt
+- [x] Sa 24.11., 17:00–17:20: Jack liest die Kopie im Arbeitszimmer vor Dad; Kyle mit Mom in der Küche · erledigt
+- [x] Sa 24.11., 22:15: Jack erzählt Kyle den Brief (Jacks Zimmer) · erledigt
+- Keine Lernjournal-Einträge in Kapitel 13 (kein Unterricht, Ferien bis So 25.11.), keine Hausaufgaben abgegeben ausser dem Jam.
+
+STAND SO 25.11., 03:40 (ENDE KAPITEL 13): WAS ANSTEHT
+- So 25.11., 20:00: Turkey Jam, Ergebnis im Stream (Kyle hat einen Wecker gestellt, Sa 14:22; Dad hat sich Sonntag 20:00 «freigehalten»). «Leftovers» abgegeben Sa 11:46; Jury und Zuschauer-Voting (Preise 1'500 / 500 / 250 USD, bei Minderjährigen an die Eltern).
+- So 25.11.: Sophie zurück im Internat; Abgleich des Jam-Themas (Kyle hat ihr das Thema am Fr 12:00 in einer Zeile geschickt; Sophie antwortet und gleicht es am Sonntag ab).
+- Mo 26.11.: Schule beginnt wieder (Gatsby Kap. 9 samt Reflexion und Mathe S. 124 sind bereits abgegeben); Kyle nicht in Laurents Gesamtklasse (Dad/Schulleiter). Handy und Laptop weiter als Regel (tagsüber am Körper bzw. Küche/Esstisch, nachts Küche); Abholung nach der Schule durch Mom oder Dad.
+- Di 27.11., 08:20: Bennett (Informatik-Förderprogramm): Seite «Warum diese Frage» (Kyles Stand 95 %, Schluss fehlt) plus überarbeiteter Sechswochenplan (Priya und Marcus fehlen noch).
+- Fr 30.11.: Samstagsmodul-Themenvorschlag (Feld noch leer; Dad hat es gesehen).
+- Sa 1.12. und So 2.12.: zu Hause (Strafe für Do 22.11.); Di 4.12.: Orthopädie-Kontrolle (Uhrzeit offen). Neuer Schreibtisch: noch nicht gekauft; PC bleibt in der Garage, bis er steht (dann entscheidet Dad).
+- Mom: Frauenarzt nächste Woche (Termin offen); Jacks Blutwerte: noch kein Ergebnis bekannt (bis dahin kein Spiel, kein Training).
 
 STAND DO 22.11., 10:50 (ENDE KAPITEL 11): WAS ANSTEHT
 - Do 22.11.: Ankunft bei Rossi gegen 10:50 (siehe oben). Mi 21.11. war letzter Schultag (Unterricht bis 12:00); Fr 23.11.–So 25.11. schulfrei.
