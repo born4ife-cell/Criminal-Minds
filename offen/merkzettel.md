@@ -9,6 +9,7 @@ Abrufen im Spiel: «Merkzettel». Etwas dazuschreiben: «Merken: …». Streiche
 - **Thanksgiving bei Rossi (Do 22.11., Kapitel 11):** Sophie ist als Gast dabei. Dads Bedingungen (Do 07:37, Terrasse): Rückfahrt in Dads Wagen, Sophie spätestens 21:00 im Internat; niemand verlässt heute Rossis Haus; Hemd statt Hoodie. Erlaubnis von Sophies Mutter (08:18) und Ausgangsmeldung (08:30, Marisol Perez) sind erledigt.
 - **Ab jetzt wie bisher:** Handy am Körper, Dads Regeln vom Di 20.11., Jam-Bedingungen (Fr 12:00 bis Sa 12:00, «Leftovers»).
 - **Dad, Mi 21.11., 21:45:** Beim Jam alle zwei Stunden Pause weg vom Bildschirm; Dad ist am Freitag zu Hause.
+- **Dad, Do 22.11., ca. 16:30 (Rossis Arbeitszimmer), nachdem Kyle ihm gesagt hat, was er Sophie erzählt hat:** (1) Sophie ab heute nichts Neues erzählen; fragt sie, soll sie Dad fragen. (2) Dad redet vor der Abfahrt fünf Minuten mit Sophie (Kyle darf dabei sein), gibt ihr seine Nummer. (3) Dad bringt sie heute Abend selbst ins Internat, Morgan kommt mit, Dad geht bis zum Eingang und spricht mit Mrs Perez. (4) Dad sagt Rossi und Morgan heute, was Sophie weiss (mit Kyles Namen). Strafe für den Regelbruch: «Heute nicht. Vergessen hab ich's nicht.» Kyle hat Sophie und Dad versprochen: bei allem zuerst Dad anrufen, «vor dem Schläger».
 - **Samstagsmodul-Themenvorschlag (Fr 30.11.):** Feld noch leer, Dad hat es gesehen.
 - **Jack:** hat Dad den Namen Preston (Di 06:35) gesagt; will Fr abends Ethan und Maya zum Jam in den Keller (fragt die Eltern); Blutentnahme Fr früh.
 
